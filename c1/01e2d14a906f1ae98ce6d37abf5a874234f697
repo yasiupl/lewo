@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 63a",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 dodaje się pkt 63a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a, ust. 5b, ust. 5c",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 5a-5c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 34",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 dodaje się pkt 34 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 17",
+     "reason": "brak formuły dla: 'dodaje się ust. 4-6 w brzmieniu: Art. 5. 1. Przedsiębiorcy, którzy przed dniem wejścia w życie ustawy uzyskali zezwolenia na podstawie art. 16 ust. 1 ustawy wymienionej w art. 1, zachowują przez okres ważności zezwolenia prawo do zwolnień i preferencji podatkowych określonych w art. 12 ustawy, o której mowa w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy. 2. W zakresie zwolnień i preferencji podatkowych przysługujących przedsiębiorcom, o których mowa w ust. 1, stosuje się przepisy art. 12-14 i 19 ustawy wymienionej w art. 1 w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy. Art. 6. 1. Rada Ministrów dostosuje przepisy rozporządzeń wydanych na podstawie art. 4 ust. 1 ustawy, o której mowa w art. 1, do zmian wynikających z przepisów niniejszej ustawy. 2. Rozporządzenia, o których mowa w ust. 1, wchodzą w życie z dniem 1 stycznia 2001 r'",
+     "ref": "Art. 4 pkt 2",
+     "text": "dodaje się ust. 4-6 w brzmieniu: Art. 5. 1. Przedsiębiorcy, którzy przed dniem wejścia w życie ustawy uzyskali zezwolenia na podstawie art. 16 ust. 1 ustawy wymienionej w art. 1, zachowują przez okres ważności zezwolenia prawo do zwolnień i preferencji podatkowych określonych w art. 12 ustawy, o której mowa w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy. 2. W zakresie zwolnień i preferencji podatkowych przysługujących przedsiębiorcom, o których mowa w ust. 1, stosuje się przepisy art. 12-14 i 19 ustawy wymienionej w art. 1 w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy. Art. 6. 1. Rada Ministrów dostosuje przepisy rozporządzeń wydanych na podstawie art. 4 ust. 1 ustawy, o której mowa w art. 1, do zmian wynikających z przepisów niniejszej ustawy. 2. Rozporządzenia, o których mowa w ust. 1, wchodzą w życie z dniem 1 stycznia 2001 r."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2000/1228",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

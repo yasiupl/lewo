@@ -1,0 +1,300 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2001/641",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2002/253",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2002/299",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2002/365",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2002/676",
+     "failed": [
+      "Art. 212 pkt 1: replace_text art. 33 ust. 1 pkt 2",
+      "Art. 212 pkt 1: replace_text art. 33 ust. 5",
+      "Art. 212 pkt 2: replace_text art. 5 ust. 4"
+     ],
+     "ok": 2,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2002/804",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2002/1204",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2002/1178",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2002/1500",
+     "failed": [
+      "Art. 1 pkt 10: replace_text (akt)",
+      "Art. 1 pkt 17: insert_text (akt)",
+      "Art. 1 pkt 31 lit. g: replace_text art. 33 ust. 2",
+      "Art. 1 pkt 31 lit. g: replace_text art. 33 ust. 6"
+     ],
+     "ok": 64,
+     "ops": 68
+    },
+    {
+     "eli": "DU/2003/597",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2001-06-23",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 42",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 w ust. 2 dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2001/641",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2002/253",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2002/299",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2002/365",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2002/676",
+     "failed": [
+      "Art. 212 pkt 1: replace_text art. 33 ust. 1 pkt 2",
+      "Art. 212 pkt 1: replace_text art. 33 ust. 5",
+      "Art. 212 pkt 2: replace_text art. 5 ust. 4"
+     ],
+     "ok": 2,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2002/804",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2002/1204",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2002/1178",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2002/1500",
+     "failed": [
+      "Art. 1 pkt 10: replace_text (akt)",
+      "Art. 1 pkt 17: insert_text (akt)",
+      "Art. 1 pkt 31 lit. g: replace_text art. 33 ust. 2",
+      "Art. 1 pkt 31 lit. g: replace_text art. 33 ust. 6"
+     ],
+     "ok": 64,
+     "ops": 68
+    },
+    {
+     "eli": "DU/2003/597",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2001-06-23",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 299 (szukano: art. 299 § 1)",
+     "ref": "Art. 43 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 299 § 1"
+    },
+    {
+     "effective": "2001-06-23",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 299 (szukano: art. 299 § 2)",
+     "ref": "Art. 43 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 299 § 2"
+    },
+    {
+     "effective": "2001-06-23",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 299 (szukano: art. 299 § 7)",
+     "ref": "Art. 43 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 299 § 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2001/641",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2002/253",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2002/299",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2002/365",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2002/676",
+     "failed": [
+      "Art. 212 pkt 1: replace_text art. 33 ust. 1 pkt 2",
+      "Art. 212 pkt 1: replace_text art. 33 ust. 5",
+      "Art. 212 pkt 2: replace_text art. 5 ust. 4"
+     ],
+     "ok": 2,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2002/804",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2002/1204",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2002/1178",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2002/1500",
+     "failed": [
+      "Art. 1 pkt 10: replace_text (akt)",
+      "Art. 1 pkt 17: insert_text (akt)",
+      "Art. 1 pkt 31 lit. g: replace_text art. 33 ust. 2",
+      "Art. 1 pkt 31 lit. g: replace_text art. 33 ust. 6"
+     ],
+     "ok": 64,
+     "ops": 68
+    },
+    {
+     "eli": "DU/2003/597",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2001-06-23",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 46",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 297 w § 1 po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 297 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/1216",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 138c (szukano: art. 138c § 2)",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 138c § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 138c § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/891",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

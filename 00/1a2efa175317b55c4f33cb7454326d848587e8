@@ -1,0 +1,38 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2004/2703",
+     "failed": [
+      "Art. 70 pkt 1: replace_unit art. 118w ust. 7",
+      "Art. 70 pkt 2: delete_text art. 150 ust. 3"
+     ],
+     "ok": 0,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2004-09-03",
+     "kind": "insert_unit",
+     "message": "ust. 1p już istniały – nadpisano",
+     "ref": "Art. 215",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 po ust. 1o dodaje się ust. 1p w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/1800",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

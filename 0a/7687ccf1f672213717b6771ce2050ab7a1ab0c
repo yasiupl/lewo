@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "1997-04-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 53",
+     "ref": "Art. 27 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 dodaje się pkt 53 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "1997-04-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 27 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 52 dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1997/164",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

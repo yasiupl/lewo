@@ -1,0 +1,286 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2002/2052",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2003/2256",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/2261",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    }
+   ],
+   "results": [
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 40 w § 2 wyrazy „Naczelnego Sądu Administracyjnego” zastępuje się wyrazami „sądu administracyjnego”.",
+     "status": "ok",
+     "target": "art. 40 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/679": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wyrazy\\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 51 pkt 2",
+     "text": "w art. 202 w ust. 2 wyrazy„Naczelnego Sądu Administracyjnego” zastępuje się wyrazami „sądu administracyjnego”."
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w zdaniu końcowym wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 62 pkt 5",
+     "text": "w art. 48j w zdaniu końcowym wyrazy „Naczelnego Sądu Administracyjnego” zastępuje się wyrazami „sądu administracyjnego”;"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2002/2052",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2003/2256",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/2261",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    }
+   ],
+   "results": [
+    {
+     "effective": "2004-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 53 pkt 1 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 3 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 171 § 3"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 53 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 171"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 53 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 233 skreśla się § 3;",
+     "status": "ok",
+     "target": "art. 233 § 3"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 53 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 4"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 53 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 5"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 53 pkt 3 lit. c",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 6.",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2000/985": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 10,
+   "patched_by": [
+    {
+     "eli": "DU/2002/2052",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2003/2256",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/2261",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    }
+   ],
+   "results": [
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 68 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 3"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 68 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „Naczelnego Sądu Administracyjnego” zastępuje się wyrazami „sądu administracyjnego”,",
+     "status": "ok",
+     "target": "art. 20 ust. 1"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 68 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 2"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 68 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 pkt 2"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 68 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „Naczelny Sąd Administracyjny” zastępuje się wyrazami „sąd administracyjny”,",
+     "status": "ok",
+     "target": "art. 24a ust. 2"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 68 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 3"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 68 pkt 5 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „Naczelnego Sądu Administracyjnego” zastępuje się wyrazami „sądu administracyjnego”,",
+     "status": "ok",
+     "target": "art. 26 ust. 1"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 68 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 2"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 68 pkt 5 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 skreśla się wyrazy „, o którym mowa w ust. 2,”;",
+     "status": "ok",
+     "target": "art. 26 ust. 3"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 68 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 27 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/1271",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

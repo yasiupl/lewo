@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2004-05-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 81 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/870",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

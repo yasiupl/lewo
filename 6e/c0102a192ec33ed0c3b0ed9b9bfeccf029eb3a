@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "1999-01-14",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 61 (szukano: art. 21 ust. 1 pkt 61)",
+     "ref": "Art. 14",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 1 w pkt 61 kropkę zastępuje się przecinkiem i dodaje się pkt 62 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 21 ust. 1 pkt 61"
+    },
+    {
+     "effective": "1999-01-14",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 21 ust. 1 pkt 61",
+     "ref": "Art. 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 w pkt 61 kropkę zastępuje się przecinkiem i dodaje się pkt 62 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1999-01-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 w ust. 1 pkt 4k otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 4k"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1998/1121",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

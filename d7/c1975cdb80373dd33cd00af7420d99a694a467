@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2005-01-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w ust. 1 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/1691",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,46 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'skreśla się oznaczenie ust. 1 oraz skreśla się ust. 2'",
+     "ref": "Art. 1 pkt 25",
+     "text": "w art. 37 skreśla się oznaczenie ust. 1 oraz skreśla się ust. 2;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'skreśla się oznaczenie ust. 1 oraz skreśla się ust. 2'",
+     "ref": "Art. 5 pkt 1",
+     "text": "w art. 7 skreśla się oznaczenie ust. 1 oraz skreśla się ust. 2;"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 55a",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 55 dodaje się art. 55a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/1193",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

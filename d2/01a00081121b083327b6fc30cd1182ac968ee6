@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2000-12-31",
+     "kind": "insert_text",
+     "message": "brak jednostki pkt 5 (szukano: art. 15 ust. 2 pkt 5)",
+     "ref": "Art. 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 15 w ust. 2 w pkt 5 po wyrazach „Ubezpieczeń Społecznych” dodaje się wyrazy „oraz Państwowemu Funduszowi Rehabilitacji Osób Niepełnosprawnych”.",
+     "status": "conflict",
+     "target": "art. 15 ust. 2 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/1249",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,225 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 3,
+   "fuzzy": 2,
+   "ok": 12,
+   "ops": 17,
+   "results": [
+    {
+     "effective": "1976-03-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 25 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "przenumerowanie",
+     "source_text": "dotychczasową treść oznacza się jako § 1,",
+     "status": "ok",
+     "target": "art. 28"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 28"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "insert_unit",
+     "message": "§ 3 już istniały – nadpisano",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 41"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "art. 44 uchyla się;",
+     "status": "ok",
+     "target": "art. 44"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2, § 3, § 4",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 2-4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 58"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 109 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 1 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 112 dodaje się art. 112[1] i art. 112[2] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 11 lit. a",
+     "rule": "przenumerowanie",
+     "source_text": "dotychczasową treść oznacza się jako § 1,",
+     "status": "ok",
+     "target": "art. 113"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 11 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 113"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "insert_unit",
+     "message": "§ 2 już istniały – nadpisano",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 2 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 118"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 124 § 2"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 13 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 124"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 1 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 124 dodaje się art. 124[1] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 1 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 125 dodaje się art. 125[1] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 146 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 146"
+    },
+    {
+     "effective": "1976-03-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 149 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 149"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'oraz w zdaniu końcowym wyraz: \\x000\\x00 zastępuje się wyrazem: \\x001\\x00'",
+     "ref": "Art. 1 pkt 1",
+     "text": "w art. 8 § 1 w zdaniu pierwszym oraz w zdaniu końcowym wyraz: „żony” zastępuje się wyrazem: „małżonków”;"
+    },
+    {
+     "context": "art. 41",
+     "reason": "brak formuły dla: 'dotychczasowy § 3 oznacza się jako § 4'",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "text": "dotychczasowy § 3 oznacza się jako § 4;"
+    },
+    {
+     "context": "art. 58",
+     "reason": "brak formuły dla: 'dotychczasową treść przepisu oznacza się jako § 1'",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "text": "dotychczasową treść przepisu oznacza się jako § 1,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wyrazy: \\x000\\x00 zastępuje się wyrazami: \\x001\\x00 oraz wyrazy: \\x002\\x00 - wyrazami: \\x003\\x00'",
+     "ref": "Art. 1 pkt 7",
+     "text": "w art. 59 wyrazy: „żona rozwiedziona, która wskutek zawarcia małżeństwa zmieniła” zastępuje się wyrazami: „małżonek rozwiedziony, który wskutek zawarcia małżeństwa zmienił” oraz wyrazy: „które nosiła” - wyrazami: „które nosił”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'skreśla się wyraz: \\x000\\x00, a po wyrazie: \\x001\\x00 dodaje się wyrazy: \\x002\\x00'",
+     "ref": "Art. 1 pkt 8",
+     "text": "w art. 89 § 2 skreśla się wyraz: „małoletniemu”, a po wyrazie: „dziecku” dodaje się wyrazy: „na jego wniosek albo”;"
+    },
+    {
+     "context": "art. 118",
+     "reason": "brak formuły dla: 'dotychczasowy § 2 oznacza się jako § 3'",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "text": "dotychczasowy § 2 oznacza się jako § 3;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1975/234",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

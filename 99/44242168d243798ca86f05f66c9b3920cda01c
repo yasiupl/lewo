@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2001-09-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 121 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 121 § 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/1068",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

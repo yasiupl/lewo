@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 187 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 12 w ust. 1 w pkt 5 kropkę zastępuje się przecinkiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 5"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 187 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 w ust. 1 w pkt 5 kropkę zastępuje się przecinkiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 1"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 15 ust. 1g",
+     "ref": "Art. 187 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 po ust. 1g dodaje się ust. 1h w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: ') skreśla się wyrazy \\x000\\x00'",
+     "ref": "Art. 187 pkt 3",
+     "text": "w art. 16 w ust. 1 w pkt 25 w lit. b) skreśla się wyrazy „a w bankach - pomniejszonych także o połowę tej części funduszu ryzyka, w jakim pokryto nim spłacone kredyty (pożyczki)”."
+    }
+   ]
+  }
+ },
+ "eli": "DU/1997/939",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

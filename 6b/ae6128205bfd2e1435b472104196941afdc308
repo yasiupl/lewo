@@ -1,0 +1,143 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "1998-02-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 158 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 pkt 5"
+    },
+    {
+     "effective": "1998-02-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5a",
+     "ref": "Art. 158 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 5 dodaje się pkt 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "1998-02-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 56, pkt 57",
+     "ref": "Art. 158 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 56 i 57 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "1998-02-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 158 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23 w ust. 1 pkt 38 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 38"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'skreśla się lit. c)'",
+     "ref": "Art. 158 pkt 4",
+     "text": "w art. 52 w pkt 1 skreśla się lit. c)."
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "1998-02-21",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 159 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 6 w ust. 1 w pkt 9 kropkę zastępuje się przecinkiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 9"
+    },
+    {
+     "effective": "1998-02-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10",
+     "ref": "Art. 159 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 w pkt 9 kropkę zastępuje się przecinkiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    },
+    {
+     "effective": "1998-02-21",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 159 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 skreśla się wyrazy „wykupu przez emitenta papierów wartościowych oraz z tytułu umorzenia jednostek uczestnictwa w funduszach powierniczych”,",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 3"
+    },
+    {
+     "effective": "1998-02-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a",
+     "ref": "Art. 159 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4"
+    },
+    {
+     "effective": "1998-02-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 159 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 8"
+    },
+    {
+     "effective": "1998-02-21",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 159 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 17 w ust. 1 w pkt 20 na końcu dodaje się wyrazy „jak również z tytułu sprzedaży udziałów lub akcji spółek wniesionych do tych funduszy przez Skarb Państwa”.",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 20"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'skreśla się lit. d)'",
+     "ref": "Art. 159 pkt 3 lit. b",
+     "text": "w pkt 10 skreśla się lit. d);"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1997/933",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

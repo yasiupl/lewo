@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2002-10-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 9 w ust. 1 wyrazy „z zastrzeżeniem art. 24 ust. 3 i art. 28-30” zastępuje się wyrazami „z zastrzeżeniem art. 24 ust. 3, art. 28-30 i art. 44 ust. 7e i 7f”;",
+     "status": "ok",
+     "target": "art. 9 ust. 1"
+    },
+    {
+     "effective": "2002-10-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7a, ust. 7b, ust. 7c, ust. 7d, ust. 7e, ust. 7f, ust. 7g, ust. 7h, ust. 7i",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 44 po ust. 7 dodaje się ust. 7a-7i w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2002-10-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 11, ust. 12, ust. 13, ust. 14, ust. 15, ust. 16",
+     "ref": "Art. 2 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 25 dodaje się ust. 11-16 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 16",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 2 pkt 3 lit. b",
+     "text": "w ust. 2a w pkt 2 zdanie wstępne otrzymuje brzmienie:"
+    }
+   ]
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2002-10-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6, ust. 7, ust. 8, ust. 9, ust. 10, ust. 11, ust. 12, ust. 13",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 po ust. 5 dodaje się ust. 6-13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/1384",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

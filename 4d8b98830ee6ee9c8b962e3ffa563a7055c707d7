@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1995-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 23 w ust. 1 w pkt 12 po wyrazie „darowizn” dodaje się wyrazy „oraz podatku od sprzedaży akcji w publicznym obrocie”.",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1995-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 16 w ust. 1 w pkt 15 po wyrazach „podatku dochodowego” dodaje się wyrazy „podatku od sprzedaży akcji w publicznym obrocie”.",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1994/602",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

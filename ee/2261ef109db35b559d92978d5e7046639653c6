@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 19",
+     "reason": "brak formuły dla: 'uchyla się ust. 2. Art. 2. 1. Stawka, o której mowa w art. 19 ust. 1 ustawy wymienionej w art. 1, w brzmieniu nadanym niniejszą ustawą, ma zastosowanie do opodatkowania dochodów (strat) uzyskanych:'",
+     "ref": "Art. 1 pkt 2",
+     "text": "uchyla się ust. 2. Art. 2. 1. Stawka, o której mowa w art. 19 ust. 1 ustawy wymienionej w art. 1, w brzmieniu nadanym niniejszą ustawą, ma zastosowanie do opodatkowania dochodów (strat) uzyskanych:"
+    },
+    {
+     "context": "art. 19",
+     "reason": "brak formuły dla: 'od dnia 1 stycznia 2003 r. - jeżeli rokiem podatkowym podatnika jest rok kalendarzowy albo'",
+     "ref": "Art. 1 pkt 1",
+     "text": "od dnia 1 stycznia 2003 r. - jeżeli rokiem podatkowym podatnika jest rok kalendarzowy albo"
+    },
+    {
+     "context": "art. 19",
+     "reason": "brak formuły dla: 'od początku roku podatkowego rozpoczynającego się po dniu 31 grudnia 2002 r. - jeżeli rokiem podatkowym podatnika jest inny okres niż rok kalendarzowy. 2. Jeżeli rok podatkowy podatnika rozpoczął się przed dniem 1 stycznia 2003 r., do końca tego roku podatkowego podatnik stosuje stawkę podatku obowiązującą go w pierwszym dniu tego roku podatkowego'",
+     "ref": "Art. 1 pkt 2",
+     "text": "od początku roku podatkowego rozpoczynającego się po dniu 31 grudnia 2002 r. - jeżeli rokiem podatkowym podatnika jest inny okres niż rok kalendarzowy. 2. Jeżeli rok podatkowy podatnika rozpoczął się przed dniem 1 stycznia 2003 r., do końca tego roku podatkowego podatnik stosuje stawkę podatku obowiązującą go w pierwszym dniu tego roku podatkowego."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2002/1684",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

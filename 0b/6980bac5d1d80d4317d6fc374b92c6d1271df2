@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1982/84": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "1999-05-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 22 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w ust. 2 skreśla się pkt 2,",
+     "status": "ok",
+     "target": "art. 6 ust. 2 pkt 2"
+    },
+    {
+     "effective": "1999-05-07",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 22 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1999/321",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 6,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2001-11-14",
+     "kind": "insert_unit",
+     "message": "polecenie: ['lit. g)'], treść: ['lit. g']",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się lit. g) w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 25 ust. 6 pkt 2"
+    },
+    {
+     "effective": "2001-11-14",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 28"
+    },
+    {
+     "effective": "2001-11-14",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyraz „trzech” zastępuje się wyrazem „sześciu”,",
+     "status": "ok",
+     "target": "art. 36 ust. 4 pkt 1"
+    },
+    {
+     "effective": "2001-11-14",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 wyraz „dwóch” zastępuje się wyrazem „pięciu”,",
+     "status": "ok",
+     "target": "art. 36 ust. 4 pkt 2"
+    },
+    {
+     "effective": "2001-11-14",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1 pkt 5 lit. a tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 kropkę zastępuje się przecinkiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 36 ust. 4 pkt 2"
+    },
+    {
+     "effective": "2001-11-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 1 pkt 5 lit. a tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 2 kropkę zastępuje się przecinkiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 36 ust. 4"
+    },
+    {
+     "effective": "2001-11-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 36 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 25 ust. 6 pkt 2",
+     "reason": "brak formuły dla: 'skreśla się lit. c)'",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "text": "skreśla się lit. c),"
+    },
+    {
+     "context": "art. 25 ust. 6 pkt 2",
+     "reason": "brak formuły dla: ') wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "text": "w lit. f) wyrazy „jednego bezrobotnego absolwenta skierowanego” zastępuje się wyrazami „nie więcej niż czterech bezrobotnych absolwentów skierowanych”,"
+    },
+    {
+     "context": "art. 28",
+     "reason": "brak formuły dla: 'w zdaniu wstępnym wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "text": "w ust. 1 w zdaniu wstępnym wyrazy „art. 25 ust. 6 pkt 2 lit. c) i d)” zastępuje się wyrazami „art. 25 ust. 6 pkt 2 lit. d)”,"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2001/1369",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

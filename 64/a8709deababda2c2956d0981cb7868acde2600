@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2004/2703",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2004-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 129 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 102 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 102"
+    },
+    {
+     "effective": "2004-06-01",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 117 (szukano: art. 21 ust. 1 pkt 117)",
+     "ref": "Art. 129 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 117 kropkę zastępuje się przecinkiem i dodaje pkt 118 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 21 ust. 1 pkt 117"
+    },
+    {
+     "effective": "2004-06-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 21 ust. 1 pkt 117",
+     "ref": "Art. 129 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 117 kropkę zastępuje się przecinkiem i dodaje pkt 118 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2004-06-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10a, ust. 10b",
+     "ref": "Art. 129 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 34 po ust. 10 dodaje się ust. 10a i 10b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/1001",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

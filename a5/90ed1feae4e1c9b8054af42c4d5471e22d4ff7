@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2002-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2002-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. a tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 5,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2002-03-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5d",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5c dodaje się ust. 5d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2002-03-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 23 w ust. 1 w pkt 38 na końcu skreśla się wyrazy „w przypadku likwidacji funduszu inwestycyjnego”;",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 38"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/1509",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

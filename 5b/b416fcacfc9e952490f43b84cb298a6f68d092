@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2004-05-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 70c; numeracja poza porządkiem",
+     "ref": "Art. 15 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 70b dodaje się art. 70c w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 166b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 166b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/871",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

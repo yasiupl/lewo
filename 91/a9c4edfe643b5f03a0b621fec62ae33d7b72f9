@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1994-08-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 32",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 16 w ust. 1 w pkt 15 wyrazy „podatku od wzrostu wynagrodzeń” zastępuje się wyrazami „opłaty sankcyjnej w rozumieniu przepisów o metodach kształtowania wynagrodzeń i środków na wynagrodzenia przez podmioty gospodarcze.”",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1994/368",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

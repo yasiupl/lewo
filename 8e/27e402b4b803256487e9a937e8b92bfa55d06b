@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/1997/945",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "1998-01-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1c",
+     "ref": "Art. 181",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 po ust. 1b dodaje się ust. 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1997/754",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

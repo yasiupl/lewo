@@ -1,0 +1,217 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 1,
+   "ok": 16,
+   "ops": 18,
+   "results": [
+    {
+     "effective": "2000-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 1"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 14 w ust. 5 wyrazy „przepisami wydanymi na podstawie art. 15 ust. 5” zastępuje się wyrazami „art. 16a-16m”;",
+     "status": "ok",
+     "target": "art. 14 ust. 5"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 5"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 5a,",
+     "status": "ok",
+     "target": "art. 15 ust. 5a"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5b",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 5b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 6"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 wyrazy „odrębnych przepisach” zastępuje się wyrazami „art. 16a-16m”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 48 wyrazy „odrębnych przepisach” zastępuje się wyrazami „art. 16a-16m”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 48"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 52 skreśla się wyrazy „zgodnie z odrębnymi przepisami”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 52"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 54a",
+     "ref": "Art. 1 pkt 5 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 54 dodaje się pkt 54a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 63, pkt 64",
+     "ref": "Art. 1 pkt 5 lit. g",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 62 dodaje się pkt 63 i 64 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 16a', 'art. 16b', 'art. 16c', 'art. 16d', 'art. 16e', 'art. 16f', 'art. 16g', 'art. 16h', 'art. 16i', 'art. 16j', 'art. 16k', 'art. 16l', 'art. 16m'], treść: ['art. 16a', 'art. 16b', 'art. 16c', 'art. 16d', 'art. 16e', 'art. 16f', 'art. 16g', 'art. 16h', 'art. 16i', 'art. 16j', 'art. 16k', 'art. 16l', 'art. 16ł', 'art. 16m']",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 16 dodaje się art. 16a-16m w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 10,",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 10"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 18a (szukano: art. 18a)",
+     "ref": "Art. 1 pkt 8",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 18a;",
+     "status": "conflict",
+     "target": "art. 18a"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 1"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 3;",
+     "status": "ok",
+     "target": "art. 19 ust. 3"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 25 w ust. 3 skreśla się wyrazy „i 10”.",
+     "status": "ok",
+     "target": "art. 25 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: ') wyraz \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 1",
+     "text": "w art. 1a w ust. 2 w pkt 1 w lit. a) wyraz „poszczególnych” zastępuje się wyrazami „każdej ze”;"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: ') otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 5 lit. c",
+     "text": "w pkt 46 lit. b) otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 17 ust. 1",
+     "reason": "brak formuły dla: 'po przecinku dodaje się wyrazy \\x000\\x00'",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "text": "w pkt 14 po przecinku dodaje się wyrazy „z wyjątkiem dopłat do oprocentowania kredytów bankowych w zakresie określonym w odrębnych ustawach”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1999/1101",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

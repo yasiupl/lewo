@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2004/1001",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2004/2703",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2004-05-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10",
+     "ref": "Art. 137 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 3 w pkt 9 kropkę na końcu zastępuje się przecinkiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 137 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 4 w pkt 3 kropkę na końcu zastępuje się przecinkiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 299",
+     "reason": "brak formuły dla: 'kropkę na końcu zastępuje się przecinkiem'",
+     "ref": "Art. 137 pkt 1",
+     "text": "w § 3 w pkt 9 kropkę na końcu zastępuje się przecinkiem i dodaje się pkt 10 w brzmieniu:"
+    },
+    {
+     "context": "art. 299",
+     "reason": "brak formuły dla: 'kropkę na końcu zastępuje się przecinkiem'",
+     "ref": "Art. 137 pkt 2",
+     "text": "w § 4 w pkt 3 kropkę na końcu zastępuje się przecinkiem i dodaje się pkt 4 w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2004/593",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

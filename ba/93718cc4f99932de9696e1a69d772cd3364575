@@ -1,0 +1,127 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2003-06-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 6 i 6a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2003-06-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 6 i 6a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 6a"
+    },
+    {
+     "effective": "2003-06-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 41 ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2003-06-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 § 5"
+    },
+    {
+     "effective": "2003-06-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 53 § 35 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 35"
+    },
+    {
+     "effective": "2003-06-15",
+     "kind": "replace_text",
+     "message": "zmieniono tytuł: rozdział 9",
+     "ref": "Art. 7 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tytuł rozdziału 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-06-15",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 1 (szukano: art. 107 § 1)",
+     "ref": "Art. 7 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 107 § 1"
+    },
+    {
+     "effective": "2003-06-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 § 3"
+    },
+    {
+     "effective": "2003-06-15",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7 pkt 5",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 109 i w art. 110 wyrazy „zakładzie wzajemnym lub grze na automacie” zastępuje się wyrazami „zakładzie wzajemnym, grze na automacie lub grze na automacie o niskich wygranych”.",
+     "status": "ok",
+     "target": "art. 109"
+    },
+    {
+     "effective": "2003-06-15",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7 pkt 5",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 109 i w art. 110 wyrazy „zakładzie wzajemnym lub grze na automacie” zastępuje się wyrazami „zakładzie wzajemnym, grze na automacie lub grze na automacie o niskich wygranych”.",
+     "status": "ok",
+     "target": "art. 110"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2003/774",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

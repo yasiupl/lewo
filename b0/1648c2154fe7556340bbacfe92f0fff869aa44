@@ -1,0 +1,75 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "1999-12-16",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 wyrazy „artykułów poprzedzających” zastępuje się wyrazami „artykułu poprzedzającego”;",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "1999-12-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 § 2"
+    },
+    {
+     "effective": "1999-12-16",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 10"
+    },
+    {
+     "effective": "1999-12-16",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 4",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 62 w § 1 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62 § 1"
+    },
+    {
+     "effective": "1999-12-16",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 130 po wyrazach „lub unieważnieniu małżeństwa” dodaje się wyrazy „albo po orzeczeniu separacji”.",
+     "status": "ok",
+     "target": "art. 130"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po dziale IV tytułu I dodaje się dział V w brzmieniu:'",
+     "ref": "Art. 1 pkt 3",
+     "text": "po dziale IV tytułu I dodaje się dział V w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1999/532",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

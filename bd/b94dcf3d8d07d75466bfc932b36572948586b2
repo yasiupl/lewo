@@ -1,0 +1,247 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 11,
+   "ops": 13,
+   "patched_by": [
+    {
+     "eli": "DU/1998/610",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/1998/1118",
+     "failed": [
+      "Art. 170 pkt 31: renumber art. 135",
+      "Art. 170 pkt 31: insert_unit art. 135",
+      "Art. 170 pkt 38: replace_text art. 185 ust. 3"
+     ],
+     "ok": 54,
+     "ops": 57
+    }
+   ],
+   "results": [
+    {
+     "effective": "1999-04-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 226 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 4 kropkę zastępuje się przecinkiem i dodaje pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 4"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 226 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 w pkt 4 kropkę zastępuje się przecinkiem i dodaje pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 226 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 pkt 4"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 226 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 6 kropkę zastępuje się przecinkiem i dodaje się pkt 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 pkt 6"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7, pkt 8",
+     "ref": "Art. 226 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 6 kropkę zastępuje się przecinkiem i dodaje się pkt 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 226 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 1"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "replace_punct",
+     "message": "jednostka już kończy się znakiem „,”",
+     "ref": "Art. 226 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 1 w pkt 57 kropkę zastępuje się przecinkiem i dodaje się pkt 58 i 59 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 21 ust. 1 pkt 57"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 58, pkt 59",
+     "ref": "Art. 226 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 w pkt 57 kropkę zastępuje się przecinkiem i dodaje się pkt 58 i 59 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1c",
+     "ref": "Art. 226 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 22 po ust. 1b dodaje się ust. 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a",
+     "ref": "Art. 226 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "replace_punct",
+     "message": "jednostka nie kończy się znakiem „.”",
+     "ref": "Art. 226 pkt 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 30 w ust. 1 w pkt 8 kropkę zastępuje się przecinkiem i dodaje się pkt 9-11 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 30 ust. 1 pkt 8"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9, pkt 10, pkt 11",
+     "ref": "Art. 226 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 30 w ust. 1 w pkt 8 kropkę zastępuje się przecinkiem i dodaje się pkt 9-11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30 ust. 1"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a, ust. 4b",
+     "ref": "Art. 226 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 41 po ust. 4 dodaje się ust. 4a i 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    }
+   ],
+   "skip": 1,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: ', wprowadza się następujące zmiany:'",
+     "ref": "Art. 226",
+     "text": ", wprowadza się następujące zmiany:"
+    },
+    {
+     "context": "art. 24",
+     "reason": "brak formuły dla: 'skreśla się kropkę i dodaje wyrazy \\x000\\x00'",
+     "ref": "Art. 226 pkt 6 lit. a",
+     "text": "w ust. 5 skreśla się kropkę i dodaje wyrazy „oraz dywidendy z akcji złożonych przez członków pracowniczych funduszy emerytalnych na rachunkach ilościowych.”,"
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/1998/610",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/1998/1118",
+     "failed": [
+      "Art. 170 pkt 31: renumber art. 135",
+      "Art. 170 pkt 31: insert_unit art. 135",
+      "Art. 170 pkt 38: replace_text art. 185 ust. 3"
+     ],
+     "ok": 54,
+     "ops": 57
+    }
+   ],
+   "results": [
+    {
+     "effective": "1999-04-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 227 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 6 w ust. 1 w pkt 10 kropkę zastępuje się przecinkiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 10"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 11",
+     "ref": "Art. 227 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 w pkt 10 kropkę zastępuje się przecinkiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 15 ust. 1d",
+     "ref": "Art. 227 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 po ust. 1d dodaje się ust. 1e-1g w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 15"
+    },
+    {
+     "effective": "1999-04-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 30",
+     "ref": "Art. 227 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 dodaje się pkt 30 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1997/934",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

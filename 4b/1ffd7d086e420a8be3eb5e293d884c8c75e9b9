@@ -1,0 +1,383 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 1,
+   "ok": 5,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/1998/1118",
+     "failed": [
+      "Art. 172 pkt 2 lit. a: replace_text art. 6 ust. 1 pkt 4",
+      "Art. 172 pkt 8: insert_text art. 111 ust. 3"
+     ],
+     "ok": 11,
+     "ops": 13
+    },
+    {
+     "eli": "DU/1999/228",
+     "failed": [
+      "Art. 1: replace_text art. 121"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/1999/636",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/1999/802",
+     "failed": [],
+     "ok": 10,
+     "ops": 10
+    },
+    {
+     "eli": "DU/1999/875",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/1999/1256",
+     "failed": [
+      "Art. 1 pkt 3 lit. d: insert_unit art. 6",
+      "Art. 1 pkt 12 lit. b: delete_text art. 19 ust. 6",
+      "Art. 1 pkt 12 lit. b: delete_text art. 19 ust. 6",
+      "Art. 1 pkt 25 lit. c: delete_text art. 47 ust. 4"
+     ],
+     "ok": 66,
+     "ops": 70
+    },
+    {
+     "eli": "DU/2000/1041",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2000/1104",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2000/1249",
+     "failed": [
+      "Art. 3 pkt 2 lit. c: delete_text art. 47 ust. 14",
+      "Art. 3 pkt 2 lit. d: repeal_unit art. 47 ust. 15",
+      "Art. 3 pkt 5: renumber art. 121",
+      "Art. 3 pkt 5: insert_unit art. 121"
+     ],
+     "ok": 5,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2001/64",
+     "failed": [
+      "Art. 1 pkt 18 lit. b: insert_text art. 47 ust. 5",
+      "Art. 1 pkt 18 lit. c: insert_unit art. 47",
+      "Art. 1 pkt 18 lit. d: insert_unit art. 47",
+      "Art. 1 pkt 18 lit. g: replace_unit art. 47 ust. 10c",
+      "Art. 1 pkt 18 lit. h: replace_unit art. 47 ust. 10h",
+      "Art. 1 pkt 18 lit. i: repeal_unit art. 47 ust. 11",
+      "Art. 1 pkt 18 lit. i: repeal_unit art. 47 ust. 12",
+      "Art. 1 pkt 18 lit. i: repeal_unit art. 47 ust. 13",
+      "Art. 1 pkt 21: repeal_unit art. 48a",
+      "Art. 1 pkt 23 lit. a: replace_text art. 50 ust. 1"
+     ],
+     "ok": 74,
+     "ops": 85
+    },
+    {
+     "eli": "DU/2001/298",
+     "failed": [
+      "Art. 133 pkt 5 lit. a tiret pierwsze: replace_punct art. 16 ust. 1 pkt 15",
+      "Art. 133 pkt 7: replace_text art. 36 ust. 2"
+     ],
+     "ok": 11,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2001/459",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2001/748",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2001/1080",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2001/1189",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2001/1194",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2001/1792",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 101 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 1 pkt 2"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 101 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 32 w ust. 2 po wyrazach „2a” dodaje się wyrazy „oraz po odliczeniu potrąconych przez płatnika w danym miesiącu składek na ubezpieczenia emerytalne i rentowe oraz ubezpieczenie chorobowe, o których mowa w art. 26 ust. 1 pkt 2”;",
+     "status": "ok",
+     "target": "art. 32 ust. 2"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 101 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 33 w ust. 3 w zdaniu pierwszym kropkę zastępuje się przecinkiem i dodaje się wyrazy „pomniejszoną o składki potrącone przez płatnika w danym miesiącu na ubezpieczenia emerytalne i rentowe oraz na ubezpieczenie chorobowe, o których mowa w art. 26 ust. 1 pkt 2.”;",
+     "status": "ok",
+     "target": "art. 33 ust. 3"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_text",
+     "message": "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję",
+     "ref": "Art. 101 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 33 w ust. 3 w zdaniu pierwszym kropkę zastępuje się przecinkiem i dodaje się wyrazy „pomniejszoną o składki potrącone przez płatnika w danym miesiącu na ubezpieczenia emerytalne i rentowe oraz na ubezpieczenie chorobowe, o których mowa w art. 26 ust. 1 pkt 2.”;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 101 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 35 w ust. 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 1 pkt 3"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 2×",
+     "ref": "Art. 101 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 37 w ust. 1a po wyrazie „płatnik” dodaje się wyrazy „odlicza od dochodu potrącone w ciągu roku składki na ubezpieczenia emerytalne i rentowe oraz na ubezpieczenie chorobowe, o których mowa w art. 26 ust. 1 pkt 2,”;",
+     "status": "fuzzy",
+     "target": "art. 37 ust. 1a"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 101 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 39 w ust. 1 po wyrazach „dochodów oraz” dodaje się wyrazy „potrąconych przez płatnika w roku podatkowym składek na ubezpieczenia emerytalne, rentowe i chorobowe, o których mowa w art. 26 ust. 1 pkt 2,”.",
+     "status": "ok",
+     "target": "art. 39 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/1998/1118",
+     "failed": [
+      "Art. 172 pkt 2 lit. a: replace_text art. 6 ust. 1 pkt 4",
+      "Art. 172 pkt 8: insert_text art. 111 ust. 3"
+     ],
+     "ok": 11,
+     "ops": 13
+    },
+    {
+     "eli": "DU/1999/228",
+     "failed": [
+      "Art. 1: replace_text art. 121"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/1999/636",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/1999/802",
+     "failed": [],
+     "ok": 10,
+     "ops": 10
+    },
+    {
+     "eli": "DU/1999/875",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/1999/1256",
+     "failed": [
+      "Art. 1 pkt 3 lit. d: insert_unit art. 6",
+      "Art. 1 pkt 12 lit. b: delete_text art. 19 ust. 6",
+      "Art. 1 pkt 12 lit. b: delete_text art. 19 ust. 6",
+      "Art. 1 pkt 25 lit. c: delete_text art. 47 ust. 4"
+     ],
+     "ok": 66,
+     "ops": 70
+    },
+    {
+     "eli": "DU/2000/1041",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2000/1104",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2000/1249",
+     "failed": [
+      "Art. 3 pkt 2 lit. c: delete_text art. 47 ust. 14",
+      "Art. 3 pkt 2 lit. d: repeal_unit art. 47 ust. 15",
+      "Art. 3 pkt 5: renumber art. 121",
+      "Art. 3 pkt 5: insert_unit art. 121"
+     ],
+     "ok": 5,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2001/64",
+     "failed": [
+      "Art. 1 pkt 18 lit. b: insert_text art. 47 ust. 5",
+      "Art. 1 pkt 18 lit. c: insert_unit art. 47",
+      "Art. 1 pkt 18 lit. d: insert_unit art. 47",
+      "Art. 1 pkt 18 lit. g: replace_unit art. 47 ust. 10c",
+      "Art. 1 pkt 18 lit. h: replace_unit art. 47 ust. 10h",
+      "Art. 1 pkt 18 lit. i: repeal_unit art. 47 ust. 11",
+      "Art. 1 pkt 18 lit. i: repeal_unit art. 47 ust. 12",
+      "Art. 1 pkt 18 lit. i: repeal_unit art. 47 ust. 13",
+      "Art. 1 pkt 21: repeal_unit art. 48a",
+      "Art. 1 pkt 23 lit. a: replace_text art. 50 ust. 1"
+     ],
+     "ok": 74,
+     "ops": 85
+    },
+    {
+     "eli": "DU/2001/298",
+     "failed": [
+      "Art. 133 pkt 5 lit. a tiret pierwsze: replace_punct art. 16 ust. 1 pkt 15",
+      "Art. 133 pkt 7: replace_text art. 36 ust. 2"
+     ],
+     "ok": 11,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2001/459",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2001/748",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2001/1080",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2001/1189",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2001/1194",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2001/1792",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 11 (szukano: art. 6 ust. 1 pkt 11)",
+     "ref": "Art. 102",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 6 w ust. 1 w pkt 11 kropkę zastępuje się przecinkiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 6 ust. 1 pkt 11"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 6 ust. 1 pkt 11",
+     "ref": "Art. 102",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 w pkt 11 kropkę zastępuje się przecinkiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 6 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1998/887",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

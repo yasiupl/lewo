@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2002-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 44",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/1403",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

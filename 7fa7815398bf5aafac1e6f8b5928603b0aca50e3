@@ -1,0 +1,121 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "1996-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5a",
+     "ref": "Art. 38 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 5 dodaje się pkt 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 ust. 1"
+    },
+    {
+     "effective": "1996-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 38 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „ust. 1 pkt 5 lit. b)-f)” zastępuje się wyrazami „ust. 1 pkt 5 lit. b)-f) oraz pkt 5a”,",
+     "status": "ok",
+     "target": "art. 26 ust. 3"
+    },
+    {
+     "effective": "1996-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 38 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "1996-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 38 pkt 1 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 w pkt 1 wyrazy „pkt 5 i 6” zastępuje się wyrazami „pkt 5, 5a i 6”,",
+     "status": "ok",
+     "target": "art. 26 ust. 7 pkt 1"
+    },
+    {
+     "effective": "1996-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 1 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 8"
+    },
+    {
+     "effective": "1996-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 38 pkt 1 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 9 wyrazy „pkt 5 i 6” zastępuje się wyrazami „pkt 5, 5a i 6”,",
+     "status": "ok",
+     "target": "art. 26 ust. 9"
+    },
+    {
+     "effective": "1996-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 38 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 41 po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 26",
+     "reason": "brak formuły dla: 'na końcu dodaje się zdanie drugie i trzecie w brzmieniu:'",
+     "ref": "Art. 38 pkt 1 lit. g",
+     "text": "w ust. 10 na końcu dodaje się zdanie drugie i trzecie w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w ostatnim zdaniu po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 38 pkt 3",
+     "text": "w art. 45 w ust. 3a w ostatnim zdaniu po wyrazach „spółdzielni mieszkaniowej” dodaje się wyrazy „albo oszczędności z rachunku prowadzonego przez kasę mieszkaniową lub przeniesienia uprawnień do tego rachunku na rzecz osób innych niż dzieci własne i przysposobione”."
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1996-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4j, pkt 4k",
+     "ref": "Art. 39",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 4i dodaje się pkt 4j i 4k w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1995/654",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

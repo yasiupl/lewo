@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 4,
+     "refs": [
+      "Art. 2"
+     ],
+     "target": "ustawie z dnia 21 listopada 1996 r. o zmianie ustawy o podatku dochodowym od osób fizycznych (Dz. U. Nr 137, poz. 638)"
+    }
+   ],
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "1998-06-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27a ust. 5"
+    },
+    {
+     "effective": "1998-06-18",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 17 wyrazy „w ust. 1 pkt 1” zastępuje się wyrazami „w ust. 1 pkt 1 lit. a)-f)”.",
+     "status": "ok",
+     "target": "art. 27a ust. 17"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1998/471",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2004-05-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 60[1] (szukano: art. 60[1] § 4)",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 60[1] w § 4 po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 60[1] § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/576",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2001-01-04",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 333 w § 2 po wyrazie „czeku” dodaje się przecinek i wyrazy „warrantu, rewersu”;",
+     "status": "ok",
+     "target": "art. 333 § 2"
+    },
+    {
+     "effective": "2001-01-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 71 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 485 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 485 § 2"
+    },
+    {
+     "effective": "2001-01-04",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 71 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 491 w § 2 po wyrazie „weksla” dodaje się przecinek i wyrazy „warrantu, rewersu”;",
+     "status": "ok",
+     "target": "art. 491 § 2"
+    },
+    {
+     "effective": "2001-01-04",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 71 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 492 w § 3 po wyrazie „weksla” dodaje się przecinek i wyrazy „warrantu, rewersu”.",
+     "status": "ok",
+     "target": "art. 492 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/1191",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,196 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2003/1957",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_punct",
+     "message": "jednostka już kończy się znakiem „,”",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5a w pkt 6 kropkę zastępuje się przecinkiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 5a pkt 6"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5a w pkt 6 kropkę zastępuje się przecinkiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 48 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 48"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23 w ust. 1 pkt 29 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 29"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b, ust. 2c",
+     "ref": "Art. 3 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 38 po ust. 2 dodaje się ust. 2a-2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 38"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 25",
+     "reason": "brak formuły dla: 'w zdaniu wstępnym wyraz \\x000\\x00 zastępuje się wyrazem \\x001\\x00'",
+     "ref": "Art. 1 pkt 16 lit. b",
+     "text": "w ust. 3 w zdaniu wstępnym wyraz „aktywizacji” zastępuje się wyrazem „aktywności”,"
+    },
+    {
+     "context": "art. 28 ust. 1",
+     "reason": "brak formuły dla: 'w zdaniu wstępnym wyraz \\x000\\x00 zastępuje się wyrazem \\x001\\x00'",
+     "ref": "Art. 1 pkt 20 lit. a tiret pierwsze",
+     "text": "w zdaniu wstępnym wyraz „20” zastępuje się wyrazem „25”,"
+    },
+    {
+     "context": "art. 35a ust. 1",
+     "reason": "brak formuły dla: 'po wyrazie \\x000\\x00 dodaje się wyrazy \\x001\\x00 oraz skreśla się wyraz \\x002\\x00'",
+     "ref": "Art. 1 pkt 30 lit. a tiret pierwsze",
+     "text": "w pkt 1 po wyrazie „opracowywanie” dodaje się wyrazy „i realizacja” oraz skreśla się wyraz „projektów”,"
+    },
+    {
+     "context": "art. 42 ust. 3",
+     "reason": "brak formuły dla: 'w zdaniu wstępnym wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 36 lit. a",
+     "text": "w zdaniu wstępnym wyrazy „w szczególności” zastępuje się wyrazami „przedstawianie Pełnomocnikowi”,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'kropkę na końcu skreśla się'",
+     "ref": "Art. 2",
+     "text": "w art. 27 w ust. 1 kropkę na końcu skreśla się i dodaje się wyrazy „lub ma orzeczony znaczny stopień niepełnosprawności.”."
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 9. 1. Maksymalne dofinansowanie ze środków Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych kosztów:'",
+     "ref": "Art. 8",
+     "text": "w art. 6 ust. 2 otrzymuje brzmienie: Art. 9. 1. Maksymalne dofinansowanie ze środków Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych kosztów:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'działalności, w tym wynikających ze zwiększonej liczby uczestników warsztatu terapii zajęciowej, wynosi:'",
+     "ref": "Art. 8 pkt 1",
+     "text": "działalności, w tym wynikających ze zwiększonej liczby uczestników warsztatu terapii zajęciowej, wynosi:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w 2005 r. - 90% tych kosztów'",
+     "ref": "Art. 8 pkt 1 lit. a",
+     "text": "w 2005 r. - 90% tych kosztów,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w 2006 r. - 85% tych kosztów'",
+     "ref": "Art. 8 pkt 1 lit. b",
+     "text": "w 2006 r. - 85% tych kosztów,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w 2007 r. - 75% tych kosztów'",
+     "ref": "Art. 8 pkt 1 lit. c",
+     "text": "w 2007 r. - 75% tych kosztów,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w 2008 r. i w latach następnych - 70% tych kosztów'",
+     "ref": "Art. 8 pkt 1 lit. d",
+     "text": "w 2008 r. i w latach następnych - 70% tych kosztów;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'tworzenia warsztatu terapii zajęciowej wynosi:'",
+     "ref": "Art. 8 pkt 2",
+     "text": "tworzenia warsztatu terapii zajęciowej wynosi:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w 2003 r. - 90% tych kosztów'",
+     "ref": "Art. 8 pkt 2 lit. a",
+     "text": "w 2003 r. - 90% tych kosztów,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w 2004 r. - 80% tych kosztów'",
+     "ref": "Art. 8 pkt 2 lit. b",
+     "text": "w 2004 r. - 80% tych kosztów,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w 2005 r. - 70% tych kosztów'",
+     "ref": "Art. 8 pkt 2 lit. c",
+     "text": "w 2005 r. - 70% tych kosztów,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w 2006 r. i latach następnych - 60% tych kosztów. 2. Maksymalne dofinansowanie ze środków Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych kosztów, o których mowa w art. 1 pkt 21 w zakresie dotyczącym art. 29 ust. 3 ustawy wynosi:'",
+     "ref": "Art. 8 pkt 2 lit. d",
+     "text": "w 2006 r. i latach następnych - 60% tych kosztów. 2. Maksymalne dofinansowanie ze środków Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych kosztów, o których mowa w art. 1 pkt 21 w zakresie dotyczącym art. 29 ust. 3 ustawy wynosi:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w 2005 r. - 85% tych kosztów'",
+     "ref": "Art. 8 pkt 1",
+     "text": "w 2005 r. - 85% tych kosztów,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w 2006 r. - 75% tych kosztów'",
+     "ref": "Art. 8 pkt 2",
+     "text": "w 2006 r. - 75% tych kosztów,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w 2007 r. i w latach następnych - 65% tych kosztów. Art. 10. 1. Dotychczasowe wpisy do rejestru ośrodków zachowują ważność do czasu ich wygaśnięcia. 2. Rejestr organizatorów turnusów, o którym mowa w art. 10c ust. 2 pkt 1, obowiązuje od dnia 1 stycznia 2004 r'",
+     "ref": "Art. 8 pkt 3",
+     "text": "w 2007 r. i w latach następnych - 65% tych kosztów. Art. 10. 1. Dotychczasowe wpisy do rejestru ośrodków zachowują ważność do czasu ich wygaśnięcia. 2. Rejestr organizatorów turnusów, o którym mowa w art. 10c ust. 2 pkt 1, obowiązuje od dnia 1 stycznia 2004 r."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2003/79",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,1305 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 4,
+   "fuzzy": 1,
+   "ok": 123,
+   "ops": 128,
+   "patched_by": [
+    {
+     "eli": "DU/2002/1679",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 2,",
+     "status": "ok",
+     "target": "art. 3 ust. 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 4;",
+     "status": "ok",
+     "target": "art. 4"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 4a",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się art. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 5a",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 5 dodaje się art. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 8"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9, ust. 10",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8 dodaje się ust. 9 i 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4, ust. 5",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 8 dodaje się ust. 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 8"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 9 w ust. 1 wyrazy „w art. 21 i 52” zastępuje się wyrazami „w art. 21, 52 i 52a oraz dochodów, od których na podstawie przepisów Ordynacji podatkowej zaniechano poboru podatku”;",
+     "status": "ok",
+     "target": "art. 9 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 9a",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 9 dodaje się art. 9a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 2 pkt 3"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 po wyrazach „ogłaszanego przez Narodowy Bank Polski” dodaje się wyrazy „, z zastrzeżeniem ust. 4”,",
+     "status": "ok",
+     "target": "art. 11 ust. 3"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1c, ust. 1d, ust. 1e, ust. 1f",
+     "ref": "Art. 1 pkt 11 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1b dodaje się ust. 1c-1f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7b, pkt 7c, pkt 7d",
+     "ref": "Art. 1 pkt 11 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 7a dodaje się pkt 7b-7d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14 ust. 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 11 lit. b tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 8 po wyrazach „obliczonych zgodnie z art. 11 ust. 2-2b” dodaje się wyrazy „, z wyjątkiem otrzymanych od osób zaliczonych do I i II grupy podatkowej w rozumieniu przepisów o podatku od spadków i darowizn”,",
+     "status": "ok",
+     "target": "art. 14 ust. 2 pkt 8"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2b",
+     "ref": "Art. 1 pkt 11 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2a dodaje się ust. 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 11 lit. d tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 4,",
+     "status": "ok",
+     "target": "art. 14 ust. 3 pkt 4"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. d tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 3 pkt 7"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1 pkt 11 lit. d tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 8 kropkę zastępuje się przecinkiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14 ust. 3 pkt 8"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "Art. 1 pkt 11 lit. d tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 8 kropkę zastępuje się przecinkiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14 ust. 3"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 16a",
+     "ref": "Art. 1 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 16 dodaje się art. 16a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 17 ust. 1",
+     "ref": "Art. 1 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a, pkt 3b",
+     "ref": "Art. 1 pkt 14 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3 dodaje się pkt 3a i 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 14 lit. a tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 11 po wyrazach „obuwia własnego zamiast roboczego” dodaje się wyrazy „oraz wartość otrzymanych przez pracowników bonów, talonów, kuponów lub innych dowodów uprawniających do otrzymania na ich podstawie napojów bezalkoholowych oraz artykułów spożywczych w przypadku, gdy pracodawca, pomimo ciążącego na nim obowiązku wynikającego z przepisów o bezpieczeństwie i higienie pracy, nie ma możliwości",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 11"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 14 lit. a tiret czwarte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 12 wyrazy „bez prawa do ekwiwalentu z tego tytułu” zastępuje się wyrazami „z wyjątkiem ekwiwalentu z tego tytułu”,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 12"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 2×",
+     "ref": "Art. 1 pkt 14 lit. a tiret szóste",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 16 po wyrazach „podróży służbowej” dodaje się wyraz „pracownika”,",
+     "status": "fuzzy",
+     "target": "art. 21 ust. 1 pkt 16"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 14 lit. a tiret siódme",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 20 po wyrazach „lub stypendiów” dodaje się wyrazy „, z wyjątkiem wynagrodzenia uzyskiwanego przez członka służby zagranicznej”,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 20"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret ósme",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 29 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 29"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 14 lit. a tiret dziewiąte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 30 wyrazy „odrębnych przepisów o gospodarce gruntami i wywłaszczaniu nieruchomości” zastępuje się wyrazami „przepisów o gospodarce nieruchomościami”,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 30"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret dziesiąte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 32 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 32"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 32a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 32a"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 33 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 33"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 46 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 46"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 14 lit. a tiret 14",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 47,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 47"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 47b, pkt 47c",
+     "ref": "Art. 1 pkt 14 lit. a tiret 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 47a dodaje się pkt 47b i 47c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 49a",
+     "ref": "Art. 1 pkt 14 lit. a tiret 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 49 dodaje się pkt 49a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 66 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 66"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 68a",
+     "ref": "Art. 1 pkt 14 lit. a tiret 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 68 dodaje się pkt 68a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 14 lit. a tiret 21",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 77 po wyrazach „Straży Granicznej” dodaje się wyrazy „, Biura Ochrony Rządu”,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 77"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 83 i 84 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 83"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 83 i 84 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 84"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 104 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 104"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 110 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 110"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 111, pkt 112",
+     "ref": "Art. 1 pkt 14 lit. a tiret 25",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 110 dodaje się pkt 111 i 112 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 14 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 11, ust. 12",
+     "ref": "Art. 1 pkt 14 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 10 dodaje się ust. 11 i 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1g, ust. 1h",
+     "ref": "Art. 1 pkt 15 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1f dodaje się ust. 1g i 1h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 15 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a",
+     "ref": "Art. 1 pkt 15 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 15 lit. d tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 wyrazy „20%” zastępuje się wyrazami „- w wysokości 20% uzyskanego przychodu”,",
+     "status": "ok",
+     "target": "art. 22 ust. 9 pkt 4"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 1 pkt 15 lit. d tiret czwarte",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22 ust. 9"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 15 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 10 po wyrazach „ust. 9” dodaje się wyrazy „pkt 1-4”,",
+     "status": "ok",
+     "target": "art. 22 ust. 10"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 11a",
+     "ref": "Art. 1 pkt 15 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 11 dodaje się ust. 11a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 13",
+     "ref": "Art. 1 pkt 15 lit. g",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 12 dodaje się ust. 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 16",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 22d w ust. 2 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22d ust. 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22g ust. 12"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 17 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyraz „przedsiębiorcę” zastępuje się wyrazem „podmiot”,",
+     "status": "ok",
+     "target": "art. 22g ust. 13 pkt 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 17 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 wyraz „przedsiębiorców” zastępuje się wyrazem „podmiotów”,",
+     "status": "ok",
+     "target": "art. 22g ust. 13 pkt 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 17 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22g ust. 17"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 17 lit. d",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 19,",
+     "status": "ok",
+     "target": "art. 22g ust. 19"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 20, ust. 21, ust. 22",
+     "ref": "Art. 1 pkt 17 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 20-22 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22g"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22h ust. 1 pkt 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22h ust. 3"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 1 pkt 18 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22h"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22i ust. 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 22i ust. 4"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22i ust. 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 22i ust. 5"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 20 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22j ust. 1 pkt 3"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 20 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 5;",
+     "status": "ok",
+     "target": "art. 22j ust. 5"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 22",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 22n w ust. 4 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22n ust. 4"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16a",
+     "ref": "Art. 1 pkt 23 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 16 dodaje się pkt 16a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 21 i 22 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 21"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 21 i 22 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 22"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 23 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 26 wyrazy „przewidzianym w odrębnych przepisach o gospodarce gruntami” zastępuje się wyrazami „wynikającym z przepisów o gospodarce nieruchomościami”,",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 26"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 30 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 30"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 23 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 38a po wyrazach „art. 22g ust. 3” dodaje się wyrazy „i 4”,",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 38a"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 56 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 56"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "jednostka ma 1 zdań, brak: zdanie trzecie",
+     "ref": "Art. 1 pkt 24 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 zdanie trzecie otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 24 ust. 3"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 5"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5b, ust. 5c",
+     "ref": "Art. 1 pkt 24 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5a dodaje się ust. 5b i 5c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 8"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 24 lit. e",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 9,",
+     "status": "ok",
+     "target": "art. 24 ust. 9"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 24 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 11 wyrazy „walnego zgromadzenia akcjonariuszy spółki” zastępuje się wyrazami „walnego zgromadzenia”;",
+     "status": "ok",
+     "target": "art. 24 ust. 11"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 25",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 24b w ust. 2 i 3 po wyrazach „art. 3” dodaje się wyrazy „ust. 1 i 3”;",
+     "status": "ok",
+     "target": "art. 24b ust. 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 25",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 24b w ust. 2 i 3 po wyrazach „art. 3” dodaje się wyrazy „ust. 1 i 3”;",
+     "status": "ok",
+     "target": "art. 24b ust. 3"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 26",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26 w ust. 1 w pkt 2 wyrazy „art. 21 i 52” zastępuje się wyrazami „art. 21, 52 i 52a oraz składek, których podstawę wymiaru stanowi dochód, od którego na podstawie przepisów Ordynacji podatkowej zaniechano poboru podatku”;",
+     "status": "ok",
+     "target": "art. 26 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 27 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 w pkt 2 po wyrazach „ust. 2” dodaje się wyrazy „lub 2a”;",
+     "status": "ok",
+     "target": "art. 26b ust. 4 pkt 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 29 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 po wyrazach „rok podatkowy” dodaje się wyrazy „, z zastrzeżeniem ust. 2a”,",
+     "status": "ok",
+     "target": "art. 27a ust. 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 29 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27a"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 29 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 po wyrazach „ust. 2” dodaje się wyrazy „, z zastrzeżeniem ust. 2a”,",
+     "status": "ok",
+     "target": "art. 27a ust. 4"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 29 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 po wyrazach „ust. 2,” dodaje się wyrazy „z zastrzeżeniem ust. 2a,”",
+     "status": "ok",
+     "target": "art. 27a ust. 5"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 29 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 16 po wyrazach „w ust. 2” dodaje się wyrazy „, z zastrzeżeniem ust. 2a”;",
+     "status": "ok",
+     "target": "art. 27a ust. 16"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „art. 21 i 52” w art. 27b ust. 1",
+     "ref": "Art. 1 pkt 30",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 27b w ust. 1 wyrazy „art. 21 i 52” zastępuje się wyrazami „art. 21, 52 i 52a oraz składek, których podstawę wymiaru stanowi dochód, od którego na podstawie przepisów Ordynacji podatkowej zaniechano poboru podatku”;",
+     "status": "conflict",
+     "target": "art. 27b ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 31 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „w celu nauki zawodu” zastępuje się wyrazami „w celu przygotowania zawodowego”,",
+     "status": "ok",
+     "target": "art. 27c ust. 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27c ust. 10"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 31 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 13 wyrazy „uczniów szkół zasadniczych, techników, liceów zawodowych i policealnych szkół zawodowych” zastępuje się wyrazami „uczniów szkół ponadgimnazjalnych prowadzących kształcenie zawodowe oraz dotychczasowych szkół ponadpodstawowych prowadzących kształcenie zawodowe”;",
+     "status": "ok",
+     "target": "art. 27c ust. 13"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 32 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 28"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 3"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1 pkt 33 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 kropkę zastępuje się przecinkiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 29 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 1 pkt 33 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 4 kropkę zastępuje się przecinkiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 29 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 34 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 1a po wyrazach „osób prawnych” dodaje się wyrazy „, z zastrzeżeniem art. 44 ust. 8 pkt 3”,",
+     "status": "ok",
+     "target": "art. 30 ust. 1 pkt 1a"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1d",
+     "ref": "Art. 1 pkt 34 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1c dodaje się ust. 1d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 35",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 34 w ust. 8 skreśla się wyrazy „, według zasad określonych w ust. 7”;",
+     "status": "ok",
+     "target": "art. 34 ust. 8"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 36",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 35 w ust. 10 wyrazy „do dnia 15 marca” zastępuje się wyrazami „do dnia 31 stycznia”;",
+     "status": "ok",
+     "target": "art. 35 ust. 10"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „właściwego według siedziby płatnika, a w przypadku braku siedziby według miejsca zamieszkania płatnika” w art. 38 ust. 1",
+     "ref": "Art. 1 pkt 37 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „właściwego według siedziby płatnika, a w przypadku braku siedziby według miejsca zamieszkania płatnika” zastępuje się wyrazami „właściwego według miejsca zamieszkania płatnika, a jeżeli płatnik nie jest osobą fizyczną, według siedziby bądź miejsca prowadzenia działalności, gdy płatnik nie posiada siedziby”,",
+     "status": "conflict",
+     "target": "art. 38 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 37 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 wyrazy „art. 4” zastępuje się wyrazami „art. 3 ust. 2a”;",
+     "status": "ok",
+     "target": "art. 38 ust. 5"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 38",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 39 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 39 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 39",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 40 po wyrazach „art. 44” dodaje się wyrazy „ust. 3a”;",
+     "status": "ok",
+     "target": "art. 40"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 40 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyrazy „art. 4” zastępuje się wyrazami „art. 3 ust. 2a”,",
+     "status": "ok",
+     "target": "art. 41 ust. 4 pkt 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4c",
+     "ref": "Art. 1 pkt 40 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4b dodaje się ust. 4c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8",
+     "ref": "Art. 1 pkt 40 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7 dodaje się ust. 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 41 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyrazy „art. 4” zastępuje się wyrazami „art. 3 ust. 2a”,",
+     "status": "ok",
+     "target": "art. 42 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 41 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 skreśla się wyrazy „pkt 2”,",
+     "status": "ok",
+     "target": "art. 42 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 41 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „do dnia 15 marca” zastępuje się wyrazami „do dnia 31 stycznia”;",
+     "status": "ok",
+     "target": "art. 42 ust. 3"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 43 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6b-6d otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 6b"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 43 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6b-6d otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 6c"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 43 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6b-6d otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 6d"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6e, ust. 6f, ust. 6g",
+     "ref": "Art. 1 pkt 43 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6d dodaje się ust. 6e-6g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 1 pkt 43 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 8 po pkt 2 dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44 ust. 8"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 44",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 45 w ust. 7 wyrazy „art. 4” zastępuje się wyrazami „art. 3 ust. 2a”;",
+     "status": "ok",
+     "target": "art. 45 ust. 7"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 45",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 45b w pkt 1 wyrazy „i 6a, ust. 6c pkt 4 i ust. 8” zastępuje się wyrazami „, 6a i ust. 8”;",
+     "status": "ok",
+     "target": "art. 45b pkt 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 46 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 3 wyrazy „z funduszem inwestycyjnym” zastępuje się wyrazami „z funduszem kapitałowym”,",
+     "status": "ok",
+     "target": "art. 52a ust. 1 pkt 3"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "Art. 1 pkt 46 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52a"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 47",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 52b;",
+     "status": "ok",
+     "target": "art. 52b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/1182",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

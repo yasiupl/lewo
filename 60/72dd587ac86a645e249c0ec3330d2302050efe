@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2002-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 39 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 39"
+    },
+    {
+     "effective": "2002-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 40b",
+     "ref": "Art. 1 pkt 1 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 40b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2002-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2002-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 35 dodaje się ust. 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35"
+    },
+    {
+     "effective": "2002-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 42b w pkt 1 po wyrazach „art. 34 ust. 8,” dodaje się wyrazy „art. 35 ust. 10,”;",
+     "status": "ok",
+     "target": "art. 42b pkt 1"
+    },
+    {
+     "effective": "2002-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyrazy „art. 35 ust. 7” zastępuje się wyrazami „art. 35 ust. 7 i 10”,",
+     "status": "ok",
+     "target": "art. 45b pkt 1"
+    },
+    {
+     "effective": "2002-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 po wyrazach „oświadczeń, o których mowa w” dodaje się wyrazy „art. 21 ust. 10,”.",
+     "status": "ok",
+     "target": "art. 45b pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/1370",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 5,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2005-01-01",
+     "kind": "renumber",
+     "message": "jednostka ma już podział na jednostki tego stopnia",
+     "ref": "Art. 2 pkt 2",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 473 dotychczasową treść oznacza się jako § 1 i dodaje § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 473"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "§ 2 już istniały – nadpisano",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 473 dotychczasową treść oznacza się jako § 1 i dodaje § 2 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 473"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 477[9] (szukano: art. 477[9])",
+     "ref": "Art. 2 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2[1] w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 477[9]"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 477[9] (szukano: art. 477[9])",
+     "ref": "Art. 2 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3[1] i 3[2] w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 477[9]"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 477[14] (szukano: art. 477[14])",
+     "ref": "Art. 2 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 477[14] po § 3 dodaje się § 4 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 477[14]"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 477[15]",
+     "ref": "Art. 2 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 477[15] dodaje się art. 477[16] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/1264",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

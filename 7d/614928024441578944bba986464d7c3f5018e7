@@ -1,0 +1,159 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2001/1321",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2001/1800",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2001/1802",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2002/253",
+     "failed": [
+      "Art. 56 pkt 1: replace_text art. 3 ust. 3",
+      "Art. 56 pkt 3: replace_text art. 25 ust. 5",
+      "Art. 56 pkt 4: replace_text (akt)",
+      "Art. 56 pkt 11: replace_text art. 13 ust. 1",
+      "Art. 56 pkt 11: replace_text art. 14a",
+      "Art. 56 pkt 11: replace_text art. 15",
+      "Art. 56 pkt 11: replace_text art. 16",
+      "Art. 56 pkt 11: replace_text art. 28",
+      "Art. 56 pkt 11: replace_text art. 35 ust. 4",
+      "Art. 56 pkt 11: replace_text art. 37 ust. 1",
+      "Art. 56 pkt 11: replace_text art. 37 ust. 2",
+      "Art. 56 pkt 11: replace_text art. 53 ust. 2",
+      "Art. 56 pkt 11: replace_text art. 54 ust. 2",
+      "Art. 56 pkt 11: replace_text art. 58 ust. 1",
+      "Art. 56 pkt 11: replace_text art. 58 ust. 3",
+      "Art. 56 pkt 11: replace_text art. 78 ust. 6",
+      "Art. 56 pkt 11: replace_text art. 79 ust. 2",
+      "Art. 56 pkt 11: replace_text art. 82 ust. 1",
+      "Art. 56 pkt 11: replace_text art. 82 ust. 4",
+      "Art. 56 pkt 11: replace_text art. 90 ust. 1"
+     ],
+     "ok": 100,
+     "ops": 139
+    },
+    {
+     "eli": "DU/2002/676",
+     "failed": [
+      "Art. 211 pkt 2: replace_text art. 14a ust. 2"
+     ],
+     "ok": 10,
+     "ops": 11
+    },
+    {
+     "eli": "DU/2002/1360",
+     "failed": [
+      "Art. 53 pkt 4 lit. a: renumber art. 117"
+     ],
+     "ok": 17,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2003/424",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2003/1070",
+     "failed": [
+      "Art. 1 pkt 11: replace_unit art. 14a ust. 2",
+      "Art. 1 pkt 31 lit. b: repeal_unit art. 51 ust. 3",
+      "Art. 1 pkt 31 lit. c: replace_punct art. 51 ust. 7",
+      "Art. 1 pkt 31 lit. c: insert_text art. 51",
+      "Art. 1 pkt 34: replace_text (akt)",
+      "Art. 1 pkt 56: renumber art. 86",
+      "Art. 1 pkt 56: insert_unit art. 86",
+      "Art. 1 pkt 64 lit. a: insert_text art. 99 ust. 1 pkt 2",
+      "Art. 1 pkt 72: replace_punct art. 151 pkt 4",
+      "Art. 1 pkt 72: insert_unit art. 151"
+     ],
+     "ok": 130,
+     "ops": 140
+    },
+    {
+     "eli": "DU/2003/1188",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2003/1652",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[1] (szukano: art. 479[1] § 2 pkt 3)",
+     "ref": "Art. 126 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 479[1] w § 2 pkt 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[1] § 2 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej, księdze pierwszej, tytule VII, dziale IVa, tytuł rozdziału 2 otrzymuje brzmienie:'",
+     "ref": "Art. 126 pkt 2",
+     "text": "w części pierwszej, księdze pierwszej, tytule VII, dziale IVa, tytuł rozdziału 2 otrzymuje brzmienie:"
+    }
+   ]
+  },
+  "DU/1971/114": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej, księdze pierwszej, tytule VII, dziale IVa, tytuł rozdziału 2 otrzymuje brzmienie:'",
+     "ref": "Art. 126 pkt 2",
+     "text": "w części pierwszej, księdze pierwszej, tytule VII, dziale IVa, tytuł rozdziału 2 otrzymuje brzmienie:"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/1997/555": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej, księdze pierwszej, tytule VII, dziale IVa, tytuł rozdziału 2 otrzymuje brzmienie:'",
+     "ref": "Art. 126 pkt 2",
+     "text": "w części pierwszej, księdze pierwszej, tytule VII, dziale IVa, tytuł rozdziału 2 otrzymuje brzmienie:"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2000/852",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2001-09-27",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 579 skreśla się wyrazy „oraz odebranie dziecka”;",
+     "status": "ok",
+     "target": "art. 579"
+    },
+    {
+     "effective": "2001-09-27",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 580;",
+     "status": "ok",
+     "target": "art. 580"
+    },
+    {
+     "effective": "2001-09-27",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 790,",
+     "status": "ok",
+     "target": "art. 790"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze drugiej w tytule II w dziale II w rozdziale 2 po oddziale 4 dodaje się oddział 5 w brzmieniu:'",
+     "ref": "Art. 1 pkt 3",
+     "text": "w części pierwszej w księdze drugiej w tytule II w dziale II w rozdziale 2 po oddziale 4 dodaje się oddział 5 w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części drugiej w księdze drugiej:'",
+     "ref": "Art. 1 pkt 4",
+     "text": "w części drugiej w księdze drugiej:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w tytule III skreśla się dział VI'",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "text": "w tytule III skreśla się dział VI."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2001/1069",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,89 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "1994-03-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 18 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 14 w ust. 3 w pkt 5 wyrazy „o zakładowych funduszach socjalnym i mieszkaniowym zwiększają te fundusze” zastępuje się wyrazami „o zakładowym funduszu świadczeń socjalnych - zwiększają ten fundusz”;",
+     "status": "ok",
+     "target": "art. 14 ust. 3 pkt 5"
+    },
+    {
+     "effective": "1994-03-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 18 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 23 wyrazy „i z zakładowego funduszu mieszkaniowego” zastępuje się wyrazami „i z zakładowego funduszu świadczeń socjalnych”;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 23"
+    },
+    {
+     "effective": "1994-03-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 18 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 26 wyrazy „zakładowego funduszu socjalnego” zastępuje się wyrazami „zakładowego funduszu świadczeń socjalnych”;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 26"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00, a wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00'",
+     "ref": "Art. 18 pkt 3",
+     "text": "w art. 23 w ust. 1 w pkt 42 wyrazy „zakładowych funduszy socjalnego i mieszkaniowego” zastępuje się wyrazami „zakładowego funduszu świadczeń socjalnych”, a wyrazy „te fundusze” zastępuje się wyrazami „ten fundusz”."
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1994-03-30",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „zakładowych funduszach socjalnym i mieszkaniowym, zwiększają te fundusze” w art. 12 ust. 4 pkt 5",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 12 w ust. 4 w pkt 5 wyrazy „zakładowych funduszach socjalnym i mieszkaniowym, zwiększają te fundusze” zastępuje się wyrazami „zakładowym funduszu świadczeń socjalnych, zwiększają ten fundusz”;",
+     "status": "conflict",
+     "target": "art. 12 ust. 4 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00, a wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00'",
+     "ref": "Art. 19 pkt 2",
+     "text": "w art. 16 w ust. 1 w pkt 45 wyrazy „zakładowych funduszy socjalnego i mieszkaniowego” zastępuje się wyrazami „zakładowego funduszu świadczeń socjalnych”, a wyrazy „te fundusze” zastępuje się wyrazami „ten fundusz”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: ') wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 19 pkt 3",
+     "text": "w art. 37 w ust. 1 w pkt 1 lit. a) wyrazy „zakładowych funduszach socjalnym i mieszkaniowym w jednostkach gospodarki uspołecznionej” zastępuje się wyrazami „zakładowym funduszu świadczeń socjalnych”."
+    }
+   ]
+  }
+ },
+ "eli": "DU/1994/163",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

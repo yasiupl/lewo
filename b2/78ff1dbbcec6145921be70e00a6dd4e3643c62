@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2005-01-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 1"
+    },
+    {
+     "effective": "2005-01-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 i 10a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 10"
+    },
+    {
+     "effective": "2005-01-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 i 10a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 10a"
+    },
+    {
+     "effective": "2005-01-13",
+     "kind": "insert_unit",
+     "message": "dodano art. 52d",
+     "ref": "Art. 10 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52c dodaje się art. 52d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 34",
+     "reason": "brak formuły dla: 'w zdaniu wstępnym skreśla się wyrazy \\x000\\x00'",
+     "ref": "Art. 10 pkt 1 lit. b",
+     "text": "w ust. 7 w zdaniu wstępnym skreśla się wyrazy „oraz świadczeń pieniężnych dla cywilnych ofiar wojny,”,"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2004/2779",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

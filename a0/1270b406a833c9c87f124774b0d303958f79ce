@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2002-08-25",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 68 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2002-08-25",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8",
+     "ref": "Art. 68 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 11 w pkt 7 kropkę na końcu zastępuje się przecinkiem oraz dodaje pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2002-08-25",
+     "kind": "insert_unit",
+     "message": "dodano art. 44a",
+     "ref": "Art. 68 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 44 dodaje się art. 44a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'kropkę na końcu zastępuje się przecinkiem'",
+     "ref": "Art. 68 pkt 2",
+     "text": "w art. 11 w pkt 7 kropkę na końcu zastępuje się przecinkiem oraz dodaje pkt 8 w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2002/1007",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

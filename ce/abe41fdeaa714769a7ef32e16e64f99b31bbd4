@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/679": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2000-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 22 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 2"
+    },
+    {
+     "effective": "2000-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 22 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 3 i 4.",
+     "status": "ok",
+     "target": "art. 6 ust. 3"
+    },
+    {
+     "effective": "2000-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 22 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 3 i 4.",
+     "status": "ok",
+     "target": "art. 6 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/306",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

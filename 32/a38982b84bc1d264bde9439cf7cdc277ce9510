@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2000-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 19",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 30 w ust. 1 po wyrazach „w Biurze Rzecznika Praw Obywatelskich,” dodaje się wyrazy „w Biurze Rzecznika Praw Dziecka,”.",
+     "status": "ok",
+     "target": "art. 30 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/69",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

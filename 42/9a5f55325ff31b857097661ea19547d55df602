@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 224a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 224a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2003/2256",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

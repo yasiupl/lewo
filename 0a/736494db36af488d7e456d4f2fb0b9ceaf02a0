@@ -1,0 +1,63 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/1997/769",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 47 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 777"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 781[1]",
+     "ref": "Art. 47 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 781 dodaje się art. 781[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 47 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 1025 w § 1 skreśla się pkt 5.",
+     "status": "ok",
+     "target": "art. 1025 § 1 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 777",
+     "reason": "brak formuły dla: 'dotychczasowa treść otrzymuje oznaczenie § 1 i w paragrafie tym dodaje się pkt 5 w brzmieniu:'",
+     "ref": "Art. 47 pkt 1 lit. a",
+     "text": "dotychczasowa treść otrzymuje oznaczenie § 1 i w paragrafie tym dodaje się pkt 5 w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1996/703",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,135 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2002-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 43 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 68c;",
+     "status": "ok",
+     "target": "art. 68c"
+    },
+    {
+     "effective": "2002-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 43 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 105 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 7,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2002-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 50 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 § 4"
+    },
+    {
+     "effective": "2002-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4a",
+     "ref": "Art. 50 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30"
+    },
+    {
+     "effective": "2002-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 50 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 34 w § 2 wyrazy „art. 98 § 1 i 2” zastępuje się wyrazami „art. 99 § 1, art. 100 § 1, art. 101 § 1, art. 102 § 1, art. 103 § 1, art. 104 § 1, art. 105 § 1, art. 106 § 1, art. 106a § 1, art. 106b § 1, art. 106c § 1 oraz art. 106d”;",
+     "status": "ok",
+     "target": "art. 34 § 2"
+    },
+    {
+     "effective": "2002-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 50 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 38 w § 2 w pkt 2 wyrazy „art. 98 § 2” zastępuje się wyrazami „art. 99 § 1”;",
+     "status": "ok",
+     "target": "art. 38 § 2 pkt 2"
+    },
+    {
+     "effective": "2002-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 50 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "w art. 49 skreśla się § 4;",
+     "status": "ok",
+     "target": "art. 49 § 4"
+    },
+    {
+     "effective": "2002-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 50 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 53 § 34 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 34"
+    },
+    {
+     "effective": "2002-10-01",
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 106a-106ł'], treść: ['art. 106a', 'art. 106b', 'art. 106c', 'art. 106d', 'art. 106e', 'art. 106f', 'art. 106g', 'art. 106h', 'art. 106i', 'art. 106j', 'art. 106k', 'art. 106l', 'art. 106ł']",
+     "ref": "Art. 50 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 106 dodaje się art. 106a-106ł w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2002-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 50 pkt 8",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 133 w § 1 w pkt 1 wyrazy „art. 98 § 2-4, art. 104 § 2 oraz w sprawach ujawnionych z art. 104 § 1 i 3” zastępuje się wyrazami „art. 106h oraz w sprawach ujawnionych w zakresie swojego działania przez urzędy celne z art. 99 § 1 i 2, art. 100 § 1 i 2, art. 106f, art. 106g § 1 i 2 i art. 106k”.",
+     "status": "ok",
+     "target": "art. 133 § 1 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'rozdział 8 otrzymuje brzmienie:'",
+     "ref": "Art. 50 pkt 6",
+     "text": "rozdział 8 otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2002/1178",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

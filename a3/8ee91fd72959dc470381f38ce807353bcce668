@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2000/1193",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2001-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 59 (szukano: art. 59)",
+     "ref": "Art. 71",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 59.",
+     "status": "conflict",
+     "target": "art. 59"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1999/1178",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

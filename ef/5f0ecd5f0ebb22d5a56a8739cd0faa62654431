@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2004-06-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4z",
+     "ref": "Art. 20 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 4y dodaje się pkt 4z w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "2004-06-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 38a",
+     "ref": "Art. 20 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38 dodaje się art. 38a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/1262",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2000-12-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 49a",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 49 dodaje się art. 49a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2000-12-15",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 178",
+     "ref": "Art. 1 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 178 dodaje się art. 178a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/548",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2004-07-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 84 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 84"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w tytule I tytuł działu III otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 3",
+     "text": "w tytule I tytuł działu III otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w tytule I w dziale III tytuł rozdziału I otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 4",
+     "text": "w tytule I w dziale III tytuł rozdziału I otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w tytule I w dziale III rozdział II i III otrzymują brzmienie:'",
+     "ref": "Art. 1 pkt 15",
+     "text": "w tytule I w dziale III rozdział II i III otrzymują brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2004/1691",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

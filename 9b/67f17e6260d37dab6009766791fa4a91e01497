@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 6,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 82 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 § 3"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 295 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 295"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 296 § 1"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 296 § 3"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 297 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 2"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 297a; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 297 dodaje się art. 297a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 300;",
+     "status": "ok",
+     "target": "art. 300"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 305a, art. 305b, art. 305c, art. 305d, art. 305e, art. 305f, art. 305g, art. 305h, art. 305i, art. 305j, art. 305k, art. 305l, art. 305m; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 7",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po art. 305 dodaje się dział VIIa w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/868",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2001-02-17",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „lub członkowie jego najbliższej rodziny” w art. 30 ust. 1 pkt 9",
+     "ref": "Art. 3 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 9 wyrazy „lub członkowie jego najbliższej rodziny” zastępuje się wyrazami „lub spadkobiercy”,",
+     "status": "conflict",
+     "target": "art. 30 ust. 1 pkt 9"
+    },
+    {
+     "effective": "2001-02-17",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 11 kropkę zastępuje się przecinkiem i dodaje pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30 ust. 1 pkt 11"
+    },
+    {
+     "effective": "2001-02-17",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 11 kropkę zastępuje się przecinkiem i dodaje pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30 ust. 1"
+    },
+    {
+     "effective": "2001-02-17",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 3 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 41 w ust. 4a po wyrazach „pkt 9” dodaje się wyrazy „i 12”.",
+     "status": "ok",
+     "target": "art. 41 ust. 4a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/64",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

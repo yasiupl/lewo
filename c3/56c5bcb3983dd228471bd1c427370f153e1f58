@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 40",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1025 w § 1 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1025 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1997/940",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

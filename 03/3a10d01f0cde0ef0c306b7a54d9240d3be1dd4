@@ -1,0 +1,95 @@
+{
+ "acts": {
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 6,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2001-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 § 5"
+    },
+    {
+     "effective": "2001-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 53 § 35 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 35"
+    },
+    {
+     "effective": "2001-03-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (§ 3) ≠ cel (§ 1)",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 107 § 1 i 3 otrzymują brzmienie: „§ 3. Jeżeli sprawca dopuszcza się czynu zabronionego określonego w § 1 lub 2 w celu osiągnięcia korzyści majątkowej z organizowania zbiorowego uczestnictwa w grze losowej, zakładzie wzajemnym lub grze na automacie, podlega karze grzywny do 720 stawek dziennych albo karze pozbawienia wolności do lat 3, albo obu tym karom łącznie.”;",
+     "status": "fuzzy",
+     "target": "art. 107 § 1"
+    },
+    {
+     "effective": "2001-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 107 § 1 i 3 otrzymują brzmienie: „§ 3. Jeżeli sprawca dopuszcza się czynu zabronionego określonego w § 1 lub 2 w celu osiągnięcia korzyści majątkowej z organizowania zbiorowego uczestnictwa w grze losowej, zakładzie wzajemnym lub grze na automacie, podlega karze grzywny do 720 stawek dziennych albo karze pozbawienia wolności do lat 3, albo obu tym karom łącznie.”;",
+     "status": "ok",
+     "target": "art. 107 § 3"
+    },
+    {
+     "effective": "2001-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 108 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 108"
+    },
+    {
+     "effective": "2001-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 109 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109"
+    },
+    {
+     "effective": "2001-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 110 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 110"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w tytule I w dziale II tytuł rozdziału 9 otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 3",
+     "text": "w tytule I w dziale II tytuł rozdziału 9 otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2001/82",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

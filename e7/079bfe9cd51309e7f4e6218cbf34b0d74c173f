@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1999-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 42 w ust. 1 wyrazy „30% uposażenia” zastępuje się wyrazami „25% uposażenia”.",
+     "status": "ok",
+     "target": "art. 42 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1999/528",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

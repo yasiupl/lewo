@@ -1,0 +1,145 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 1,
+   "fuzzy": 1,
+   "ok": 4,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2003-10-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 3)",
+     "ref": "Art. 17 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1a w pkt 12 w lit. a tiret trzecie otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 1a pkt 12 lit. a tiret 3"
+    },
+    {
+     "effective": "2003-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 8 w § 1 pkt 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 8 § 1 pkt 12"
+    },
+    {
+     "effective": "2003-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 19 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 § 4"
+    },
+    {
+     "effective": "2003-10-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: Rozdział 3",
+     "ref": "Art. 17 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w dziale II tytuł rozdziału 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 79 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 79 § 1"
+    },
+    {
+     "effective": "2003-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 164 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 164 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2003-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 19 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 w ust. 7d pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 7d pkt 2"
+    },
+    {
+     "effective": "2003-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 19 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 1"
+    },
+    {
+     "effective": "2003-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 19 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 34",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 19 pkt 2 lit. b",
+     "text": "w ust. 7 zdanie wstępne otrzymuje brzmienie:"
+    }
+   ]
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2003-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11 w ust. 6 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 6 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2003/1268",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

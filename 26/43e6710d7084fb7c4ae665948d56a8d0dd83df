@@ -1,0 +1,1125 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 53,
+   "fuzzy": 0,
+   "ok": 54,
+   "ops": 107,
+   "results": [
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w § 1 wyrazy „Polskiej Rzeczypospolitej Ludowej” zastępuje się wyrazami „Rzeczypospolitej Polskiej”;",
+     "status": "ok",
+     "target": "art. 3 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 6 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 5",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 7 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 7 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 8"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „od 5 złotych do 150 złotych” w art. 10 § 2",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „od 5 złotych do 150 złotych” zastępuje się wyrazami „od 20 złotych do 150 złotych”,",
+     "status": "conflict",
+     "target": "art. 10 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 8 lit. c",
+     "rule": "uchylenie",
+     "source_text": "§ 3 skreśla się;",
+     "status": "ok",
+     "target": "art. 10 § 3"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 11-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 11-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 11-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 13"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 11 lit. b",
+     "rule": "uchylenie",
+     "source_text": "§ 2 skreśla się;",
+     "status": "ok",
+     "target": "art. 15 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 12",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 16 w § 1 wyrazy „społecznemu lub jakiemukolwiek dobru jednostki” zastępuje się wyrazami „chronionemu prawem”;",
+     "status": "ok",
+     "target": "art. 16 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 17 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "zmieniono tytuł: rozdział II",
+     "ref": "Art. 1 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tytuł rozdziału II otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 18-22 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 18"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 18-22 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 19"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 18-22 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 18-22 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 18-22 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 16 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „od 10” zastępuje się wyrazami „od 20”,",
+     "status": "ok",
+     "target": "art. 24 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 16 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 25 i 26 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 25 i 26 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 28-30 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 28"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 28-30 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 29"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 28-30 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 30"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 19 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 19 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „rodzaj i stopień winy” zastępuje się wyrazami „stopień winy”,",
+     "status": "ok",
+     "target": "art. 33 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 19 lit. c tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 1 i 4,",
+     "status": "ok",
+     "target": "art. 33 § 4 pkt 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 19 lit. c tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 1 i 4,",
+     "status": "ok",
+     "target": "art. 33 § 4 pkt 4"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 19 lit. c tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 po wyrazach „w celu osiągnięcia” dodaje się wyraz „bezprawnej”,",
+     "status": "ok",
+     "target": "art. 33 § 4 pkt 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 19 lit. c tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 7 po wyrazie „alkoholu” dodaje się wyrazy „lub innego środka odurzającego”,",
+     "status": "ok",
+     "target": "art. 33 § 4 pkt 7"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 19 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 21",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 35 wyrazy „z winy umyślnej” zastępuje się wyrazem „umyślnie”;",
+     "status": "ok",
+     "target": "art. 35"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 38 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 23 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „lub odstąpić od wymierzenia kary” zastępuje się wyrazami „albo odstąpić od wymierzenia kary lub środka karnego”,",
+     "status": "ok",
+     "target": "art. 39 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 23 lit. b",
+     "rule": "uchylenie",
+     "source_text": "§ 3 skreśla się;",
+     "status": "ok",
+     "target": "art. 39 § 3"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 24",
+     "rule": "uchylenie",
+     "source_text": "art. 40 skreśla się;",
+     "status": "ok",
+     "target": "art. 40"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 41 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 26",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 42 w § 1 skreśla się wyraz „zasadniczej”;",
+     "status": "ok",
+     "target": "art. 42 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 27",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 44 w § 1 i 2 wyrazy „Organ orzekający” zastępuje się wyrazami „Sąd, który orzekł karę aresztu”;",
+     "status": "ok",
+     "target": "art. 44 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 27",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 44 w § 1 i 2 wyrazy „Organ orzekający” zastępuje się wyrazami „Sąd, który orzekł karę aresztu”;",
+     "status": "ok",
+     "target": "art. 44 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 45 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 29",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 46 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 46"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 47 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 47 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 47 § 3"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 47 § 4"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6, § 7, § 8",
+     "ref": "Art. 1 pkt 30 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6-8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 49 (szukano: art. 49)",
+     "ref": "Art. 1 pkt 31",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 49 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 49"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 50 (szukano: art. 50)",
+     "ref": "Art. 1 pkt 32",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 50 wyrazy „nie opuści” zastępuje się wyrazami „nie opuszcza”;",
+     "status": "conflict",
+     "target": "art. 50"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 51 (szukano: art. 51 § 1)",
+     "ref": "Art. 1 pkt 33",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 51 w § 1 wyrazy „karze aresztu do 2 miesięcy, grzywny do 1500 złotych albo karze nagany” zastępuje się wyrazami „karze aresztu, ograniczenia wolności albo grzywny”;",
+     "status": "conflict",
+     "target": "art. 51 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 52 (szukano: art. 52 § 1)",
+     "ref": "Art. 1 pkt 34",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 52 w § 1 wyrazy „karze aresztu do dwóch tygodni, karze ograniczenia wolności do dwóch miesięcy” zastępuje się wyrazami „karze aresztu do 14 dni, karze ograniczenia wolności”;",
+     "status": "conflict",
+     "target": "art. 52 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 56 (szukano: art. 56 § 3)",
+     "ref": "Art. 1 pkt 35 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 wyrazy „pieniędzy i rzeczy” zastępuje się wyrazem „przedmiotów”,",
+     "status": "conflict",
+     "target": "art. 56 § 3"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 56 (szukano: art. 56 § 4)",
+     "ref": "Art. 1 pkt 35 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 wyrazy „pieniędzy i rzeczy” zastępuje się wyrazem „przedmiotów”,",
+     "status": "conflict",
+     "target": "art. 56 § 4"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 56 (szukano: art. 56 § 5)",
+     "ref": "Art. 1 pkt 35 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 5 wyrazy „Pieniądze i rzeczy” zastępuje się wyrazem „Przedmioty”;",
+     "status": "conflict",
+     "target": "art. 56 § 5"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 57 (szukano: art. 57 § 4)",
+     "ref": "Art. 1 pkt 36",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 57 w § 4 wyrazy „Pieniądze i rzeczy” zastępuje się wyrazem „Przedmioty”;",
+     "status": "conflict",
+     "target": "art. 57 § 4"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "renumber",
+     "message": "brak jednostki art. 59 (szukano: art. 59)",
+     "ref": "Art. 1 pkt 37 lit. a",
+     "rule": "przenumerowanie",
+     "source_text": "dotychczasową treść oznacza się jako § 1,",
+     "status": "conflict",
+     "target": "art. 59"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 59 (szukano: art. 59)",
+     "ref": "Art. 1 pkt 37 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 59"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 60 (szukano: art. 60)",
+     "ref": "Art. 1 pkt 38",
+     "rule": "uchylenie",
+     "source_text": "art. 60 skreśla się;",
+     "status": "conflict",
+     "target": "art. 60"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "delete_text",
+     "message": "brak jednostki art. 63a (szukano: art. 63a § 1)",
+     "ref": "Art. 1 pkt 39 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyraz „aresztu” skreśla się,",
+     "status": "conflict",
+     "target": "art. 63a § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 63a (szukano: art. 63a § 2)",
+     "ref": "Art. 1 pkt 39 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyraz „rzeczy” zastępuje się wyrazem „przedmiotów”;",
+     "status": "conflict",
+     "target": "art. 63a § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_text",
+     "message": "nie znaleziono nagłówka: Rozdział IX",
+     "ref": "Art. 1 pkt 40",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w tytule rozdziału IX po wyrazie „państwowym” dodaje się przecinek i wyraz „samorządowym”;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 65 (szukano: art. 65)",
+     "ref": "Art. 1 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 65 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 65"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "delete_text",
+     "message": "brak jednostki art. 66 (szukano: art. 66 § 1)",
+     "ref": "Art. 1 pkt 42",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 66 w § 1 skreśla się wyrazy „do 2 miesięcy”;",
+     "status": "conflict",
+     "target": "art. 66 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 67 (szukano: art. 67 § 1)",
+     "ref": "Art. 1 pkt 43 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 po wyrazach „instytucję państwową” dodaje się przecinek i wyraz „samorządową”,",
+     "status": "conflict",
+     "target": "art. 67 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 67 (szukano: art. 67 § 2)",
+     "ref": "Art. 1 pkt 43 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 67 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 68 (szukano: art. 68 § 1)",
+     "ref": "Art. 1 pkt 44",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 68 w § 1 po wyrazach „instytucji państwowej” dodaje się przecinek i wyraz „samorządowej”;",
+     "status": "conflict",
+     "target": "art. 68 § 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 70 (szukano: art. 70 § 2)",
+     "ref": "Art. 1 pkt 45 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „wskazującym na użycie” zastępuje się wyrazami „po użyciu”,",
+     "status": "conflict",
+     "target": "art. 70 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 70 (szukano: art. 70)",
+     "ref": "Art. 1 pkt 45 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 70"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_text",
+     "message": "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję",
+     "ref": "Art. 1 pkt 46",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 74 w § 2 kropkę na końcu zastępuje się przecinkiem i dodaje się wyrazy „a także orzec podanie orzeczenia o ukaraniu do publicznej wiadomości w szczególny sposób.”;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 80 (szukano: art. 80 § 2)",
+     "ref": "Art. 1 pkt 47",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 80 w § 2 po wyrazie „państwowej” dodaje się wyrazy „lub samorządowej”;",
+     "status": "conflict",
+     "target": "art. 80 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 83 (szukano: art. 83 § 2)",
+     "ref": "Art. 1 pkt 48",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 83 w § 2 wyraz „rzeczy” zastępuje się wyrazem „przedmiotów”;",
+     "status": "conflict",
+     "target": "art. 83 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "delete_text",
+     "message": "brak jednostki art. 87 (szukano: art. 87 § 3)",
+     "ref": "Art. 1 pkt 50 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 skreśla się wyrazy „mechanicznych lub innych pojazdów”;",
+     "status": "conflict",
+     "target": "art. 87 § 3"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 88 (szukano: art. 88)",
+     "ref": "Art. 1 pkt 51",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 88 po wyrazach „na drodze publicznej” dodaje się wyrazy „lub w strefie zamieszkania”;",
+     "status": "conflict",
+     "target": "art. 88"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 90 (szukano: art. 90)",
+     "ref": "Art. 1 pkt 52",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 90 po wyrazach „na drodze publicznej” dodaje się wyrazy „lub w strefie zamieszkania”;",
+     "status": "conflict",
+     "target": "art. 90"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "delete_text",
+     "message": "brak jednostki art. 92 (szukano: art. 92 § 3)",
+     "ref": "Art. 1 pkt 53",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 92 w § 3 skreśla się wyrazy „mechanicznych lub innych pojazdów”;",
+     "status": "conflict",
+     "target": "art. 92 § 3"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "delete_text",
+     "message": "brak jednostki art. 93 (szukano: art. 93 § 2)",
+     "ref": "Art. 1 pkt 54",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 93 w § 2 skreśla się wyrazy „mechanicznych lub innych pojazdów”;",
+     "status": "conflict",
+     "target": "art. 93 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 96 (szukano: art. 96 § 1 pkt 1)",
+     "ref": "Art. 1 pkt 55 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 po wyrazach „na drodze publicznej” dodaje się wyrazy „lub w strefie zamieszkania”,",
+     "status": "conflict",
+     "target": "art. 96 § 1 pkt 1"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 56",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 96a w § 2 wyrazy „dwóch tygodni” zastępuje się wyrazami „14 dni”;",
+     "status": "ok",
+     "target": "art. 96a § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 97 (szukano: art. 97)",
+     "ref": "Art. 1 pkt 57",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 97 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 97"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 99 (szukano: art. 99 § 1 pkt 2)",
+     "ref": "Art. 1 pkt 58",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 99 w § 1 w pkt 2 po wyrazach „drogę publiczną” dodaje się wyrazy „lub drogę w strefie zamieszkania”;",
+     "status": "conflict",
+     "target": "art. 99 § 1 pkt 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 105 (szukano: art. 105 § 2)",
+     "ref": "Art. 1 pkt 59",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 105 w § 2 wyrazy „dozór odpowiedzialny” zastępuje się wyrazami „nadzór odpowiedzialny”;",
+     "status": "conflict",
+     "target": "art. 105 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 119 (szukano: art. 119)",
+     "ref": "Art. 1 pkt 60",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 119 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 119"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 123 (szukano: art. 123 § 2)",
+     "ref": "Art. 1 pkt 61",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 123 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 123 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 124 (szukano: art. 124)",
+     "ref": "Art. 1 pkt 62",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 124 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 124"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 125 (szukano: art. 125)",
+     "ref": "Art. 1 pkt 63",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 125 wyrazy „Milicji Obywatelskiej” zastępuje się wyrazem „Policji”;",
+     "status": "conflict",
+     "target": "art. 125"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "delete_text",
+     "message": "brak jednostki art. 126 (szukano: art. 126 § 2)",
+     "ref": "Art. 1 pkt 64",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 126 w § 2 wyraz „tylko” skreśla się;",
+     "status": "conflict",
+     "target": "art. 126 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 127 (szukano: art. 127)",
+     "ref": "Art. 1 pkt 65",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 127 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 127"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "delete_text",
+     "message": "brak jednostki art. 130 (szukano: art. 130 § 2)",
+     "ref": "Art. 1 pkt 66 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 skreśla się wyrazy „w sposób szczególnie zuchwały lub”,",
+     "status": "conflict",
+     "target": "art. 130 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 130 (szukano: art. 130 § 4)",
+     "ref": "Art. 1 pkt 66 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się § 4;",
+     "status": "conflict",
+     "target": "art. 130 § 4"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 132 (szukano: art. 132)",
+     "ref": "Art. 1 pkt 67",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 132;",
+     "status": "conflict",
+     "target": "art. 132"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "delete_text",
+     "message": "brak jednostki art. 137 (szukano: art. 137 § 2)",
+     "ref": "Art. 1 pkt 68",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 137 w § 2 skreśla się wyraz „uspołecznionego”;",
+     "status": "conflict",
+     "target": "art. 137 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "delete_text",
+     "message": "brak jednostki art. 140 (szukano: art. 140)",
+     "ref": "Art. 1 pkt 69",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 140 skreśla się wyrazy „do miesiąca”;",
+     "status": "conflict",
+     "target": "art. 140"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 148 (szukano: art. 148 § 2)",
+     "ref": "Art. 1 pkt 70",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 148 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 148 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 150 (szukano: art. 150 § 2)",
+     "ref": "Art. 1 pkt 71",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 150 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 150 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 151 (szukano: art. 151 § 4)",
+     "ref": "Art. 1 pkt 72",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 151 § 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 151 § 4"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 153 (szukano: art. 153 § 2)",
+     "ref": "Art. 1 pkt 73",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 153 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 153 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 154 (szukano: art. 154 § 3)",
+     "ref": "Art. 1 pkt 74",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 154 § 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 154 § 3"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 156 (szukano: art. 156 § 2)",
+     "ref": "Art. 1 pkt 75",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 156 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 156 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 157 (szukano: art. 157 § 2)",
+     "ref": "Art. 1 pkt 76",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 157 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 157 § 2"
+    },
+    {
+     "effective": "1998-09-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 164 (szukano: art. 164)",
+     "ref": "Art. 1 pkt 77",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 164 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 164"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 15",
+     "reason": "brak formuły dla: 'skreśla się oznaczenie § 1, a wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 11 lit. a",
+     "text": "skreśla się oznaczenie § 1, a wyrazy „społeczne lub jakiekolwiek dobro jednostki” zastępuje się wyrazami „chronione prawem”,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'Art. 34 otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 20",
+     "text": "Art. 34 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'kropkę na końcu zastępuje się przecinkiem'",
+     "ref": "Art. 1 pkt 46",
+     "text": "w art. 74 w § 2 kropkę na końcu zastępuje się przecinkiem i dodaje się wyrazy „a także orzec podanie orzeczenia o ukaraniu do publicznej wiadomości w szczególny sposób.”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'skreśla się wyrazy \\x000\\x00 oraz wyrazy \\x001\\x00'",
+     "ref": "Art. 1 pkt 49",
+     "text": "w art. 86 w § 3 skreśla się wyrazy „mechaniczny lub inny pojazd” oraz wyrazy „mechanicznych lub innych pojazdów”;"
+    },
+    {
+     "context": "art. 87",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00, a wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00'",
+     "ref": "Art. 1 pkt 50 lit. a",
+     "text": "w § 2 po wyrazach „na drodze publicznej” dodaje się wyrazy „lub w strefie zamieszkania”, a wyrazy „aresztu do 2 miesięcy” zastępuje się wyrazami „aresztu do 14 dni”,"
+    },
+    {
+     "context": "art. 96 § 1",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00, a wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00'",
+     "ref": "Art. 1 pkt 55 lit. b",
+     "text": "w pkt 3 po wyrazach „na drodze publicznej” dodaje się wyrazy „lub w strefie zamieszkania”, a wyrazy „wskazującym na użycie” zastępuje się wyrazami „po użyciu”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1998/717",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,75 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "1997-12-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 41 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 41 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 41"
+    },
+    {
+     "effective": "1997-12-09",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 59 (szukano: art. 21 ust. 1 pkt 59)",
+     "ref": "Art. 41 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 59 kropkę zastępuje się przecinkiem i dodaje pkt 60 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 21 ust. 1 pkt 59"
+    },
+    {
+     "effective": "1997-12-09",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 21 ust. 1 pkt 59",
+     "ref": "Art. 41 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 59 kropkę zastępuje się przecinkiem i dodaje pkt 60 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: ') po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 41 pkt 2",
+     "text": "w art. 52 w pkt 1 w lit. b) po wyrazach „narodowych funduszy inwestycyjnych” dodaje się wyrazy „oraz świadectw udziałowych wymienialnych na akcje funduszy przemysłowych”."
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1997-12-09",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 17 ust. 1 pkt 30",
+     "ref": "Art. 42",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 30 dodaje się pkt 31 i 32 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1997/945",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

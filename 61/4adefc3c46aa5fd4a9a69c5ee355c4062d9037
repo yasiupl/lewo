@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1997/679": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 pkt 6-6b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 6"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "przenumerowanie",
+     "source_text": "dotychczasową treść oznacza się jako ust. 1,",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 2 (szukano: art. 5 pkt 2)",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 5 pkt 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2, ust. 3, ust. 4, ust. 5, ust. 6",
+     "ref": "Art. 3 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 2-6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 7 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 3 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 4 lit. b",
+     "rule": "uchylenie",
+     "source_text": "w ust. 6 uchyla się pkt 2;",
+     "status": "ok",
+     "target": "art. 10 ust. 6 pkt 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 12 w ust. 7 wyrazy „marszałków województw, starostów oraz wójtów (burmistrzów, prezydentów miast)” zastępuje się wyrazami „członków zarządów województw, skarbników województw, członków zarządów powiatów, sekretarzy powiatów, skarbników powiatów, wójtów (burmistrzów, prezydentów miast), zastępców wójtów, sekretarzy gmin i skarbników gmin”;",
+     "status": "ok",
+     "target": "art. 12 ust. 7"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 15 wyrazy „i 6” zastępuje się wyrazami „i 6-6b”.",
+     "status": "ok",
+     "target": "art. 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/1806",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

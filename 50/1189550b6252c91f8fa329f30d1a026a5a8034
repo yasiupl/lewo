@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 608 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 93 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 93"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 608 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 94 wyrazy „art. 93 § 1 i 4” zastępuje się wyrazami „art. 93 § 1 i 7”;",
+     "status": "ok",
+     "target": "art. 94"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 608 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 115 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 § 1"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 608 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/1037",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

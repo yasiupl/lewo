@@ -1,0 +1,171 @@
+{
+ "acts": {
+  "DU/1998/930": {
+   "conflict": 1,
+   "fuzzy": 1,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 4"
+     ],
+     "target": "ustawie z dnia 12 listopada 2003 r. o zmianie ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne oraz ustawy - Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie (Dz. U. Nr 202, poz. 1958)"
+    }
+   ],
+   "ok": 11,
+   "ops": 13,
+   "results": [
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 po ust. 1a dodaje się ust. 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 2"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "ust. 3 już istniały – nadpisano",
+     "ref": "Art. 2 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14a ust. 1"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 2 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14a"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 5 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14a ust. 3"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 5 (szukano: art. 14a ust. 5)",
+     "ref": "Art. 2 pkt 5 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 14a ust. 5"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 2 pkt 5 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14a"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 2 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5, ust. 6, ust. 7",
+     "ref": "Art. 2 pkt 6 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 5-7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie trzecie",
+     "ref": "Art. 2 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20 w ust. 1 zdanie trzecie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 2 pkt 2",
+     "text": "w art. 8 w ust. 1 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 2 pkt 8",
+     "text": "w art. 21 w ust. 2 zdanie wstępne otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2004/2619",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

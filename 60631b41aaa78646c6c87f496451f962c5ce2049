@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/1991/293",
+     "failed": [
+      "Art. 1 pkt 1: renumber art. 93",
+      "Art. 1 pkt 2: insert_unit art. 93"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/1991/451",
+     "failed": [
+      "Art. 1 pkt 5: replace_unit art. 77"
+     ],
+     "ok": 3,
+     "ops": 4
+    },
+    {
+     "eli": "DU/1993/34",
+     "failed": [
+      "Art. 61 pkt 2: renumber art. 80",
+      "Art. 61 pkt 2: insert_unit art. 80"
+     ],
+     "ok": 1,
+     "ops": 3
+    },
+    {
+     "eli": "DU/1995/310",
+     "failed": [
+      "Art. 1 pkt 6: replace_text (akt)",
+      "Art. 1 pkt 48: renumber art. 56",
+      "Art. 1 pkt 48: insert_unit art. 56",
+      "Art. 1 pkt 51: repeal_unit art. 86",
+      "Art. 1 pkt 51: repeal_unit art. 87"
+     ],
+     "ok": 57,
+     "ops": 62
+    }
+   ],
+   "results": [
+    {
+     "effective": "1991-01-15",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 63 (szukano: art. 63 § 2)",
+     "ref": "Art. 86",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 63 § 2 i § 3 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 63 § 2"
+    },
+    {
+     "effective": "1991-01-15",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 63 (szukano: art. 63 § 3)",
+     "ref": "Art. 86",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 63 § 2 i § 3 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 63 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1990/504",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

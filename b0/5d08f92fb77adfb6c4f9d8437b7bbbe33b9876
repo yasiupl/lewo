@@ -1,0 +1,161 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/1999/1255",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2001/1070",
+     "failed": [
+      "Art. 191: renumber art. 16",
+      "Art. 191: insert_unit art. 16"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2001/1452",
+     "failed": [
+      "Art. 1 pkt 14: replace_text (akt)"
+     ],
+     "ok": 20,
+     "ops": 21
+    },
+    {
+     "eli": "DU/2003/1152",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2004/1808",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2004/2067",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2004/2356",
+     "failed": [
+      "Art. 1 pkt 30: renumber art. 74",
+      "Art. 1 pkt 30: insert_unit art. 74"
+     ],
+     "ok": 38,
+     "ops": 40
+    },
+    {
+     "eli": "DU/2006/949",
+     "failed": [
+      "Art. 1 pkt 2: replace_punct art. 85 ust. 1"
+     ],
+     "ok": 2,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "1997-11-30",
+     "kind": "insert_text",
+     "message": "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję",
+     "ref": "Art. 95 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 131 w § 1 po wyrazie „pocztę” stawia się przecinek i dodaje się wyraz „komornika”;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1997-11-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 759[1]",
+     "ref": "Art. 95 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 759 dodaje się art. 759[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1997-11-30",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie czwarte",
+     "ref": "Art. 95 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 770 zdanie czwarte otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 770"
+    },
+    {
+     "effective": "1997-11-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 95 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 772 otrzymuje brzmienie; „Art. 772. Minister Sprawiedliwości w drodze rozporządzenia wyda szczególne przepisy o czynnościach komorników.”;",
+     "status": "ok",
+     "target": "art. 772"
+    },
+    {
+     "effective": "1997-11-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 773[1]",
+     "ref": "Art. 95 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 773 dodaje się art. 773[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1997-11-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 95 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 865 § 1"
+    },
+    {
+     "effective": "1997-11-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 95 pkt 7 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 wyrazy „placówkom handlu uspołecznionego lub innym jednostkom gospodarki uspołecznionej,” zastępuje się wyrazami „maklerskim i innym”.",
+     "status": "ok",
+     "target": "art. 865 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po wyrazie \\x000\\x00 stawia się przecinek'",
+     "ref": "Art. 95 pkt 1",
+     "text": "w art. 131 w § 1 po wyrazie „pocztę” stawia się przecinek i dodaje się wyraz „komornika”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie” \\x000\\x00'",
+     "ref": "Art. 95 pkt 6",
+     "text": "art. 844 otrzymuje brzmienie” „Art. 844. § 1. Egzekucja z ruchomości należy do komornika tego sądu, w którego okręgu znajdują się ruchomości, chyba że wierzyciel wybierze innego komornika. § 2. Komornik, który wszczął egzekucję z niektórych ruchomości dłużnika, jest właściwy do przeprowadzenia egzekucji z pozostałych ruchomości dłużnika, chociażby znajdowały się w okręgu innego sądu.”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1997/882",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

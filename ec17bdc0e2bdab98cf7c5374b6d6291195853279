@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1997-09-30",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 22 (szukano: art. 17 ust. 1 pkt 22)",
+     "ref": "Art. 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 w ust. 1 pkt 22 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 17 ust. 1 pkt 22"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1997/685",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

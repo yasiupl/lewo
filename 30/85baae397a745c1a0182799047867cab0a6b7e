@@ -1,0 +1,91 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2000-07-27",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 60;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 60"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 21 ust. 1",
+     "reason": "brak formuły dla: 'skreśla się lit. b)'",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "text": "w pkt 41 skreśla się lit. b),"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: ') skreśla się wyrazy \\x000\\x00'",
+     "ref": "Art. 2 pkt 2",
+     "text": "w art. 52 w pkt 1 w lit. b) skreśla się wyrazy „oraz świadectw udziałowych wymienialnych na akcje funduszy przemysłowych”."
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2000-07-27",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 17 w ust. 1 skreśla się pkt 31 i 32.",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 31"
+    },
+    {
+     "effective": "2000-07-27",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 17 w ust. 1 skreśla się pkt 31 i 32.",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 32"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2000-07-27",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 112 w § 1 skreśla się wyrazy „, świadectwa udziałowego funduszu przemysłowego”.",
+     "status": "ok",
+     "target": "art. 112 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/703",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

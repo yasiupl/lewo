@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 3 wyrazy „społecznego organu pomocniczego sądu” zastępuje się wyrazami „kuratora sądowego”,",
+     "status": "ok",
+     "target": "art. 109 § 2 pkt 3"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 109"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 111 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 111"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 165 w § 1 skreśla się wyrazy „; przy wykonywaniu tego nadzoru sąd opiekuńczy może korzystać z pomocy społecznego organu pomocniczego w sprawach opiekuńczych”.",
+     "status": "ok",
+     "target": "art. 165 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/1322",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

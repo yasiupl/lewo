@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1996-08-26",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 17 ust. 1 pkt 4l",
+     "ref": "Art. 37",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 ust. 1 po pkt 4l dodaje się pkt 4ł w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1996/405",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

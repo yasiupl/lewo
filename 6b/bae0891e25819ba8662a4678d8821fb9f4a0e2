@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2000-12-23",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 60[2] (szukano: art. 60[2])",
+     "ref": "Art. 2",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 60[2].",
+     "status": "conflict",
+     "target": "art. 60[2]"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/1228",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

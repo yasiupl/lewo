@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 23 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 po wyrazach „do dnia 31 marca” dodaje się wyrazy „, według stanu na dzień 31 grudnia roku poprzedniego”,",
+     "status": "ok",
+     "target": "art. 35 ust. 3"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 23 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 35a",
+     "ref": "Art. 23 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 35 dodaje się art. 35a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1997/679",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

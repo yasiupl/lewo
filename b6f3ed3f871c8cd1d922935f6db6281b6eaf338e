@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1996-04-05",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "Art. 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1996/146",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

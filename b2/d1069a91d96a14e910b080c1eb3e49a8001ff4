@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2004-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 303 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 6 w ust. 1 pkt 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 10"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. c",
+     "ref": "Art. 303 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 4 w pkt 15 dodaje się lit. c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 15"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4e",
+     "ref": "Art. 303 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4d dodaje się ust. 4e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9",
+     "ref": "Art. 303 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 303 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1h otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1h"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1p",
+     "ref": "Art. 303 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1o dodaje się ust. 1p w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. e",
+     "ref": "Art. 303 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16 w ust. 1 w pkt 10 dodaje się lit. e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2004-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 313",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 36 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 36 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/1546",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

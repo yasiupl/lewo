@@ -1,0 +1,125 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 3,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2004/2533",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2004/2619",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 305n, art. 305o; numeracja poza porządkiem",
+     "ref": "Art. 6 pkt 1",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po art. 305m dodaje się rozdział 3 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 306a § 5"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 306a"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 306k otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 306k"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 306l, art. 306m, art. 306n; numeracja poza porządkiem",
+     "ref": "Art. 6 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 306k dodaje się art. 306l-306n w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2004/2533",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2004/2619",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 30b",
+     "ref": "Art. 7 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 53 po § 30a dodaje się § 30b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 80 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/894",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,125 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 9,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 9,
+   "patched_by": [
+    {
+     "eli": "DU/1997/1042",
+     "failed": [
+      "Art. 2: insert_text (akt)"
+     ],
+     "ok": 1,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "1997-12-05",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 479[1] (szukano: art. 479[1] § 2 pkt 3)",
+     "ref": "Art. 58 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 479[1] w § 2 w pkt 3 po wyrazie „monopolistycznym” dodaje się wyrazy „oraz prawa energetycznego”;",
+     "status": "conflict",
+     "target": "art. 479[1] § 2 pkt 3"
+    },
+    {
+     "effective": "1997-12-05",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[28] (szukano: art. 479[28] § 1)",
+     "ref": "Art. 58 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 479[28] § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[28] § 1"
+    },
+    {
+     "effective": "1997-12-05",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 479[29] (szukano: art. 479[29] § 1)",
+     "ref": "Art. 58 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 479[29] w § 1 i § 2, w art. 479[30], w art. 479[33] oraz w art. 479[34] użyte w różnych przypadkach wyrazy „Urząd Antymonopolowy” zastępuje się użytym w tym samych przypadkach wyrazem „Prezes”.",
+     "status": "conflict",
+     "target": "art. 479[29] § 1"
+    },
+    {
+     "effective": "1997-12-05",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 479[29] (szukano: art. 479[29] § 2)",
+     "ref": "Art. 58 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 479[29] w § 1 i § 2, w art. 479[30], w art. 479[33] oraz w art. 479[34] użyte w różnych przypadkach wyrazy „Urząd Antymonopolowy” zastępuje się użytym w tym samych przypadkach wyrazem „Prezes”.",
+     "status": "conflict",
+     "target": "art. 479[29] § 2"
+    },
+    {
+     "effective": "1997-12-05",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 479[30] (szukano: art. 479[30])",
+     "ref": "Art. 58 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 479[29] w § 1 i § 2, w art. 479[30], w art. 479[33] oraz w art. 479[34] użyte w różnych przypadkach wyrazy „Urząd Antymonopolowy” zastępuje się użytym w tym samych przypadkach wyrazem „Prezes”.",
+     "status": "conflict",
+     "target": "art. 479[30]"
+    },
+    {
+     "effective": "1997-12-05",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 479[33] (szukano: art. 479[33])",
+     "ref": "Art. 58 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 479[29] w § 1 i § 2, w art. 479[30], w art. 479[33] oraz w art. 479[34] użyte w różnych przypadkach wyrazy „Urząd Antymonopolowy” zastępuje się użytym w tym samych przypadkach wyrazem „Prezes”.",
+     "status": "conflict",
+     "target": "art. 479[33]"
+    },
+    {
+     "effective": "1997-12-05",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 479[34] (szukano: art. 479[34])",
+     "ref": "Art. 58 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 479[29] w § 1 i § 2, w art. 479[30], w art. 479[33] oraz w art. 479[34] użyte w różnych przypadkach wyrazy „Urząd Antymonopolowy” zastępuje się użytym w tym samych przypadkach wyrazem „Prezes”.",
+     "status": "conflict",
+     "target": "art. 479[34]"
+    },
+    {
+     "effective": "1997-12-05",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[31] (szukano: art. 479[31] § 1)",
+     "ref": "Art. 58 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 479[31] § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[31] § 1"
+    },
+    {
+     "effective": "1997-12-05",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[32] (szukano: art. 479[32])",
+     "ref": "Art. 58 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[32] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[32]"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'tytułu VII księgi pierwszej części pierwszej otrzymuje brzmienie:'",
+     "ref": "Art. 58 pkt 2",
+     "text": "tytuł rozdziału 2 w dziale IVa tytułu VII księgi pierwszej części pierwszej otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1997/348",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

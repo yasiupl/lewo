@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2004-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 1a"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1a dodaje się ust. 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/1593",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,82 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2027-01-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119zg w pkt 1 lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119zg pkt 1 lit. c"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "pdf",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części III w kolumnie drugiej w ust. 17 wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 14",
+     "text": "w załączniku do ustawy w części III w kolumnie drugiej w ust. 17 wyrazy „oddziału zagranicznego banku” zastępuje się wyrazami „oddziału z państwa trzeciego w rozumieniu art. 4 ust. 1 pkt 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. )”."
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w kolumnie I Sektor w sektorze \\x000\\x00 w kolumnie III \\x001\\x00 wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00'",
+     "ref": "Art. 15",
+     "text": "w załączniku do ustawy w kolumnie I Sektor w sektorze „Bankowość i infrastruktura rynków finansowych” w kolumnie III „Kategoria podmiotu” wyrazy „Oddział banku zagranicznego, o którym mowa w art. 4 ust. 1 pkt 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe.” zastępuje się wyrazami „Oddział z państwa trzeciego w rozumieniu art. 4 ust. 1 pkt 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe.”."
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 1 do ustawy w kolumnie I Sektor w sektorze \\x000\\x00 w kolumnie III \\x001\\x00 wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00'",
+     "ref": "Art. 35",
+     "text": "w załączniku nr 1 do ustawy w kolumnie I Sektor w sektorze „Bankowość i infrastruktura rynków finansowych” w kolumnie III „Rodzaj podmiotu” wyrazy „Oddział banku zagranicznego, o którym mowa w art. 4 ust. 1 pkt 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe” zastępuje się wyrazami „Oddział z państwa trzeciego w rozumieniu art. 4 ust. 1 pkt 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe”."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2027-01-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 67 w ust. 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2027-01-11",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 16 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 69 w ust. 3 we wprowadzeniu do wyliczenia wyrazy „oddział banku zagranicznego” zastępuje się wyrazami „oddział z państwa trzeciego”.",
+     "status": "ok",
+     "target": "art. 69 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/1206",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

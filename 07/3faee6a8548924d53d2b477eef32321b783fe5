@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 4,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "1999-08-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 149 (szukano: art. 149)",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 149 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 149"
+    },
+    {
+     "effective": "1999-08-17",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 152 (szukano: art. 152 § 3)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 152 w § 3 wyrazy „płód osiągnął” zastępuje się wyrazami „dziecko poczęte osiągnęło”;",
+     "status": "conflict",
+     "target": "art. 152 § 3"
+    },
+    {
+     "effective": "1999-08-17",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 153 (szukano: art. 153 § 2)",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 153 w § 2 wyrazy „płód osiągnął” zastępuje się wyrazami „dziecko poczęte osiągnęło”;",
+     "status": "conflict",
+     "target": "art. 153 § 2"
+    },
+    {
+     "effective": "1999-08-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 157",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 157 dodaje się art. 157a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1999/729",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1996-08-07",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 21 ust. 1 pkt 44",
+     "ref": "Art. 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 44 dodaje się pkt 45 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1996/395",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 16 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 16"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 18 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 18"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 20 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 20"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 20a wyrazy „diet, określonych w odrębnych ustawach lub przepisach wydanych przez właściwego ministra w sprawie diet i innych należności z tytułu podróży służbowych pracowników poza granicami kraju” zastępuje się wyrazami „diet z tytułu podróży służbowej poza granicami kraju, określonych w przepisach w sprawie wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnio",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 20a"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 81 wyrazy „odrębnych ustawach lub przepisach wydanych przez właściwego ministra w sprawie zasad ustalania oraz wysokości należności przysługujących pracownikom z tytułu podróży służbowej poza granicami kraju” zastępuje się wyrazami „w przepisach w sprawie wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budż",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 81"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/1146",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

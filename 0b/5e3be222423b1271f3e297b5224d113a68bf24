@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1999-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 62 (szukano: art. 62)",
+     "ref": "Art. 41",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 62.",
+     "status": "conflict",
+     "target": "art. 62"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1997/724",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "1998-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 13 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 6 w ust. 2 skreśla się wyraz „więziennictwa”;",
+     "status": "ok",
+     "target": "art. 6 ust. 2"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 28 (szukano: art. 17 ust. 1 pkt 28)",
+     "ref": "Art. 13 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 17 w ust. 1 w pkt 28 kropkę zastępuje się przecinkiem i dodaje się pkt 29 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 17 ust. 1 pkt 28"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 17 ust. 1 pkt 28",
+     "ref": "Art. 13 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 w pkt 28 kropkę zastępuje się przecinkiem i dodaje się pkt 29 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1997/777",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

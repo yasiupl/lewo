@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2001-03-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 6 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 § 2"
+    },
+    {
+     "effective": "2001-03-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „Policji lub Straży Granicznej” zastępuje się wyrazami „Policji, Straży Granicznej lub Urzędu Ochrony Państwa”,",
+     "status": "ok",
+     "target": "art. 46 § 1"
+    },
+    {
+     "effective": "2001-03-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 46 § 3"
+    },
+    {
+     "effective": "2001-03-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 50 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 50 § 3"
+    },
+    {
+     "effective": "2001-03-30",
+     "kind": "delete_text",
+     "message": "skreślono zdanie czwarte",
+     "ref": "Art. 14 pkt 4 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 1 skreśla się zdanie czwarte,",
+     "status": "ok",
+     "target": "art. 85 § 1"
+    },
+    {
+     "effective": "2001-03-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 14 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 85"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2001-03-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 73",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 39 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 39 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/1268",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

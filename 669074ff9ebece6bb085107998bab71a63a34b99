@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "1992-12-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 55 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 6"
+    },
+    {
+     "effective": "1992-12-10",
+     "kind": "insert_unit",
+     "message": "dodano pkt 37",
+     "ref": "Art. 55 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 36 na końcu kropkę zastępuje się przecinkiem i dodaje pkt 37 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 21 ust. 1",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się przecinkiem'",
+     "ref": "Art. 55 pkt 2",
+     "text": "w pkt 36 na końcu kropkę zastępuje się przecinkiem i dodaje pkt 37 w brzmieniu:"
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1992-12-10",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16",
+     "ref": "Art. 54",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 dodaje się pkt 16 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1992/341",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

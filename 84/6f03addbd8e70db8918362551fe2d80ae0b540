@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2002-05-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 9 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 19 w § 5 wyrazy „Dyrektor urzędu celnego” zastępuje się wyrazami „Dyrektor izby celnej”;",
+     "status": "ok",
+     "target": "art. 19 § 5"
+    },
+    {
+     "effective": "2002-05-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 9 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 155a w § 2 w pkt 2 wyrazy „dyrektor urzędu celnego” zastępuje się wyrazami „dyrektor izby celnej”.",
+     "status": "ok",
+     "target": "art. 155a § 2 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2002-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 23 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 53 w § 39 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 39 pkt 1"
+    },
+    {
+     "effective": "2002-05-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 23 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 179 dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 179"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/365",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,3525 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 7,
+   "fuzzy": 1,
+   "ok": 335,
+   "ops": 345,
+   "patched_by": [
+    {
+     "eli": "DU/2003/1061",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5 w § 1 wyrazy „orzeczeniem sądu” zastępuje się wyrazem „wyrokiem”;",
+     "status": "ok",
+     "target": "art. 5 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 11 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „nieprzekraczającej najniższego miesięcznego wynagrodzenia” w art. 19 § 3",
+     "ref": "Art. 1 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 19 w § 3 wyrazy „nieprzekraczającej najniższego miesięcznego wynagrodzenia” zastępuje się wyrazami „do 3 000 złotych”;",
+     "status": "conflict",
+     "target": "art. 19 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 23a",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 23 dodaje się art. 23a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 25 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 8",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26 wyrazy „w sądzie wojewódzkim” zastępuje się wyrazami „w sądzie okręgowym”;",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 28 w § 3 skreśla się wyrazy „25 lat pozbawienia wolności albo”;",
+     "status": "ok",
+     "target": "art. 28 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 29 w § 2 skreśla się wyrazy „25 lat pozbawienia wolności albo”;",
+     "status": "ok",
+     "target": "art. 29 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 30 w § 1 wyrazy „sąd wojewódzki” zastępuje się wyrazami „sąd okręgowy”;",
+     "status": "ok",
+     "target": "art. 30 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 32 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 13 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 6 skreśla się wyrazy „w niższej instancji”,",
+     "status": "ok",
+     "target": "art. 40 § 1 pkt 6"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 13 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 7 skreśla się wyrazy „lub stwierdzono jego nieważność”,",
+     "status": "ok",
+     "target": "art. 40 § 1 pkt 7"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 13 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 8,",
+     "status": "ok",
+     "target": "art. 40 § 1 pkt 8"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1 pkt 13 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 9 kropkę zastępuje się przecinkiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 40 § 1 pkt 9"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10",
+     "ref": "Art. 1 pkt 13 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 9 kropkę zastępuje się przecinkiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 40 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 47 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 49a",
+     "ref": "Art. 1 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 49 dodaje się art. 49a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 51 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 51"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 52 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 56 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 56"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 1 pkt 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 65 w § 1 w pkt 5 na końcu kropkę zastępuje się przecinkiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 72 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 72"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 21 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyrazy „w szczególności wolno” zastępuje się wyrazami „wolno także w szczególności”,",
+     "status": "ok",
+     "target": "art. 74 § 2 pkt 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 21 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 po wyrazach „pobraniu krwi” dodaje się przecinek oraz wyraz „włosów”,",
+     "status": "ok",
+     "target": "art. 74 § 2 pkt 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 74 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 74 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 22 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „można sprowadzić go przymusowo” zastępuje się wyrazami „można zatrzymać go i sprowadzić przymusowo”,",
+     "status": "ok",
+     "target": "art. 75 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 22 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 75"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 23",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 78 w § 2 wyrazy „nie istniały” zastępuje się wyrazami „nie istnieją”;",
+     "status": "ok",
+     "target": "art. 78 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki pkt 4 (szukano: art. 79 pkt 4)",
+     "ref": "Art. 1 pkt 24 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w § 1 w pkt 3 na końcu przecinek zastępuje się kropką oraz uchyla się pkt 4,",
+     "status": "conflict",
+     "target": "art. 79 pkt 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 79 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 80 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 26",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 81 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 26",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 81 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 1 pkt 27 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 84 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 27 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 84 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 28",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 85 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 85"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 29 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 88 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 29 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 skreśla się wyraz „jej”;",
+     "status": "ok",
+     "target": "art. 88 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 93 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 93 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 96 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 96"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 100 § 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 100 § 6"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 33",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 101-104;",
+     "status": "ok",
+     "target": "art. 101"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 33",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 101-104;",
+     "status": "ok",
+     "target": "art. 102"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 33",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 101-104;",
+     "status": "ok",
+     "target": "art. 103"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 33",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 101-104;",
+     "status": "ok",
+     "target": "art. 104"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 107 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 35",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 115 w § 2 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 115 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 36 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 117"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 36 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 117 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 37",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 125 wyraz „dochodzenia” zastępuje się wyrazami „postępowania przygotowawczego”;",
+     "status": "ok",
+     "target": "art. 125"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 38 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 38 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 131"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 39",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 132 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 132"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 40",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 133 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 133 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 138 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 42 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "ok",
+     "target": "art. 139 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 42 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 139 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 43",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 141 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 141"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 44",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 143 w § 1 pkt 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 143 § 1 pkt 10"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 145 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 145 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 46 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 147 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 46 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 147 § 5"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 47",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 148 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 148 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 48",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 151 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 151"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 48",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 151 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 151"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 49 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 po wyrazie „Stronom” dodaje się przecinek i wyrazy „podmiotowi określonemu w art. 416”,",
+     "status": "ok",
+     "target": "art. 156 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 49 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 49 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 po wyrazach „zarządzić wydanie” dodaje się wyraz „odpłatnie”,",
+     "status": "ok",
+     "target": "art. 156 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 49 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 5 wyrazy „wydaje odpisy uwierzytelnione” zastępuje się wyrazami „wydaje odpłatnie uwierzytelnione odpisy lub kserokopie”,",
+     "status": "ok",
+     "target": "art. 156 § 5"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 1 pkt 49 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 156"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 50",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 164 dodaje się zdanie czwarte w brzmieniu:",
+     "status": "ok",
+     "target": "art. 164"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 51",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 167 po wyrazach „na wniosek stron” dodaje się przecinek oraz wyrazy „podmiotu określonego w art. 416”;",
+     "status": "ok",
+     "target": "art. 167"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 1 pkt 52",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 170 w § 1 w pkt 4 na końcu kropkę zastępuje się przecinkiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 53",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 171 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 171"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 54",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 173 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 173 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 55 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 176 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 1 pkt 55 lit. b",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 4 skreśla się zdanie drugie;",
+     "status": "ok",
+     "target": "art. 176 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 56",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 177 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 177"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 57",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 178 w pkt 1 po wyrazie „obrońcy” dodaje się wyrazy „lub adwokata działającego na podstawie art. 245 § 1,”;",
+     "status": "ok",
+     "target": "art. 178 pkt 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 58",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 180 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 180 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 59",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 181 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 181 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 60",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 183 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 183 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 61",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 184 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 184"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 185a",
+     "ref": "Art. 1 pkt 62",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 185 dodaje się art. 185a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 186 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 186 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 192a",
+     "ref": "Art. 1 pkt 64",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 192 dodaje się art. 192a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 65",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 198 w § 1 po wyrazach „akta sprawy” dodaje się wyrazy „w zakresie niezbędnym do wydania opinii”;",
+     "status": "ok",
+     "target": "art. 198 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 199a",
+     "ref": "Art. 1 pkt 66",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 199 dodaje się art. 199a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 67",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 203 dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 203"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 68",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 205 w § 1 po wyrazach „dokonanie oględzin,” dodaje się wyrazy „przesłuchania przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tej czynności na odległość,”;",
+     "status": "ok",
+     "target": "art. 205 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 69 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 po wyrazach „źródła dochodu” dodaje się wyrazy „oraz dane o jego karalności”,",
+     "status": "ok",
+     "target": "art. 213 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 69 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 213 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 70",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 214 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 214"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 71",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 217 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 217"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 72 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 218 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 72 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 218 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 73",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 220 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 220 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 74",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 225 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 225"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 75",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 226 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 226"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 76",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 229 po wyrazach „u której czynność przeprowadzono, że” dodaje się wyrazy „na jej wniosek”;",
+     "status": "ok",
+     "target": "art. 229"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję",
+     "ref": "Art. 1 pkt 77",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 230 w § 1 na końcu kropkę zastępuje się przecinkiem i dodaje się wyrazy „chyba że nastąpiło dobrowolne wydanie, a osoba ta nie złożyła wniosku, o którym mowa w art. 217 § 4.”;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 232a",
+     "ref": "Art. 1 pkt 78",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 232 dodaje się art. 232a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 236a",
+     "ref": "Art. 1 pkt 79",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 236 dodaje się art. 236a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 80 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 237 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 80 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 237 § 3 pkt 7"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 80 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 237 § 3 pkt 12"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 80 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 237 § 3 pkt 13"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 17, pkt 18",
+     "ref": "Art. 1 pkt 80 lit. b tiret czwarte",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 16 na końcu kropkę zastępuje się przecinkiem oraz dodaje się pkt 17 i 18 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 237 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 81",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 240 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 240"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 82",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 241 wyrazy „treści przekazów informacji innych niż rozmowy telefoniczne” zastępuje się wyrazami „treści innych rozmów lub przekazów informacji, w tym korespondencji przesyłanej pocztą elektroniczną”;",
+     "status": "ok",
+     "target": "art. 241"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 83",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 242 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 242"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 84 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „zasadności i legalności zatrzymania oraz prawidłowości jego wykonania” zastępuje się wyrazami „zasadności, legalności oraz prawidłowości jego zatrzymania”,",
+     "status": "ok",
+     "target": "art. 246 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 84 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 246 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 85 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „Sąd lub prokurator” zastępuje się wyrazem „Prokurator”,",
+     "status": "ok",
+     "target": "art. 247 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 85 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 skreśla się przecinek oraz wyrazy „z tym że na zatrzymanie zarządzone przez sąd zażalenie nie przysługuje”;",
+     "status": "ok",
+     "target": "art. 247 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 86 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 3 dodaje się zdanie trzecie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 249 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 86 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 249 § 5"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 1 pkt 87 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 1 skreśla się zdanie drugie,",
+     "status": "ok",
+     "target": "art. 254 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 87 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 254 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 87 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 254"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 88",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 259 w § 4 po wyrazach „na wezwania lub” dodaje się wyrazy „w inny bezprawny sposób utrudnia postępowanie albo”;",
+     "status": "ok",
+     "target": "art. 259 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 89",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 261 w § 3 wyrazy „zakład pracy” zastępuje się wyrazem „pracodawcę”;",
+     "status": "ok",
+     "target": "art. 261 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 90",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 263 w § 7 wyrazy „3 miesiące” zastępuje się wyrazami „6 miesięcy”;",
+     "status": "ok",
+     "target": "art. 263 § 7"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 91",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 264 w § 3 wyrazy „do czasu prawomocnego zakończenia postępowania w przedmiocie środka zabezpieczającego” zastępuje się wyrazami „do czasu rozpoczęcia wykonywania środka zabezpieczającego”;",
+     "status": "ok",
+     "target": "art. 264 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 92",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 270 w § 2 wyrazy „Oskarżony i poręczyciel” zastępuje się wyrazami „Oskarżony, poręczający i prokurator”;",
+     "status": "ok",
+     "target": "art. 270 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 93",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 271 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 271 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 94",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 272 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 272"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 95",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 274 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 274"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 96",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 278 po wyrazie „oskarżonego” dodaje się wyrazy „lub osoby podejrzanej”;",
+     "status": "ok",
+     "target": "art. 278"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 97",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 281 wyrazy „sąd wojewódzki” zastępuje się wyrazami „sąd okręgowy”;",
+     "status": "ok",
+     "target": "art. 281"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 98",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 282 w § 2 wyrazy „sąd wojewódzki” zastępuje się wyrazami „sąd okręgowy”;",
+     "status": "ok",
+     "target": "art. 282 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „nieprzekraczającej najniższego miesięcznego wynagrodzenia” w art. 285 § 1",
+     "ref": "Art. 1 pkt 99 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „nieprzekraczającej najniższego miesięcznego wynagrodzenia” zastępuje się wyrazami „do 3 000 złotych”,",
+     "status": "conflict",
+     "target": "art. 285 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 99 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 285 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 100",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 290 w § 2 po wyrazach „przysługuje zażalenie” dodaje się średnik i wyrazy „na zarządzenie prokuratora, o którym mowa w art. 285 § 2, zażalenie przysługuje do sądu rejonowego, w którego okręgu prowadzi się postępowanie”;",
+     "status": "ok",
+     "target": "art. 290 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 101",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 291 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 291 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 102",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 292 w § 2 skreśla się wyraz „przedmiotów”;",
+     "status": "ok",
+     "target": "art. 292 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 103",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 294 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 294 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 1 pkt 104 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 1 skreśla się zdanie drugie,",
+     "status": "ok",
+     "target": "art. 295 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 104 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 295 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 105",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 296;",
+     "status": "ok",
+     "target": "art. 296"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 106 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 po wyrazach „w tym ustalenie” dodaje się wyrazy „osób pokrzywdzonych i”,",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 106 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 5 po wyrazie „dowodów” dodaje się wyrazy „dla sądu”;",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 5"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 107",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 300 po wyrazach „do korzystania z pomocy obrońcy,” dodaje się wyrazy „do końcowego zaznajomienia z materiałami postępowania,”;",
+     "status": "ok",
+     "target": "art. 300"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zmieniono tytuł: rozdział 34",
+     "ref": "Art. 1 pkt 108",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tytuł rozdziału 34 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 109",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 303 skreśla się wyrazy „lub dochodzenia”;",
+     "status": "ok",
+     "target": "art. 303"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 110",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 304 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 304 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 304a",
+     "ref": "Art. 1 pkt 111",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 304 dodaje się art. 304a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 112 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 skreśla się wyrazy „lub dochodzenia”,",
+     "status": "ok",
+     "target": "art. 305 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 112 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "ok",
+     "target": "art. 305 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 112 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 112 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 skreśla się wyrazy „lub dochodzenia”;",
+     "status": "ok",
+     "target": "art. 305 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 113 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 skreśla się wyrazy „lub dochodzenia”,",
+     "status": "ok",
+     "target": "art. 306 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 113 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 skreśla się wyrazy „lub dochodzenia”;",
+     "status": "ok",
+     "target": "art. 306 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 114 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 skreśla się wyrazy „lub dochodzenia”,",
+     "status": "ok",
+     "target": "art. 307 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 114 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4,",
+     "status": "ok",
+     "target": "art. 307 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 114 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 5 skreśla się wyrazy „lub dochodzenia”;",
+     "status": "ok",
+     "target": "art. 307 § 5"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 115",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 308 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 308"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zmieniono tytuł: rozdział 35",
+     "ref": "Art. 1 pkt 116",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tytuł rozdziału 35 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 117",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 309 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 309"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 118",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 310 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 310"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 119",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 311 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 311"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 120",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 312 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 312"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 121 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 313 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 121 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 wyrazy „postępowania przygotowawczego” zastępuje się wyrazem „śledztwa”;",
+     "status": "ok",
+     "target": "art. 313 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 122",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 314 wyrazy „postępowania przygotowawczego” zastępuje się wyrazem „śledztwa”;",
+     "status": "ok",
+     "target": "art. 314"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 123",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 315 w § 1 skreśla się wyrazy „lub dochodzenia”;",
+     "status": "ok",
+     "target": "art. 315 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 124",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 316 w § 1 skreśla się wyrazy „lub dochodzenia”;",
+     "status": "ok",
+     "target": "art. 316 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 125",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 317 w § 1 i 2 skreśla się wyrazy „lub dochodzenia”;",
+     "status": "ok",
+     "target": "art. 317 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 125",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 317 w § 1 i 2 skreśla się wyrazy „lub dochodzenia”;",
+     "status": "ok",
+     "target": "art. 317 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 126",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 319 i 320;",
+     "status": "ok",
+     "target": "art. 319"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 126",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 319 i 320;",
+     "status": "ok",
+     "target": "art. 320"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zmieniono tytuł: rozdział 36",
+     "ref": "Art. 1 pkt 127",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tytuł rozdziału 36 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 128 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 321 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 1 pkt 128 lit. b",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 3 skreśla się zdanie drugie,",
+     "status": "ok",
+     "target": "art. 321 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 128 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 skreśla się wyrazy „- poza wypadkami określonymi w art. 79 -”,",
+     "status": "ok",
+     "target": "art. 321 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 128 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 5 skreśla się wyrazy „lub dochodzenia”,",
+     "status": "ok",
+     "target": "art. 321 § 5"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 129 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „postępowanie przygotowawcze” zastępuje się wyrazem „śledztwo”,",
+     "status": "ok",
+     "target": "art. 322 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 129 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyraz „postępowania” zastępuje się wyrazem „śledztwa”;",
+     "status": "ok",
+     "target": "art. 322 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 130 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyraz „postępowania” zastępuje się wyrazem „śledztwa”,",
+     "status": "ok",
+     "target": "art. 323 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 130 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 323 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1 oraz skreśla się wyrazy \u00000\u0000",
+     "ref": "Art. 1 pkt 131 lit. a",
+     "rule": "przenumerowanie",
+     "source_text": "dotychczasową treść oznacza się jako § 1 oraz skreśla się wyrazy „lub dochodzenia”,",
+     "status": "ok",
+     "target": "art. 324"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2, § 3",
+     "ref": "Art. 1 pkt 131 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 324"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 132",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 325 wyraz „postępowania” zastępuje się wyrazem „śledztwa”;",
+     "status": "ok",
+     "target": "art. 325"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 325a, art. 325b, art. 325c, art. 325d, art. 325e, art. 325f, art. 325g, art. 325h, art. 325i",
+     "ref": "Art. 1 pkt 133",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 36 dodaje się rozdział 36a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 134",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 326 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 326 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 135",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 327 w § 2 po wyrazach „w poprzednim postępowaniu” dodaje się wyrazy „albo gdy zachodzi okoliczność określona w art. 11 § 3”;",
+     "status": "ok",
+     "target": "art. 327 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 136",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 331 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 331"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 137",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 332 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 332"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 138",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 334 w § 2 po wyrazach „do sądu” dodaje się wyrazy „oraz o treści przepisów art. 335 i 387”;",
+     "status": "ok",
+     "target": "art. 334 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 139",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 335 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 335"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 140",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 336 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 336 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 141",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 337 w § 1 wyrazy „332 i 333” zastępuje się wyrazami „332, 333 lub 335”;",
+     "status": "ok",
+     "target": "art. 337 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 142",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 338 w § 1 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 338 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 143 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 339 § 1 pkt 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 143 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 339 § 3 pkt 7"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 143 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 339 § 5"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 144",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 340 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 340 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 145 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 341 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 145 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „art. 333 § 1-3” zastępuje się wyrazami „art. 333 § 1-2”,",
+     "status": "ok",
+     "target": "art. 341 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 145 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 341"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 146 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „W postanowieniu o warunkowym umorzeniu” zastępuje się wyrazami „W wyroku warunkowo umarzającym postępowanie”,",
+     "status": "ok",
+     "target": "art. 342 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 146 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „W postanowieniu” zastępuje się wyrazami „W wyroku”,",
+     "status": "ok",
+     "target": "art. 342 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 146 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 wyrazy „Postanowienie powinno” zastępuje się wyrazami „Wyrok powinien”,",
+     "status": "ok",
+     "target": "art. 342 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 146 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 342 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 146 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 342 § 5"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 147",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 343 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 343"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 1 pkt 148 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 351 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 148 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 po wyrazach „składu orzekającego” dodaje się wyrazy „, mając na uwadze konieczność zagwarantowania równego prawdopodobieństwa udziału w składzie orzekającym w każdej sprawie wszystkim sędziom danego sądu lub wydziału”;",
+     "status": "ok",
+     "target": "art. 351 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 149",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 352 po wyrazach „wniosków stron” dodaje się wyrazy „i podmiotu, o którym mowa w art. 416”;",
+     "status": "ok",
+     "target": "art. 352"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 150",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 354 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 354 pkt 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 151",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 360 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 360 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 152 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 po wyrazie „biegły” dodaje się przecinek i wyrazy „podmiot, o którym mowa w art. 416”,",
+     "status": "ok",
+     "target": "art. 370 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 152 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 370 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 153",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 376 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 376 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 154 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 2 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 377 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 154 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 377 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 154 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 377 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 155",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 382 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 382"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 156 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 po wyrazach „w rozprawie” dodaje się przecinek oraz wyrazy „jeżeli się stawi,”,",
+     "status": "ok",
+     "target": "art. 384 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 156 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 384"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 157",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 385 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 385 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 158 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 387 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 158 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 387 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 159",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 389 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 389 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 160",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 391 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 391 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 161",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 392 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 392"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 162",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 393 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 393 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 162",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 393 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 393 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 393a",
+     "ref": "Art. 1 pkt 163",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 393 dodaje się art. 393a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 164",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 394 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 394 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 165",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 397 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 397"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 166 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 404 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 166 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 404 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 167",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 406 w § 1 po wyrazach „powód cywilny,” dodaje się wyrazy „podmiot, o którym mowa w art. 416,”;",
+     "status": "ok",
+     "target": "art. 406 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 168",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 407;",
+     "status": "ok",
+     "target": "art. 407"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 169",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 415 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 415"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 418a",
+     "ref": "Art. 1 pkt 170",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 418 dodaje się art. 418a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 171",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 420 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 420 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 171",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 420 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 420 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 172",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 422 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 422 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 173 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „7 dni” zastępuje się wyrazami „14 dni”,",
+     "status": "ok",
+     "target": "art. 423 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 173 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 423"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 173 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 423 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 174",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 425 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 425 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 175",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 432 skreśla się wyrazy „101,”;",
+     "status": "ok",
+     "target": "art. 432"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 176",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 434 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 434"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 177",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 439 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 439"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 439a",
+     "ref": "Art. 1 pkt 178",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 439 dodaje się art. 439a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 179",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 441 w § 4 wyrazy „Obrońcy i pełnomocnicy” zastępuje się wyrazami „Prokurator, obrońcy i pełnomocnicy”;",
+     "status": "ok",
+     "target": "art. 441 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 180",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 442 w § 2 skreśla się wyrazy „za zgodą stron”;",
+     "status": "ok",
+     "target": "art. 442 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 181",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 443 po wyrazach „na niekorzyść oskarżonego” dodaje się wyrazy „albo gdy zachodzą okoliczności określone w art. 434 § 3”;",
+     "status": "ok",
+     "target": "art. 443"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 182",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 444 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 444"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 183",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 446 w § 1 wyrazy „sądu wojewódzkiego” zastępuje się wyrazami „sądu okręgowego”;",
+     "status": "ok",
+     "target": "art. 446 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 449a",
+     "ref": "Art. 1 pkt 184",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 449 dodaje się art. 449a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 185",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 451 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 451"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 186",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 454 w § 3 skreśla się wyrazy „25 lat pozbawienia wolności albo”;",
+     "status": "ok",
+     "target": "art. 454 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 187",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 457 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 457"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 188",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 464 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 464 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 189",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 465 w § 1 wyraz „dochodzenie” zastępuje się wyrazami „postępowanie przygotowawcze”;",
+     "status": "ok",
+     "target": "art. 465 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 190",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 469 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 469"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 191",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 470-474;",
+     "status": "ok",
+     "target": "art. 470"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 191",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 470-474;",
+     "status": "ok",
+     "target": "art. 471"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 191",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 470-474;",
+     "status": "ok",
+     "target": "art. 472"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 191",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 470-474;",
+     "status": "ok",
+     "target": "art. 473"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 191",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 470-474;",
+     "status": "ok",
+     "target": "art. 474"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 474a",
+     "ref": "Art. 1 pkt 192",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 474 dodaje się art. 474a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 193",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 476 w § 1 wyrazy „sądu wojewódzkiego” zastępuje się wyrazami „sądu okręgowego”;",
+     "status": "ok",
+     "target": "art. 476 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 194",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 484 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 484 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 195 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „nakaz karny” zastępuje się wyrazami „wyrok nakazowy”,",
+     "status": "ok",
+     "target": "art. 500 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 195 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 wyrazy „nakaz karny” zastępuje się wyrazami „wyrok nakazowy”,",
+     "status": "ok",
+     "target": "art. 500 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 195 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 500 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 196",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 501 wyrazy „nakazu karnego” zastępuje się wyrazami „wyroku nakazowego”;",
+     "status": "ok",
+     "target": "art. 501"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 197 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 502 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 197 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „przepadek przedmiotów oraz nawiązkę” zastępuje się wyrazami „środek karny”,",
+     "status": "ok",
+     "target": "art. 502 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 197 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 skreśla się wyrazy „, o którym mowa w § 2”;",
+     "status": "ok",
+     "target": "art. 502 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 198",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 503 w § 1 wyrazy „nakaz karny” zastępuje się wyrazami „wyrok nakazowy”;",
+     "status": "ok",
+     "target": "art. 503 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 199",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 504 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 504"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 200",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 505 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 505"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 201 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 506 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 201 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 wyrazy „nakaz karny” zastępuje się wyrazami „wyrok nakazowy”,",
+     "status": "ok",
+     "target": "art. 506 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 201 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 wyrazy „nakaz karny” zastępuje się wyrazami „wyrok nakazowy”,",
+     "status": "ok",
+     "target": "art. 506 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 1 pkt 201 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 506"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 202",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 507 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 507"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 203",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 521 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 521"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 204",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 524 w § 2 wyrazy „Ministra Sprawiedliwości-Prokuratora Generalnego” zastępuje się wyrazami „Prokuratora Generalnego”;",
+     "status": "skip",
+     "target": "art. 524 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 205",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 526 w § 2 wyrazy „Ministra Sprawiedliwości-Prokuratora Generalnego” zastępuje się wyrazami „Prokuratora Generalnego”;",
+     "status": "skip",
+     "target": "art. 526 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 206",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 527 w § 5 po wyrazach „wysokość opłaty” dodaje się przecinek i wyrazy „mając na uwadze faktyczne koszty postępowania oraz zasadę dostępu do sądu”;",
+     "status": "ok",
+     "target": "art. 527 § 5"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 207",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 530 w § 3 dodaje się zdanie czwarte w brzmieniu:",
+     "status": "ok",
+     "target": "art. 530 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 208 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 1 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 531 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 208 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 531"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 209",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 532 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 532"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 540a",
+     "ref": "Art. 1 pkt 210",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 540 dodaje się art. 540a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 211 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 po wyrazie „strony” dodaje się wyrazy „lub z urzędu”,",
+     "status": "ok",
+     "target": "art. 542 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4, § 5",
+     "ref": "Art. 1 pkt 211 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 542"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 212",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 544 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 544 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 213",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 545 w § 2 po wyrazie „adwokata” dodaje się wyrazy „albo radcę prawnego”;",
+     "status": "ok",
+     "target": "art. 545 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 214",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 549 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 549"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 215",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 550 w § 2 wyrazy „oskarżony i jego obrońca” zastępuje się wyrazami „prokurator, oskarżony i jego obrońca”;",
+     "status": "ok",
+     "target": "art. 550 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 216",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 551 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 551"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 217 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „postępowania, kasacji lub stwierdzenia nieważności orzeczenia” zastępuje się wyrazami „postępowania lub kasacji”,",
+     "status": "ok",
+     "target": "art. 552 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 217 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 skreśla się wyrazy „albo stwierdzeniu nieważności”;",
+     "status": "ok",
+     "target": "art. 552 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 2× – wiele wystąpień, sprawdź zakres",
+     "ref": "Art. 1 pkt 218 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 dwukrotnie użyty wyraz „wojewódzkim” zastępuje się wyrazem „okręgowym”,",
+     "status": "fuzzy",
+     "target": "art. 554 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 218 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyraz „wojewódzki” zastępuje się wyrazem „okręgowy”;",
+     "status": "ok",
+     "target": "art. 554 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 219",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 560 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 560"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 1 pkt 220",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 573 w § 2 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 573 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 589a",
+     "ref": "Art. 1 pkt 221",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 589 dodaje się art. 589a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 222 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 po wyrazach „Minister Sprawiedliwości” dodaje się wyrazy „, z urzędu albo z inicjatywy sądu lub prokuratora,”,",
+     "status": "ok",
+     "target": "art. 591 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 222 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 591 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 222 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 591 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 222 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 591 § 4"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 223",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 592 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 592"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2, § 3",
+     "ref": "Art. 1 pkt 223",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 592 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 592"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 224",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 596 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 596"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 225",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 597 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 597"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 226",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 599 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 599"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 227",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 602 wyrazy „sądu wojewódzkiego” zastępuje się wyrazami „sądu okręgowego”;",
+     "status": "ok",
+     "target": "art. 602"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 228",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 603 w § 1 wyrazy „Sąd wojewódzki” zastępuje się wyrazami „Sąd okręgowy”;",
+     "status": "ok",
+     "target": "art. 603 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 603a",
+     "ref": "Art. 1 pkt 229",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 603 dodaje się art. 603a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "pkt 6 już istnieje w (akt)",
+     "ref": "Art. 1 pkt 230",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 604 w § 1 w pkt 5 na końcu kropkę zastępuje się przecinkiem i dodaje się pkt 6 i 7 w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 231 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 po wyrazie „sąd” dodaje się wyraz „okręgowy”,",
+     "status": "ok",
+     "target": "art. 605 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 231 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyraz „miesiąc” zastępuje się wyrazami „40 dni”;",
+     "status": "ok",
+     "target": "art. 605 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 611a (szukano: art. 611a § 1)",
+     "ref": "Art. 1 pkt 232",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 611a w § 1 wyrazy „ma prawo wziąć udział skazany” zastępuje się wyrazami „ma prawo wziąć udział prokurator i skazany”;",
+     "status": "conflict",
+     "target": "art. 611a § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 611c (szukano: art. 611c § 3)",
+     "ref": "Art. 1 pkt 233",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 611c w § 3 zdanie drugie otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 611c § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 234 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 615 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5, § 6",
+     "ref": "Art. 1 pkt 234 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4-6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 615"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 235 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 9 po wyrazie „opinii” dodaje się wyrazy „lub wystawienia zaświadczenia”,",
+     "status": "ok",
+     "target": "art. 618 § 1 pkt 9"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9a",
+     "ref": "Art. 1 pkt 235 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 9 dodaje się pkt 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 618 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13",
+     "ref": "Art. 1 pkt 235 lit. a tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 12 na końcu kropkę zastępuje się przecinkiem i dodaje się pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 618 § 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 235 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 618 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 236",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 619 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 619"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 237",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 621 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 621 § 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 238",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 638 po wyrazach „w art. 521” dodaje się wyrazy „lub wznowieniem postępowania z urzędu”;",
+     "status": "ok",
+     "target": "art. 638"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 239",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 648 w pkt 1 wyrazy „podżeganie i pomocnictwo do” zastępuje się wyrazami „współdziałanie w popełnieniu”;",
+     "status": "ok",
+     "target": "art. 648 pkt 1"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 240",
+     "rule": "uchylenie",
+     "source_text": "w art. 651 uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 651 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 241 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 w pkt 2 wyrazy „sądu wojewódzkiego” zastępuje się wyrazami „sądu okręgowego”,",
+     "status": "ok",
+     "target": "art. 654 § 1 pkt 2"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 241 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 5 wyrazy „sądowi wojewódzkiemu” zastępuje się wyrazami „sądowi okręgowemu”;",
+     "status": "ok",
+     "target": "art. 654 § 5"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 242",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 662 w § 3 po wyrazach „wojskowych kuratorów społecznych” dodaje się przecinek i wyrazy „mając na uwadze warunki funkcjonowania Sił Zbrojnych Rzeczypospolitej Polskiej i wymagania służby wojskowej”;",
+     "status": "ok",
+     "target": "art. 662 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 243",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 669 w § 3 po wyrazach „o których mowa w § 2” dodaje się przecinek i wyrazy „mając na uwadze konieczność zapewnienia właściwego współdziałania prezesów sądów wojskowych i powszechnych przy wyznaczaniu ławników do składu orzekającego”;",
+     "status": "ok",
+     "target": "art. 669 § 3"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 671a",
+     "ref": "Art. 1 pkt 244",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 671 dodaje się art. 671a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 245",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 672 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 672"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 672a",
+     "ref": "Art. 1 pkt 246",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 672 dodaje się art. 672a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 247",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 673 skreśla się wyrazy „oraz stwierdzenia nieważności z mocy samego prawa”.",
+     "status": "ok",
+     "target": "art. 673"
+    }
+   ],
+   "skip": 2,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się przecinkiem'",
+     "ref": "Art. 1 pkt 19",
+     "text": "w art. 65 w § 1 w pkt 5 na końcu kropkę zastępuje się przecinkiem i dodaje się pkt 6 w brzmieniu:"
+    },
+    {
+     "context": "art. 79",
+     "reason": "brak formuły dla: 'na końcu przecinek zastępuje się kropką'",
+     "ref": "Art. 1 pkt 24 lit. a",
+     "text": "w § 1 w pkt 3 na końcu przecinek zastępuje się kropką oraz uchyla się pkt 4,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się przecinkiem'",
+     "ref": "Art. 1 pkt 52",
+     "text": "w art. 170 w § 1 w pkt 4 na końcu kropkę zastępuje się przecinkiem i dodaje się pkt 5 w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się przecinkiem'",
+     "ref": "Art. 1 pkt 77",
+     "text": "w art. 230 w § 1 na końcu kropkę zastępuje się przecinkiem i dodaje się wyrazy „chyba że nastąpiło dobrowolne wydanie, a osoba ta nie złożyła wniosku, o którym mowa w art. 217 § 4.”;"
+    },
+    {
+     "context": "art. 237 § 3",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się przecinkiem'",
+     "ref": "Art. 1 pkt 80 lit. b tiret czwarte",
+     "text": "w pkt 16 na końcu kropkę zastępuje się przecinkiem oraz dodaje się pkt 17 i 18 w brzmieniu:"
+    },
+    {
+     "context": "art. 321",
+     "reason": "brak formuły dla: 'skreśla się wyrazy \\x000\\x00, a wyrazy \\x001\\x00 zastępuje się wyrazami \\x002\\x00'",
+     "ref": "Art. 1 pkt 128 lit. e",
+     "text": "w § 6 skreśla się wyrazy „lub dochodzenia”, a wyrazy „strony oraz ich pełnomocników i obrońców” zastępuje się wyrazami „podejrzanego oraz jego obrońcę”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się przecinkiem'",
+     "ref": "Art. 1 pkt 230",
+     "text": "w art. 604 w § 1 w pkt 5 na końcu kropkę zastępuje się przecinkiem i dodaje się pkt 6 i 7 w brzmieniu:"
+    },
+    {
+     "context": "art. 618 § 1",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się przecinkiem'",
+     "ref": "Art. 1 pkt 235 lit. a tiret trzecie",
+     "text": "w pkt 12 na końcu kropkę zastępuje się przecinkiem i dodaje się pkt 13 w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2003/155",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

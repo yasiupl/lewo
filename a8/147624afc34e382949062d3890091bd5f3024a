@@ -1,0 +1,531 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 47,
+   "ops": 50,
+   "patched_by": [
+    {
+     "eli": "DU/2003/2201",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2004/2619",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3c, pkt 3d",
+     "ref": "Art. 1 pkt 10 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3b dodaje się pkt 3c i 3d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret czwarte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 11"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret piąte",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 12 i 12a,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 12"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki pkt 12a (szukano: art. 21 ust. 1 pkt 12a)",
+     "ref": "Art. 1 pkt 10 lit. a tiret piąte",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 12 i 12a,",
+     "status": "conflict",
+     "target": "art. 21 ust. 1 pkt 12a"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret szóste",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 16 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 16"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret siódme",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 19 i 20 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 19"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret siódme",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 19 i 20 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 20"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret ósme",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 20a-23,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 20a"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret dziewiąte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 25 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 25"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret dziesiąte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 26 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 26"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 27 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 27 lit. a"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 29 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 29"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 13",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 31,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 31"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 32 i 32a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 32"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 32 i 32a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 32a"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 15",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 33,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 33"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 37 i 38 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 37"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 37 i 38 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 38"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 40b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 40b"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 46 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 46 lit. b"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 19",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 47b,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 47b"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 47c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 47c"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 21",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 48,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 48"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki lit. b (szukano: art. 21 ust. 1 pkt 49 lit. b)",
+     "ref": "Art. 1 pkt 10 lit. a tiret 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 49 lit. b otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 21 ust. 1 pkt 49 lit. b"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 50 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 50"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 24",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 55,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 55"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 58 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 58"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 26",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 62,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 62"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 63a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 63a"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 28",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 66,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 66"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 29",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 67 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 67"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 30",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 68a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 68a"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 31",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 70,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 70"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 80 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 80"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 33",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 81, 86 i 88,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 81"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 33",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 81, 86 i 88,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 86"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 33",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 81, 86 i 88,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 88"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 89 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 89"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 35",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 96,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 96"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 97 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 97"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 98b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 98b"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 38",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 99 i 103,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 99"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret 38",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 99 i 103,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 103"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 39",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 104 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 104"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 40",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 108-110 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 108"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 40",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 108-110 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 109"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 40",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 108-110 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 110"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 112 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 112"
+    },
+    {
+     "effective": "2005-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 21 ust. 1 pkt 113",
+     "ref": "Art. 1 pkt 10 lit. a tiret 42",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 113 dodaje się pkt 114-117 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2003/1956",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

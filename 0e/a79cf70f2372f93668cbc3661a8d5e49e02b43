@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2004-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 461 § 2[2] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 461 § 2[2]"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 4 (szukano: art. 476 § 4 pkt 1)",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 476 w § 4 pkt 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 476 § 4 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/1264",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

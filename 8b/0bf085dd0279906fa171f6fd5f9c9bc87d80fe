@@ -1,0 +1,229 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2004/305",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2004/593",
+     "failed": [],
+     "ok": 20,
+     "ops": 20
+    },
+    {
+     "eli": "DU/2004/1963",
+     "failed": [],
+     "ok": 9,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2005/565",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2005/732",
+     "failed": [],
+     "ok": 62,
+     "ops": 62
+    },
+    {
+     "eli": "DU/2005/788",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2005/1199",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 35 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 8 w § 1 pkt 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 8 § 1 pkt 12"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 35 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2004/305",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2004/593",
+     "failed": [],
+     "ok": 20,
+     "ops": 20
+    },
+    {
+     "eli": "DU/2004/1963",
+     "failed": [],
+     "ok": 9,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2005/565",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2005/732",
+     "failed": [],
+     "ok": 62,
+     "ops": 62
+    },
+    {
+     "eli": "DU/2005/788",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2005/1199",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 39",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2004/305",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2004/593",
+     "failed": [],
+     "ok": 20,
+     "ops": 20
+    },
+    {
+     "eli": "DU/2004/1963",
+     "failed": [],
+     "ok": 9,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2005/565",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2005/732",
+     "failed": [],
+     "ok": 62,
+     "ops": 62
+    },
+    {
+     "eli": "DU/2005/788",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2005/1199",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 8 (szukano: art. 299 § 3 pkt 8)",
+     "ref": "Art. 43 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 w pkt 8 kropkę zastępuje się przecinkiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 299 § 3 pkt 8"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 299 § 3 pkt 8",
+     "ref": "Art. 43 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 3 w pkt 8 kropkę zastępuje się przecinkiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 299 § 3"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 43 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2003/2255",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

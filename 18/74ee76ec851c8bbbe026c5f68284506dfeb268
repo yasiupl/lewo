@@ -1,0 +1,867 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 13,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 14,
+   "patched_by": [
+    {
+     "eli": "DU/2003/660",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2003/874",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2003/1143",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2003/1176",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2003/1268",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2003/1609",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2003/1864",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2003/1956",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/2037",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/2217",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2003/2255",
+     "failed": [],
+     "ok": 20,
+     "ops": 20
+    },
+    {
+     "eli": "DU/2004/177",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2004/593",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2004/892",
+     "failed": [],
+     "ok": 26,
+     "ops": 26
+    },
+    {
+     "eli": "DU/2004/1001",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2004/1264",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2004/896",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2004/959",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2004/1252",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2004/1546",
+     "failed": [
+      "Art. 318 pkt 1: renumber art. 133"
+     ],
+     "ok": 1,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2004/1925",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „powszechne ubezpieczenie zdrowotne” w art. 14 ust. 2 pkt 10 lit. b",
+     "ref": "Art. 183 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14 w ust. 2 w pkt 10 w lit. b, w art. 23 w ust. 1 w pkt 58, w art. 27b w ust. 1 w pkt 1 i 2, w art. 32 w ust. 3b, w art. 33 w ust. 3a, w art. 34 w ust. 4a i ust. 9 w zdaniu końcowym, w art. 35 w ust. 9, w art. 37 w ust. 1a w pkt 4, w art. 38 w ust. 1, w art. 41 w ust. 1a i w art. 43 w ust. 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi ",
+     "status": "conflict",
+     "target": "art. 14 ust. 2 pkt 10 lit. b"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „powszechne ubezpieczenie zdrowotne” w art. 23 ust. 1 pkt 58",
+     "ref": "Art. 183 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14 w ust. 2 w pkt 10 w lit. b, w art. 23 w ust. 1 w pkt 58, w art. 27b w ust. 1 w pkt 1 i 2, w art. 32 w ust. 3b, w art. 33 w ust. 3a, w art. 34 w ust. 4a i ust. 9 w zdaniu końcowym, w art. 35 w ust. 9, w art. 37 w ust. 1a w pkt 4, w art. 38 w ust. 1, w art. 41 w ust. 1a i w art. 43 w ust. 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi ",
+     "status": "conflict",
+     "target": "art. 23 ust. 1 pkt 58"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „powszechne ubezpieczenie zdrowotne” w art. 27b ust. 1 pkt 1",
+     "ref": "Art. 183 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14 w ust. 2 w pkt 10 w lit. b, w art. 23 w ust. 1 w pkt 58, w art. 27b w ust. 1 w pkt 1 i 2, w art. 32 w ust. 3b, w art. 33 w ust. 3a, w art. 34 w ust. 4a i ust. 9 w zdaniu końcowym, w art. 35 w ust. 9, w art. 37 w ust. 1a w pkt 4, w art. 38 w ust. 1, w art. 41 w ust. 1a i w art. 43 w ust. 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi ",
+     "status": "conflict",
+     "target": "art. 27b ust. 1 pkt 1"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „powszechne ubezpieczenie zdrowotne” w art. 27b ust. 1 pkt 2",
+     "ref": "Art. 183 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14 w ust. 2 w pkt 10 w lit. b, w art. 23 w ust. 1 w pkt 58, w art. 27b w ust. 1 w pkt 1 i 2, w art. 32 w ust. 3b, w art. 33 w ust. 3a, w art. 34 w ust. 4a i ust. 9 w zdaniu końcowym, w art. 35 w ust. 9, w art. 37 w ust. 1a w pkt 4, w art. 38 w ust. 1, w art. 41 w ust. 1a i w art. 43 w ust. 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi ",
+     "status": "conflict",
+     "target": "art. 27b ust. 1 pkt 2"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „powszechne ubezpieczenie zdrowotne” w art. 32 ust. 3b",
+     "ref": "Art. 183 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14 w ust. 2 w pkt 10 w lit. b, w art. 23 w ust. 1 w pkt 58, w art. 27b w ust. 1 w pkt 1 i 2, w art. 32 w ust. 3b, w art. 33 w ust. 3a, w art. 34 w ust. 4a i ust. 9 w zdaniu końcowym, w art. 35 w ust. 9, w art. 37 w ust. 1a w pkt 4, w art. 38 w ust. 1, w art. 41 w ust. 1a i w art. 43 w ust. 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi ",
+     "status": "conflict",
+     "target": "art. 32 ust. 3b"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „powszechne ubezpieczenie zdrowotne” w art. 33 ust. 3a",
+     "ref": "Art. 183 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14 w ust. 2 w pkt 10 w lit. b, w art. 23 w ust. 1 w pkt 58, w art. 27b w ust. 1 w pkt 1 i 2, w art. 32 w ust. 3b, w art. 33 w ust. 3a, w art. 34 w ust. 4a i ust. 9 w zdaniu końcowym, w art. 35 w ust. 9, w art. 37 w ust. 1a w pkt 4, w art. 38 w ust. 1, w art. 41 w ust. 1a i w art. 43 w ust. 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi ",
+     "status": "conflict",
+     "target": "art. 33 ust. 3a"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „powszechne ubezpieczenie zdrowotne” w art. 34 ust. 4a",
+     "ref": "Art. 183 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14 w ust. 2 w pkt 10 w lit. b, w art. 23 w ust. 1 w pkt 58, w art. 27b w ust. 1 w pkt 1 i 2, w art. 32 w ust. 3b, w art. 33 w ust. 3a, w art. 34 w ust. 4a i ust. 9 w zdaniu końcowym, w art. 35 w ust. 9, w art. 37 w ust. 1a w pkt 4, w art. 38 w ust. 1, w art. 41 w ust. 1a i w art. 43 w ust. 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi ",
+     "status": "conflict",
+     "target": "art. 34 ust. 4a"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „powszechne ubezpieczenie zdrowotne” w art. 34 ust. 9",
+     "ref": "Art. 183 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14 w ust. 2 w pkt 10 w lit. b, w art. 23 w ust. 1 w pkt 58, w art. 27b w ust. 1 w pkt 1 i 2, w art. 32 w ust. 3b, w art. 33 w ust. 3a, w art. 34 w ust. 4a i ust. 9 w zdaniu końcowym, w art. 35 w ust. 9, w art. 37 w ust. 1a w pkt 4, w art. 38 w ust. 1, w art. 41 w ust. 1a i w art. 43 w ust. 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi ",
+     "status": "conflict",
+     "target": "art. 34 ust. 9"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „powszechne ubezpieczenie zdrowotne” w art. 35 ust. 9",
+     "ref": "Art. 183 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14 w ust. 2 w pkt 10 w lit. b, w art. 23 w ust. 1 w pkt 58, w art. 27b w ust. 1 w pkt 1 i 2, w art. 32 w ust. 3b, w art. 33 w ust. 3a, w art. 34 w ust. 4a i ust. 9 w zdaniu końcowym, w art. 35 w ust. 9, w art. 37 w ust. 1a w pkt 4, w art. 38 w ust. 1, w art. 41 w ust. 1a i w art. 43 w ust. 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi ",
+     "status": "conflict",
+     "target": "art. 35 ust. 9"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „powszechne ubezpieczenie zdrowotne” w art. 37 ust. 1a pkt 4",
+     "ref": "Art. 183 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14 w ust. 2 w pkt 10 w lit. b, w art. 23 w ust. 1 w pkt 58, w art. 27b w ust. 1 w pkt 1 i 2, w art. 32 w ust. 3b, w art. 33 w ust. 3a, w art. 34 w ust. 4a i ust. 9 w zdaniu końcowym, w art. 35 w ust. 9, w art. 37 w ust. 1a w pkt 4, w art. 38 w ust. 1, w art. 41 w ust. 1a i w art. 43 w ust. 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi ",
+     "status": "conflict",
+     "target": "art. 37 ust. 1a pkt 4"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „powszechne ubezpieczenie zdrowotne” w art. 38 ust. 1",
+     "ref": "Art. 183 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14 w ust. 2 w pkt 10 w lit. b, w art. 23 w ust. 1 w pkt 58, w art. 27b w ust. 1 w pkt 1 i 2, w art. 32 w ust. 3b, w art. 33 w ust. 3a, w art. 34 w ust. 4a i ust. 9 w zdaniu końcowym, w art. 35 w ust. 9, w art. 37 w ust. 1a w pkt 4, w art. 38 w ust. 1, w art. 41 w ust. 1a i w art. 43 w ust. 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi ",
+     "status": "conflict",
+     "target": "art. 38 ust. 1"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „powszechne ubezpieczenie zdrowotne” w art. 41 ust. 1a",
+     "ref": "Art. 183 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14 w ust. 2 w pkt 10 w lit. b, w art. 23 w ust. 1 w pkt 58, w art. 27b w ust. 1 w pkt 1 i 2, w art. 32 w ust. 3b, w art. 33 w ust. 3a, w art. 34 w ust. 4a i ust. 9 w zdaniu końcowym, w art. 35 w ust. 9, w art. 37 w ust. 1a w pkt 4, w art. 38 w ust. 1, w art. 41 w ust. 1a i w art. 43 w ust. 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi ",
+     "status": "conflict",
+     "target": "art. 41 ust. 1a"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „powszechne ubezpieczenie zdrowotne” w art. 43 ust. 4",
+     "ref": "Art. 183 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14 w ust. 2 w pkt 10 w lit. b, w art. 23 w ust. 1 w pkt 58, w art. 27b w ust. 1 w pkt 1 i 2, w art. 32 w ust. 3b, w art. 33 w ust. 3a, w art. 34 w ust. 4a i ust. 9 w zdaniu końcowym, w art. 35 w ust. 9, w art. 37 w ust. 1a w pkt 4, w art. 38 w ust. 1, w art. 41 w ust. 1a i w art. 43 w ust. 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi ",
+     "status": "conflict",
+     "target": "art. 43 ust. 4"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 183 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26 w ust. 7b wyrazy „Kas Chorych” zastępuje się wyrazami „Narodowego Funduszu Zdrowia”.",
+     "status": "ok",
+     "target": "art. 26 ust. 7b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2003/660",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2003/874",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2003/1143",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2003/1176",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2003/1268",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2003/1609",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2003/1864",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2003/1956",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/2037",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/2217",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2003/2255",
+     "failed": [],
+     "ok": 20,
+     "ops": 20
+    },
+    {
+     "eli": "DU/2004/177",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2004/593",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2004/892",
+     "failed": [],
+     "ok": 26,
+     "ops": 26
+    },
+    {
+     "eli": "DU/2004/1001",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2004/1264",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2004/896",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2004/959",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2004/1252",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2004/1546",
+     "failed": [
+      "Art. 318 pkt 1: renumber art. 133"
+     ],
+     "ok": 1,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2004/1925",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 185 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 9 w lit. c wyrazy „powszechnym ubezpieczeniu zdrowotnym” zastępuje się wyrazami „powszechnym ubezpieczeniu w Narodowym Funduszu Zdrowia”;",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 9 lit. c"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 185 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 62;",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 62"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 185 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4p otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 4p"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 185 pkt 2 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 27.",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 27"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2003/660",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2003/874",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2003/1143",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2003/1176",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2003/1268",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2003/1609",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2003/1864",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2003/1956",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/2037",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/2217",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2003/2255",
+     "failed": [],
+     "ok": 20,
+     "ops": 20
+    },
+    {
+     "eli": "DU/2004/177",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2004/593",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2004/892",
+     "failed": [],
+     "ok": 26,
+     "ops": 26
+    },
+    {
+     "eli": "DU/2004/1001",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2004/1264",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2004/896",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2004/959",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2004/1252",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2004/1546",
+     "failed": [
+      "Art. 318 pkt 1: renumber art. 133"
+     ],
+     "ok": 1,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2004/1925",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 186",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 36 wyrazy „powszechnym ubezpieczeniu zdrowotnym” zastępuje się wyrazami „powszechnym ubezpieczeniu w Narodowym Funduszu Zdrowia”.",
+     "status": "ok",
+     "target": "art. 36"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2003/660",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2003/874",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2003/1143",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2003/1176",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2003/1268",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2003/1609",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2003/1864",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2003/1956",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/2037",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/2217",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2003/2255",
+     "failed": [],
+     "ok": 20,
+     "ops": 20
+    },
+    {
+     "eli": "DU/2004/177",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2004/593",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2004/892",
+     "failed": [],
+     "ok": 26,
+     "ops": 26
+    },
+    {
+     "eli": "DU/2004/1001",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2004/1264",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2004/896",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2004/959",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2004/1252",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2004/1546",
+     "failed": [
+      "Art. 318 pkt 1: renumber art. 133"
+     ],
+     "ok": 1,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2004/1925",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „Kas Chorych” w art. 11 ust. 4",
+     "ref": "Art. 187 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 11 w ust. 4 wyrazy „Kas Chorych” zastępuje się wyrazami „Narodowego Funduszu Zdrowia”;",
+     "status": "conflict",
+     "target": "art. 11 ust. 4"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 187 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 13 w ust. 1, w art. 21 w ust. 2a w pkt 2, w art. 31 w ust. 1, 2, 4 i 5, w art. 44 w ust. 1 i 2, w art. 47 i w art. 52 w ust. 3 w pkt 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi w odpowiednich przypadkach wyrazami „powszechne ubezpieczenie w Narodowym Funduszu Zdrowia”.",
+     "status": "ok",
+     "target": "art. 13 ust. 1"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 187 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 13 w ust. 1, w art. 21 w ust. 2a w pkt 2, w art. 31 w ust. 1, 2, 4 i 5, w art. 44 w ust. 1 i 2, w art. 47 i w art. 52 w ust. 3 w pkt 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi w odpowiednich przypadkach wyrazami „powszechne ubezpieczenie w Narodowym Funduszu Zdrowia”.",
+     "status": "ok",
+     "target": "art. 21 ust. 2a pkt 2"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 187 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 13 w ust. 1, w art. 21 w ust. 2a w pkt 2, w art. 31 w ust. 1, 2, 4 i 5, w art. 44 w ust. 1 i 2, w art. 47 i w art. 52 w ust. 3 w pkt 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi w odpowiednich przypadkach wyrazami „powszechne ubezpieczenie w Narodowym Funduszu Zdrowia”.",
+     "status": "ok",
+     "target": "art. 31 ust. 1"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 187 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 13 w ust. 1, w art. 21 w ust. 2a w pkt 2, w art. 31 w ust. 1, 2, 4 i 5, w art. 44 w ust. 1 i 2, w art. 47 i w art. 52 w ust. 3 w pkt 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi w odpowiednich przypadkach wyrazami „powszechne ubezpieczenie w Narodowym Funduszu Zdrowia”.",
+     "status": "ok",
+     "target": "art. 31 ust. 2"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 187 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 13 w ust. 1, w art. 21 w ust. 2a w pkt 2, w art. 31 w ust. 1, 2, 4 i 5, w art. 44 w ust. 1 i 2, w art. 47 i w art. 52 w ust. 3 w pkt 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi w odpowiednich przypadkach wyrazami „powszechne ubezpieczenie w Narodowym Funduszu Zdrowia”.",
+     "status": "ok",
+     "target": "art. 31 ust. 4"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 187 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 13 w ust. 1, w art. 21 w ust. 2a w pkt 2, w art. 31 w ust. 1, 2, 4 i 5, w art. 44 w ust. 1 i 2, w art. 47 i w art. 52 w ust. 3 w pkt 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi w odpowiednich przypadkach wyrazami „powszechne ubezpieczenie w Narodowym Funduszu Zdrowia”.",
+     "status": "ok",
+     "target": "art. 31 ust. 5"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 187 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 13 w ust. 1, w art. 21 w ust. 2a w pkt 2, w art. 31 w ust. 1, 2, 4 i 5, w art. 44 w ust. 1 i 2, w art. 47 i w art. 52 w ust. 3 w pkt 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi w odpowiednich przypadkach wyrazami „powszechne ubezpieczenie w Narodowym Funduszu Zdrowia”.",
+     "status": "ok",
+     "target": "art. 44 ust. 1"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 187 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 13 w ust. 1, w art. 21 w ust. 2a w pkt 2, w art. 31 w ust. 1, 2, 4 i 5, w art. 44 w ust. 1 i 2, w art. 47 i w art. 52 w ust. 3 w pkt 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi w odpowiednich przypadkach wyrazami „powszechne ubezpieczenie w Narodowym Funduszu Zdrowia”.",
+     "status": "ok",
+     "target": "art. 44 ust. 2"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 187 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 13 w ust. 1, w art. 21 w ust. 2a w pkt 2, w art. 31 w ust. 1, 2, 4 i 5, w art. 44 w ust. 1 i 2, w art. 47 i w art. 52 w ust. 3 w pkt 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi w odpowiednich przypadkach wyrazami „powszechne ubezpieczenie w Narodowym Funduszu Zdrowia”.",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2003-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 187 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 13 w ust. 1, w art. 21 w ust. 2a w pkt 2, w art. 31 w ust. 1, 2, 4 i 5, w art. 44 w ust. 1 i 2, w art. 47 i w art. 52 w ust. 3 w pkt 4 występujące w różnych przypadkach wyrazy „powszechne ubezpieczenie zdrowotne” zastępuje się użytymi w odpowiednich przypadkach wyrazami „powszechne ubezpieczenie w Narodowym Funduszu Zdrowia”.",
+     "status": "ok",
+     "target": "art. 52"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2003/391",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,95 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 7,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2004/1203",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2004-07-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 324 (szukano: art. 324 § 1 pkt 1)",
+     "ref": "Art. 162 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 324 w § 1 uchyla się pkt 1;",
+     "status": "conflict",
+     "target": "art. 324 § 1 pkt 1"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 325 (szukano: art. 325)",
+     "ref": "Art. 162 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 325;",
+     "status": "conflict",
+     "target": "art. 325"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 328 (szukano: art. 328)",
+     "ref": "Art. 162 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 328 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 328"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 332 (szukano: art. 332)",
+     "ref": "Art. 162 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 332 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 332"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 338 (szukano: art. 338 § 4)",
+     "ref": "Art. 162 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 338 § 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 338 § 4"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 233 (szukano: art. 233 pkt 1)",
+     "ref": "Art. 163 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 233 pkt 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 233 pkt 1"
+    },
+    {
+     "effective": "2004-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 237 (szukano: art. 237)",
+     "ref": "Art. 163 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 237 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 237"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2003/1750",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

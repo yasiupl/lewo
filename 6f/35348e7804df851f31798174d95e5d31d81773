@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2002-09-12",
+     "kind": "delete_text",
+     "message": "brak jednostki art. 110 (szukano: art. 110)",
+     "ref": "Art. 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 110 skreśla się wyrazy „lub używkami”.",
+     "status": "conflict",
+     "target": "art. 110"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/1145",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

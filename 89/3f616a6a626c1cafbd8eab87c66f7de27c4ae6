@@ -1,0 +1,70 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "1995-10-20",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 586 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 586"
+    },
+    {
+     "effective": "1995-10-20",
+     "kind": "insert_unit",
+     "message": "dodano art. 586[1]",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 586 dodaje się art. 586[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1995-10-20",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 3 pkt 3",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 587 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 587"
+    },
+    {
+     "effective": "1995-10-20",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 3 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 587 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 587"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1964/59": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dział II w tytule II otrzymuje brzmienie:'",
+     "ref": "Art. 1",
+     "text": "dział II w tytule II otrzymuje brzmienie:"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/1995/417",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

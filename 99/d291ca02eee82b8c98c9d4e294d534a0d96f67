@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2004-11-23",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 237 w § 3 w pkt 18 kropkę zastępuje się przecinkiem i dodaje się pkt 19 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 237 § 3 pkt 18"
+    },
+    {
+     "effective": "2004-11-23",
+     "kind": "insert_unit",
+     "message": "dodano pkt 19",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 237 w § 3 w pkt 18 kropkę zastępuje się przecinkiem i dodaje się pkt 19 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 237 § 3"
+    },
+    {
+     "effective": "2004-11-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 602 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 602 § 1"
+    },
+    {
+     "effective": "2004-11-23",
+     "kind": "insert_unit",
+     "message": "dodano art. 611g, art. 611h, art. 611i, art. 611j, art. 611k, art. 611l, art. 611m, art. 611n, art. 611o, art. 611p, art. 611r, art. 611s",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 66 dodaje się rozdział 66a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2004-11-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 615 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 615"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/2405",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

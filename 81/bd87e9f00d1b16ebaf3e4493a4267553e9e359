@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2001-01-15",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 479[1] (szukano: art. 479[1] § 2 pkt 3)",
+     "ref": "Art. 5 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 479[1] w § 2 w pkt 3 po wyrazach „o przeciwdziałaniu praktykom monopolistycznym” dodaje się wyrazy „, o transporcie kolejowym”;",
+     "status": "conflict",
+     "target": "art. 479[1] § 2 pkt 3"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 479[28] (szukano: art. 479[28] § 1)",
+     "ref": "Art. 5 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 479[28] w § 1 po wyrazach „Prezesa Urzędu Ochrony Konkurencji i Konsumentów lub delegatur tego Urzędu,” dodaje się wyrazy „decyzji Prezesa Urzędu Transportu Kolejowego,”;",
+     "status": "conflict",
+     "target": "art. 479[28] § 1"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 479[31] (szukano: art. 479[31] § 1)",
+     "ref": "Art. 5 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 479[31] w § 1 po wyrazach „z zakresu regulacji” dodaje się wyrazy „transportu kolejowego,”.",
+     "status": "conflict",
+     "target": "art. 479[31] § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej w tytule VII w dziale IVa w tytule rozdziału 2 po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 5 pkt 2",
+     "text": "w części pierwszej w księdze pierwszej w tytule VII w dziale IVa w tytule rozdziału 2 po wyrazach „z zakresu regulacji” dodaje się wyrazy „transportu kolejowego,”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2000/1314",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,125 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 2,
+   "fuzzy": 2,
+   "ok": 0,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "1993-07-05",
+     "kind": "insert_unit",
+     "message": "art. 20a już istniały – nadpisano",
+     "ref": "Art. 44 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 20 dodaje się art. 20a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1993-07-05",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 7 (szukano: art. 22 ust. 3 pkt 7)",
+     "ref": "Art. 44 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22 w ust. 3 pkt 7 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 22 ust. 3 pkt 7"
+    },
+    {
+     "effective": "1993-07-05",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 7 (szukano: art. 23 pkt 7)",
+     "ref": "Art. 44 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23 pkt 7 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 23 pkt 7"
+    },
+    {
+     "effective": "1993-07-05",
+     "kind": "insert_unit",
+     "message": "ust. 1a już istniały – nadpisano",
+     "ref": "Art. 44 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 26 po ust. 1 dodaje się ust. 1 a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 26"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 2,
+   "fuzzy": 3,
+   "ok": 0,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "1993-07-05",
+     "kind": "insert_unit",
+     "message": "ust. 4a już istniały – nadpisano",
+     "ref": "Art. 45 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 12"
+    },
+    {
+     "effective": "1993-07-05",
+     "kind": "insert_unit",
+     "message": "ust. 3 już istniały – nadpisano",
+     "ref": "Art. 45 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 13 dodaje się ust. 3 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 13"
+    },
+    {
+     "effective": "1993-07-05",
+     "kind": "insert_unit",
+     "message": "ust. 4 już istniały – nadpisano",
+     "ref": "Art. 45 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14 dodaje się ust. 4 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 14"
+    },
+    {
+     "effective": "1993-07-05",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 7 (szukano: art. 15 ust. 2 pkt 7)",
+     "ref": "Art. 45 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 w ust. 2 pkt 7 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 15 ust. 2 pkt 7"
+    },
+    {
+     "effective": "1993-07-05",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 7 (szukano: art. 16 pkt 7)",
+     "ref": "Art. 45 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16 pkt 7 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 16 pkt 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się ust. 1a w brzmieniu: Rozdział 6 | Przepisy przejściowe i końcowe Art. 46. 1. Podatnicy, o których mowa w art. 5, wykonujący czynności w okresie między dniem ogłoszenia ustawy a dniem 31 marca 1993 r. dokonują zgłoszenia rejestracyjnego określonego w art. 9 za pośrednictwem poczty, najpóźniej do dnia 31 marca 1993 r. 2. Urząd skarbowy obowiązany jest potwierdzić zgłoszenie rejestracyjne i nadać numer identyfikacyjny podatnikom, o których mowa w ust. 1, najpóźniej na 14 dni przed dniem wejścia ustawy w życie. 3. Przepisy art. 9 stosuje się odpowiednio. 4. Minister Finansów może, w drodze zarządzenia, przedłużyć terminy, o których mowa w ust. 1 i 2'",
+     "ref": "Art. 45 pkt 6",
+     "text": "w art. 18 po ust. 1 dodaje się ust. 1a w brzmieniu: Rozdział 6 | Przepisy przejściowe i końcowe Art. 46. 1. Podatnicy, o których mowa w art. 5, wykonujący czynności w okresie między dniem ogłoszenia ustawy a dniem 31 marca 1993 r. dokonują zgłoszenia rejestracyjnego określonego w art. 9 za pośrednictwem poczty, najpóźniej do dnia 31 marca 1993 r. 2. Urząd skarbowy obowiązany jest potwierdzić zgłoszenie rejestracyjne i nadać numer identyfikacyjny podatnikom, o których mowa w ust. 1, najpóźniej na 14 dni przed dniem wejścia ustawy w życie. 3. Przepisy art. 9 stosuje się odpowiednio. 4. Minister Finansów może, w drodze zarządzenia, przedłużyć terminy, o których mowa w ust. 1 i 2."
+    }
+   ]
+  }
+ },
+ "eli": "DU/1993/50",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

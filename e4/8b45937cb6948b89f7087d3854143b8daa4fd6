@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 509[1]",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 509 dodaje się art. 509[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 518[1]",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 518 dodaje się art. 518[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1997/752",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

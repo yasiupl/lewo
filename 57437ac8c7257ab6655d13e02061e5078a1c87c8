@@ -1,0 +1,75 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "1982-04-06",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie trzecie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 946 w § 1 zdanie trzecie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 946 § 1"
+    },
+    {
+     "effective": "1982-04-06",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "art. 957 uchyla się;",
+     "status": "ok",
+     "target": "art. 957"
+    },
+    {
+     "effective": "1982-04-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 958 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 958 § 1"
+    },
+    {
+     "effective": "1982-04-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 982 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 982 § 1"
+    },
+    {
+     "effective": "1982-04-06",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie trzecie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 984 w § 1 zdanie trzecie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 984 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wyrazy: \\x000\\x00 zastępuje się wyrazami: \\x001\\x00'",
+     "ref": "Art. 1 pkt 1",
+     "text": "w art. 17 w pkt 4 wyrazy: „sto tysięcy złotych” zastępuje się wyrazami: „trzysta tysięcy złotych”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1982/82",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

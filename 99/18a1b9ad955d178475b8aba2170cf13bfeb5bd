@@ -1,0 +1,773 @@
+{
+ "acts": {
+  "DU/1997/724": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 70,
+   "ops": 73,
+   "results": [
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 4"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 pkt 1"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 wyrazy „podmiot gospodarczy prowadzący” zastępuje się wyrazami „przedsiębiorcę wykonującego”,",
+     "status": "ok",
+     "target": "art. 4 pkt 4"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 7 wyrazy „w chowie i hodowli” zastępuje się wyrazami „w chowie lub hodowli”,",
+     "status": "ok",
+     "target": "art. 4 pkt 7"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 18 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 pkt 18"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 19 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 pkt 19"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1 pkt 3 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 20 kropkę zastępuje się przecinkiem i dodaje się pkt 21-23 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4 pkt 20"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano pkt 21, pkt 22, pkt 23",
+     "ref": "Art. 1 pkt 3 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 20 kropkę zastępuje się przecinkiem i dodaje się pkt 21-23 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 12 wyrazy „w chowie i hodowli” zastępuje się wyrazami „w chowie lub hodowli”,",
+     "status": "ok",
+     "target": "art. 6 ust. 2 pkt 12"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14, pkt 15",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 13 na końcu kropkę zastępuje się przecinkiem i dodaje się pkt 14 i 15 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 2"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 1"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b, ust. 1c",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a-1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „inspektor Towarzystwa Opieki nad Zwierzętami w Polsce lub upoważniony przedstawiciel organizacji społecznej o podobnym statutowym celu działania” w art. 7 ust. 3",
+     "ref": "Art. 1 pkt 5 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „inspektor Towarzystwa Opieki nad Zwierzętami w Polsce lub upoważniony przedstawiciel organizacji społecznej o podobnym statutowym celu działania” zastępuje się wyrazami „upoważniony przedstawiciel organizacji społecznej, której statutowym celem działania jest ochrona zwierząt,”;",
+     "status": "conflict",
+     "target": "art. 7 ust. 3"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „Minister Spraw Wewnętrznych i Administracji w porozumieniu z Ministrem Ochrony Środowiska, Zasobów Naturalnych i Leśnictwa” zastępuje się wyrazami „Minister właściwy do spraw administracji publicznej w porozumieniu z ministrem właściwym do spraw środowiska”,",
+     "status": "ok",
+     "target": "art. 11 ust. 2"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 3"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 7 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 wyrazy „Towarzystwo Opieki nad Zwierzętami w Polsce oraz inne organizacje społeczne o podobnym statutowym celu działania” zastępuje się wyrazami „Organizacje społeczne, których statutowym celem działania jest ochrona zwierząt,”;",
+     "status": "ok",
+     "target": "art. 11 ust. 4"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 11a",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 11 dodaje się art. 11a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „chowu i hodowli” zastępuje się wyrazami „chowu lub hodowli”,",
+     "status": "ok",
+     "target": "art. 12 ust. 2"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 3"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 9 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a, ust. 4b",
+     "ref": "Art. 1 pkt 9 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a i 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a",
+     "ref": "Art. 1 pkt 9 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 7"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 13 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 1"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 2"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 11 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 6;",
+     "status": "ok",
+     "target": "art. 15 ust. 6"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 2"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 8"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 12 lit. c",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 9;",
+     "status": "ok",
+     "target": "art. 17 ust. 9"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 13",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 18 w ust. 1 wyrazy „państwowej służby weterynaryjnej” zastępuje się wyrazami „Inspekcji Weterynaryjnej”;",
+     "status": "ok",
+     "target": "art. 18 ust. 1"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 19 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 4"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 15",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 wyrazy „o których mowa w art. 23 ust. 1” zastępuje się wyrazami „o których mowa w art. 33a ust. 1”;",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 22 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 22a",
+     "ref": "Art. 1 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 22 dodaje się art. 22a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 18",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 23;",
+     "status": "ok",
+     "target": "art. 23"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 19 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1 pkt 19 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 kropkę zastępuje się przecinkiem i dodaje się pkt 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3, pkt 4",
+     "ref": "Art. 1 pkt 19 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 2 kropkę zastępuje się przecinkiem i dodaje się pkt 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24 ust. 2"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a, ust. 4b, ust. 4c, ust. 4d, ust. 4e, ust. 4f, ust. 4g",
+     "ref": "Art. 1 pkt 19 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a-4g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 19 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 5"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 1 pkt 19 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 27 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 2"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 21 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „Przewodniczący Komitetu Badań Naukowych” zastępuje się wyrazami „Minister właściwy do spraw nauki”,",
+     "status": "ok",
+     "target": "art. 28 ust. 3"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 5"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 21 lit. d",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 7,",
+     "status": "ok",
+     "target": "art. 28 ust. 7"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 8"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8a, ust. 8b",
+     "ref": "Art. 1 pkt 21 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8 dodaje się ust. 8a i 8b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 28"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 9"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10, ust. 11",
+     "ref": "Art. 1 pkt 21 lit. h",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 10 i 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 28"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 1"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b",
+     "ref": "Art. 1 pkt 22 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 29"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 3"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b",
+     "ref": "Art. 1 pkt 22 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a i 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 29"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 4"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 1 pkt 22 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 29"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 32 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_text",
+     "message": "zmieniono tytuł: rozdział 10",
+     "ref": "Art. 1 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tytuł rozdziału 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 25 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 25 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „inspektor Towarzystwa Opieki nad Zwierzętami w Polsce lub innej organizacji o podobnym statutowym celu działania” zastępuje się wyrazami „członek Polskiego Związku Łowieckiego, inspektor organizacji społecznej, której statutowym celem działania jest ochrona zwierząt”;",
+     "status": "ok",
+     "target": "art. 33 ust. 3"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 33a",
+     "ref": "Art. 1 pkt 26",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 33 dodaje się art. 33a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 27 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 4 pkt 2"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 27 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 5,",
+     "status": "ok",
+     "target": "art. 34 ust. 5"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 27 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 6"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 34a",
+     "ref": "Art. 1 pkt 28",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "dodaje się rozdział 10a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 29 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 1"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „rzecz Towarzystwa Opieki nad Zwierzętami w Polsce lub na inny” w art. 35 ust. 5",
+     "ref": "Art. 1 pkt 29 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 skreśla się wyrazy „rzecz Towarzystwa Opieki nad Zwierzętami w Polsce lub na inny”;",
+     "status": "conflict",
+     "target": "art. 35 ust. 5"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 1"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „rzecz Towarzystwa Opieki nad Zwierzętami w Polsce lub na inny” w art. 37 ust. 4",
+     "ref": "Art. 1 pkt 30 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 skreśla się wyrazy „rzecz Towarzystwa Opieki nad Zwierzętami w Polsce lub na inny”;",
+     "status": "conflict",
+     "target": "art. 37 ust. 4"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 37a, art. 37b, art. 37c",
+     "ref": "Art. 1 pkt 31",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 37 dodaje się art. 37a-37c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 38 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 33 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „Towarzystwo Opieki nad Zwierzętami w Polsce oraz inne organizacje społeczne, których” zastępuje się wyrazami „organizacja społeczna, której”,",
+     "status": "ok",
+     "target": "art. 39 ust. 1"
+    },
+    {
+     "effective": "2002-09-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 33 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 2;",
+     "status": "ok",
+     "target": "art. 39 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00, a po wyrazach \\x002\\x00 skreśla się wyrazy \\x003\\x00'",
+     "ref": "Art. 1 pkt 2",
+     "text": "w art. 3 po wyrazach „przepisów ustawy” dodaje się wyrazy „Inspekcja Weterynaryjna oraz inne”, a po wyrazach „z samorządem lekarsko-weterynaryjnym” skreśla się wyrazy „, Państwową Inspekcją Weterynaryjną”;"
+    },
+    {
+     "context": "art. 6 ust. 2",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się przecinkiem'",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "text": "w pkt 13 na końcu kropkę zastępuje się przecinkiem i dodaje się pkt 14 i 15 w brzmieniu:"
+    },
+    {
+     "context": "art. 28",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00, a wyraz \\x002\\x00 zastępuje się wyrazem \\x003\\x00'",
+     "ref": "Art. 1 pkt 21 lit. a",
+     "text": "w ust. 1 w zdaniu drugim wyrazy „doświadczenia i testy” zastępuje się wyrazami „doświadczenia lub testy”, a wyraz „powtarzalność” zastępuje się wyrazem „powtarzanie”,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 2. 1. Kierowcy i konwojenci zatrudnieni do przewozu zwierząt są obowiązani do potwierdzenia, do dnia 31 grudnia 2003 r., kwalifikacji do transportu tych zwierząt. 2. Przewoźnicy wykonujący działalność w zakresie zarobkowego transportu drogowego zwierząt są obowiązani do spełnienia wymogów wynikających z niniejszej ustawy do dnia 31 grudnia 2003 r'",
+     "ref": "Art. 1 pkt 34",
+     "text": "art. 40 otrzymuje brzmienie: Art. 2. 1. Kierowcy i konwojenci zatrudnieni do przewozu zwierząt są obowiązani do potwierdzenia, do dnia 31 grudnia 2003 r., kwalifikacji do transportu tych zwierząt. 2. Przewoźnicy wykonujący działalność w zakresie zarobkowego transportu drogowego zwierząt są obowiązani do spełnienia wymogów wynikających z niniejszej ustawy do dnia 31 grudnia 2003 r."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2002/1141",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

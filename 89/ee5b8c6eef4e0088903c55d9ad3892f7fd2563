@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2001/1796",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2001/1801",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2002/1689",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2001-09-27",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 27b w ust. 2 wyrazy „7,75%” zastępuje się wyrazami „9%”.",
+     "status": "ok",
+     "target": "art. 27b ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2001/1796",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2001/1801",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2002/1689",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2001-09-27",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „7,75%” w art. 31 ust. 2",
+     "ref": "Art. 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 31 w ust. 2 i w art. 44 w ust. 2 wyrazy „7,75%” zastępuje się wyrazami „9%”.",
+     "status": "conflict",
+     "target": "art. 31 ust. 2"
+    },
+    {
+     "effective": "2001-09-27",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „7,75%” w art. 44 ust. 2",
+     "ref": "Art. 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 31 w ust. 2 i w art. 44 w ust. 2 wyrazy „7,75%” zastępuje się wyrazami „9%”.",
+     "status": "conflict",
+     "target": "art. 44 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/961",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

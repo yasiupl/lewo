@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 136 (szukano: art. 136 § 1)",
+     "ref": "Art. 33 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 136 w § 1 po wyrazie „jakość” dodaje się wyrazy „lub ilość nominalną”,",
+     "status": "conflict",
+     "target": "art. 136 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po wyrazie \\x000\\x00 dodaje się wyrazy \\x001\\x00. Rozdział 7 | Przepisy przejściowe i końcowe'",
+     "ref": "Art. 33 pkt 2",
+     "text": "w art. 137 w § 1 po wyrazie „cen” dodaje się wyrazy „lub ilości nominalnej”. Rozdział 7 | Przepisy przejściowe i końcowe"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2001/1409",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

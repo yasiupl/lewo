@@ -1,0 +1,201 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/1995/2",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "1994-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 16 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 16"
+    },
+    {
+     "effective": "1994-11-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 15 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 18 wyrazy „dla pracowników przedsiębiorstw państwowych” zastępuje się wyrazami „wydanych przez właściwego ministra,”",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 18"
+    },
+    {
+     "effective": "1994-11-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 15 pkt 1 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 22 wyrazy „obowiązujących w przedsiębiorstwach państwowych” zastępuje się wyrazami „wydanych przez właściwego ministra”,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 22"
+    },
+    {
+     "effective": "1994-11-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 15 pkt 1 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 23 wyrazy „Ministra Pracy i Polityki Socjalnej” zastępuje się wyrazami „właściwego ministra”;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 23"
+    },
+    {
+     "effective": "1994-11-26",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 15 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 13 po wyrazie „zawodowych” dodaje się wyrazy „w wysokości określonej przez właściwego ministra”,",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 13"
+    },
+    {
+     "effective": "1994-11-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 15 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 36 wyrazy „obowiązujących w przedsiębiorstwach państwowych” zastępuje się wyrazami „wydanych przez właściwego ministra”,",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 36"
+    },
+    {
+     "effective": "1994-11-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 15 pkt 2 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 46 wyrazy „obowiązujących w przedsiębiorstwach państwowych” zastępuje się wyrazami „wydanych przez właściwego ministra”.",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 46"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/1995/2",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "1994-11-26",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 16 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 16 po wyrazie „zawodowych” dodaje się wyrazy „w wysokości określonej przez właściwego ministra”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 16"
+    },
+    {
+     "effective": "1994-11-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 16 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 30 wyrazy „obowiązujących w przedsiębiorstwach państwowych” zastępuje się wyrazami „wydanych przez właściwego ministra”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 30"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00. Art. 17. 1. Tworzy się przy Ministrze Pracy i Polityki Socjalnej Komisję do Spraw Układów Zbiorowych Pracy. 2. Celem Komisji będzie wspieranie rokowań zbiorowych i udzielanie pomocy stronom zamierzającym zawrzeć układ. 3. Tryb powołania, skład i zasady działania Komisji określi w drodze zarządzenia Minister Pracy i Polityki Socjalnej. Art. 18. 1. Traci moc:'",
+     "ref": "Art. 16 pkt 3",
+     "text": "w pkt 51 wyrazy „obowiązujących w przedsiębiorstwach państwowych” zastępuje się wyrazami „wydanych przez właściwego ministra”. Art. 17. 1. Tworzy się przy Ministrze Pracy i Polityki Socjalnej Komisję do Spraw Układów Zbiorowych Pracy. 2. Celem Komisji będzie wspieranie rokowań zbiorowych i udzielanie pomocy stronom zamierzającym zawrzeć układ. 3. Tryb powołania, skład i zasady działania Komisji określi w drodze zarządzenia Minister Pracy i Polityki Socjalnej. Art. 18. 1. Traci moc:"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'ustawa z dnia 26 stycznia 1984 r. o zasadach tworzenia zakładowych systemów wynagradzania (Dz. U. z 1990 r. Nr 69, poz. 407)'",
+     "ref": "Art. 16 pkt 1",
+     "text": "ustawa z dnia 26 stycznia 1984 r. o zasadach tworzenia zakładowych systemów wynagradzania (Dz. U. z 1990 r. Nr 69, poz. 407),"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'ustawy z dnia 24 listopada 1986 r. o zmianie ustawy - Kodeks pracy (Dz. U. Nr 42, poz. 201). 2. Z dniem 1 stycznia 1995 r. traci moc, z zastrzeżeniem ust. 3, ustawa z dnia 23 kwietnia 1994 r. o metodach kształtowania wynagrodzeń i środków na wynagrodzenia przez podmioty gospodarcze oraz o zmianie niektórych ustaw (Dz. U. Nr 80, poz. 368). 3. Pozostają w mocy przepisy ustawy, o której mowa w ust. 2, w zakresie dotyczącym obliczania i poboru opłat sankcyjnych za okres od dnia 1 sierpnia do dnia 31 grudnia 1994 r. 4. W ustawie z dnia 25 września 1981 r. o przedsiębiorstwach państwowych (Dz. U. z 1991 r. Nr 18, poz. 80, Nr 75, poz. 329, Nr 101, poz. 444 i Nr 107, poz. 464, z 1993 r. Nr 18, poz. 82 i Nr 60, poz. 280 oraz z 1994 r. Nr 1, poz. 3 i Nr 80, poz. 368) w art. 45a skreśla się ust. 6 oraz w ustawie z dnia 20 czerwca 1992 r. o uprawnieniach do bezpłatnych i ulgowych przejazdów środkami publicznego transportu zbiorowego (Dz. U. Nr 54, poz. 254 oraz z 1994 r. Nr 40, poz. 150 i Nr 80, poz. 368) w art. 8 skreśla się ust. 2. Art. 19. 1. Do czasu wydania przepisów wykonawczych przewidzianych w art. 36 ustawy określonej w art. 13, stosuje się przepisy, o których mowa w art. 2 ustawy z dnia 5 czerwca 1992 r. o zmianie ustawy - Karta Nauczyciela (Dz. U. Nr 53, poz. 252). 2. Do czasu zawarcia układu zbiorowego pracy dla nauczycieli w trybie przewidzianym ustawą w zakresie:'",
+     "ref": "Art. 16 pkt 2",
+     "text": "art. 2 i 3 ustawy z dnia 24 listopada 1986 r. o zmianie ustawy - Kodeks pracy (Dz. U. Nr 42, poz. 201). 2. Z dniem 1 stycznia 1995 r. traci moc, z zastrzeżeniem ust. 3, ustawa z dnia 23 kwietnia 1994 r. o metodach kształtowania wynagrodzeń i środków na wynagrodzenia przez podmioty gospodarcze oraz o zmianie niektórych ustaw (Dz. U. Nr 80, poz. 368). 3. Pozostają w mocy przepisy ustawy, o której mowa w ust. 2, w zakresie dotyczącym obliczania i poboru opłat sankcyjnych za okres od dnia 1 sierpnia do dnia 31 grudnia 1994 r. 4. W ustawie z dnia 25 września 1981 r. o przedsiębiorstwach państwowych (Dz. U. z 1991 r. Nr 18, poz. 80, Nr 75, poz. 329, Nr 101, poz. 444 i Nr 107, poz. 464, z 1993 r. Nr 18, poz. 82 i Nr 60, poz. 280 oraz z 1994 r. Nr 1, poz. 3 i Nr 80, poz. 368) w art. 45a skreśla się ust. 6 oraz w ustawie z dnia 20 czerwca 1992 r. o uprawnieniach do bezpłatnych i ulgowych przejazdów środkami publicznego transportu zbiorowego (Dz. U. Nr 54, poz. 254 oraz z 1994 r. Nr 40, poz. 150 i Nr 80, poz. 368) w art. 8 skreśla się ust. 2. Art. 19. 1. Do czasu wydania przepisów wykonawczych przewidzianych w art. 36 ustawy określonej w art. 13, stosuje się przepisy, o których mowa w art. 2 ustawy z dnia 5 czerwca 1992 r. o zmianie ustawy - Karta Nauczyciela (Dz. U. Nr 53, poz. 252). 2. Do czasu zawarcia układu zbiorowego pracy dla nauczycieli w trybie przewidzianym ustawą w zakresie:"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'tygodniowego obowiązkowego wymiaru zajęć dydaktycznych, wychowawczych i opiekuńczych nauczycieli poszczególnych typów szkół, placówek i innych jednostek organizacyjnych systemu oświaty'",
+     "ref": "Art. 16 pkt 1",
+     "text": "tygodniowego obowiązkowego wymiaru zajęć dydaktycznych, wychowawczych i opiekuńczych nauczycieli poszczególnych typów szkół, placówek i innych jednostek organizacyjnych systemu oświaty,"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'zasad zmniejszania wymiaru zajęć nauczycieli ze względu na:'",
+     "ref": "Art. 16 pkt 2",
+     "text": "zasad zmniejszania wymiaru zajęć nauczycieli ze względu na:"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'stan zdrowia'",
+     "ref": "Art. 16 pkt 2 lit. a",
+     "text": "stan zdrowia,"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'wykonywanie prac zleconych przez organy szkoły'",
+     "ref": "Art. 16 pkt 2 lit. b",
+     "text": "wykonywanie prac zleconych przez organy szkoły,"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'szczególne warunki pracy'",
+     "ref": "Art. 16 pkt 2 lit. c",
+     "text": "szczególne warunki pracy,"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'inne szczególne przypadki'",
+     "ref": "Art. 16 pkt 2 lit. d",
+     "text": "inne szczególne przypadki,"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'wymiaru innych zajęć podyktowanych koniecznością realizowania przez nauczycieli procesu dydaktycznego, wychowawczego i opiekuńczego, w trakcie których nauczyciel pozostaje w dyspozycji szkoły'",
+     "ref": "Art. 16 pkt 3",
+     "text": "wymiaru innych zajęć podyktowanych koniecznością realizowania przez nauczycieli procesu dydaktycznego, wychowawczego i opiekuńczego, w trakcie których nauczyciel pozostaje w dyspozycji szkoły,"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'norm zatrudnienia nauczycieli - bibliotekarzy i pedagogów szkolnych @cw[ust] stosuje się przepisy, o których mowa w art. 2 ustawy z dnia 5 czerwca 1992 r. o zmianie ustawy - Karta Nauczyciela (Dz. U. Nr 53, poz. 252)'",
+     "ref": "Art. 16 pkt 4",
+     "text": "norm zatrudnienia nauczycieli - bibliotekarzy i pedagogów szkolnych @cw[ust] stosuje się przepisy, o których mowa w art. 2 ustawy z dnia 5 czerwca 1992 r. o zmianie ustawy - Karta Nauczyciela (Dz. U. Nr 53, poz. 252)."
+    }
+   ]
+  }
+ },
+ "eli": "DU/1994/547",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

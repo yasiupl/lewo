@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 626[8] (szukano: art. 626[8])",
+     "ref": "Art. 23 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 626[8] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 626[8]"
+    },
+    {
+     "effective": "2003-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 23 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 943 w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 943 § 1 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2003/363",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

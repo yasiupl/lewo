@@ -1,0 +1,101 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/1995/25",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "1995-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 5"
+    },
+    {
+     "effective": "1995-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/1995/25",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "1995-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 6 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 12 w ust. 4 w pkt 11 po wyrazach „w spółdzielniach” dodaje się wyrazy „i ich związkach”;",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 11"
+    },
+    {
+     "effective": "1995-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 37 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 37"
+    },
+    {
+     "effective": "1995-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6a",
+     "ref": "Art. 6 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 dodaje się pkt 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'na końcu zdania dodaje się wyrazy \\x000\\x00'",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "text": "w pkt 38 na końcu zdania dodaje się wyrazy „z tym, że wydatki ponoszone na rzecz członków rolniczych spółdzielni produkcyjnych i innych spółdzielni zajmujących się produkcją rolną są kosztem uzyskania przychodów w części dotyczącej działalności objętej obowiązkiem podatkowym w zakresie podatku dochodowego,”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1994/419",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

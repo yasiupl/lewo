@@ -1,0 +1,73 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2001/1800",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-04-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 60",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 w ust. 2 po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2001/1800",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-04-06",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 70",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 299 w § 3 w pkt 6 kropkę zastępuje się przecinkiem oraz dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 6"
+    },
+    {
+     "effective": "2002-04-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 70",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 299 w § 3 w pkt 6 kropkę zastępuje się przecinkiem oraz dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/1189",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

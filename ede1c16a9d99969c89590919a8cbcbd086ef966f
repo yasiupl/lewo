@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1994-01-19",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1994/2",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

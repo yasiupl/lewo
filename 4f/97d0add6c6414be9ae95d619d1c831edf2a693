@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2003-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'rozdział 2 otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 1",
+     "text": "rozdział 2 otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2003/1301",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

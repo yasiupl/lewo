@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2002-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyrazy „art. 25 ust. 6 pkt 2 lit. a) i c)” zastępuje się wyrazami „art. 25 ust. 6 pkt 2 lit. a)”,",
+     "status": "ok",
+     "target": "art. 27 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2002-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 wyrazy „art. 25 ust. 6 pkt 2 lit. c) i d)” zastępuje się wyrazami „art. 25 ust. 6 pkt 2 lit. d)”;",
+     "status": "ok",
+     "target": "art. 27 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2002-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 35 w ust. 1 wyrazy „art. 25 ust. 6 pkt 2 lit. a), c), d) i f)” zastępuje się wyrazami „art. 25 ust. 6 pkt 2 lit. a), d), f) i g)”;",
+     "status": "ok",
+     "target": "art. 35 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/1369",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

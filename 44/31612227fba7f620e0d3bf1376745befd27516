@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2003-02-10",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 44 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 1118.",
+     "status": "ok",
+     "target": "art. 1118"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w tytule tytułu I w księdze drugiej, w części trzeciej skreśla się wyrazy \\x000\\x00'",
+     "ref": "Art. 44 pkt 1",
+     "text": "w tytule tytułu I w księdze drugiej, w części trzeciej skreśla się wyrazy „, Pełnomocnicy procesowi”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2002/1069",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 479[2] (szukano: art. 479[2] § 2)",
+     "ref": "Art. 63 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 479[2] w § 2 wyraz „ewidencji” zastępuje się wyrazami „Krajowego Rejestru Sądowego”;",
+     "status": "conflict",
+     "target": "art. 479[2] § 2"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 63 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 918;",
+     "status": "ok",
+     "target": "art. 918"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 920[1] (szukano: art. 920[1] § 1)",
+     "ref": "Art. 63 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 920[1] w § 1 wyrazy „Przepisy art. 913-920” zastępuje się wyrazami „Przepisy art. 913-917, 919 i 920”.",
+     "status": "conflict",
+     "target": "art. 920[1] § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po dziale V księgi drugiej części pierwszej dodaje się dział VI w brzmieniu:'",
+     "ref": "Art. 63 pkt 2",
+     "text": "po dziale V księgi drugiej części pierwszej dodaje się dział VI w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1997/769",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

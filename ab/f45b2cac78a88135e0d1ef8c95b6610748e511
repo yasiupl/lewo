@@ -1,0 +1,68 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 27b w ust. 2 wyrazy „7,5%” zastępuje się wyrazami „7,75%”;",
+     "status": "ok",
+     "target": "art. 27b ust. 2"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 44 w ust. 6d pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 6d pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 37",
+     "reason": "brak formuły dla: 'w zdaniu wstępnym skreśla się wyrazy \\x000\\x00'",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "text": "w ust. 5 w zdaniu wstępnym skreśla się wyrazy „po porozumieniu z Radą Krajowego Związku Kas Chorych oraz”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'i w art. 39 w ust. 2 skreśla się wyrazy \\x000\\x00'",
+     "ref": "Art. 1 pkt 7",
+     "text": "w art. 38 w ust. 6 i w art. 39 w ust. 2 skreśla się wyrazy „na wniosek i po porozumieniu z Radą Krajowego Związku Kas oraz”;"
+    },
+    {
+     "context": "art. 65",
+     "reason": "brak formuły dla: 'przecinek zastępuje się kropką i skreśla się pkt 3'",
+     "ref": "Art. 1 pkt 14 lit. a",
+     "text": "w ust. 1 w pkt 2 przecinek zastępuje się kropką i skreśla się pkt 3,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'użyte w art. 31 w ust. 2 i w art. 44 w ust. 2 wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00. Art. 5. 1. W okresie 6 miesięcy od dnia wejścia w życie ustawy sejmik województwa powoła radę Kasy Chorych na podstawie art. 75 ust. 2 i 5 ustawy, o której mowa w art. 1, w brzmieniu nadanym niniejszą ustawą. 2. Kadencja rady Kasy Chorych powołanej na podstawie dotychczasowych przepisów upływa w dniu pierwszego posiedzenia rady Kasy Chorych powołanej na podstawie art. 75 ust. 2 i 5 ustawy, o której mowa w art. 1, w brzmieniu nadanym niniejszą ustawą. Art. 6. 1. Krajowy Związek Kas Chorych zakończy działalność w terminie 6 miesięcy od dnia wejścia w życie ustawy. 2. Z dniem zakończenia działalności Krajowego Związku Kas Chorych minister właściwy do spraw zdrowia powoła likwidatora. 3. Po zakończeniu likwidacji likwidator złoży wniosek o wykreślenie Krajowego Związku Kas Chorych z rejestru prowadzonego przez sąd rejestrowy. 4. Majątek pozostały po zlikwidowanym Krajowym Związku Kas Chorych staje się majątkiem Skarbu Państwa będącym w dyspozycji ministra właściwego do spraw zdrowia'",
+     "ref": "Art. 4",
+     "text": "w art. 31 w ust. 2 i w art. 44 w ust. 2 wyrazy „7,5%” zastępuje się wyrazami „7,75%”. Art. 5. 1. W okresie 6 miesięcy od dnia wejścia w życie ustawy sejmik województwa powoła radę Kasy Chorych na podstawie art. 75 ust. 2 i 5 ustawy, o której mowa w art. 1, w brzmieniu nadanym niniejszą ustawą. 2. Kadencja rady Kasy Chorych powołanej na podstawie dotychczasowych przepisów upływa w dniu pierwszego posiedzenia rady Kasy Chorych powołanej na podstawie art. 75 ust. 2 i 5 ustawy, o której mowa w art. 1, w brzmieniu nadanym niniejszą ustawą. Art. 6. 1. Krajowy Związek Kas Chorych zakończy działalność w terminie 6 miesięcy od dnia wejścia w życie ustawy. 2. Z dniem zakończenia działalności Krajowego Związku Kas Chorych minister właściwy do spraw zdrowia powoła likwidatora. 3. Po zakończeniu likwidacji likwidator złoży wniosek o wykreślenie Krajowego Związku Kas Chorych z rejestru prowadzonego przez sąd rejestrowy. 4. Majątek pozostały po zlikwidowanym Krajowym Związku Kas Chorych staje się majątkiem Skarbu Państwa będącym w dyspozycji ministra właściwego do spraw zdrowia."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2000/1324",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

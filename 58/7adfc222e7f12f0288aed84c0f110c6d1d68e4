@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2001-11-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 47a",
+     "ref": "Art. 16 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 47 dodaje się pkt 47a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2001-11-14",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 16 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 23 w ust. 1 w pkt 56 po wyrazach „pkt 46” dodaje się przecinek i wyrazy „47a”.",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 56"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2001-11-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14a",
+     "ref": "Art. 17 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 14 dodaje się pkt 14a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "2001-11-14",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 17 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 21 wyrazy „pkt 14” zastępuje się wyrazami „pkt 14 i 14a”.",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 21"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2001-11-14",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 19",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 10 po wyrazach „pkt 43, 46,” dodaje się wyrazy „47a i”.",
+     "status": "fuzzy",
+     "target": "art. 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/1363",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

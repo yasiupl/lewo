@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 2 pkt 1 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 kropkę zastępuje się przecinkiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a § 1 pkt 3"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 2 pkt 1 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 3 kropkę zastępuje się przecinkiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3a § 2 pkt 1"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5 w § 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 § 1 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 3a § 1",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 2 pkt 1 lit. a tiret pierwsze",
+     "text": "zdanie wstępne otrzymuje brzmienie:"
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 w ust. 1 pkt 4k otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 4k"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2003/2124",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "1999-06-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 1"
+    },
+    {
+     "effective": "1999-06-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 2"
+    },
+    {
+     "effective": "1999-06-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 wyrazy „zapewnia prezydium sejmiku samorządowego” zastępuje się wyrazami „zapewniają przewodniczący sejmików województw oraz przewodniczący rad powiatów i rad gmin”;",
+     "status": "ok",
+     "target": "art. 22 ust. 4"
+    },
+    {
+     "effective": "1999-06-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 5;",
+     "status": "ok",
+     "target": "art. 22 ust. 5"
+    },
+    {
+     "effective": "1999-06-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 6 wyrazy „przepis ust. 5” zastępuje się wyrazami „przepisy ust. 1-4”.",
+     "status": "ok",
+     "target": "art. 22 ust. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1999/527",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

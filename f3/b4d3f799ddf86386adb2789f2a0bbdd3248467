@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2001-10-06",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „Osoby fizyczne i spółki cywilne osób fizycznych” zastępuje się wyrazami „Osoby fizyczne, spółki cywilne osób fizycznych, spółki jawne osób fizycznych oraz spółki partnerskie”,",
+     "status": "ok",
+     "target": "art. 24a ust. 1"
+    },
+    {
+     "effective": "2001-10-06",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 wyrazy „osób fizycznych i spółek cywilnych osób fizycznych” zastępuje się wyrazami „osób fizycznych, spółek cywilnych osób fizycznych, spółek jawnych osób fizycznych oraz spółek partnerskich”,",
+     "status": "ok",
+     "target": "art. 24a ust. 4"
+    },
+    {
+     "effective": "2001-10-06",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 wyrazy „Osoba fizyczna lub spółka cywilna osób fizycznych” zastępuje się wyrazami „Osoba fizyczna, spółka cywilna osób fizycznych, spółka jawna osób fizycznych lub spółka partnerska”.",
+     "status": "ok",
+     "target": "art. 24a ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/1117",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

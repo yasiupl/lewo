@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1981-09-30",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 134 (szukano: art. 134 § 1)",
+     "ref": "Art. 17 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 134 § 1 kwotę „50 zł” zastępuje się kwotą „200 zł”.",
+     "status": "conflict",
+     "target": "art. 134 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'kwoty \\x000\\x00 zastępuje się kwotami \\x001\\x00'",
+     "ref": "Art. 17 pkt 1",
+     "text": "w art. 132 § 1 i 2 kwoty „500 zł” zastępuje się kwotami „2.000 zł”,"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1981/124",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2005-03-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16b",
+     "ref": "Art. 55",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 23 w ust. 1 po pkt 16a dodaje się pkt 16b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2005-03-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 19b",
+     "ref": "Art. 56",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16 w ust. 1 po pkt 19a dodaje się pkt 19b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/202",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

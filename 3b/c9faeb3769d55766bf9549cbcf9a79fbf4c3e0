@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1982/84": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1996-07-14",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie trzecie",
+     "ref": "Art. 51 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 zdanie trzecie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 11",
+     "reason": "brak formuły dla: 'dodaje się na końcu zdanie w brzmieniu:'",
+     "ref": "Art. 51 pkt 2",
+     "text": "w ust. 3 dodaje się na końcu zdanie w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1996/350",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

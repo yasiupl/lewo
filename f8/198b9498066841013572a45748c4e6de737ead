@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1999-01-14",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 50",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1998/1112",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,279 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 65 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 54 kropkę zastępuje się przecinkiem i dodaje się pkt 55 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 54"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 55",
+     "ref": "Art. 65 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 54 kropkę zastępuje się przecinkiem i dodaje się pkt 55 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 65 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 65 pkt 2 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 11 w pkt 6 kropkę zastępuje się przecinkiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26a ust. 11 pkt 6"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 65 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 11 w pkt 6 kropkę zastępuje się przecinkiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26a ust. 11"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 65 pkt 2 lit. d",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w ust. 13 w pkt 1 i w ust. 14 w pkt 1 wyrazy „ust. 11 pkt 2-6” zastępuje się wyrazami „ust. 11 pkt 2-7”,",
+     "status": "ok",
+     "target": "art. 26a ust. 13 pkt 1"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 65 pkt 2 lit. d",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w ust. 13 w pkt 1 i w ust. 14 w pkt 1 wyrazy „ust. 11 pkt 2-6” zastępuje się wyrazami „ust. 11 pkt 2-7”,",
+     "status": "ok",
+     "target": "art. 26a ust. 14 pkt 1"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 65 pkt 2 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 18 wyrazy „1997 r.” zastępuje się wyrazami „1998 r.”,",
+     "status": "ok",
+     "target": "art. 26a ust. 18"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 65 pkt 2 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 19 wyrazy „1998 r.” zastępuje się wyrazami „1999 r.”,",
+     "status": "ok",
+     "target": "art. 26a ust. 19"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 65 pkt 2 lit. g",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 25 wyrazy „we wstępnym rocznym” zastępuje się wyrazami „w rocznym”,",
+     "status": "ok",
+     "target": "art. 26a ust. 25"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 26a ust. 9 pkt 2",
+     "reason": "brak formuły dla: 'dodaje się nową lit. a) w brzmieniu:'",
+     "ref": "Art. 65 pkt 2 lit. a tiret pierwsze",
+     "text": "dodaje się nową lit. a) w brzmieniu:"
+    },
+    {
+     "context": "art. 26a ust. 9 pkt 2",
+     "reason": "brak formuły dla: 'dotychczasowe lit. a) i b) otrzymują oznaczenie lit. b) i c)'",
+     "ref": "Art. 65 pkt 2 lit. a tiret drugie",
+     "text": "dotychczasowe lit. a) i b) otrzymują oznaczenie lit. b) i c),"
+    },
+    {
+     "context": "art. 26a",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00, a wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00'",
+     "ref": "Art. 65 pkt 2 lit. b",
+     "text": "w ust. 9 w pkt 3 wyrazy „w pkt 2 lit. a)” zastępuje się wyrazami „w pkt 2 lit. a) lub b)”, a wyrazy „niż 3%” zastępuje się wyrazami „niż odpowiednio 2% lub 3%”,"
+    },
+    {
+     "context": "art. 26a",
+     "reason": "brak formuły dla: 'wyraz \\x000\\x00 zastępuje się przecinkiem, a po wyrazie wypoczynek” dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 65 pkt 2 lit. h",
+     "text": "w ust. 28 w pkt 3 wyraz „oraz” zastępuje się przecinkiem, a po wyrazie wypoczynek” dodaje się wyrazy „oraz zbiórka, skup i segregacja odpadów”."
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 9,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 27 (szukano: art. 17 ust. 1 pkt 27)",
+     "ref": "Art. 66 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 27 kropkę zastępuje się przecinkiem i dodaje się pkt 28 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 17 ust. 1 pkt 27"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 17 ust. 1 pkt 27",
+     "ref": "Art. 66 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 27 kropkę zastępuje się przecinkiem i dodaje się pkt 28 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 66 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 18a (szukano: art. 18a ust. 1 pkt 2)",
+     "ref": "Art. 66 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 2 wyrazy „ust. 17 pkt 2” zastępuje się wyrazami „ust. 19 pkt 2”,",
+     "status": "conflict",
+     "target": "art. 18a ust. 1 pkt 2"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_punct",
+     "message": "brak jednostki art. 18a (szukano: art. 18a ust. 10 pkt 6)",
+     "ref": "Art. 66 pkt 2 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 10 w pkt 6 kropkę zastępuje się przecinkiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 18a ust. 10 pkt 6"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 18a (szukano: art. 18a ust. 10)",
+     "ref": "Art. 66 pkt 2 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 10 w pkt 6 kropkę zastępuje się przecinkiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 18a ust. 10"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 18a (szukano: art. 18a ust. 12 pkt 1)",
+     "ref": "Art. 66 pkt 2 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 12 w pkt 1 wyrazy „ust. 10 pkt 2-6” zastępuje się wyrazami „ust. 10 pkt 2-7”,",
+     "status": "conflict",
+     "target": "art. 18a ust. 12 pkt 1"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 18a (szukano: art. 18a ust. 17 pkt 1)",
+     "ref": "Art. 66 pkt 2 lit. f tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyrazy „1997 r.” zastępuje się wyrazami „1998 r.”,",
+     "status": "conflict",
+     "target": "art. 18a ust. 17 pkt 1"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 18a (szukano: art. 18a ust. 17 pkt 2)",
+     "ref": "Art. 66 pkt 2 lit. f tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 wyrazy „1998 r.” zastępuje się wyrazami „1999 r.”,",
+     "status": "conflict",
+     "target": "art. 18a ust. 17 pkt 2"
+    },
+    {
+     "effective": "1998-01-01",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 18a (szukano: art. 18a ust. 17 pkt 3)",
+     "ref": "Art. 66 pkt 2 lit. f tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 wyrazy „1999 r.” zastępuje się wyrazami „2000 r.”,",
+     "status": "conflict",
+     "target": "art. 18a ust. 17 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 18a ust. 8 pkt 2",
+     "reason": "brak formuły dla: 'dodaje się nową lit. a) w brzmieniu:'",
+     "ref": "Art. 66 pkt 2 lit. b tiret pierwsze",
+     "text": "dodaje się nową lit. a) w brzmieniu:"
+    },
+    {
+     "context": "art. 18a ust. 8 pkt 2",
+     "reason": "brak formuły dla: 'dotychczasowe lit. a) i b) otrzymują oznaczenie lit. b) i c)'",
+     "ref": "Art. 66 pkt 2 lit. b tiret drugie",
+     "text": "dotychczasowe lit. a) i b) otrzymują oznaczenie lit. b) i c),"
+    },
+    {
+     "context": "art. 18a",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00, a wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00'",
+     "ref": "Art. 66 pkt 2 lit. c",
+     "text": "w ust. 8 w pkt 3 wyrazy „w pkt 2 lit. a)” zastępuje się wyrazami „w pkt 2 lit. a) lub b)”, a wyrazy „niż 4%” zastępuje się wyrazami „niż odpowiednio 2% lub 4%”,"
+    },
+    {
+     "context": "art. 18a",
+     "reason": "brak formuły dla: 'wyraz \\x000\\x00 zastępuje się przecinkiem, a po wyrazie \\x001\\x00 dodaje się wyrazy \\x002\\x00'",
+     "ref": "Art. 66 pkt 2 lit. g",
+     "text": "w ust. 28 w pkt 3 wyraz „oraz” zastępuje się przecinkiem, a po wyrazie „wypoczynek” dodaje się wyrazy „oraz zbiórka, skup i segregacja odpadów”."
+    }
+   ]
+  }
+ },
+ "eli": "DU/1997/592",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

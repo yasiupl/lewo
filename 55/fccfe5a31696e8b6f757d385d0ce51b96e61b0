@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2001-06-30",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 17 w ust. 1 w pkt 4p skreśla się wyrazy „Krajowego Związku Kas Chorych i”.",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 4p"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/1324",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

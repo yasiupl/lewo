@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2000-07-01",
+     "kind": "renumber",
+     "message": "brak jednostki art. 3934 (szukano: art. 3934)",
+     "ref": "Art. 2",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 3934 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 3934"
+    },
+    {
+     "effective": "2000-07-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 3934 (szukano: art. 3934)",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3934 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 3934"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/552",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1997-08-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 26",
+     "ref": "Art. 28",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 na końcu pkt 25 kropkę zastępuje się przecinkiem oraz dodaje pkt 26 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'na końcu pkt 25 kropkę zastępuje się przecinkiem'",
+     "ref": "Art. 28",
+     "text": "w art. 17 w ust. 1 na końcu pkt 25 kropkę zastępuje się przecinkiem oraz dodaje pkt 26 w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1997/44",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2000-01-01",
+     "kind": "insert_text",
+     "message": "nie znaleziono kotwicy „w drodze rozporządzenia,”",
+     "ref": "Art. 22 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 30 po wyrazach „w drodze rozporządzenia,” dodaje się wyrazy „a także wpłat przedsiębiorców, prowadzących działalność gospodarczą w dziedzinie turystyki, wypoczynku, sportu i rekreacji, na rzecz Polskiej Organizacji Turystycznej,”;",
+     "status": "conflict",
+     "target": "art. 23 ust. 1 pkt 30"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 22 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2000-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 23 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 6 w ust. 1 w pkt 13 kropkę zastępuje się przecinkiem oraz dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 13"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14",
+     "ref": "Art. 23 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 w pkt 13 kropkę zastępuje się przecinkiem oraz dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    },
+    {
+     "effective": "2000-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 23 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 14 po wyrazach „podatkową grupę kapitałową,” dodaje się wyrazy „a także wpłat na rzecz Polskiej Organizacji Turystycznej,”",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 14"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 16",
+     "reason": "brak formuły dla: 'dodaje się ust. 8 w brzmieniu: Rozdział 6 | Przepisy przejściowe i końcowe'",
+     "ref": "Art. 23 pkt 2 lit. b",
+     "text": "dodaje się ust. 8 w brzmieniu: Rozdział 6 | Przepisy przejściowe i końcowe"
+    }
+   ]
+  }
+ },
+ "eli": "DU/1999/689",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2002-08-12",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 121 w § 5 wyrazy „ustalonej i ogłoszonej przez Prezesa Urzędu Mieszkalnictwa i Rozwoju Miast” zastępuje się wyrazami „ogłoszonej przez Prezesa Głównego Urzędu Statystycznego”.",
+     "status": "ok",
+     "target": "art. 121 § 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/1090",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

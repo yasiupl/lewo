@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2003/1849",
+     "failed": [],
+     "ok": 9,
+     "ops": 9
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-06-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 35",
+     "ref": "Art. 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 34 dodaje się pkt 35 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/820",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

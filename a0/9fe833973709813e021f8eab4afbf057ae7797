@@ -1,0 +1,52 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po wyrazie \\x000\\x00 wyraz \\x001\\x00 zastępuje się wyrazami \\x002\\x00'",
+     "ref": "Art. 2 pkt 3",
+     "text": "w art. 78 po wyrazie „sądu” wyraz „nie” zastępuje się wyrazami „pierwszej instancji”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po wyrazie \\x000\\x00 dodaje się wyrazy \\x001\\x00, a wyraz \\x002\\x00 zastępuje się wyrazem \\x003\\x00'",
+     "ref": "Art. 3 pkt 6",
+     "text": "w art. 66 po wyrazie „sądu” dodaje się wyrazy „drugiej instancji”, a wyraz „rewizja” zastępuje się wyrazem „kasacja”."
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'skreśla się art. XII i XIII'",
+     "ref": "Art. 5",
+     "text": "skreśla się art. XII i XIII."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "1996-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 88.",
+     "status": "ok",
+     "target": "art. 88"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1996/189",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

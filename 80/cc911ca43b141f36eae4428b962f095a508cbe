@@ -1,0 +1,125 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 65 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 65"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 110 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 110"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "insert_unit",
+     "message": "dodano § 20",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 115 dodaje się § 20 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 115"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 258 (szukano: art. 258)",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 258 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 258"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 264 (szukano: art. 264 § 3)",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 264 § 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 264 § 3"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 264",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 264 dodaje się art. 264a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się Oddział 13 w brzmieniu:'",
+     "ref": "Art. 3 pkt 2",
+     "text": "w rozdziale X dodaje się Oddział 13 w brzmieniu:"
+    }
+   ]
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2004-05-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 253 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 253"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 589b, art. 589c, art. 589d, art. 589e, art. 589f",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w rozdziale 62 po art. 589a dodaje się art. 589b-589f w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/889",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

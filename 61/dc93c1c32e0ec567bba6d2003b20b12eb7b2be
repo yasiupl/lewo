@@ -1,0 +1,669 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2002/1089",
+     "failed": [
+      "Art. 4 pkt 4 lit. b: insert_text art. 24 ust. 2",
+      "Art. 4 pkt 4 lit. c: insert_text art. 24 ust. 3",
+      "Art. 4 pkt 4 lit. d: insert_unit art. 24"
+     ],
+     "ok": 4,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 36",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 8a w § 2 wyrazy „zarządem gminy” zastępuje się wyrazami „wójtem (burmistrzem, prezydentem miasta)”.",
+     "status": "ok",
+     "target": "art. 8a § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/679": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2002/1089",
+     "failed": [
+      "Art. 4 pkt 4 lit. b: insert_text art. 24 ust. 2",
+      "Art. 4 pkt 4 lit. c: insert_text art. 24 ust. 3",
+      "Art. 4 pkt 4 lit. d: insert_unit art. 24"
+     ],
+     "ok": 4,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 76 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 6"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 76 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 76 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 12 w ust. 7 wyrazy „oraz wojewodów i wicewojewodów” zastępuje się wyrazami „, wojewodów, wicewojewodów, marszałków województw, starostów oraz wójtów (burmistrzów, prezydentów miast)”.",
+     "status": "ok",
+     "target": "art. 12 ust. 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 5",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00 oraz kropkę na końcu zastępuje się przecinkiem'",
+     "ref": "Art. 76 pkt 2 lit. a",
+     "text": "w pkt 2 po wyrazach „w art. 2 pkt 5-10” dodaje się wyrazy „, z zastrzeżeniem pkt 3,” oraz kropkę na końcu zastępuje się przecinkiem,"
+    }
+   ]
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2002/1089",
+     "failed": [
+      "Art. 4 pkt 4 lit. b: insert_text art. 24 ust. 2",
+      "Art. 4 pkt 4 lit. c: insert_text art. 24 ust. 3",
+      "Art. 4 pkt 4 lit. d: insert_unit art. 24"
+     ],
+     "ok": 4,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 79 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 66 w § 2 wyraz „zarządem” zastępuje się wyrazami „organem wykonawczym”.",
+     "status": "ok",
+     "target": "art. 66 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'użyte w różnych przypadkach i liczbach w art. 13 w § 1 w pkt 1 i 3, w art. 19 w pkt 4, w art. 130 w § 4, w art. 132 w § 1 i w § 2 w pkt 1, w art. 283 w § 1 w pkt 2 oraz w art. 294 w § 1 w pkt 2 wyrazy \\x000\\x00 zastępuje się użytymi w odpowiednich przypadkach i liczbach wyrazami \\x001\\x00'",
+     "ref": "Art. 79 pkt 1",
+     "text": "użyte w różnych przypadkach i liczbach w art. 13 w § 1 w pkt 1 i 3, w art. 19 w pkt 4, w art. 130 w § 4, w art. 132 w § 1 i w § 2 w pkt 1, w art. 283 w § 1 w pkt 2 oraz w art. 294 w § 1 w pkt 2 wyrazy „przewodniczący zarządu jednostki samorządu terytorialnego” zastępuje się użytymi w odpowiednich przypadkach i liczbach wyrazami „wójt, burmistrz (prezydent miasta), starosta, marszałek województwa”;"
+    }
+   ]
+  },
+  "DU/2000/985": {
+   "conflict": 1,
+   "fuzzy": 1,
+   "ok": 45,
+   "ops": 47,
+   "patched_by": [
+    {
+     "eli": "DU/2002/1089",
+     "failed": [
+      "Art. 4 pkt 4 lit. b: insert_text art. 24 ust. 2",
+      "Art. 4 pkt 4 lit. c: insert_text art. 24 ust. 3",
+      "Art. 4 pkt 4 lit. d: insert_unit art. 24"
+     ],
+     "ok": 4,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-08-04",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 1 w ust. 2 skreśla się wyrazy „rozdziałów 2, 3 oraz 6-9”;",
+     "status": "ok",
+     "target": "art. 1 ust. 2"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 87 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b, ust. 1c",
+     "ref": "Art. 87 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 1a-1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 87 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "w art. 8 skreśla się pkt 2;",
+     "status": "ok",
+     "target": "art. 8 pkt 2"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_text",
+     "message": "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję",
+     "ref": "Art. 87 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 9 w ust. 1 kropkę na końcu zastępuje się przecinkiem oraz dodaje się wyrazy „z zastrzeżeniem art. 5 ust. 1c.”;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 10 w ust. 2 i 3, w art. 21 oraz w art. 27 wyrazy „w okresie między 30 a 40 dniem” zastępuje się wyrazami „najpóźniej w 50 dniu”;",
+     "status": "ok",
+     "target": "art. 10 ust. 2"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 10 w ust. 2 i 3, w art. 21 oraz w art. 27 wyrazy „w okresie między 30 a 40 dniem” zastępuje się wyrazami „najpóźniej w 50 dniu”;",
+     "status": "ok",
+     "target": "art. 10 ust. 3"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 10 w ust. 2 i 3, w art. 21 oraz w art. 27 wyrazy „w okresie między 30 a 40 dniem” zastępuje się wyrazami „najpóźniej w 50 dniu”;",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 10 w ust. 2 i 3, w art. 21 oraz w art. 27 wyrazy „w okresie między 30 a 40 dniem” zastępuje się wyrazami „najpóźniej w 50 dniu”;",
+     "status": "ok",
+     "target": "art. 27"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 87 pkt 7 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 po wyrazie „terytorialnego” dodaje się wyrazy „, a w gminie wójta (burmistrza, prezydenta miasta),”",
+     "status": "ok",
+     "target": "art. 12 ust. 1"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 87 pkt 7 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 po wyrazie „terytorialnego” dodaje się wyrazy „, a w gminie wójt (burmistrz, prezydent miasta),”",
+     "status": "ok",
+     "target": "art. 12 ust. 3"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 87 pkt 7 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 5"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 87 pkt 7 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 6"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 87 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 1"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 87 pkt 10 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w zdaniu pierwszym kropkę na końcu zastępuje się przecinkiem oraz dodaje się wyrazy „a w gminie wójtowi (burmistrzowi, prezydentowi miasta).”,",
+     "status": "ok",
+     "target": "art. 15 ust. 1"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_text",
+     "message": "wstawiono 2×",
+     "ref": "Art. 87 pkt 10 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w zdaniu drugim po wyrazie „terytorialnego” dodaje się wyrazy „, a w gminie wójt (burmistrz, prezydent miasta),”;",
+     "status": "fuzzy",
+     "target": "art. 15 ust. 1"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 87 pkt 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 16 w ust. 1 po wyrazie „terytorialnego” dodaje się wyrazy „, a w gminie wójt (burmistrz, prezydent miasta),”;",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 87 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 w ust. 2 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 2"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 13",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 18 wyrazy „przewodniczącemu zarządu tej jednostki” zastępuje się wyrazami „organowi określonemu w art. 12 ust. 1”;",
+     "status": "ok",
+     "target": "art. 18"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1",
+     "ref": "Art. 87 pkt 14",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 19 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2",
+     "ref": "Art. 87 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 19 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 87 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 20 dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 87 pkt 16",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 23 w ust. 1 po wyrazie „referendum” dodaje się wyrazy „z inicjatywy mieszkańców”;",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 87 pkt 17",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 24 po wyrazie „wniosku” dodaje się wyraz „mieszkańców”;",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_unit",
+     "message": "dodano art. 24a, art. 24b",
+     "ref": "Art. 87 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się art. 24a i 24b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 87 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 3"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 87 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 28 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 2"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 87 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 29 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 3"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 22",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 34 w ust. 6 wyrazy „Zarząd gminy” zastępuje się wyrazami „Wójt (burmistrz, prezydent miasta)”;",
+     "status": "ok",
+     "target": "art. 34 ust. 6"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 87 pkt 23 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 4"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 87 pkt 23 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 87 pkt 24 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 ust. 1"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 87 pkt 24 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 ust. 4"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 87 pkt 26",
+     "rule": "uchylenie",
+     "source_text": "w art. 42 skreśla się ust. 2 i 3;",
+     "status": "ok",
+     "target": "art. 42 ust. 2"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 87 pkt 26",
+     "rule": "uchylenie",
+     "source_text": "w art. 42 skreśla się ust. 2 i 3;",
+     "status": "ok",
+     "target": "art. 42 ust. 3"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_unit",
+     "message": "dodano art. 43a",
+     "ref": "Art. 87 pkt 27",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się art. 43a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 28 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w zdaniu drugim wyraz „zarządowi” zastępuje się wyrazami „organowi wykonawczemu”,",
+     "status": "ok",
+     "target": "art. 44 ust. 1"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 28 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyraz „Zarząd” zastępuje się wyrazami „Organ wykonawczy”;",
+     "status": "ok",
+     "target": "art. 44 ust. 2"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 87 pkt 29 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 3;",
+     "status": "ok",
+     "target": "art. 49 ust. 3"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 87 pkt 30",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 50 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 50 ust. 1"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 31",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 51 wyraz „Zarząd” zastępuje się wyrazami „Organ wykonawczy”;",
+     "status": "ok",
+     "target": "art. 51"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 87 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 58 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 58 ust. 2"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 87 pkt 33",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 61 w ust. 3 po wyrazie „terytorialnego” dodaje się wyrazy „, a w gminie wójtowi (burmistrzowi, prezydentowi miasta),”;",
+     "status": "ok",
+     "target": "art. 61 ust. 3"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 34",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 62 w ust. 1 skreśla się wyrazy „i 3”;",
+     "status": "ok",
+     "target": "art. 62 ust. 1"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 35",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 64 wyrazy „organ właściwy do przeprowadzenia referendum” zastępuje się wyrazami „komisarz wyborczy”;",
+     "status": "ok",
+     "target": "art. 64"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 36",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 65 wyrazy „organ stanowiący” zastępuje się wyrazami „właściwy organ”;",
+     "status": "ok",
+     "target": "art. 65"
+    },
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 87 pkt 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 67 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 5",
+     "reason": "brak formuły dla: 'w zdaniu wstępnym oraz w pkt 2 skreśla się wyraz \\x000\\x00'",
+     "ref": "Art. 87 pkt 3 lit. b",
+     "text": "w ust. 2 w zdaniu wstępnym oraz w pkt 2 skreśla się wyraz „stanowiącego”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'kropkę na końcu zastępuje się przecinkiem'",
+     "ref": "Art. 87 pkt 5",
+     "text": "w art. 9 w ust. 1 kropkę na końcu zastępuje się przecinkiem oraz dodaje się wyrazy „z zastrzeżeniem art. 5 ust. 1c.”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: ', w tytułach rozdziałów 4 i 5, w art. 22 w ust. 1, w art. 45, 52 w ust. 2, w art. 63 w ust. 4 oraz w art. 66 w ust. 3 skreśla się wyraz \\x000\\x00'",
+     "ref": "Art. 87 pkt 8",
+     "text": "w art. 13 w ust. 3, w tytułach rozdziałów 4 i 5, w art. 22 w ust. 1, w art. 45, w art. 52 w ust. 2, w art. 63 w ust. 4 oraz w art. 66 w ust. 3 skreśla się wyraz „stanowiącego”;"
+    },
+    {
+     "context": "art. 15 ust. 1",
+     "reason": "brak formuły dla: 'kropkę na końcu zastępuje się przecinkiem'",
+     "ref": "Art. 87 pkt 10 lit. a",
+     "text": "w zdaniu pierwszym kropkę na końcu zastępuje się przecinkiem oraz dodaje się wyrazy „a w gminie wójtowi (burmistrzowi, prezydentowi miasta).”,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w zdaniach pierwszym i drugim wyraz \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 87 pkt 25",
+     "text": "w art. 41 w ust. 1 oraz w ust. 2 w zdaniach pierwszym i drugim wyraz „zarząd” zastępuje się wyrazami „organ wykonawczy”;"
+    },
+    {
+     "context": "art. 49",
+     "reason": "brak formuły dla: 'oraz w ust. 4 w pkt 1 skreśla się wyraz \\x000\\x00'",
+     "ref": "Art. 87 pkt 29 lit. a",
+     "text": "w ust. 2 w pkt 1 oraz w ust. 4 w pkt 1 skreśla się wyraz „stanowiącego”,"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2002/984",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

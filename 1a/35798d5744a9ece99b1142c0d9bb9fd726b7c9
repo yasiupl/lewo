@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w § 1 w pkt 4 kropkę na końcu zdania zastępuje się przecinkiem oraz dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'kropkę na końcu zdania zastępuje się przecinkiem'",
+     "ref": "Art. 20",
+     "text": "w art. 2 w § 1 w pkt 4 kropkę na końcu zdania zastępuje się przecinkiem oraz dodaje się pkt 5 w brzmieniu:"
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4x",
+     "ref": "Art. 21",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 4w dodaje się pkt 4x w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/1672",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

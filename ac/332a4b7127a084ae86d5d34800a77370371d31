@@ -1,0 +1,407 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 8 w § 1 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 8 § 1 pkt 6"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 64 w § 1 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64 § 1 pkt 6"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 5 (szukano: art. 110 § 5)",
+     "ref": "Art. 9 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 110 § 5 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 110 § 5"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 110w § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 110w § 5"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 115 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 § 2"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 168d § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 168d § 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 168e § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 168e § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 2,
+     "refs": [
+      "Art. 22"
+     ],
+     "target": "ustawie z dnia 27 lipca 2002 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz o zmianie niektórych innych ustaw (Dz. U. Nr 141, poz. 1182)"
+    }
+   ],
+   "ok": 20,
+   "ops": 20,
+   "results": [
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 6a wyrazy „trzykrotności najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „2 280 zł”,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 6a"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 17 wyrazy „trzykrotnego najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „kwoty 2 280 zł”,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 17"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 1 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 26 w lit. b wyrazy „trzykrotności najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „kwoty 2 280 zł”,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 26 lit. b"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 1 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 32b wyrazy „stanowiącej trzykrotność najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „2 280 zł”,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 32b"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 1 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 40b wyrazy „połowy najniższego wynagrodzenia za pracę ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „kwoty 380 zł”,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 40b"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 1 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 68 wyrazy „najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „760 zł”,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 68"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 1 lit. g",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 78 w lit. b wyrazy „najniższego wynagrodzenia za pracę ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „kwoty 760 zł”,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 78 lit. b"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 1 lit. h",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 88 wyrazy „trzykrotności najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „kwoty 2 280 zł”,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 88"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 1 lit. i",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 92 wyrazy „trzykrotności najniższego wynagrodzenia za pracę ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „kwoty 2 280 zł”;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 92"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 2 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 7 wyrazy „trzykrotności najniższego wynagrodzenia za pracę ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „2 280 zł”,",
+     "status": "ok",
+     "target": "art. 26 ust. 7a pkt 7"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 2 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 12 wyrazy „odpowiadającą 20% najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „152 zł”,",
+     "status": "ok",
+     "target": "art. 26 ust. 7a pkt 12"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7e wyrazy „dwunastokrotności kwoty najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „kwoty 9 120 zł”;",
+     "status": "ok",
+     "target": "art. 26 ust. 7e"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a",
+     "ref": "Art. 14 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 3 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 6 wyrazy „ust. 4 i 5” zastępuje się wyrazami „ust. 4, 5 i 5a”,",
+     "status": "ok",
+     "target": "art. 27 ust. 6"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 3 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 7"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. b wyrazy „stanowiącej trzykrotność najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „2 280 zł”,",
+     "status": "ok",
+     "target": "art. 27a ust. 3 pkt 1 lit. b"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 4 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. c wyrazy „najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „760 zł”,",
+     "status": "ok",
+     "target": "art. 27a ust. 3 pkt 1 lit. c"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 4 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. d wyrazy „stanowiącej trzykrotność najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „2 280 zł”;",
+     "status": "ok",
+     "target": "art. 27a ust. 3 pkt 1 lit. d"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 27c ust. 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 27c ust. 6"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 27c ust. 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 27c ust. 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 20 pkt 1 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 7 wyrazy „trzykrotności najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „2 280 zł”,",
+     "status": "ok",
+     "target": "art. 11 ust. 3 pkt 7"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 20 pkt 1 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 12 wyrazy „odpowiadającą 20% najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów, za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „152 zł”,",
+     "status": "ok",
+     "target": "art. 11 ust. 3 pkt 12"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 20 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 wyrazy „dwunastokrotności kwoty najniższego wynagrodzenia za pracę, ogłaszanego na podstawie odrębnych przepisów za grudzień roku poprzedzającego rok podatkowy” zastępuje się wyrazami „kwoty 9 120 zł”,",
+     "status": "ok",
+     "target": "art. 11 ust. 7"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10",
+     "ref": "Art. 20 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53 ust. 6"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53 ust. 7"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 17",
+     "ref": "Art. 20 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 17 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1",
+     "ref": "Art. 20 pkt 3",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 55 dotychczasową treść oznacza się jako ust. 1 i dodaje ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 55"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2",
+     "ref": "Art. 20 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 55 dotychczasową treść oznacza się jako ust. 1 i dodaje ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 55"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/1679",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

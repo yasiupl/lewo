@@ -1,0 +1,66 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2001-02-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 45 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "effective": "2001-02-04",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 228 (szukano: art. 228)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 228 dodaje się § 6 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 228"
+    },
+    {
+     "effective": "2001-02-04",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 229 (szukano: art. 229)",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 229 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 229"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'rozdział 66 otrzymuje brzmienie:'",
+     "ref": "Art. 2",
+     "text": "rozdział 66 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: ') po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 5",
+     "text": "w art. 105 w ust. 1 w pkt 2 w lit. b) po wyrazach „lub karnym skarbowym” dodaje się wyrazy „albo w związku z wykonaniem wniosku o udzielenie pomocy prawnej, pochodzącego od państwa obcego, które na mocy ratyfikowanej umowy międzynarodowej wiążącej Rzeczpospolitą Polską ma prawo występować o udzielenie informacji objętych tajemnicą bankową”."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2000/1027",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

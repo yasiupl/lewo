@@ -1,0 +1,137 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2002/2052",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2003/2256",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/2261",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    }
+   ],
+   "results": [
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 40 w § 2 wyrazy „Naczelnego Sądu Administracyjnego” zastępuje się wyrazami „sądu administracyjnego”.",
+     "status": "ok",
+     "target": "art. 40 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2002/2052",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2003/2256",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/2261",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    }
+   ],
+   "results": [
+    {
+     "effective": "2004-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 53 pkt 1 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 3 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 171 § 3"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 53 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 171"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 53 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 233 skreśla się § 3;",
+     "status": "ok",
+     "target": "art. 233 § 3"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 53 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 4"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 53 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 5"
+    },
+    {
+     "effective": "2004-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 53 pkt 3 lit. c",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 6.",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/1271",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

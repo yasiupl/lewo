@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2003-12-09",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 156 (szukano: art. 156 § 1)",
+     "ref": "Art. 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 156 § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 156 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2003/1935",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

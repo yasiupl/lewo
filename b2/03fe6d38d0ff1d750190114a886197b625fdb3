@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2004-02-11",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 147a (szukano: art. 147a)",
+     "ref": "Art. 31",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 147a otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 147a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/95",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

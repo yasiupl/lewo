@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1982/84": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2004-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 176",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 1 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2004-03-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 179 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 115 w § 13 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 115 § 13"
+    },
+    {
+     "effective": "2004-03-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 248 (szukano: art. 248)",
+     "ref": "Art. 179 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 248 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 248"
+    },
+    {
+     "effective": "2004-03-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 249 (szukano: art. 249)",
+     "ref": "Art. 179 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 249 dodaje się pkt 4 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 249"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/219",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

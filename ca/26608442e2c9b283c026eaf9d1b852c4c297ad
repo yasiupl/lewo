@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "jednostka dodana w t.j. DU/2004/2681 (chpt_3-arti_11-pass_4-pint_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 11 ust. 4"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "jednostka dodana w t.j. DU/2004/2681 (chpt_3-arti_11-pass_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 11"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2004/2681",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,105 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 8,
+   "patched_by": [
+    {
+     "eli": "DU/1994/406",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "1993-04-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 46 § 2"
+    },
+    {
+     "effective": "1993-04-29",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 8 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 46"
+    },
+    {
+     "effective": "1993-04-29",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 8 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 66 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 66"
+    },
+    {
+     "effective": "1993-04-29",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „50 000 zł” w art. 76 § 1",
+     "ref": "Art. 8 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 76 w § 1 wyrazy „50 000 zł” zastępuje się wyrazami „trzykrotnej wysokości najniższego wynagrodzenia określonego przez Ministra Pracy i Polityki Socjalnej, obowiązującego w dniu nałożenia grzywny.”,",
+     "status": "conflict",
+     "target": "art. 76 § 1"
+    },
+    {
+     "effective": "1993-04-29",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 8 pkt 4",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 87 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 87"
+    },
+    {
+     "effective": "1993-04-29",
+     "kind": "insert_unit",
+     "message": "dodano § 2, § 3",
+     "ref": "Art. 8 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 87 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 87"
+    },
+    {
+     "effective": "1993-04-29",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 8 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 112 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 112"
+    },
+    {
+     "effective": "1993-04-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 8 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 113.",
+     "status": "ok",
+     "target": "art. 113"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1993/127",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

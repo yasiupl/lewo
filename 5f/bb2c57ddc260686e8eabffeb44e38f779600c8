@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2001/579",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2001-06-22",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 26",
+     "rule": "uchylenie",
+     "source_text": "w art. 213 skreśla się § 3.",
+     "status": "ok",
+     "target": "art. 213 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/580",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

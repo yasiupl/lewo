@@ -1,0 +1,51 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2002-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 22 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 po wyrazach „z ubezpieczenia społecznego” stawia się przecinek i dodaje się wyrazy „a także rent strukturalnych”;",
+     "status": "ok",
+     "target": "art. 34"
+    },
+    {
+     "effective": "2002-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 22 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 10 po wyrazach „z ubezpieczenia społecznego” dodaje się wyrazy „albo rent strukturalnych”.",
+     "status": "ok",
+     "target": "art. 34 ust. 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 34",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00 stawia się przecinek'",
+     "ref": "Art. 22 pkt 1",
+     "text": "w ust. 1 po wyrazach „z ubezpieczenia społecznego” stawia się przecinek i dodaje się wyrazy „a także rent strukturalnych”;"
+    },
+    {
+     "context": "art. 34",
+     "reason": "brak formuły dla: 'w zdaniu wstępnym po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 22 pkt 2",
+     "text": "w ust. 7 w zdaniu wstępnym po wyrazach „emerytur i rent” dodaje się wyrazy „oraz rent strukturalnych”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2001/539",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

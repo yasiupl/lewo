@@ -1,0 +1,241 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "patched_by": [
+    {
+     "eli": "DU/2004/594",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2001-01-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a, pkt 2b",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w § 1 po pkt 2 dodaje się pkt 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 § 1"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 2",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 3 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 3",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 5 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 § 1 pkt 1"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 § 3"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 66a, art. 66b, art. 66c, art. 66d, art. 66e, art. 66f, art. 66g, art. 66h, art. 66i, art. 66j, art. 66k, art. 66l, art. 66ł, art. 66m, art. 66n, art. 66o, art. 66p, art. 66s, art. 66t, art. 66u, art. 66w, art. 66x, art. 66y, art. 66z",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale I po rozdziale 6 dodaje się rozdział 7 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2004/594",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2001-01-15",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 7",
+     "rule": "uchylenie",
+     "source_text": "w art. 15 skreśla się ust. 1c.",
+     "status": "ok",
+     "target": "art. 15 ust. 1c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "patched_by": [
+    {
+     "eli": "DU/2004/594",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2001-01-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 § 1"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 5 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 § 2"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 1 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 5 skreśla się wyrazy „pkt 2”;",
+     "status": "ok",
+     "target": "art. 22 § 5"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 5 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 48 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 48"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 5 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 67 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 67"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 5 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 298 w pkt 7 po wyrazie „ustawach” dodaje się wyrazy „oraz ratyfikowanych umowach międzynarodowych, których stroną jest Rzeczpospolita Polska”;",
+     "status": "ok",
+     "target": "art. 298 pkt 7"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 299 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 2"
+    },
+    {
+     "effective": "2001-01-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 300 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 300"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/1315",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,79 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2002/1089",
+     "failed": [
+      "Art. 4 pkt 4 lit. b: insert_text art. 24 ust. 2",
+      "Art. 4 pkt 4 lit. c: insert_text art. 24 ust. 3",
+      "Art. 4 pkt 4 lit. d: insert_unit art. 24"
+     ],
+     "ok": 4,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 36",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 8a w § 2 wyrazy „zarządem gminy” zastępuje się wyrazami „wójtem (burmistrzem, prezydentem miasta)”.",
+     "status": "ok",
+     "target": "art. 8a § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2002/1089",
+     "failed": [
+      "Art. 4 pkt 4 lit. b: insert_text art. 24 ust. 2",
+      "Art. 4 pkt 4 lit. c: insert_text art. 24 ust. 3",
+      "Art. 4 pkt 4 lit. d: insert_unit art. 24"
+     ],
+     "ok": 4,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-08-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 79 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 66 w § 2 wyraz „zarządem” zastępuje się wyrazami „organem wykonawczym”.",
+     "status": "ok",
+     "target": "art. 66 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'użyte w różnych przypadkach i liczbach w art. 13 w § 1 w pkt 1 i 3, w art. 19 w pkt 4, w art. 130 w § 4, w art. 132 w § 1 i w § 2 w pkt 1, w art. 283 w § 1 w pkt 2 oraz w art. 294 w § 1 w pkt 2 wyrazy \\x000\\x00 zastępuje się użytymi w odpowiednich przypadkach i liczbach wyrazami \\x001\\x00'",
+     "ref": "Art. 79 pkt 1",
+     "text": "użyte w różnych przypadkach i liczbach w art. 13 w § 1 w pkt 1 i 3, w art. 19 w pkt 4, w art. 130 w § 4, w art. 132 w § 1 i w § 2 w pkt 1, w art. 283 w § 1 w pkt 2 oraz w art. 294 w § 1 w pkt 2 wyrazy „przewodniczący zarządu jednostki samorządu terytorialnego” zastępuje się użytymi w odpowiednich przypadkach i liczbach wyrazami „wójt, burmistrz (prezydent miasta), starosta, marszałek województwa”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2002/984",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

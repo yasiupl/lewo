@@ -1,0 +1,233 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2002-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 23 dodaje się § 3a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 23"
+    },
+    {
+     "effective": "2002-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 155a w § 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 155a § 2 pkt 1"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2002-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 30 w ust. 1 w pkt 5 wyrazy „organom Inspekcji Celnej” zastępuje się wyrazami „funkcjonariuszom celnym”.",
+     "status": "ok",
+     "target": "art. 30 ust. 1 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2002-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 12 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2002-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 12 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 299 w § 3 skreśla się pkt 2.",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 15",
+     "reason": "brak formuły dla: 'dotychczasowa treść otrzymuje oznaczenie § 1'",
+     "ref": "Art. 12 pkt 1 lit. a",
+     "text": "dotychczasowa treść otrzymuje oznaczenie § 1,"
+    }
+   ]
+  },
+  "DU/1999/930": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 12,
+   "results": [
+    {
+     "effective": "2002-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 18 pkt 1 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w § 37 skreśla się pkt 4,",
+     "status": "ok",
+     "target": "art. 53 § 37 pkt 4"
+    },
+    {
+     "effective": "2002-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 18 pkt 1 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 skreśla się wyrazy „a jeżeli dochodzenie prowadzi funkcjonariusz Inspekcji Celnej - Generalny Inspektor Celny,”",
+     "status": "ok",
+     "target": "art. 53 § 39 pkt 1"
+    },
+    {
+     "effective": "2002-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 18 pkt 1 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 skreśla się wyrazy „Generalny Inspektor Celny albo”;",
+     "status": "ok",
+     "target": "art. 53 § 39 pkt 3"
+    },
+    {
+     "effective": "2002-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 18 pkt 2 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w § 1 skreśla się pkt 4,",
+     "status": "ok",
+     "target": "art. 118 § 1 pkt 4"
+    },
+    {
+     "effective": "2002-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 18 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 118"
+    },
+    {
+     "effective": "2002-07-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „a w sprawach ujawnionych w zakresie swego działania przez Inspekcję Celną - funkcjonariusz tej Inspekcji,” w art. 133 § 1 pkt 1",
+     "ref": "Art. 18 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 skreśla się wyrazy „a w sprawach ujawnionych w zakresie swego działania przez Inspekcję Celną - funkcjonariusz tej Inspekcji,”",
+     "status": "conflict",
+     "target": "art. 133 § 1 pkt 1"
+    },
+    {
+     "effective": "2002-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 18 pkt 3 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 skreśla się wyrazy „a w tych sprawach ujawnionych w zakresie swego działania przez urząd kontroli skarbowej - inspektor kontroli skarbowej.”,",
+     "status": "ok",
+     "target": "art. 133 § 1 pkt 2"
+    },
+    {
+     "effective": "2002-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 18 pkt 3 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 133 § 1"
+    },
+    {
+     "effective": "2002-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 18 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 150 § 3"
+    },
+    {
+     "effective": "2002-07-01",
+     "kind": "insert_text",
+     "message": "nie znaleziono kotwicy „Agencję Bezpieczeństwa Wewnętrznego”",
+     "ref": "Art. 18 pkt 4 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 po wyrazach „Agencję Bezpieczeństwa Wewnętrznego” dodaje się przecinek i wyrazy „inspektora kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 150 § 4"
+    },
+    {
+     "effective": "2002-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 18 pkt 5 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 skreśla się wyrazy „lub organ Inspekcji Celnej”,",
+     "status": "ok",
+     "target": "art. 179 § 1"
+    },
+    {
+     "effective": "2002-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 18 pkt 5 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 skreśla się wyrazy „lub organ Inspekcji Celnej”.",
+     "status": "ok",
+     "target": "art. 179 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 179",
+     "reason": "brak formuły dla: 'skreśla się użyte dwukrotnie w różnych przypadkach wyrazy \\x000\\x00'",
+     "ref": "Art. 18 pkt 5 lit. b",
+     "text": "w § 3 skreśla się użyte dwukrotnie w różnych przypadkach wyrazy „lub organ Inspekcji Celnej”,"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2002/804",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,145 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2002/820",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2002/1689",
+     "failed": [
+      "Art. 4 pkt 6: repeal_unit art. 63 pkt 9",
+      "Art. 4 pkt 7: replace_unit art. 81 pkt 6"
+     ],
+     "ok": 5,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2002/1923",
+     "failed": [
+      "Art. 1 pkt 3 lit. a: replace_unit art. 81 pkt 6",
+      "Art. 1 pkt 3 lit. b: insert_unit art. 81"
+     ],
+     "ok": 4,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2002/2055",
+     "failed": [
+      "Art. 12: repeal_unit art. 75 ust. 3"
+     ],
+     "ok": 0,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22 w ust. 1c pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 1c pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2002/820",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2002/1689",
+     "failed": [
+      "Art. 4 pkt 6: repeal_unit art. 63 pkt 9",
+      "Art. 4 pkt 7: replace_unit art. 81 pkt 6"
+     ],
+     "ok": 5,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2002/1923",
+     "failed": [
+      "Art. 1 pkt 3 lit. a: replace_unit art. 81 pkt 6",
+      "Art. 1 pkt 3 lit. b: insert_unit art. 81"
+     ],
+     "ok": 4,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2002/2055",
+     "failed": [
+      "Art. 12: repeal_unit art. 75 ust. 3"
+     ],
+     "ok": 0,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-04-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 24 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 6 w ust. 1 skreśla się pkt 8;",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 8"
+    },
+    {
+     "effective": "2002-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 24 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 15 w ust. 1e w pkt 5, w ust. 1f w pkt 2 i w ust. 1g w pkt 2 wyrazy „Urząd Nadzoru nad Funduszami Emerytalnymi” zastępuje się wyrazami „Komisję Nadzoru Ubezpieczeń i Funduszy Emerytalnych”.",
+     "status": "ok",
+     "target": "art. 15 ust. 1e pkt 5"
+    },
+    {
+     "effective": "2002-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 24 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 15 w ust. 1e w pkt 5, w ust. 1f w pkt 2 i w ust. 1g w pkt 2 wyrazy „Urząd Nadzoru nad Funduszami Emerytalnymi” zastępuje się wyrazami „Komisję Nadzoru Ubezpieczeń i Funduszy Emerytalnych”.",
+     "status": "ok",
+     "target": "art. 15 ust. 1f pkt 2"
+    },
+    {
+     "effective": "2002-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 24 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 15 w ust. 1e w pkt 5, w ust. 1f w pkt 2 i w ust. 1g w pkt 2 wyrazy „Urząd Nadzoru nad Funduszami Emerytalnymi” zastępuje się wyrazami „Komisję Nadzoru Ubezpieczeń i Funduszy Emerytalnych”.",
+     "status": "ok",
+     "target": "art. 15 ust. 1g pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/253",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

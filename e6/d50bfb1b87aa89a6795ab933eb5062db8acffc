@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1997/724": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2027-07-28",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 4 w pkt 25 kropkę zastępuje się średnikiem i dodaje się pkt 26 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4 pkt 25"
+    },
+    {
+     "effective": "2027-07-28",
+     "kind": "insert_unit",
+     "message": "dodano pkt 26",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 4 w pkt 25 kropkę zastępuje się średnikiem i dodaje się pkt 26 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4"
+    },
+    {
+     "effective": "2027-07-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 2"
+    },
+    {
+     "effective": "2027-07-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4, ust. 5, ust. 6, ust. 7, ust. 8, ust. 9",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3–9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/1005",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

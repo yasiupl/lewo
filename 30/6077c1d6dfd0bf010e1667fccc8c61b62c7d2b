@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2003-05-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 44 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 39 wyrazy „wydanych przez właściwego ministra w sprawie studiów doktoranckich i stypendiów naukowych” zastępuje się wyrazami „o stopniach naukowych i tytule naukowym oraz o stopniach i tytule w zakresie sztuki”;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 39"
+    },
+    {
+     "effective": "2003-05-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 44 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 40 wyrazy „o tytule naukowym i stopniach naukowych” zastępuje się wyrazami „o stopniach naukowych i tytule naukowym oraz o stopniach i tytule w zakresie sztuki”.",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 40"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2003/595",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

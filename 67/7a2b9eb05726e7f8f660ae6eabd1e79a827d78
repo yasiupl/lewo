@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2003-01-15",
+     "kind": "replace_punct",
+     "message": "„,” → „.”",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 17 po pkt 5 przecinek zastępuje się kropką i uchyla się pkt 6;",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2003-01-15",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 17 po pkt 5 przecinek zastępuje się kropką i uchyla się pkt 6;",
+     "status": "ok",
+     "target": "pkt 6"
+    },
+    {
+     "effective": "2003-01-15",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1000 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1000"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2003-01-15",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26b w ust. 2 w pkt 4 w lit. a po wyrazach „o spółdzielcze” dodaje się wyrazy „własnościowe lub”.",
+     "status": "ok",
+     "target": "art. 26b ust. 2 pkt 4 lit. a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/2058",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

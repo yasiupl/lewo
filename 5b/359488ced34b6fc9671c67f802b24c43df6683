@@ -1,0 +1,44 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2002/976",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2003/450",
+     "failed": [
+      "Art. 7 pkt 2 lit. a: replace_unit art. 8 ust. 5 pkt 2 lit. b",
+      "Art. 7 pkt 2 lit. b: repeal_unit art. 8 ust. 5 pkt 2 lit. g"
+     ],
+     "ok": 0,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-02-13",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 118 (szukano: art. 118 § 2 pkt 2)",
+     "ref": "Art. 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 118 w § 2 w pkt 2 wyrazy „o ograniczonej przydatności do spożycia” zastępuje się wyrazami „warunkowo zdatne do spożycia”.",
+     "status": "conflict",
+     "target": "art. 118 § 2 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/1438",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,785 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 6,
+   "fuzzy": 0,
+   "ok": 63,
+   "ops": 70,
+   "results": [
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 6 w ust. 1 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 6"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 3 kropkę zastępuje się przecinkiem i dodaje pkt 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7 ust. 3 pkt 3"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4, pkt 5",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3 w pkt 3 kropkę zastępuje się przecinkiem i dodaje pkt 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7 ust. 3"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 4"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 5"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 8 ust. 1"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 8 ust. 2"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 8"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 5 lit. c",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 3 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 8 ust. 3"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 wyrazy „ust. 2” zastępuje się wyrazami „ust. 1”,",
+     "status": "ok",
+     "target": "art. 8 ust. 4"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 wyrazy „ust. 2, w terminie do dnia 20 grudnia.” zastępuje się wyrazami „ust. 1, w terminie 30 dni od dnia rozpoczęcia działalności.”;",
+     "status": "ok",
+     "target": "art. 8 ust. 5"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b, ust. 2c",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 9 po ust. 2 dodaje się ust. 2a-2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 1"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 2"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 1"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 4"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 8 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 wyrazy „w ust. 5” zastępuje się wyrazami „w ust. 4 i 5”,",
+     "status": "ok",
+     "target": "art. 11 ust. 7"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7a",
+     "ref": "Art. 1 pkt 8 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7 dodaje się ust. 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 2"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 3"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 6 wyraz „gmin” zastępuje się wyrazami „jednostek samorządu terytorialnego”,",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 6"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6b",
+     "ref": "Art. 1 pkt 9 lit. b tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 6a dodaje się pkt 6b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10a",
+     "ref": "Art. 1 pkt 9 lit. b tiret czwarte",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 10 dodaje się pkt 10a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „zwrotnych” w art. 12 ust. 4 pkt 11",
+     "ref": "Art. 1 pkt 9 lit. b tiret piąte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 11 skreśla się wyraz „zwrotnych”,",
+     "status": "conflict",
+     "target": "art. 12 ust. 4 pkt 11"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1 pkt 9 lit. b tiret szóste",
+     "rule": "zmiana_fragmentu",
+     "source_text": "po pkt 11 kropkę zastępuje się przecinkiem i dodaje pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12",
+     "ref": "Art. 1 pkt 9 lit. b tiret szóste",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 11 kropkę zastępuje się przecinkiem i dodaje pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 14 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 15 w ust. 1b po wyrazach „U ubezpieczycieli kosztem uzyskania przychodów za rok podatkowy są” dodaje się wyrazy „koszty ustalone zgodnie z ust. 1, a także:”;",
+     "status": "ok",
+     "target": "art. 15 ust. 1b"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 12 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 wyrazy „według kursów walut obcych ogłaszanych przez Narodowy Bank Polski z dnia odprawy celnej lub z dnia zakupu w kraju albo z dnia przekazania samochodu do używania i mających zastosowanie przy sprzedaży walut” zastępuje się wyrazami „według kursu średniego ECU ogłaszanego przez Narodowy Bank Polski z dnia przekazania samochodu do używania”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 4"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 5"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13a",
+     "ref": "Art. 1 pkt 12 lit. a tiret czwarte",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 13 dodaje się pkt 13a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 12 lit. a tiret piąte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 21 wyrazy „ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. Nr 137, poz. 926)” zastępuje się wyrazami „Ordynacji podatkowej”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 21"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 12 lit. a tiret szóste",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 30 skreśla się wyrazy „obowiązujących w przedsiębiorstwach państwowych”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 30"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a tiret dziewiąte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 38 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 38"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 38a",
+     "ref": "Art. 1 pkt 12 lit. a tiret dziesiąte",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 38 dodaje się pkt 38a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 12 lit. a tiret 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 49 wyrazy „sprzedaży walut obcych” zastępuje się wyrazami „średniego ECU”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 49"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „obowiązującej w przedsiębiorstwach państwowych” w art. 16 ust. 1 pkt 51",
+     "ref": "Art. 1 pkt 12 lit. a tiret 12",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 51 skreśla się wyrazy „obowiązującej w przedsiębiorstwach państwowych”,",
+     "status": "conflict",
+     "target": "art. 16 ust. 1 pkt 51"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 12 lit. a tiret 13",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 52 po wyrazie „albo” dodaje się wyrazy „bez uzasadnienia”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 52"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 12 lit. a tiret 14",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 54 wyrazy „budżetu gminy” zastępuje się wyrazami „budżetów jednostek samorządu terytorialnego”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 54"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a tiret 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 58 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 58"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 12 lit. a tiret 16",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 59 po wyrazach „(Dz. U. z 1996 r. Nr 11, poz. 62)” skreśla się przecinek,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 59"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_punct",
+     "message": "jednostka już kończy się znakiem „,”",
+     "ref": "Art. 1 pkt 12 lit. a tiret 17",
+     "rule": "zmiana_fragmentu",
+     "source_text": "po pkt 59 kropkę zastępuje się przecinkiem i dodaje się pkt 60-62 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 60, pkt 61, pkt 62",
+     "ref": "Art. 1 pkt 12 lit. a tiret 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 59 kropkę zastępuje się przecinkiem i dodaje się pkt 60-62 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 2 pkt 3"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "brak jednostki ust. 2a (szukano: art. 16 ust. 2a pkt 2)",
+     "ref": "Art. 1 pkt 12 lit. c tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 wyrazy „w ust. 1 pkt 26 lit. b)” zastępuje się wyrazami „w ust. 1 pkt 26 lit. b) i c)”,",
+     "status": "conflict",
+     "target": "art. 16 ust. 2a pkt 2"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6, ust. 7",
+     "ref": "Art. 1 pkt 12 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 6 i 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4g otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 4g"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 13 lit. a tiret trzecie",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 12,",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 12"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. a tiret czwarte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 13 i 14 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 13"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. a tiret czwarte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 13 i 14 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 14"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 17 ust. 1 pkt 32",
+     "ref": "Art. 1 pkt 13 lit. a tiret szóste",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 32 dodaje się pkt 33 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1c pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1c pkt 2"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 14 lit. a tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 4,",
+     "status": "ok",
+     "target": "art. 18 ust. 1 pkt 4"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 1 pkt 14 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18 ust. 1"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 14 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 2-6c;",
+     "status": "ok",
+     "target": "art. 18 ust. 2"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 18a (szukano: art. 18a)",
+     "ref": "Art. 1 pkt 15 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8 dodaje się ust. 8a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 18a"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 18a (szukano: art. 18a)",
+     "ref": "Art. 1 pkt 15 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 21 dodaje się ust. 21a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 18a"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 21 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 17 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „ust. 2a i 3-5” zastępuje się wyrazami „ust. 2a, 3-6”,",
+     "status": "ok",
+     "target": "art. 25 ust. 1"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 17 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 wyrazy „deklaracjach miesięcznych” zastępuje się wyrazami „składanych deklaracjach”,",
+     "status": "ok",
+     "target": "art. 25 ust. 4"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6, ust. 7, ust. 8",
+     "ref": "Art. 1 pkt 17 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 6-8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 18 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „w art. 21 i 22” zastępuje się wyrazami „w art. 21 ust. 1 oraz w art. 22”,",
+     "status": "ok",
+     "target": "art. 26 ust. 1"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "Art. 1 pkt 18 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1a dodaje się ust. 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 18 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „uprawomocnienia się uchwały zgromadzenia członków” zastępuje się wyrazami „podjęcia przez walne zgromadzenie uchwały”;",
+     "status": "ok",
+     "target": "art. 26 ust. 2"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "Art. 1 pkt 19 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1a dodaje się ust. 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 19 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 skreśla się wyrazy „- do zeznania o ostatecznej wysokości dochodu”;",
+     "status": "ok",
+     "target": "art. 27 ust. 2"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 28 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 1"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 21 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "wyrazy „do dnia 31 grudnia 1998 r.” zastępuje się wyrazami „do dnia 31 grudnia 1999 r.”,",
+     "status": "ok",
+     "target": "art. 37 ust. 1"
+    },
+    {
+     "effective": "1999-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 1 pkt 2"
+    }
+   ],
+   "skip": 1,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 1a ust. 2",
+     "reason": "brak formuły dla: ') wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "text": "w pkt 2 w lit. c) wyrazy „o zobowiązaniach podatkowych” zastępuje się wyrazami „Ordynacji podatkowej”,"
+    },
+    {
+     "context": "art. 1a ust. 2",
+     "reason": "brak formuły dla: ') wyraz \\x000\\x00 zastępuje się wyrazem \\x001\\x00'",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "text": "w pkt 3 w lit. b) wyraz „podmiotami” zastępuje się wyrazem „przedsiębiorcami”;"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'część zdania następująca po przepisie lit. c) otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 12 lit. a tiret pierwsze",
+     "text": "w pkt 1 część zdania następująca po przepisie lit. c) otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: ') wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 12 lit. a tiret siódme",
+     "text": "w pkt 37 w lit. a) wyrazy „Minister Finansów na wniosek Krajowej Rady Spółdzielczej” zastępuje się wyrazami „Minister Finansów w drodze rozporządzenia, po zasięgnięciu opinii Krajowej Rady Spółdzielczej,”"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: 'skreśla się lit. b)'",
+     "ref": "Art. 1 pkt 12 lit. a tiret ósme",
+     "text": "w pkt 37 skreśla się lit. b),"
+    },
+    {
+     "context": "art. 16 ust. 2a",
+     "reason": "brak formuły dla: ') po wyrazie \\x000\\x00 dodaje się wyraz \\x001\\x00'",
+     "ref": "Art. 1 pkt 12 lit. c tiret pierwsze",
+     "text": "w pkt 1 w lit. a) po wyrazie „dłużnik” dodaje się wyraz „zmarł”,"
+    },
+    {
+     "context": "art. 17 ust. 1",
+     "reason": "brak formuły dla: ') wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 13 lit. a tiret pierwsze",
+     "text": "w pkt 4a w lit. a) wyrazy „o zobowiązaniach podatkowych” zastępuje się wyrazami „Ordynacji podatkowej”,"
+    },
+    {
+     "context": "art. 17 ust. 1",
+     "reason": "brak formuły dla: 'skreśla się wyrazy \\x000\\x00, a po wyrazie \\x001\\x00 dodaje się wyrazy \\x002\\x00'",
+     "ref": "Art. 1 pkt 13 lit. a tiret piąte",
+     "text": "w pkt 20 skreśla się wyrazy „wniesionych do tych funduszy przez Skarb Państwa”, a po wyrazie „spółek” dodaje się wyrazy „mających siedzibę na terytorium Rzeczypospolitej Polskiej”,"
+    },
+    {
+     "context": "art. 37",
+     "reason": "brak formuły dla: 'kropkę zastępuje się średnikiem i dodaje wyrazy \\x000\\x00. Art. 2. 1. Przepisy art. 1 pkt 4 mają zastosowanie do strat poniesionych przez podatników w roku podatkowym rozpoczynającym się po dniu 31 grudnia 1998 r. 2. Przepisy art. 1 pkt 12 lit. a) tiret czwarte mają zastosowanie do odsetek od dopłat wynikających z uchwał właściwych organów osoby prawnej, podjętych po dniu 31 grudnia 1998 r.; w przypadku podjęcia stosownych uchwał przed dniem 31 grudnia 1998 r., podatnicy, na rzecz których uchwalono dopłatę, są obowiązani, w terminie do dnia 31 stycznia 1999 r., zawiadomić urząd skarbowy właściwy ze względu na siedzibę podatnika o podjęciu stosownej uchwały i przesłać jej kopię. W przeciwnym przypadku przyjmuje się, że uchwała została podjęta po dniu 31 grudnia 1998 r. 3. Podatnicy, którzy zawarli umowy pożyczki (kredytów), o których w art. 1 pkt 12 lit. a) tiret siedemnaste, przed dniem wejścia w życie ustawy - z wyjątkiem podatników, którzy kopię takiej umowy przekazali uprzednio urzędowi skarbowemu i opłacili stosowną opłatę skarbową - są obowiązani, w terminie 30 dni od dnia wejścia w życie ustawy, zawiadomić urzędy skarbowe, właściwe ze względu na siedzibę podatnika, o zawarciu takich umów i przesłać tym urzędom ich wykazy zawierające dane określające strony takiej umowy, wysokość odsetek, zabezpieczenie umowy oraz okres, na jaki umowa została zawarta; w przeciwnym przypadku przyjmuje się, że umowa została zawarta po dniu wejścia w życie ustawy. 4. Podatnicy, którzy przed dniem 1 stycznia 1999 r. ponieśli wydatki na budowę budynku mieszkalnego, z przeznaczeniem znajdujących się w nim lokali mieszkalnych na wynajem, oraz wydatki na zakup działki pod budowę tego budynku i nabyli prawo do odliczeń, na podstawie art. 18 ust. 1 pkt 4 ustawy wymienionej w art. 1 w brzmieniu obowiązującym przed dniem 1 stycznia 1999 r.:'",
+     "ref": "Art. 1 pkt 21 lit. b",
+     "text": "w ust. 4 kropkę zastępuje się średnikiem i dodaje wyrazy „nie dotyczy to przeniesienia własności w wyniku przekształcenia formy prawnej oraz łączenia lub podziału dotychczasowych podatników, dokonywanych na podstawie odrębnych przepisów, z których wynika, że podmiot powstały z przekształcenia, podziału albo łączenia wstępuje we wszystkie prawa i obowiązki podmiotu przekształconego, dzielonego lub łączonego.”. Art. 2. 1. Przepisy art. 1 pkt 4 mają zastosowanie do strat poniesionych przez podatników w roku podatkowym rozpoczynającym się po dniu 31 grudnia 1998 r. 2. Przepisy art. 1 pkt 12 lit. a) tiret czwarte mają zastosowanie do odsetek od dopłat wynikających z uchwał właściwych organów osoby prawnej, podjętych po dniu 31 grudnia 1998 r.; w przypadku podjęcia stosownych uchwał przed dniem 31 grudnia 1998 r., podatnicy, na rzecz których uchwalono dopłatę, są obowiązani, w terminie do dnia 31 stycznia 1999 r., zawiadomić urząd skarbowy właściwy ze względu na siedzibę podatnika o podjęciu stosownej uchwały i przesłać jej kopię. W przeciwnym przypadku przyjmuje się, że uchwała została podjęta po dniu 31 grudnia 1998 r. 3. Podatnicy, którzy zawarli umowy pożyczki (kredytów), o których w art. 1 pkt 12 lit. a) tiret siedemnaste, przed dniem wejścia w życie ustawy - z wyjątkiem podatników, którzy kopię takiej umowy przekazali uprzednio urzędowi skarbowemu i opłacili stosowną opłatę skarbową - są obowiązani, w terminie 30 dni od dnia wejścia w życie ustawy, zawiadomić urzędy skarbowe, właściwe ze względu na siedzibę podatnika, o zawarciu takich umów i przesłać tym urzędom ich wykazy zawierające dane określające strony takiej umowy, wysokość odsetek, zabezpieczenie umowy oraz okres, na jaki umowa została zawarta; w przeciwnym przypadku przyjmuje się, że umowa została zawarta po dniu wejścia w życie ustawy. 4. Podatnicy, którzy przed dniem 1 stycznia 1999 r. ponieśli wydatki na budowę budynku mieszkalnego, z przeznaczeniem znajdujących się w nim lokali mieszkalnych na wynajem, oraz wydatki na zakup działki pod budowę tego budynku i nabyli prawo do odliczeń, na podstawie art. 18 ust. 1 pkt 4 ustawy wymienionej w art. 1 w brzmieniu obowiązującym przed dniem 1 stycznia 1999 r.:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'zachowują prawo do tych odliczeń po dniu 31 grudnia 1998 r., na zasadach określonych w tej ustawie'",
+     "ref": "Art. 1 pkt 1",
+     "text": "zachowują prawo do tych odliczeń po dniu 31 grudnia 1998 r., na zasadach określonych w tej ustawie,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w razie zaistnienia okoliczności powodujących obowiązek zwiększenia dochodu lub zmniejszenia straty - również w przypadku zbycia działki pod budowę tego budynku - dokonują takiego zwiększenia lub zmniejszenia po dniu 31 grudnia 1998 r., w zakresie i na zasadach określonych w tej ustawie. 5. Przepis ust. 4 stosuje się odpowiednio do podatników, którzy w okresie od dnia 1 stycznia 1999 r., nie dłużej jednak niż do dnia 31 grudnia 2001 r., poniosą wydatki na kontynuację budowy tego budynku mieszkalnego, z przeznaczeniem znajdujących się w nim lokali mieszkalnych na wynajem, oraz wydatki na zakup działki pod budowę tego budynku. 6. Zasady, o których mowa w art. 1 pkt 15, mają zastosowanie również do podatników, którzy korzystali z odliczeń od dochodu przed dniem 1 stycznia 1999 r., oraz do podatników, którym przysługuje prawo do odliczeń na podstawie art. 4 ustawy z dnia 27 sierpnia 1997 r. o stosowaniu szczególnych rozwiązań podatkowych w związku z likwidacją skutków powodzi, która miała miejsce w lipcu 1997 r. (Dz. U. Nr 113, poz. 736 i z 1998 r. Nr 94, poz. 593). 7. Przepisy art. 1 pkt 17 mają zastosowanie do rozliczenia podatku dochodowego od dochodu uzyskanego w roku podatkowym rozpoczynającym się po dniu 31 grudnia 1998 r. 8. Przepis art. 21 ust. 2 ustawy wymienionej w art. 1, w brzmieniu obowiązującym do dnia 31 grudnia 1998 r., zachowuje moc obowiązującą w odniesieniu do przychodów wynikających z umów zawartych przed dniem 1 stycznia 1999 r'",
+     "ref": "Art. 1 pkt 2",
+     "text": "w razie zaistnienia okoliczności powodujących obowiązek zwiększenia dochodu lub zmniejszenia straty - również w przypadku zbycia działki pod budowę tego budynku - dokonują takiego zwiększenia lub zmniejszenia po dniu 31 grudnia 1998 r., w zakresie i na zasadach określonych w tej ustawie. 5. Przepis ust. 4 stosuje się odpowiednio do podatników, którzy w okresie od dnia 1 stycznia 1999 r., nie dłużej jednak niż do dnia 31 grudnia 2001 r., poniosą wydatki na kontynuację budowy tego budynku mieszkalnego, z przeznaczeniem znajdujących się w nim lokali mieszkalnych na wynajem, oraz wydatki na zakup działki pod budowę tego budynku. 6. Zasady, o których mowa w art. 1 pkt 15, mają zastosowanie również do podatników, którzy korzystali z odliczeń od dochodu przed dniem 1 stycznia 1999 r., oraz do podatników, którym przysługuje prawo do odliczeń na podstawie art. 4 ustawy z dnia 27 sierpnia 1997 r. o stosowaniu szczególnych rozwiązań podatkowych w związku z likwidacją skutków powodzi, która miała miejsce w lipcu 1997 r. (Dz. U. Nr 113, poz. 736 i z 1998 r. Nr 94, poz. 593). 7. Przepisy art. 1 pkt 17 mają zastosowanie do rozliczenia podatku dochodowego od dochodu uzyskanego w roku podatkowym rozpoczynającym się po dniu 31 grudnia 1998 r. 8. Przepis art. 21 ust. 2 ustawy wymienionej w art. 1, w brzmieniu obowiązującym do dnia 31 grudnia 1998 r., zachowuje moc obowiązującą w odniesieniu do przychodów wynikających z umów zawartych przed dniem 1 stycznia 1999 r."
+    }
+   ]
+  }
+ },
+ "eli": "DU/1998/931",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1997/724": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2004-05-01",
+     "kind": "repeal_unit",
+     "message": "uchylono rozdział 5 (2 art.)",
+     "ref": "Art. 138 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "uchyla się rozdział 5;",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 138 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "Art. 138 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1a dodaje się ust. 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 138 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 36;",
+     "status": "ok",
+     "target": "art. 36"
+    },
+    {
+     "effective": "2004-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 138 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 37 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/880",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

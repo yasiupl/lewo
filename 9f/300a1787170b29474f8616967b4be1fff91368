@@ -1,0 +1,731 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 2,
+   "fuzzy": 1,
+   "ok": 64,
+   "ops": 67,
+   "results": [
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1a"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 2"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 5"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 1,",
+     "status": "ok",
+     "target": "art. 6 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 2 pkt 3"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 9 w ust. 2b wyraz „sprzedaż” zastępuje się wyrazami „odpłatne zbycie”;",
+     "status": "ok",
+     "target": "art. 9 ust. 2b"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 9a",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 9 dodaje się art. 9a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 po wyrazach „Dochodem z udziału w zyskach osób prawnych” dodaje się wyrazy „, z zastrzeżeniem art. 12 ust. 1 pkt 4a i 4b,”",
+     "status": "ok",
+     "target": "art. 10 ust. 1"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 2"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4, ust. 5",
+     "ref": "Art. 1 pkt 6 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 10"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "polecenie: ['pkt 4a oraz 4b'], treść: ['pkt 4a', 'pkt 4b']",
+     "ref": "Art. 1 pkt 7 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4 dodaje się pkt 4a oraz 4b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 12 ust. 1"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 1 pkt 7 lit. a tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 6 dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 1"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2a i ust. 3 skreśla się wyraz „dewizowy”,",
+     "status": "ok",
+     "target": "art. 12 ust. 2a"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2a i ust. 3 skreśla się wyraz „dewizowy”,",
+     "status": "ok",
+     "target": "art. 12 ust. 3"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 7 lit. c tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 11 wyrazy „kwot wpisowego” zastępuje się wyrazami „wartości wpisowego”,",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 11"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. c tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 12"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13",
+     "ref": "Art. 1 pkt 7 lit. c tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 12 dodaje się pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 5"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 6 pkt 4"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 2"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 8 lit. c",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 5;",
+     "status": "ok",
+     "target": "art. 14 ust. 5"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 i 1a skreśla się wyraz „dewizowy”,",
+     "status": "ok",
+     "target": "art. 15 ust. 1"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 i 1a skreśla się wyraz „dewizowy”,",
+     "status": "ok",
+     "target": "art. 15 ust. 1a"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1i, ust. 1j, ust. 1k",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1h dodaje się ust. 1i-1k w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 10 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 skreśla się wyrazy „lub innego samochodu o dopuszczalnej ładowności nie przekraczającej 500 kilogramów”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 10 lit. a tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 6 skreśla się wyrazy „lub metody jej prowadzenia”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret czwarte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 8"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret piąte",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 8a,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 8a"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8b",
+     "ref": "Art. 1 pkt 10 lit. a tiret szóste",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 8a dodaje się pkt 8b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 10 lit. a tiret dziewiąte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 39 wyraz „sprzedaży” zastępuje się wyrazami „odpłatnego zbycia”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 39"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret dziesiąte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 47 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 47"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 10 lit. a tiret 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 49 i 51 skreśla się wyrazy „lub innego samochodu o dopuszczalnej ładowności nie przekraczającej 500 kilogramów”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 49"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „lub innego samochodu o dopuszczalnej ładowności nie przekraczającej 500 kilogramów” w art. 16 ust. 1 pkt 51",
+     "ref": "Art. 1 pkt 10 lit. a tiret 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 49 i 51 skreśla się wyrazy „lub innego samochodu o dopuszczalnej ładowności nie przekraczającej 500 kilogramów”,",
+     "status": "conflict",
+     "target": "art. 16 ust. 1 pkt 51"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 1a,",
+     "status": "ok",
+     "target": "art. 16 ust. 1a"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "Art. 1 pkt 10 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1a dodaje się ust. 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 3"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 10 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 10 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 wyrazy „przepisami wydanymi na podstawie art. 15 ust. 5” zastępuje się wyrazami „art. 16a-16m”,",
+     "status": "ok",
+     "target": "art. 16 ust. 7"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7a",
+     "ref": "Art. 1 pkt 10 lit. g",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7 dodaje się ust. 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 11 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 wyrazy „załącznik do ustawy” zastępuje się wyrazami „załącznik nr 1 do ustawy”,",
+     "status": "ok",
+     "target": "art. 16e ust. 1 pkt 2"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 11 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 po wyrazach „przekroczył rok” dodaje się wyrazy „i naliczoną kwotę odsetek wykazać w składanych deklaracjach lub zeznaniu, o których mowa w art. 25 ust. 1 i art. 27 ust. 1”;",
+     "status": "ok",
+     "target": "art. 16e ust. 1 pkt 4"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16g ust. 2"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 10 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16g ust. 10 pkt 2"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „Klasyfikacji rodzajowej środków trwałych Głównego Urzędu Statystycznego, zwanej dalej «Klasyfikacją»,” w art. 16i ust. 2 pkt 3",
+     "ref": "Art. 1 pkt 13",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 16i w ust. 2 w pkt 3 wyrazy „Klasyfikacji rodzajowej środków trwałych Głównego Urzędu Statystycznego, zwanej dalej «Klasyfikacją»,” zastępuje się wyrazami „Klasyfikacji Środków Trwałych (KŚT), wydanej na podstawie odrębnych przepisów, zwanej dalej «Klasyfikacją»,”;",
+     "status": "conflict",
+     "target": "art. 16i ust. 2 pkt 3"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 14 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 3 wyrazy „poz. 03 i 62” zastępuje się wyrazami „poz. 02 i 05”;",
+     "status": "ok",
+     "target": "art. 16j ust. 1 pkt 3"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 15 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „lub innych samochodów o dopuszczalnej ładowności nie przekraczającej 500 kilogramów” zastępuje się wyrazami „, o których mowa w art. 16 ust. 3a,”",
+     "status": "ok",
+     "target": "art. 16k ust. 1"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 15 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 po wyrazach „nie wyższych niż 3,0” dodaje się wyrazy „, dokonując obliczenia odpisów amortyzacyjnych zgodnie z zasadą określoną w ust. 1”;",
+     "status": "ok",
+     "target": "art. 16k ust. 2"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 16",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 16ł w ust. 6 po wyrazach „właściciel przejmując te środki” dodaje się wyrazy „lub wartości”;",
+     "status": "ok",
+     "target": "art. 16ł ust. 6"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 17 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 21 wyrazy „przepisami wydanymi na podstawie art. 15 ust. 5” zastępuje się wyrazami „art. 16a-16m”,",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 21"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 23 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 23"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 1 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 19 dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1",
+     "ref": "Art. 1 pkt 19",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 20 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2, ust. 3",
+     "ref": "Art. 1 pkt 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 20 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 20",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 22 w ust. 1 i 2 wyrazy „20%” zastępuje się wyrazami „15%”;",
+     "status": "ok",
+     "target": "art. 22 ust. 1"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 20",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 22 w ust. 1 i 2 wyrazy „20%” zastępuje się wyrazami „15%”;",
+     "status": "ok",
+     "target": "art. 22 ust. 2"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 2"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 21 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 po wyrazach „Przepis ust. 1” dodaje się wyrazy „, z zastrzeżeniem ust. 3a,”",
+     "status": "ok",
+     "target": "art. 25 ust. 3"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 21 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 8"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9",
+     "ref": "Art. 1 pkt 21 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8 dodaje się ust. 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 23 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 po wyrazach „art. 6 ust. 1” dodaje się wyrazy „, art. 17 ust. 1 pkt 4a lit. a)”,",
+     "status": "ok",
+     "target": "art. 27 ust. 1"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 28a",
+     "ref": "Art. 1 pkt 24",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 28 dodaje się art. 28a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2001-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 25",
+     "rule": "uchylenie",
+     "source_text": "w art. 40 w ust. 2 skreśla się pkt 4;",
+     "status": "ok",
+     "target": "art. 40 ust. 2 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 14",
+     "reason": "brak formuły dla: 'wyraz \\x000\\x00 zastępuje się wyrazami \\x001\\x00 oraz skreśla się wyrazy \\x002\\x00'",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "text": "w ust. 1 wyraz „nieruchomości,” zastępuje się wyrazami „rzeczy lub” oraz skreśla się wyrazy „oraz innych rzeczy”,"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: ') wyraz \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 10 lit. a tiret siódme",
+     "text": "w pkt 25 w lit. b) wyraz „straconych” zastępuje się wyrazami „wymagalnych, a nieściągalnych”,"
+    },
+    {
+     "context": "art. 16 ust. 1",
+     "reason": "brak formuły dla: ') i c) wyraz \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 10 lit. a tiret ósme",
+     "text": "w pkt 26 w lit. b) i c) wyraz „straconych” zastępuje się wyrazami „wymagalnych, a nieściągalnych”,"
+    },
+    {
+     "context": "art. 16j",
+     "reason": "brak formuły dla: 'i w ust. 5 po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 1 pkt 14 lit. a",
+     "text": "w ust. 1 w pkt 2 i w ust. 5 po wyrazach „samochodów osobowych” dodaje się wyrazy „, o których mowa w art. 16 ust. 3a,”"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się zdanie w brzmieniu:'",
+     "ref": "Art. 1 pkt 22",
+     "text": "w art. 26 w ust. 1 dodaje się zdanie w brzmieniu:"
+    },
+    {
+     "context": "art. 27",
+     "reason": "brak formuły dla: 'dodaje się zdanie w brzmieniu:'",
+     "ref": "Art. 1 pkt 23 lit. b",
+     "text": "w ust. 1b dodaje się zdanie w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'załącznik do ustawy - Wykaz rocznych stawek amortyzacyjnych - otrzymuje oznaczenie \\x000\\x00 oraz brzmienie określone w załączniku nr 1 do niniejszej ustawy'",
+     "ref": "Art. 1 pkt 26",
+     "text": "załącznik do ustawy - Wykaz rocznych stawek amortyzacyjnych - otrzymuje oznaczenie „nr 1” oraz brzmienie określone w załączniku nr 1 do niniejszej ustawy."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2000/700",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

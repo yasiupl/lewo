@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 4,
+     "refs": [
+      "Art. 25"
+     ],
+     "target": "ustawie z dnia 11 października 2002 r. o zmianie ustawy o zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin, ustawy o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego, ustawy o podatku dochodowym od osób fizycznych oraz ustawy o zasiłkach rodzinnych, pielęgnacyjnych i wychowawczych (Dz. U. Nr 181, poz. 1515)"
+    }
+   ],
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2003-08-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 98b",
+     "ref": "Art. 21",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 98a dodaje się pkt 98b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2003/1143",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

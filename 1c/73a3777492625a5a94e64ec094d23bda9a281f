@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "1999-09-15",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 1 w pkt 53 wyrazy „świadectw rekompensacyjnych otrzymanych” zastępuje się wyrazami „rekompensaty pieniężnej otrzymanej”;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 53"
+    },
+    {
+     "effective": "1999-09-15",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 52 skreśla się pkt 5.",
+     "status": "ok",
+     "target": "art. 52 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1999/801",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

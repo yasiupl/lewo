@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 4,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/1997/1079",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "1997-09-05",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 82 (szukano: art. 82 § 1 pkt 7)",
+     "ref": "Art. 5 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 82 w § 1 pkt 7 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 82 § 1 pkt 7"
+    },
+    {
+     "effective": "1997-09-05",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 158 (szukano: art. 158 § 1)",
+     "ref": "Art. 5 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 158 § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 158 § 1"
+    },
+    {
+     "effective": "1997-09-05",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 161 (szukano: art. 161)",
+     "ref": "Art. 5 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 161 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 161"
+    },
+    {
+     "effective": "1997-09-05",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 165 (szukano: art. 165)",
+     "ref": "Art. 5 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 165 po wyrazie „zabija” dodaje się wyrazy „dziko żyjące”.",
+     "status": "conflict",
+     "target": "art. 165"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1997/349",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

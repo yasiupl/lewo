@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2002-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 16",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 2 na końcu dodaje się wyrazy „oraz ustawy o przeznaczeniu gruntów rolnych do zalesienia”.",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/764",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

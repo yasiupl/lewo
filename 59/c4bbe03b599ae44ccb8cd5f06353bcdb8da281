@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/1997/724": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2002/362",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2001-10-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 15 lit. a",
+     "rule": "uchylenie",
+     "source_text": "skreśla się ust. 1,",
+     "status": "ok",
+     "target": "art. 8 ust. 1"
+    },
+    {
+     "effective": "2001-10-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 8 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/1194",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

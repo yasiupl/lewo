@@ -1,0 +1,133 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 2,
+     "refs": [
+      "Art. 3"
+     ],
+     "target": "ustawie z dnia 9 listopada 2000 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz o zmianie niektórych innych ustaw (Dz. U. Nr 104, poz. 1104 oraz z 2002 r. Nr 141, poz. 1182)"
+    },
+    {
+     "applied": true,
+     "ops": 2,
+     "refs": [
+      "Art. 4"
+     ],
+     "target": "ustawie z dnia 21 listopada 2001 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne (Dz. U. Nr 134, poz. 1509 oraz z 2002 r. Nr 19, poz. 199, Nr 78, poz. 715 i Nr 141, poz. 1182)"
+    }
+   ],
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2003/2201",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2004/2619",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2003-11-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10, ust. 11",
+     "ref": "Art. 1 pkt 20 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 10 i 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26b"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 14",
+     "reason": "brak formuły dla: 'zdanie po średniku otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 8 lit. c",
+     "text": "w ust. 1f zdanie po średniku otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 21 ust. 1",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 10 lit. a tiret pierwsze",
+     "text": "w pkt 3b zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 23 ust. 1",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 15 lit. a tiret szóste",
+     "text": "w pkt 57 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 26 ust. 1",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 19 lit. a tiret pierwsze",
+     "text": "zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 26",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 19 lit. b",
+     "text": "w ust. 5 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 27",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 21 lit. c",
+     "text": "w ust. 8 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 23",
+     "text": "w art. 27b w ust. 1 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 30 ust. 1",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 26 lit. a tiret pierwsze",
+     "text": "zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 44",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 38 lit. c",
+     "text": "w ust. 3 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 44",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 38 lit. k",
+     "text": "w ust. 6f zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 44",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: ł) po ust. 6g dodaje się ust. 6h i ust. 6i w brzmieniu:'",
+     "ref": "Art. 1 pkt 38 lit. l",
+     "text": "ust. 6g otrzymuje brzmienie: ł) po ust. 6g dodaje się ust. 6h i ust. 6i w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 2 do ustawy lp. 8 otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 42",
+     "text": "w załączniku nr 2 do ustawy lp. 8 otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2003/1956",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

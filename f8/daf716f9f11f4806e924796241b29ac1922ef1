@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2003-08-24",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 78",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 8 w ust. 6 wyraz „poczty” zastępuje się wyrazami „placówki pocztowej operatora publicznego”.",
+     "status": "ok",
+     "target": "art. 8 ust. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2003-08-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 w § 6 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 § 6 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2003/1188",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

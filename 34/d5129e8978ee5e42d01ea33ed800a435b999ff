@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 w § 1 dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5 § 1"
+    },
+    {
+     "effective": "2003-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 2 (szukano: art. 110 § 2)",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 110 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 110 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2002/1824",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

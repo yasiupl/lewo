@@ -1,0 +1,169 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 2,
+     "refs": [
+      "Art. 5"
+     ],
+     "target": "ustawie z dnia 9 listopada 2000 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz o zmianie niektórych innych ustaw (Dz. U. Nr 104, poz. 1104)"
+    },
+    {
+     "applied": true,
+     "ops": 5,
+     "refs": [
+      "Art. 6"
+     ],
+     "target": "ustawie z dnia 21 listopada 2001 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne (Dz. U. Nr 134, poz. 1509 oraz z 2002 r. Nr 19, poz. 199 i Nr 78, poz. 715)"
+    }
+   ],
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2002/1679",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-09-05",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4, ust. 5, ust. 6",
+     "ref": "Art. 1 pkt 21",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 22k po ust. 3 dodaje się ust. 4-6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22k"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 10",
+     "reason": "brak formuły dla: ') otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "text": "w ust. 1 w pkt 8 lit. b) otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 14 ust. 2",
+     "reason": "brak formuły dla: 'wyrazy\\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 11 lit. b tiret pierwsze",
+     "text": "w pkt 1 wyrazy„nie będących nieruchomościami lub prawami, o których mowa w art. 10 ust. 1 pkt 8” zastępuje się wyrazami „, z wyjątkiem przychodów z odpłatnego zbycia budynku mieszkalnego lub jego części, lokalu mieszkalnego stanowiącego odrębną nieruchomość, gruntu albo prawa użytkowania wieczystego gruntu związanego z tym budynkiem lub lokalem, spółdzielczego własnościowego prawa do lokalu mieszkalnego oraz prawa do domu jednorodzinnego w spółdzielni mieszkaniowej”,"
+    },
+    {
+     "context": "art. 21 ust. 1",
+     "reason": "brak formuły dla: 'dodaje się pkt 12a w brzmieniu: \\x000\\x00”'",
+     "ref": "Art. 1 pkt 14 lit. a tiret piąte",
+     "text": "po pkt 12 dodaje się pkt 12a w brzmieniu: „12a) wartość otrzymanych przez pracowników bonów, talonów, kuponów lub innych dowodów uprawniających do uzyskania posiłków lub napojów bezalkoholowych (z wyjątkiem ekwiwalentu pieniężnego z tego tytułu) - do wysokości nieprzekraczającej miesięcznie kwoty 190 zł; zwolnienie ma zastosowanie w przypadku, gdy pracodawca zawarł z jednostką specjalizującą się w przygotowywaniu i wydawaniu posiłków umowę, której przedmiotem jest wydawanie pracownikom napojów bezalkoholowych i wyłącznie gotowych posiłków,””,"
+    },
+    {
+     "context": "art. 21 ust. 1",
+     "reason": "brak formuły dla: ') otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 14 lit. a tiret 16",
+     "text": "w pkt 49 lit. b) otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 21 ust. 1",
+     "reason": "brak formuły dla: 'skreśla się wyrazy \\x000\\x00 i \\x001\\x00'",
+     "ref": "Art. 1 pkt 14 lit. a tiret 19",
+     "text": "w pkt 67 skreśla się wyrazy „okolicznościowych” i „okolicznościowymi”,"
+    },
+    {
+     "context": "art. 22 ust. 9",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 15 lit. d tiret pierwsze",
+     "text": "zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 22 ust. 9",
+     "reason": "brak formuły dla: 'wyrazy\\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 15 lit. d tiret drugie",
+     "text": "w pkt 1-3 wyrazy„50%” zastępuje się wyrazami „- w wysokości 50% uzyskanego przychodu”,"
+    },
+    {
+     "context": "art. 23 ust. 1",
+     "reason": "brak formuły dla: ') skreśla się wyrazy \\x000\\x00'",
+     "ref": "Art. 1 pkt 23 lit. e",
+     "text": "w pkt 36 w lit. a) skreśla się wyrazy „lub w pełnej wysokości, jeżeli podróż służbowa pracownika nie jest udokumentowana delegacją służbową”,"
+    },
+    {
+     "context": "art. 26b",
+     "reason": "brak formuły dla: 'w zdaniu wstępnym po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 1 pkt 27 lit. a",
+     "text": "w ust. 1 w zdaniu wstępnym po wyrazach „udzielonego podatnikowi” dodaje się wyrazy „, o którym mowa w art. 3 ust. 1,”"
+    },
+    {
+     "context": "art. 27",
+     "reason": "brak formuły dla: 'w zdaniu wstępnym po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 1 pkt 28 lit. a",
+     "text": "w ust. 8 w zdaniu wstępnym po wyrazach „również dochody” dodaje się wyrazy „z tytułu działalności wykonywanej poza terytorium Rzeczypospolitej Polskiej lub”,"
+    },
+    {
+     "context": "art. 27",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00, a po wyrazach \\x002\\x00 dodaje się wyrazy \\x003\\x00'",
+     "ref": "Art. 1 pkt 28 lit. b",
+     "text": "w ust. 9 po wyrazach „art. 3” dodaje się wyrazy „ust. 1”, a po wyrazach „również dochody” dodaje się wyrazy „z tytułu działalności wykonywanej poza terytorium Rzeczypospolitej Polskiej lub”;"
+    },
+    {
+     "context": "art. 27a ust. 3 pkt 2",
+     "reason": "brak formuły dla: ') po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 1 pkt 29 lit. c tiret pierwsze",
+     "text": "w lit. a) po wyrazach „w ust. 2,” dodaje się wyrazy „z zastrzeżeniem ust. 2a,”"
+    },
+    {
+     "context": "art. 27a ust. 3 pkt 2",
+     "reason": "brak formuły dla: ') po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 1 pkt 29 lit. c tiret drugie",
+     "text": "w lit. b) po wyrazach „w ust. 2,” dodaje się wyrazy „z zastrzeżeniem ust. 2a,”"
+    },
+    {
+     "context": "art. 29 ust. 1",
+     "reason": "brak formuły dla: 'w zdaniu wstępnym wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 33 lit. a",
+     "text": "w zdaniu wstępnym wyrazy „art. 4” zastępuje się wyrazami „art. 3 ust. 2a”,"
+    },
+    {
+     "context": "art. 41",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00, a wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00'",
+     "ref": "Art. 1 pkt 40 lit. a",
+     "text": "w ust. 1 po wyrazach „art. 3” dodaje się wyrazy „ust. 1 i 3”, a wyrazy „art. 13 pkt 2 i 5-9, z praw autorskich i praw pokrewnych w rozumieniu odrębnych przepisów oraz z praw do projektów wynalazczych, topografii i układów scalonych, znaków towarowych i wzorów zdobniczych, w tym również z tytułu zakupu tych praw” zastępuje się wyrazami „art. 13 pkt 2 i 5-9 oraz art. 18”,"
+    },
+    {
+     "context": "art. 41 ust. 4",
+     "reason": "brak formuły dla: 'kropkę zastępuje się przecinkiem i dodaje wyrazy \\x000\\x00'",
+     "ref": "Art. 1 pkt 40 lit. b tiret drugie",
+     "text": "w pkt 2 kropkę zastępuje się przecinkiem i dodaje wyrazy „z zastrzeżeniem ust. 4c.”,"
+    },
+    {
+     "context": "art. 42",
+     "reason": "brak formuły dla: ') wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 41 lit. a",
+     "text": "w ust. 1 w pkt 2 w lit. b) wyrazy „art. 4” zastępuje się wyrazami „art. 3 ust. 2a”,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00, a wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00'",
+     "ref": "Art. 1 pkt 42",
+     "text": "w art. 42a wyrazy „art. 21 i 52” zastępuje się wyrazami „art. 21, 52 i 52a oraz dochodów, od których na podstawie przepisów Ordynacji podatkowej zaniechano poboru podatku”, a wyrazy „15 marca” zastępuje się wyrazami „31 stycznia”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'załącznik nr 1 do ustawy otrzymuje brzmienie określone w załączniku do niniejszej ustawy'",
+     "ref": "Art. 1 pkt 48",
+     "text": "załącznik nr 1 do ustawy otrzymuje brzmienie określone w załączniku do niniejszej ustawy."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2002/1182",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

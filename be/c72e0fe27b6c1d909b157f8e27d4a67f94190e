@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2002/253",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2002-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 103a (szukano: art. 103a)",
+     "ref": "Art. 97",
+     "rule": "uchylenie",
+     "source_text": "skreśla się art. 103a.",
+     "status": "conflict",
+     "target": "art. 103a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/1371",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

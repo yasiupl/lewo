@@ -1,0 +1,115 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/1996/496",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    },
+    {
+     "eli": "DU/1997/31",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/1997/506",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/1997/678",
+     "failed": [],
+     "ok": 35,
+     "ops": 35
+    },
+    {
+     "eli": "DU/1999/1063",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2000/70",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2000/550",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2001/24",
+     "failed": [
+      "Art. 9 pkt 3 lit. a: delete_text art. 58 ust. 1"
+     ],
+     "ok": 7,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2001/877",
+     "failed": [
+      "Art. 11 pkt 9 lit. a: replace_text art. 59 ust. 1",
+      "Art. 11 pkt 9 lit. b: replace_unit art. 59 ust. 2"
+     ],
+     "ok": 14,
+     "ops": 16
+    },
+    {
+     "eli": "DU/2001/1085",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2001/1368",
+     "failed": [
+      "Art. 7: renumber art. 45",
+      "Art. 7: insert_unit art. 45"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2001/1800",
+     "failed": [],
+     "ok": 15,
+     "ops": 15
+    },
+    {
+     "eli": "DU/2002/253",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "1995-08-09",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4i",
+     "ref": "Art. 91",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 4h dodaje się pkt 4i w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1995/433",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

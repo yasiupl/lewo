@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2002-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 i 47 wyrazy „10 000 EURO” zastępuje się wyrazami „20 000 EURO”,",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2002-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 i 47 wyrazy „10 000 EURO” zastępuje się wyrazami „20 000 EURO”,",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 47"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2002-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1"
+    },
+    {
+     "effective": "2002-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 11 w ust. 7a wyrazy „spółki cywilnej, spółki jawnej, spółki komandytowej,” zastępuje się wyrazami „spółki cywilnej lub osobowej spółki handlowej,”;",
+     "status": "ok",
+     "target": "art. 11 ust. 7a"
+    },
+    {
+     "effective": "2002-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „10 000 EURO” w art. 16 ust. 1 pkt 4",
+     "ref": "Art. 2 pkt 5 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 i 49 wyrazy „10 000 EURO” zastępuje się wyrazami „20 000 EURO”,",
+     "status": "conflict",
+     "target": "art. 16 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2002-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „10 000 EURO” w art. 16 ust. 1 pkt 49",
+     "ref": "Art. 2 pkt 5 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 i 49 wyrazy „10 000 EURO” zastępuje się wyrazami „20 000 EURO”,",
+     "status": "conflict",
+     "target": "art. 16 ust. 1 pkt 49"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2001/1150",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

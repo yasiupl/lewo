@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2000-07-15",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 42 dodaje się § 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42"
+    },
+    {
+     "effective": "2000-07-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 47a",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 47 dodaje się art. 47a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2000-07-15",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 48 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 48"
+    },
+    {
+     "effective": "2000-07-15",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 84 w § 2 po wyrazach „art. 42 § 2” dodaje się wyrazy „lub 3”;",
+     "status": "ok",
+     "target": "art. 84 § 2"
+    },
+    {
+     "effective": "2000-07-15",
+     "kind": "renumber",
+     "message": "brak jednostki art. 178 (szukano: art. 178)",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "przenumerowanie",
+     "source_text": "dotychczasową treść oznacza się jako § 1, a wyrazy „do górnej granicy ustawowego zagrożenia zwiększonego o połowę” zastępuje się wyrazami „od dolnej granicy ustawowego zagrożenia zwiększonego o połowę do górnej granicy tego zagrożenia zwiększonego o połowę”,",
+     "status": "conflict",
+     "target": "art. 178"
+    },
+    {
+     "effective": "2000-07-15",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 178 (szukano: art. 178)",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 178"
+    },
+    {
+     "effective": "2000-07-15",
+     "kind": "replace_text",
+     "message": "brak jednostki art. 244 (szukano: art. 244)",
+     "ref": "Art. 1 pkt 8",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 244 wyrazy „podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do roku” zastępuje się wyrazami „podlega karze pozbawienia wolności do lat 3”.",
+     "status": "conflict",
+     "target": "art. 244"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2000/548",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,71 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/1998/1122",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "1999-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 41",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 121 w § 5 wyrazy „Ministra Gospodarki Przestrzennej i Budownictwa” zastępuje się wyrazami „ministra właściwego do spraw administracji publicznej”.",
+     "status": "ok",
+     "target": "art. 121 § 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/1998/1122",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "1999-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 60 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26 w ust. 14 wyrazy „Ministrem Pracy i Polityki Socjalnej” zastępuje się wyrazami „ministrem właściwym do spraw zabezpieczenia społecznego”;",
+     "status": "ok",
+     "target": "art. 26 ust. 14"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje wyrazami \\x001\\x00'",
+     "ref": "Art. 60 pkt 2",
+     "text": "w art. 27a w ust. 19 wyrazy „Minister Gospodarki Przestrzennej i Budownictwa” zastępuje wyrazami „Minister właściwy do spraw mieszkalnictwa i rozwoju miast”."
+    }
+   ]
+  }
+ },
+ "eli": "DU/1997/943",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

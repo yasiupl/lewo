@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/1994/385",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "1996-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 42 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 42 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/1993/202",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

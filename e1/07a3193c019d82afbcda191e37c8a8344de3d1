@@ -1,0 +1,949 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 2,
+   "fuzzy": 1,
+   "ok": 81,
+   "ops": 84,
+   "results": [
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 8"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 20 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 20"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_punct",
+     "message": "„;” → „.”",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 28 średnik zastępuje się kropką i uchyla się pkt 29;",
+     "status": "ok",
+     "target": "art. 2 pkt 28"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "uchylenie",
+     "source_text": "w pkt 28 średnik zastępuje się kropką i uchyla się pkt 29;",
+     "status": "ok",
+     "target": "art. 2 pkt 29"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 3 pkt 2"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 4"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 3"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 4"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5 i 6,",
+     "status": "ok",
+     "target": "art. 7 ust. 5"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5 i 6,",
+     "status": "ok",
+     "target": "art. 7 ust. 6"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 7"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 4 pkt 4"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 8"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 6 lit. a tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 2,",
+     "status": "ok",
+     "target": "art. 15 ust. 3 pkt 2"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 3 pkt 3"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b, ust. 3c",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a-3c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 6"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 12"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. c tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 13 pkt 3"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. c tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 13 pkt 11"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 15 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 15"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 16a",
+     "ref": "Art. 1 pkt 7 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 16 dodaje się ust. 16a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 20 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 20"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 1 pkt 8",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 20 w ust. 3 uchyla się zdanie drugie;",
+     "status": "ok",
+     "target": "art. 20 ust. 3"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23 ust. 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 13"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 24 w ust. 10 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 10 pkt 1"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 27 w ust. 4 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 4 pkt 3"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 5 pkt 2 lit. a"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 5 pkt 2 lit. b"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. c",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się lit. c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 28 ust. 5 pkt 2"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 1"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 17 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 17"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31 ust. 3"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 9"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 15 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 11 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 11"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 3 pkt 2"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_punct",
+     "message": "„,” → „”",
+     "ref": "Art. 1 pkt 16 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 skreśla się przecinek i uchyla się pkt 4,",
+     "status": "ok",
+     "target": "art. 42 ust. 3 pkt 3"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 16 lit. a tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "w pkt 3 skreśla się przecinek i uchyla się pkt 4,",
+     "status": "ok",
+     "target": "art. 42 ust. 3 pkt 4"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 16 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 11 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42 ust. 11 pkt 3"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 1 pkt 16 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 11 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42 ust. 11"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 17",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 44 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44 pkt 2"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 1 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 44 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 1"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 83 ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 83 ust. 9"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 2"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 3"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 21 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 87"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 21 lit. d",
+     "rule": "uchylenie",
+     "source_text": "w ust. 4 uchyla się pkt 2,",
+     "status": "ok",
+     "target": "art. 87 ust. 4 pkt 2"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 6 pkt 1"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 22 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5;",
+     "status": "ok",
+     "target": "art. 88 ust. 5"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 89a, art. 89b",
+     "ref": "Art. 1 pkt 23",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale IX po rozdziale 1 dodaje się rozdział 1a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 24 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7,",
+     "status": "ok",
+     "target": "art. 90 ust. 7"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 11",
+     "ref": "Art. 1 pkt 24 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 90"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 91 ust. 1"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 91 ust. 2"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 26",
+     "rule": "uchylenie",
+     "source_text": "w art. 92 w ust. 1 uchyla się pkt 1;",
+     "status": "ok",
+     "target": "art. 92 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 93 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 93"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 99 ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 99 ust. 8"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 29",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 107;",
+     "status": "ok",
+     "target": "art. 107"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109 ust. 7 pkt 2"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9a",
+     "ref": "Art. 1 pkt 30 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 9 dodaje się ust. 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 109"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10a",
+     "ref": "Art. 1 pkt 30 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 10 dodaje się ust. 10a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 109"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 110 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 110"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 111 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111 ust. 1"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 w pkt 2 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 1 pkt 2 lit. b"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 w pkt 1 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 3 pkt 1 lit. b"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 10"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 11"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 12"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 13"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 15 i 16 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 15"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 15 i 16 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 16"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. f tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 17 pkt 3"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 18-20 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 18"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 18-20 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 19"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 18-20 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 20"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 11a, ust. 11b, ust. 11c",
+     "ref": "Art. 1 pkt 34",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 127 po ust. 11 dodaje się ust. 11a-11c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 127"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 2)",
+     "ref": "Art. 1 pkt 35",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 146 w ust. 1 w pkt 2 w lit. c tiret drugie otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 146 ust. 1 pkt 2 lit. c tiret 2"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 174 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 174"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 4 (szukano: pkt 4)",
+     "ref": "Art. 1 pkt 38 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "pkt 4"
+    },
+    {
+     "effective": "2005-06-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy pkt 5",
+     "ref": "Art. 1 pkt 38 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 5 dodaje się pkt 5a i 5b w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 10 ust. 1",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "text": "zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 82",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 18 lit. b",
+     "text": "w ust. 2 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 120 ust. 17",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 33 lit. f tiret pierwsze",
+     "text": "zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 3:'",
+     "ref": "Art. 1 pkt 37",
+     "text": "w załączniku nr 3:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po poz. 25 dodaje się poz. 25a-25f w brzmieniu:'",
+     "ref": "Art. 1 pkt 37 lit. a",
+     "text": "po poz. 25 dodaje się poz. 25a-25f w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w poz. 45 cyfry oznaczające symbol PKWiU zastępuje się wyrazami \\x000\\x00'",
+     "ref": "Art. 1 pkt 37 lit. b",
+     "text": "w poz. 45 cyfry oznaczające symbol PKWiU zastępuje się wyrazami „Bez względu na symbol”,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'poz. 115 i 116 otrzymują brzmienie:'",
+     "ref": "Art. 1 pkt 37 lit. c",
+     "text": "poz. 115 i 116 otrzymują brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się poz. 116a w brzmieniu:'",
+     "ref": "Art. 1 pkt 37 lit. d",
+     "text": "dodaje się poz. 116a w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w poz. 156 w rubryce \\x000\\x00 pkt 3 otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 37 lit. e",
+     "text": "w poz. 156 w rubryce „Nazwa towaru lub usługi (grupy towarów lub usług)” pkt 3 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się poz. 159a w brzmieniu:'",
+     "ref": "Art. 1 pkt 37 lit. f",
+     "text": "dodaje się poz. 159a w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 4:'",
+     "ref": "Art. 1 pkt 38",
+     "text": "w załączniku nr 4:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się poz. 7a w brzmieniu:'",
+     "ref": "Art. 1 pkt 38 lit. a",
+     "text": "dodaje się poz. 7a w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w poz. 11 w rubryce \\x000\\x00:'",
+     "ref": "Art. 1 pkt 38 lit. b",
+     "text": "w poz. 11 w rubryce „Nazwa usługi (grupy usług)”:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'objaśnienie pod załącznikiem otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 38 lit. c",
+     "text": "objaśnienie pod załącznikiem otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się załącznik nr 9 w brzmieniu:'",
+     "ref": "Art. 1 pkt 39",
+     "text": "dodaje się załącznik nr 9 w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2005/756",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

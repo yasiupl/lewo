@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2005-06-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 297 w § 1 pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 7"
+    },
+    {
+     "effective": "2005-06-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 298 pkt 5"
+    },
+    {
+     "effective": "2005-06-16",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5a",
+     "ref": "Art. 4 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 5 dodaje się pkt 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 298"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/727",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

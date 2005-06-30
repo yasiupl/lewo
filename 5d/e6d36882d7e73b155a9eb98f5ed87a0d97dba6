@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2005/60 (bran_VIIIa-arti_306a-para_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 306a § 5"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "jednostka dodana w t.j. DU/2005/60 (bran_VIIIa-arti_306a-para_6)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 306a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2005/60 (bran_VIIIa-arti_306k)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 306k"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 306l",
+     "ref": "jednostka dodana w t.j. DU/2005/60 (bran_VIIIa-arti_306l)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 306m",
+     "ref": "jednostka dodana w t.j. DU/2005/60 (bran_VIIIa-arti_306m)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 306n",
+     "ref": "jednostka dodana w t.j. DU/2005/60 (bran_VIIIa-arti_306n)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2005/60",
+ "kind": "future",
+ "parser": "0.2.0"
+}

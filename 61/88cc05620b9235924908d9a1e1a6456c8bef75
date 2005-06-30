@@ -1,0 +1,51 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2004/2533",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2004/2619",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2005-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4, ust. 5, ust. 6, ust. 7, ust. 8",
+     "ref": "Art. 2 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 dodaje się ust. 3-8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2005-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 1c (szukano: art. 26 ust. 1c)",
+     "ref": "Art. 2 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 ust. 1c otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 26 ust. 1c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/894",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

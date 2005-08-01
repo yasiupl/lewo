@@ -1,0 +1,127 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 6,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2006/1031",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2005-08-02",
+     "kind": "insert_unit",
+     "message": "dodano art. 154a, art. 154b, art. 154c",
+     "ref": "Art. 1 pkt 71",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 154 dodaje się art. 154a-154c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2005-08-02",
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 291a'], treść: ['§ 2']",
+     "ref": "Art. 1 pkt 105",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 291 dodaje się art. 291a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2005-08-02",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 107",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 294 w § 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 294 § 1 pkt 5"
+    },
+    {
+     "effective": "2005-08-02",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 1 pkt 107",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 294 w § 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 294 § 1"
+    },
+    {
+     "effective": "2005-08-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 112",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 305a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305a"
+    },
+    {
+     "effective": "2005-08-02",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 113",
+     "rule": "uchylenie",
+     "source_text": "w art. 305b uchyla się pkt 2;",
+     "status": "ok",
+     "target": "art. 305b pkt 2"
+    },
+    {
+     "effective": "2005-08-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 114",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 305c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305c"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'skreśla się oznaczenie § 1'",
+     "ref": "Art. 1 pkt 12",
+     "text": "w art. 23a skreśla się oznaczenie § 1 i uchyla się § 2;"
+    },
+    {
+     "context": "art. 143",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 63 lit. b",
+     "text": "w § 2 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 90",
+     "text": "w art. 272 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'a otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 95",
+     "text": "art. 281 a otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 296 § 1",
+     "reason": "brak formuły dla: 'na końcu dodaje się przecinek oraz pkt 3 w brzmieniu:'",
+     "ref": "Art. 1 pkt 109 lit. b",
+     "text": "w pkt 2 na końcu dodaje się przecinek oraz pkt 3 w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2005/1199",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

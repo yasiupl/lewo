@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2005-08-02",
+     "kind": "insert_unit",
+     "message": "dodano art. 589g, art. 589h, art. 589i, art. 589j, art. 589k, art. 589l, art. 589m, art. 589n, art. 589o, art. 589p, art. 589r, art. 589s, art. 589t, art. 589u",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 62 dodaje się rozdziały 62a i 62b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2005-08-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 613 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 613 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1203",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

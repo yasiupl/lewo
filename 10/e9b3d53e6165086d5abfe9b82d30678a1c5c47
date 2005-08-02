@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2005-08-03",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 101 § 1"
+    },
+    {
+     "effective": "2005-08-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 101 § 1 pkt 4"
+    },
+    {
+     "effective": "2005-08-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 5;",
+     "status": "ok",
+     "target": "art. 101 § 1 pkt 5"
+    },
+    {
+     "effective": "2005-08-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 102 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 102"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1109",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

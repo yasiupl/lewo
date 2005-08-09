@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 3,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2005-08-10",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 102 ust. 5 pkt 4, art. 107 ust. 4 pkt 1 lit. d i ust. 5 pkt 2, art. 120 ust. 2, art. 123 ust. 1, art. 124 ust. 4, 5, 6 i 7, art. 132 ust. 5, art. 163 ust. 2 pkt 3 i art. 169 ust. 2 pkt 1, w różnej liczbie i przypadku, wyraz „wydatki” zastępuje się użytym w odpowiedniej liczbie i przypadku wyrazem „koszty”;",
+     "status": "fuzzy",
+     "target": "art. 102 ust. 5 pkt 4"
+    },
+    {
+     "effective": "2005-08-10",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 102 ust. 5 pkt 4, art. 107 ust. 4 pkt 1 lit. d i ust. 5 pkt 2, art. 120 ust. 1 i 4, art. 123 ust. 1, art. 163 ust. 2 pkt 3 i art. 169 ust. 2 pkt 1, w różnej liczbie i przypadku, wyraz „wpływy” zastępuje się użytym w odpowiedniej liczbie i przypadku wyrazem „przychody”;",
+     "status": "fuzzy",
+     "target": "art. 102 ust. 5 pkt 4"
+    },
+    {
+     "effective": "2005-08-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 116 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116"
+    },
+    {
+     "effective": "2005-08-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 117 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 117"
+    },
+    {
+     "effective": "2005-08-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 118 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 118"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1154",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

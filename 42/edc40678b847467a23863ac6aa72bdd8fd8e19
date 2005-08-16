@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2005-08-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 21 ust. 1 pkt 58 lit. b",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 w pkt 58 po lit. b dodaje się lit. c w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 21 ust. 1 pkt 58"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1202",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

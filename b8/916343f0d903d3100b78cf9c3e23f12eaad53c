@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2005-08-19",
+     "kind": "insert_unit",
+     "message": "dodano art. 107a, art. 107b, art. 107c, art. 107d, art. 107e, art. 107f, art. 107g; numeracja poza porządkiem",
+     "ref": "Art. 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 107 dodaje się art. 107a-107g w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1110",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

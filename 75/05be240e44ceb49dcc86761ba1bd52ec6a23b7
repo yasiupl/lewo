@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2005-08-22",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 95",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 95 dodaje się art. 95a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/756",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

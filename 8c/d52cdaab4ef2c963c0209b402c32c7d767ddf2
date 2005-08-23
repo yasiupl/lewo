@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2005-08-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 890 § 2"
+    },
+    {
+     "effective": "2005-08-24",
+     "kind": "insert_unit",
+     "message": "dodano § 2[1]",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 2[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 890"
+    },
+    {
+     "effective": "2005-08-24",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 893[3]",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 893[3] dodaje się art. 893[4] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1239",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

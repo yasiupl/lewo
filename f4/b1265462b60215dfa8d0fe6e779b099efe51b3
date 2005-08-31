@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2005-09-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 27e",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 27d dodaje się art. 27e w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2005-09-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 35a",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 35 dodaje się art. 35a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2005-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 2 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 45 w ust. 3a dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45 ust. 3a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2005-09-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 14b",
+     "ref": "Art. 5 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się art. 14b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2005-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 5 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 2a dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 2a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1366",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

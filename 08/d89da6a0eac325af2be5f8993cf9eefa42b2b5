@@ -1,0 +1,91 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2005-10-17",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 199 w § 1 uchyla się pkt 4;",
+     "status": "ok",
+     "target": "art. 199 § 1 pkt 4"
+    },
+    {
+     "effective": "2005-10-17",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 202 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 202"
+    },
+    {
+     "effective": "2005-10-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 479[66]",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 479[66] dodaje się art. 479[66a] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2005-10-17",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "w art. 781 uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 781 § 4"
+    },
+    {
+     "effective": "2005-10-17",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "w art. 1105 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 1105 § 2"
+    },
+    {
+     "effective": "2005-10-17",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 7",
+     "rule": "uchylenie",
+     "source_text": "w art. 1150 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 1150 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'uchyla się księgę trzecią w części pierwszej'",
+     "ref": "Art. 1 pkt 4",
+     "text": "uchyla się księgę trzecią w części pierwszej;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się część piątą w brzmieniu:'",
+     "ref": "Art. 1 pkt 8",
+     "text": "po art. 1153 dodaje się część piątą w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2005/1478",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

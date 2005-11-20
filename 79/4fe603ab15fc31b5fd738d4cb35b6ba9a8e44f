@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2005-11-21",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 15 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 41a w § 1 po wyrazach „na szkodę małoletniego” dodaje się wyrazy „oraz w razie skazania za umyślne przestępstwo z użyciem przemocy, w tym przemocy przeciwko osobie najbliższej”;",
+     "status": "ok",
+     "target": "art. 41a § 1"
+    },
+    {
+     "effective": "2005-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 67 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67 § 3"
+    },
+    {
+     "effective": "2005-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 72 § 1 pkt 6"
+    },
+    {
+     "effective": "2005-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 72 § 1 pkt 7a"
+    },
+    {
+     "effective": "2005-11-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7b",
+     "ref": "Art. 15 pkt 3 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 7b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 72 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1493",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

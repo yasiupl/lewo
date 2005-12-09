@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2005-12-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 110w w § 4 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 110w § 4 pkt 2"
+    },
+    {
+     "effective": "2005-12-10",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 112b uchyla się § 5.",
+     "status": "ok",
+     "target": "art. 112b § 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1438",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

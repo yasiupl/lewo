@@ -1,0 +1,83 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2006/448",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 78a",
+     "ref": "Art. 60 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 78 dodaje się pkt 78a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 26d",
+     "ref": "Art. 60 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się art. 26d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2006/448",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5a",
+     "ref": "Art. 61 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 5 dodaje się pkt 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 18c",
+     "ref": "Art. 61 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się art. 18c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1298",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

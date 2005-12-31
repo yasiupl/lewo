@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1997/679": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2005/2205",
+     "failed": [],
+     "ok": 28,
+     "ops": 28
+    }
+   ],
+   "results": [
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 78",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1417",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

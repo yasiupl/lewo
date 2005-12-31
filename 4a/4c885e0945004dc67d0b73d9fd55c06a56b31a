@@ -1,0 +1,99 @@
+{
+ "acts": {
+  "DU/1997/724": {
+   "conflict": 0,
+   "fuzzy": 3,
+   "ok": 2,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2005/2257",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2006/1043",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2006/1601",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2006/1848",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2007/587",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 15 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 8 dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 8"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 15 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 13 w ust. 1, w art. 22 w ust. 1 oraz w art. 22a, w różnym przypadku, wyraz „wojewoda” zastępuje się użytymi w odpowiednim przypadku wyrazami „marszałek województwa”;",
+     "status": "fuzzy",
+     "target": "art. 13 ust. 1"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 15 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 13 w ust. 1, w art. 22 w ust. 1 oraz w art. 22a, w różnym przypadku, wyraz „wojewoda” zastępuje się użytymi w odpowiednim przypadku wyrazami „marszałek województwa”;",
+     "status": "fuzzy",
+     "target": "art. 22 ust. 1"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 15 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 13 w ust. 1, w art. 22 w ust. 1 oraz w art. 22a, w różnym przypadku, wyraz „wojewoda” zastępuje się użytymi w odpowiednim przypadku wyrazami „marszałek województwa”;",
+     "status": "fuzzy",
+     "target": "art. 22a"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33a ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33a ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1462",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

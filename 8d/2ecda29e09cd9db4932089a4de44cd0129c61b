@@ -1,0 +1,407 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2006/1031",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 6 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6a i 6b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 6a"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6a i 6b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 6b"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6d",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6c dodaje się ust. 6d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a, ust. 5b",
+     "ref": "Art. 6 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 45 po ust. 5 dodaje się ust. 5a i 5b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 7,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2006/1031",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 7 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 1c"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki ust. 1d (szukano: art. 18 ust. 1d)",
+     "ref": "Art. 7 pkt 2 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1d,",
+     "status": "conflict",
+     "target": "art. 18 ust. 1d"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 1g (szukano: art. 18 ust. 1g)",
+     "ref": "Art. 7 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1g otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 18 ust. 1g"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 18 ust. 1h",
+     "ref": "Art. 7 pkt 2 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1h dodaje się ust. 1i w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 18"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 7 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 3"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 3a (szukano: art. 26 ust. 3a)",
+     "ref": "Art. 7 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3a-3d otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 26 ust. 3a"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 3b (szukano: art. 26 ust. 3b)",
+     "ref": "Art. 7 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3a-3d otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 26 ust. 3b"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 3c (szukano: art. 26 ust. 3c)",
+     "ref": "Art. 7 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3a-3d otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 26 ust. 3c"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 3d (szukano: art. 26 ust. 3d)",
+     "ref": "Art. 7 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3a-3d otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 26 ust. 3d"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4",
+     "ref": "Art. 7 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 27 dodaje się ust. 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 13,
+   "ops": 13,
+   "patched_by": [
+    {
+     "eli": "DU/2006/1031",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10-12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 pkt 9"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10, pkt 11, pkt 12",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10-12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 13 w § 2 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13 § 2 pkt 2"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3, pkt 4, pkt 5",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 13 w § 2 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13 § 2"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 20a, art. 20b, art. 20c, art. 20d, art. 20e, art. 20f, art. 20g, art. 20h, art. 20i, art. 20j, art. 20k, art. 20l, art. 20m, art. 20n, art. 20o, art. 20p, art. 20q",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po dziale II dodaje się dział IIa w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 63 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 94 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 281 § 1"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 94 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 281"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 1 pkt 96 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 283 § 1"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 106",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 293 w § 2 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 293 § 2 pkt 5"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 1 pkt 106",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 293 w § 2 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 293 § 2"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 295a",
+     "ref": "Art. 1 pkt 108",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 295 dodaje się art. 295a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 297b",
+     "ref": "Art. 1 pkt 110",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 297a dodaje się art. 297b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2006/1031",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 21a",
+     "ref": "Art. 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 21 dodaje się art. 21a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2006/1031",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2006-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 16 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 32 dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 32"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1199",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

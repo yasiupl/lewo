@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2006-01-14",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[57] (szukano: art. 479[57] pkt 1)",
+     "ref": "Art. 5 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 479[57] pkt 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[57] pkt 1"
+    },
+    {
+     "effective": "2006-01-14",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[62] (szukano: art. 479[62])",
+     "ref": "Art. 5 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[62] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[62]"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/2258",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

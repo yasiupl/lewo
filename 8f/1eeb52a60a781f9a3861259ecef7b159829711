@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2006-03-07",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b",
+     "ref": "Art. 21 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 18 dodaje się ust. 3a i 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18"
+    },
+    {
+     "effective": "2006-03-07",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a, ust. 4b",
+     "ref": "Art. 21 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 23 dodaje się ust. 4a i 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1414",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

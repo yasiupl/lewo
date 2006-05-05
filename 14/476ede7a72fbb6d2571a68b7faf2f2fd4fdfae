@@ -1,0 +1,81 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2006-05-06",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 1",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 206 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 206"
+    },
+    {
+     "effective": "2006-05-06",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 206 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 206"
+    },
+    {
+     "effective": "2006-05-06",
+     "kind": "insert_unit",
+     "message": "dodano art. 820[1], art. 820[2]",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 820 dodaje się art. 820[1] i art. 820[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2006-05-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 825 dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 825"
+    },
+    {
+     "effective": "2006-05-06",
+     "kind": "insert_unit",
+     "message": "dodano art. 840[3]",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 840[2] dodaje się art. 840[3] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części trzeciej w tytule I po dziale II dodaje się dział IIa w brzmieniu:'",
+     "ref": "Art. 1 pkt 2",
+     "text": "w części trzeciej w tytule I po dziale II dodaje się dział IIa w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części czwartej w księdze trzeciej dodaje się tytuł III w brzmieniu:'",
+     "ref": "Art. 1 pkt 6",
+     "text": "w części czwartej w księdze trzeciej dodaje się tytuł III w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2006/466",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2006-05-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 78 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78"
+    },
+    {
+     "effective": "2006-05-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 87 ust. 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 11"
+    },
+    {
+     "effective": "2006-05-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 90 ust. 2"
+    },
+    {
+     "effective": "2006-05-19",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 3 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 90"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/519",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

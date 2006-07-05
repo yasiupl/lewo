@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2006-07-06",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 22",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 17 w ust. 1 w pkt 42 kropkę zastępuje się przecinkiem i dodaje się pkt 43 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 42"
+    },
+    {
+     "effective": "2006-07-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 43",
+     "ref": "Art. 22",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 w pkt 42 kropkę zastępuje się przecinkiem i dodaje się pkt 43 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/651",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

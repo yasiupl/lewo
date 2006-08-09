@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2006-08-10",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9a",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 116 dodaje się ust. 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 116"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/1029",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

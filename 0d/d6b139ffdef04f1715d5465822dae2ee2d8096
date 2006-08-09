@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2006-08-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 8"
+    },
+    {
+     "effective": "2006-08-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 26 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 26"
+    },
+    {
+     "effective": "2006-08-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 4"
+    },
+    {
+     "effective": "2006-08-10",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 27 dodaje się ust. 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/1028",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

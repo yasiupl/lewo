@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2006-10-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 66f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66f"
+    },
+    {
+     "effective": "2006-10-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 3 (szukano: art. 66y § 3)",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 66y § 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 66y § 3"
+    },
+    {
+     "effective": "2006-10-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 66za (szukano: art. 66za § 1)",
+     "ref": "Art. 2 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 66za § 1"
+    },
+    {
+     "effective": "2006-10-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 66za (szukano: art. 66za § 4)",
+     "ref": "Art. 2 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 66za § 4"
+    },
+    {
+     "effective": "2006-10-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 115c § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115c § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/935",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

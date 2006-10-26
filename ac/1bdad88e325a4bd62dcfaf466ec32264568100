@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2006-10-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 76 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 102 ust. 2"
+    },
+    {
+     "effective": "2006-10-27",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 76 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4;",
+     "status": "ok",
+     "target": "art. 102 ust. 4"
+    },
+    {
+     "effective": "2006-10-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 76 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 103 ust. 2"
+    },
+    {
+     "effective": "2006-10-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 76 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 103 ust. 3"
+    },
+    {
+     "effective": "2006-10-27",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 76 pkt 2 lit. b",
+     "rule": "uchylenie",
+     "source_text": "w ust. 5 uchyla się pkt 1 i 3.",
+     "status": "ok",
+     "target": "art. 103 ust. 5 pkt 1"
+    },
+    {
+     "effective": "2006-10-27",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 76 pkt 2 lit. b",
+     "rule": "uchylenie",
+     "source_text": "w ust. 5 uchyla się pkt 1 i 3.",
+     "status": "ok",
+     "target": "art. 103 ust. 5 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/1217",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

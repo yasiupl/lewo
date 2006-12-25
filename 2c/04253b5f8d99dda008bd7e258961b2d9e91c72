@@ -1,0 +1,177 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 14,
+   "ops": 16,
+   "results": [
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_text",
+     "message": "zmieniono tytuł: rozdział 65",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tytuł rozdziału 65 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 602 uchyla się § 1;",
+     "status": "ok",
+     "target": "art. 602 § 1"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 7 (szukano: art. 604 § 1 pkt 7)",
+     "ref": "Art. 1 pkt 3 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 604 § 1 pkt 7"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 604 § 1 pkt 7",
+     "ref": "Art. 1 pkt 3 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 7 dodaje się pkt 8 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 604 § 1"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 604 § 2 pkt 6"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 607p otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 607p"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 607t § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 607t § 1"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 607w otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 607w"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 611h § 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 611h § 1"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 611h § 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 611h § 2"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 611h § 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 611h § 3"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 611h § 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 611h § 4"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 611i otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 611i"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 611j § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 611j § 1"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 611k i 611l otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 611k"
+    },
+    {
+     "effective": "2006-12-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 611k i 611l otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 611l"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/1647",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

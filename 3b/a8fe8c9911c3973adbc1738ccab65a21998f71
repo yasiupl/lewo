@@ -1,0 +1,147 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 25b",
+     "ref": "Art. 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 25a dodaje się pkt 25b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 11,
+   "ops": 11,
+   "results": [
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5a",
+     "ref": "Art. 16 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 po pkt 5 dodaje się pkt 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 45 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 1"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 47 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10a",
+     "ref": "Art. 16 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 57 w ust. 2 po pkt 10 dodaje się pkt 10a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 57 ust. 2"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 31a",
+     "ref": "Art. 16 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 66 w ust. 1 po pkt 31 dodaje się pkt 31a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 66 ust. 1"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14a",
+     "ref": "Art. 16 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 73 po pkt 14 dodaje się pkt 14a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 73"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 14a",
+     "ref": "Art. 16 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 75 po ust. 14 dodaje się ust. 14a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 75"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9a",
+     "ref": "Art. 16 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 81 w ust. 8 po pkt 9 dodaje się pkt 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81 ust. 8"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 86 w ust. 1 pkt 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86 ust. 1 pkt 13"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 87 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 2"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 94 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 94 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/1824",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

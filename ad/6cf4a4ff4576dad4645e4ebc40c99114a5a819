@@ -1,0 +1,137 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2007-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 15 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 5 kropkę zastępuje się przecinkiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 15 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 w pkt 5 kropkę zastępuje się przecinkiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 6 ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 8"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22n ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22n ust. 5"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 15 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 24a po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2007-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 16 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 3 kropkę zastępuje się przecinkiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 16 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 w pkt 3 kropkę zastępuje się przecinkiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 16 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 9 po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 20",
+     "ref": "Art. 16 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16g dodaje się ust. 20 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16g"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/1353",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

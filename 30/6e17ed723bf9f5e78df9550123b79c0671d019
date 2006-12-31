@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2006/1031",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2007-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 49 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 § 2"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 49 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2b,",
+     "status": "ok",
+     "target": "art. 82 § 2b"
+    },
+    {
+     "effective": "2007-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 7, § 8",
+     "ref": "Art. 1 pkt 49 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 82"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1199",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

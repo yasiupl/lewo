@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2007-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 49",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 75 ust. 9a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 ust. 9a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/1658",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

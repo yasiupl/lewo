@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2006/1636",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2008/888",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2009/97",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2007-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5a ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5a ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2004/1808",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2007-02-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 11 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 519[1] w § 4 kropkę na końcu zastępuje się przecinkiem oraz dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'kropkę na końcu zastępuje się przecinkiem'",
+     "ref": "Art. 11 pkt 1",
+     "text": "w art. 519[1] w § 4 kropkę na końcu zastępuje się przecinkiem oraz dodaje się pkt 5 w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze drugiej w tytule II dział V otrzymuje brzmienie:'",
+     "ref": "Art. 11 pkt 2",
+     "text": "w części pierwszej w księdze drugiej w tytule II dział V otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2006/1537",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,137 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2007-03-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 49a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49a"
+    },
+    {
+     "effective": "2007-03-12",
+     "kind": "insert_unit",
+     "message": "dodano art. 57a",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 57 dodaje się art. 57a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2007-03-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 58 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 58 § 4"
+    },
+    {
+     "effective": "2007-03-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 59 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 59"
+    },
+    {
+     "effective": "2007-03-12",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 69 po § 3 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 69"
+    },
+    {
+     "effective": "2007-03-12",
+     "kind": "insert_unit",
+     "message": "dodano § 21",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 115 po § 20 dodaje się § 21 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 115"
+    },
+    {
+     "effective": "2007-03-12",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 196a (szukano: art. 196a § 2)",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 196a § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 196a § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 3,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2007-03-12",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (ust. 11) ≠ cel (§ 1)",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 244 § 1 otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 244 § 1"
+    },
+    {
+     "effective": "2007-03-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 439 w § 1 pkt 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 439 § 1 pkt 10"
+    },
+    {
+     "effective": "2007-03-12",
+     "kind": "insert_unit",
+     "message": "dodano art. 517a, art. 517b, art. 517c, art. 517d, art. 517e, art. 517f, art. 517g, art. 517h, art. 517i, art. 517j",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 54 dodaje się rozdział 54a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2007-03-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 646 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 646"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/1648",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

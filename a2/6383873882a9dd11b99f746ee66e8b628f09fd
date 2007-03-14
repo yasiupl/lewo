@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2006/1832",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2007/162",
+     "failed": [
+      "Art. 1 pkt 5: replace_text (akt)",
+      "Art. 1 pkt 16 lit. b tiret pierwsze: replace_unit art. 40b ust. 1",
+      "Art. 1 pkt 16 lit. b tiret drugie: repeal_unit art. 40b ust. 2"
+     ],
+     "ok": 69,
+     "ops": 72
+    }
+   ],
+   "results": [
+    {
+     "effective": "2007-03-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 37 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 112 po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 112"
+    },
+    {
+     "effective": "2007-03-15",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 132",
+     "ref": "Art. 37 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 132 dodaje się art. 132a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/1592",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

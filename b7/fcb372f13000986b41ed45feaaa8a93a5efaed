@@ -1,0 +1,447 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 23,
+   "fuzzy": 0,
+   "ok": 20,
+   "ops": 43,
+   "results": [
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 pkt 4"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4[2], pkt 4[3]",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4[1] dodaje się pkt 4[2] i 4[3] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 108[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 108[1]"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 123 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 123"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "dodano art. 130[5]",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 130[4] dodaje się art. 130[5] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 139 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 139 § 3"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 174 § 1 pkt 4"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 174"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "brak jednostki § 1 (szukano: art. 180 § 1)",
+     "ref": "Art. 1 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 180 w § 1 dodaje się pkt 5 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 180 § 1"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 182 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 1"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "dodano art. 182[1]",
+     "ref": "Art. 1 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 182 dodaje się art. 182[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 202 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 202"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 11",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 214 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 214"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "dodano § 2, § 3",
+     "ref": "Art. 1 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 214 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 214"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 12",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 364 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 364"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 364 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 364"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 394 § 1 pkt 4[1]",
+     "ref": "Art. 1 pkt 13 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4[1] dodaje się pkt 4[2] w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 394 § 1"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 394 § 1 pkt 5"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 398[22] (szukano: art. 398[22] § 1)",
+     "ref": "Art. 1 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 398[22] § 1 i 2 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 398[22] § 1"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 398[22] (szukano: art. 398[22] § 2)",
+     "ref": "Art. 1 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 398[22] § 1 i 2 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 398[22] § 2"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[1] (szukano: art. 479[1])",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[1] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[1]"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 479[1]",
+     "ref": "Art. 1 pkt 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 479[1] dodaje się art. 479[1a] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[2] (szukano: art. 479[2])",
+     "ref": "Art. 1 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[2] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[2]"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 479[3] (szukano: art. 479[3])",
+     "ref": "Art. 1 pkt 18",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 479[3];",
+     "status": "conflict",
+     "target": "art. 479[3]"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "renumber",
+     "message": "brak jednostki art. 479[4] (szukano: art. 479[4])",
+     "ref": "Art. 1 pkt 19",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 479[4] dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 479[4]"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 479[4] (szukano: art. 479[4])",
+     "ref": "Art. 1 pkt 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 479[4] dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 479[4]"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 479[7] (szukano: art. 479[7])",
+     "ref": "Art. 1 pkt 20",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 479[7];",
+     "status": "conflict",
+     "target": "art. 479[7]"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 479[8]",
+     "ref": "Art. 1 pkt 21",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 479[8] dodaje się art. 479[8a] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[9] (szukano: art. 479[9] § 1)",
+     "ref": "Art. 1 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 479[9] § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[9] § 1"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[10] (szukano: art. 479[10])",
+     "ref": "Art. 1 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[10] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[10]"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[11] (szukano: art. 479[11])",
+     "ref": "Art. 1 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[11] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[11]"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[12] (szukano: art. 479[12])",
+     "ref": "Art. 1 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[12] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[12]"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[13] (szukano: art. 479[13] § 1)",
+     "ref": "Art. 1 pkt 26",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 479[13] § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[13] § 1"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[14] (szukano: art. 479[14])",
+     "ref": "Art. 1 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[14] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[14]"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 479[14]",
+     "ref": "Art. 1 pkt 28",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 479[14] dodaje się art. 479[14a] i art. 479[14b] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[17] (szukano: art. 479[17])",
+     "ref": "Art. 1 pkt 29",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[17] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[17]"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 479[19]",
+     "ref": "Art. 1 pkt 30",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 479[19] dodaje się art. 479[19a] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 497[1] (szukano: art. 497[1])",
+     "ref": "Art. 1 pkt 31",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 497[1] dodaje się § 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 497[1]"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 505[14] (szukano: art. 505[14] § 2)",
+     "ref": "Art. 1 pkt 32",
+     "rule": "uchylenie",
+     "source_text": "w art. 505[14] uchyla się § 2;",
+     "status": "conflict",
+     "target": "art. 505[14] § 2"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 509[1] § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 509[1] § 2"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 34 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 781"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 34 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3 i 3[1].",
+     "status": "ok",
+     "target": "art. 781 § 3"
+    },
+    {
+     "effective": "2007-03-20",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 34 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3 i 3[1].",
+     "status": "ok",
+     "target": "art. 781 § 3[1]"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/1699",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

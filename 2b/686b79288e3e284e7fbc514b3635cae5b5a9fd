@@ -1,0 +1,63 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2007/660",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2007-04-21",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[28] (szukano: art. 479[28] § 1 pkt 2)",
+     "ref": "Art. 115",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 479[28] w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[28] § 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2002/1204": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2007/660",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2007-04-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 124",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2007/331",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

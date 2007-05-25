@@ -1,0 +1,105 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 6,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2007-05-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 44a",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 po pkt 44 dodaje się pkt 44a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2007-05-26",
+     "kind": "insert_unit",
+     "message": "dodano art. 24a; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 24 dodaje się art. 24a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2007-05-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 1"
+    },
+    {
+     "effective": "2007-05-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 3 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44"
+    },
+    {
+     "effective": "2007-05-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 2"
+    },
+    {
+     "effective": "2007-05-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 3 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 47 po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2007-05-26",
+     "kind": "insert_unit",
+     "message": "dodano art. 47b; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 47a dodaje się art. 47b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2007-05-26",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 57 w ust. 2 w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu: Art. 4. 1. Renta rodzinna w wysokości, o której mowa w art. 24 pkt 6 ustawy wymienionej w art. 1 oraz w art. 45 ust. 1a ustawy wymienionej w art. 2, przysługuje, jeżeli śmierć albo zaginięcie żołnierza miały miejsce po dniu 22 lutego 1998 r. 2. Rentę rodzinną w wysokości, o której mowa w ust. 1, wypłaca si",
+     "status": "ok",
+     "target": "art. 57 ust. 2 pkt 11"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się pkt 12 w brzmieniu: Art. 4. 1. Renta rodzinna w wysokości, o której mowa w art. 24 pkt 6 ustawy wymienionej w art. 1 oraz 45 ust. 1a ustawy wymienionej w art. 2, przysługuje, jeżeli śmierć albo zaginięcie żołnierza miały miejsce po dniu 22 lutego 1998 r. 2. Rentę rodzinną w wysokości, o której mowa w ust. 1, wypłaca się na wniosek osoby uprawnionej od dnia 23 lutego 1998 r., nie wcześniej jednak niż od dnia powstania prawa do tej renty'",
+     "ref": "Art. 3 pkt 7",
+     "text": "w art. 57 w ust. 2 w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu: Art. 4. 1. Renta rodzinna w wysokości, o której mowa w art. 24 pkt 6 ustawy wymienionej w art. 1 oraz w art. 45 ust. 1a ustawy wymienionej w art. 2, przysługuje, jeżeli śmierć albo zaginięcie żołnierza miały miejsce po dniu 22 lutego 1998 r. 2. Rentę rodzinną w wysokości, o której mowa w ust. 1, wypłaca się na wniosek osoby uprawnionej od dnia 23 lutego 1998 r., nie wcześniej jednak niż od dnia powstania prawa do tej renty."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2007/559",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

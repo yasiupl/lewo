@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2007-06-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 753[1] (szukano: art. 753[1] § 1 pkt 6)",
+     "ref": "Art. 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 753[1] w § 1 pkt 6 i 7 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 753[1] § 1 pkt 6"
+    },
+    {
+     "effective": "2007-06-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 753[1] (szukano: art. 753[1] § 1 pkt 7)",
+     "ref": "Art. 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 753[1] w § 1 pkt 6 i 7 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 753[1] § 1 pkt 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2007/662",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2007-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 94 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 121 § 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 121 § 2"
+    },
+    {
+     "effective": "2007-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 94 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 121 § 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 121 § 3"
+    },
+    {
+     "effective": "2007-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 94 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 121 § 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 121 § 4"
+    },
+    {
+     "effective": "2007-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 94 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 126 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 126"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2007-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 98 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 46 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 46 § 1"
+    },
+    {
+     "effective": "2007-07-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 218 (szukano: art. 218)",
+     "ref": "Art. 98 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 218 dodaje się § 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 218"
+    },
+    {
+     "effective": "2007-07-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 225 (szukano: art. 225)",
+     "ref": "Art. 98 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 225 dodaje się § 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 225"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2007-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 99",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 49 po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 49"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2007/589",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

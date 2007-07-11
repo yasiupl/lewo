@@ -1,0 +1,40 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2007-07-12",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 183 (szukano: art. 183)",
+     "ref": "Art. 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 183 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 183"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części III pkt 39 otrzymuje brzmienie: Rozdział 11 | Przepisy przejściowe i końcowe'",
+     "ref": "Art. 39",
+     "text": "w załączniku do ustawy w części III pkt 39 otrzymuje brzmienie: Rozdział 11 | Przepisy przejściowe i końcowe"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2007/859",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

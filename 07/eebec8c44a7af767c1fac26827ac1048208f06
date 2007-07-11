@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2007/765 (titl_II-bran_I-chpt_12-arti_122-para_1-pint_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 122 § 1 pkt 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2007/765 (titl_II-bran_I-chpt_12-arti_122-para_1-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 122 § 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2007/765",
+ "kind": "future",
+ "parser": "0.2.0"
+}

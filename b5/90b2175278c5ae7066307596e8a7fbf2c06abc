@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2007-07-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 122 § 1 pkt 1"
+    },
+    {
+     "effective": "2007-07-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 122 § 1 pkt 2"
+    },
+    {
+     "effective": "2007-07-12",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 5 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 151b po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 151b"
+    },
+    {
+     "effective": "2007-07-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 153 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 153 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2007/432",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2007-07-14",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 8 w § 1 w pkt 16 kropkę zastępuje się średnikiem i dodaje się pkt 17 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 8 § 1 pkt 16"
+    },
+    {
+     "effective": "2007-07-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 17",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 8 w § 1 w pkt 16 kropkę zastępuje się średnikiem i dodaje się pkt 17 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 8 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2007/794",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

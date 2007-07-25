@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2007-07-26",
+     "kind": "insert_unit",
+     "message": "dodano art. 3a",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 3 dodaje się art. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2007-07-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 2. 1. Do dnia 31 grudnia 2008 r. zapłata opłaty skarbowej może być dokonywana także nabytymi i niewykorzystanymi przed dniem 1 stycznia 2007 r. znakami opłaty skarbowej o odpowiedniej wartości, których wzór został określony w przepisach obowiązujących od dnia 1 lutego 1995 r. do dnia 31 grudnia 2006 r. 2. Znaki opłaty skarbowej nakleja się na składanym wniosku o dokonanie czynności urzędowej albo na dokumencie zgłoszenia, na składanym wniosku o wydanie zaświadczenia lub zezwolenia, albo na składanym dokumencie stwierdzającym udzielenie pełnomocnictwa lub prokury, albo na jego wypisie, odpisie lub kopii. 3. Znaki opłaty skarbowej kasują upoważnieni pracownicy organów administracji rządowej i samorządowej, podmiotów wykonujących zadania z zakresu administracji publicznej oraz sądów. Znaki opłaty skarbowej kasuje się przez przekreślenie ich na krzyż, a obok znaków kasujący wpisuje datę skasowania, sumę, na którą znaki skasowano, oraz składa podpis z podaniem imienia i nazwiska'",
+     "ref": "Art. 1 pkt 3",
+     "text": "art. 10 otrzymuje brzmienie: Art. 2. 1. Do dnia 31 grudnia 2008 r. zapłata opłaty skarbowej może być dokonywana także nabytymi i niewykorzystanymi przed dniem 1 stycznia 2007 r. znakami opłaty skarbowej o odpowiedniej wartości, których wzór został określony w przepisach obowiązujących od dnia 1 lutego 1995 r. do dnia 31 grudnia 2006 r. 2. Znaki opłaty skarbowej nakleja się na składanym wniosku o dokonanie czynności urzędowej albo na dokumencie zgłoszenia, na składanym wniosku o wydanie zaświadczenia lub zezwolenia, albo na składanym dokumencie stwierdzającym udzielenie pełnomocnictwa lub prokury, albo na jego wypisie, odpisie lub kopii. 3. Znaki opłaty skarbowej kasują upoważnieni pracownicy organów administracji rządowej i samorządowej, podmiotów wykonujących zadania z zakresu administracji publicznej oraz sądów. Znaki opłaty skarbowej kasuje się przez przekreślenie ich na krzyż, a obok znaków kasujący wpisuje datę skasowania, sumę, na którą znaki skasowano, oraz składa podpis z podaniem imienia i nazwiska."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2007/883",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

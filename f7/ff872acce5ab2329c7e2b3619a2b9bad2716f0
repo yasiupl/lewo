@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2007-09-14",
+     "kind": "insert_unit",
+     "message": "dodano art. 19a",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 19 dodaje się art. 19a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2007/1169",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

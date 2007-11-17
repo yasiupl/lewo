@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2007-11-18",
+     "kind": "insert_unit",
+     "message": "dodano ust. 16",
+     "ref": "Art. 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 24 dodaje się ust. 16 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2007/1367",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

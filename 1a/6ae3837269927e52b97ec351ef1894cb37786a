@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2007-12-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 772;",
+     "status": "ok",
+     "target": "art. 772"
+    },
+    {
+     "effective": "2007-12-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 773[1] § 2"
+    },
+    {
+     "effective": "2007-12-28",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 773[1]"
+    },
+    {
+     "effective": "2007-12-28",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 921 w § 1 skreśla się zdanie drugie.",
+     "status": "ok",
+     "target": "art. 921 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2007-12-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 w ust. 2 pkt 1c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 2 pkt 1c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2007-12-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 299 w § 3 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2007/769",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

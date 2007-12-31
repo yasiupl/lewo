@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2008/1316",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2008-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 4 pkt 1"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 6"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6, ust. 7",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 6 i 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/1588",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

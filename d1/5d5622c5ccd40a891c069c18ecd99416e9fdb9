@@ -1,0 +1,127 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 9,
+   "ops": 11,
+   "results": [
+    {
+     "effective": "2008-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 7 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 66 w ust. 1 w pkt 35 kropkę zastępuje się średnikiem i dodaje się pkt 36 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 66 ust. 1 pkt 35"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 36",
+     "ref": "Art. 7 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 66 w ust. 1 w pkt 35 kropkę zastępuje się średnikiem i dodaje się pkt 36 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 66 ust. 1"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "replace_punct",
+     "message": "jednostka już kończy się znakiem „;”",
+     "ref": "Art. 7 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 73 w pkt 17 kropkę zastępuje się średnikiem i dodaje się pkt 18 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 73 pkt 17"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 18; numeracja poza porządkiem",
+     "ref": "Art. 7 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 73 w pkt 17 kropkę zastępuje się średnikiem i dodaje się pkt 18 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 73"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 18",
+     "ref": "Art. 7 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 75 dodaje się ust. 18 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 75"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 7 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 81 w ust. 8 w pkt 12 kropkę zastępuje się średnikiem i dodaje się pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81 ust. 8 pkt 12"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13",
+     "ref": "Art. 7 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 81 w ust. 8 w pkt 12 kropkę zastępuje się średnikiem i dodaje się pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81 ust. 8"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 7 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 86 w ust. 1 w pkt 14 kropkę zastępuje się średnikiem i dodaje się pkt 15 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 86 ust. 1 pkt 14"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 15",
+     "ref": "Art. 7 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 86 w ust. 1 w pkt 14 kropkę zastępuje się średnikiem i dodaje się pkt 15 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 86 ust. 1"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 7 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 87 w ust. 4 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 87 ust. 4 pkt 2"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 7 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 87 w ust. 4 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 87 ust. 4"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2007/433",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2008-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 42 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81 ust. 8 pkt 5"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 42 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81 ust. 8 pkt 6"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 1 pkt 48 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3b",
+     "ref": "Art. 1 pkt 48 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3a dodaje się pkt 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3"
+    },
+    {
+     "effective": "2008-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 88 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2007/1172",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

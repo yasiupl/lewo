@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2008/1464",
+     "failed": [
+      "Art. 1 pkt 9: replace_punct art. 14"
+     ],
+     "ok": 100,
+     "ops": 101
+    }
+   ],
+   "results": [
+    {
+     "effective": "2008-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16c",
+     "ref": "Art. 82",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 23 w ust. 1 po pkt 16b dodaje się pkt 16c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2008/1464",
+     "failed": [
+      "Art. 1 pkt 9: replace_punct art. 14"
+     ],
+     "ok": 100,
+     "ops": 101
+    }
+   ],
+   "results": [
+    {
+     "effective": "2008-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 19c",
+     "ref": "Art. 83",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16 w ust. 1 po pkt 19b dodaje się pkt 19c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2005/1495",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

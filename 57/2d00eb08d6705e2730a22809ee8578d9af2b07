@@ -1,0 +1,48 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2008/850",
+     "failed": [
+      "Art. 1 pkt 2 lit. e: insert_unit art. 2",
+      "Art. 1 pkt 14: replace_text (akt)"
+     ],
+     "ok": 37,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2008-01-20",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 32 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52"
+    },
+    {
+     "effective": "2008-01-20",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 32 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2007/1378",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

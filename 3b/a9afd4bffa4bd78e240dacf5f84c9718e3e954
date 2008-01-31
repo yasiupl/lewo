@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2008-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 24 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 117 § 2a"
+    },
+    {
+     "effective": "2008-02-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 24 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4,",
+     "status": "ok",
+     "target": "art. 117 § 4"
+    },
+    {
+     "effective": "2008-02-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 24 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4 dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 117"
+    },
+    {
+     "effective": "2008-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 24 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 618 w § 1 pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 618 § 1 pkt 9"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2007/849",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

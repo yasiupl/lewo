@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2008-03-29",
+     "kind": "replace_punct",
+     "message": "jednostka nie kończy się znakiem „.”",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 12 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 12 pkt 8"
+    },
+    {
+     "effective": "2008-03-29",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2008-03-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 13a pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13a pkt 2"
+    },
+    {
+     "effective": "2008-03-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 97 w ust. 3 pkt 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 3 pkt 2a"
+    },
+    {
+     "effective": "2008-03-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 108 ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 108 ust. 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/305",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

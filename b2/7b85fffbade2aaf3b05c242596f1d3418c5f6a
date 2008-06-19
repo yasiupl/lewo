@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2008-06-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61 § 1"
+    },
+    {
+     "effective": "2008-06-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61 § 3"
+    },
+    {
+     "effective": "2008-06-20",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 61"
+    },
+    {
+     "effective": "2008-06-20",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 2",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 416 dotychczasową treść oznacza się jako § 1 i dodaje § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 416"
+    },
+    {
+     "effective": "2008-06-20",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 416 dotychczasową treść oznacza się jako § 1 i dodaje § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 416"
+    },
+    {
+     "effective": "2008-06-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 753[1] (szukano: art. 753[1] § 1 pkt 1)",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 753[1] w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 753[1] § 1 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/609",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

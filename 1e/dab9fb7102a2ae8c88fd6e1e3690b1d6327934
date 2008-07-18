@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2008-07-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 78 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78 § 5"
+    },
+    {
+     "effective": "2008-07-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 241 w § 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 241 § 2 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 7 pkt 1",
+     "text": "w art. 74 zdanie wstępne otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2008/745",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

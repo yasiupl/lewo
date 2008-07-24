@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2008-07-25",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 226 (szukano: art. 226 § 1)",
+     "ref": "Art. 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 226 § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 226 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/782",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

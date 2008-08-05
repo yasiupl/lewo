@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2008-08-06",
+     "kind": "insert_unit",
+     "message": "dodano art. 27g",
+     "ref": "Art. 14 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 27f dodaje się art. 27g w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2008-08-06",
+     "kind": "insert_unit",
+     "message": "dodano art. 52e",
+     "ref": "Art. 14 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52d dodaje się art. 52e w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2008-08-06",
+     "kind": "insert_unit",
+     "message": "dodano art. 13a",
+     "ref": "Art. 15 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 13 dodaje się art. 13a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2008-08-06",
+     "kind": "insert_unit",
+     "message": "dodano art. 57a",
+     "ref": "Art. 15 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 57 dodaje się art. 57a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/894",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

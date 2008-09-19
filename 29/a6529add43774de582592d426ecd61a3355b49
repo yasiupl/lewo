@@ -1,0 +1,157 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2008-09-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22c pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22c pkt 5"
+    },
+    {
+     "effective": "2008-09-20",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10, ust. 11, ust. 12, ust. 13",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 44 dodaje się ust. 10-13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2008-09-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16c pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16c pkt 5"
+    },
+    {
+     "effective": "2008-09-20",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a, ust. 5b, ust. 5c, ust. 5d",
+     "ref": "Art. 4 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 25 po ust. 5 dodaje się ust. 5a-5d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2008-09-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14f § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14f § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2008-09-20",
+     "kind": "insert_unit",
+     "message": "polecenie: ['ust. 1d', 'ust. 1e', 'ust. 1f', 'ust. 1g', 'ust. 1h', 'ust. 1i'], treść: ['ust. 1d', 'ust. 1e', 'ust. 1f', 'ust. 1g', 'ust. 1h', 'ust. 1i', 'ust. 1j']",
+     "ref": "Art. 8 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 po ust. 1c dodaje się ust. 1d-1i w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2008-09-20",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4",
+     "ref": "Art. 8 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 34 dodaje się ust. 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2008-09-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 3"
+    },
+    {
+     "effective": "2008-09-20",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7a, ust. 7b",
+     "ref": "Art. 10 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 99 po ust. 7 dodaje się ust. 7a i 7b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 99"
+    },
+    {
+     "effective": "2008-09-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 114 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 114 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/888",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

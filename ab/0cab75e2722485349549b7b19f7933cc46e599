@@ -1,0 +1,141 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2008/850",
+     "failed": [
+      "Art. 1 pkt 2 lit. e: insert_unit art. 2",
+      "Art. 1 pkt 14: replace_text (akt)"
+     ],
+     "ok": 37,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2008-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2008/850",
+     "failed": [
+      "Art. 1 pkt 2 lit. e: insert_unit art. 2",
+      "Art. 1 pkt 14: replace_text (akt)"
+     ],
+     "ok": 37,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2008-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 35",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2008/850",
+     "failed": [
+      "Art. 1 pkt 2 lit. e: insert_unit art. 2",
+      "Art. 1 pkt 14: replace_text (akt)"
+     ],
+     "ok": 37,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2008-10-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 209 (szukano: art. 209)",
+     "ref": "Art. 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 209 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 209"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2008/850",
+     "failed": [
+      "Art. 1 pkt 2 lit. e: insert_unit art. 2",
+      "Art. 1 pkt 14: replace_text (akt)"
+     ],
+     "ok": 37,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2008-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 37 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 9"
+    },
+    {
+     "effective": "2008-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 37 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2007/1378",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

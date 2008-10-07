@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2008-10-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 268 (szukano: art. 268 § 2)",
+     "ref": "Art. 10 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 268 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 268 § 2"
+    },
+    {
+     "effective": "2008-10-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 269 (szukano: art. 269 § 2)",
+     "ref": "Art. 10 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 269 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 269 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2002/1204": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2008-10-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1056",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

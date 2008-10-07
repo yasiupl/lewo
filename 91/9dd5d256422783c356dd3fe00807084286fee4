@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 3,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2008-10-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 125 § 2"
+    },
+    {
+     "effective": "2008-10-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 125 § 4"
+    },
+    {
+     "effective": "2008-10-08",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (ust. 3) ≠ cel (§ 3)",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 130[1] § 3 otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 130[1] § 3"
+    },
+    {
+     "effective": "2008-10-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 187[2] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 187[2]"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2008-10-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 268 (szukano: art. 268 § 2)",
+     "ref": "Art. 10 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 268 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 268 § 2"
+    },
+    {
+     "effective": "2008-10-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 269 (szukano: art. 269 § 2)",
+     "ref": "Art. 10 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 269 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 269 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2002/1204": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2008-10-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1056",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2003/592": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2008-10-25",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 7 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1112",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

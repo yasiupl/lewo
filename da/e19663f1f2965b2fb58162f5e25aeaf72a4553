@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2008-11-10",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 26",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 54 w § 1 w pkt 5 wyrazy „Pocztę Polską” zastępuje się wyrazami „Pocztę Polską Spółkę Akcyjną”.",
+     "status": "ok",
+     "target": "art. 54 § 1 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1109",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

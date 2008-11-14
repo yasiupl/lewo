@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2008-11-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1199",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

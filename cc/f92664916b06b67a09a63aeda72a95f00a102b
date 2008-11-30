@@ -1,0 +1,355 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 7"
+     ],
+     "target": "ustawie z dnia 16 listopada 2006 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz o zmianie niektórych innych ustaw (Dz. U. Nr 217, poz. 1588)"
+    }
+   ],
+   "ok": 14,
+   "ops": 14,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1542",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2008-12-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 1 pkt 19 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 ust. 1"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 19 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6e pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 6e pkt 2"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 13b, ust. 13c",
+     "ref": "Art. 1 pkt 19 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 13a dodaje się ust. 13b i 13c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 27 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 zdanie pierwsze otrzymuje brzmienie: „Za dochód, o którym mowa w ust. 1 i 1a, uważa się uzyskane w ciągu miesiąca przychody w rozumieniu art. 12 oraz zasiłki pieniężne z ubezpieczenia społecznego wypłacane przez płatnika, po odliczeniu kosztów uzyskania w wysokości określonej w art. 22 ust. 2 pkt 1 lub 3 oraz po odliczeniu potrąconych przez płatnika w danym miesiącu składek na ubezpieczen",
+     "status": "ok",
+     "target": "art. 32 ust. 2"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 27 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 3b"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 1a pkt 2"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 1a pkt 4"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 ust. 4"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 39 lit. g",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5c-5g,",
+     "status": "ok",
+     "target": "art. 45 ust. 5c"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 39 lit. g",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5c-5g,",
+     "status": "ok",
+     "target": "art. 45 ust. 5d"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 39 lit. g",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5c-5g,",
+     "status": "ok",
+     "target": "art. 45 ust. 5e"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 39 lit. g",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5c-5g,",
+     "status": "ok",
+     "target": "art. 45 ust. 5f"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 39 lit. g",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5c-5g,",
+     "status": "ok",
+     "target": "art. 45 ust. 5g"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 45c",
+     "ref": "Art. 1 pkt 40",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 45b dodaje się art. 45c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 21 ust. 1",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 11 lit. a tiret pierwsze",
+     "text": "w pkt 3 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 21 ust. 1",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 11 lit. a tiret trzecie",
+     "text": "w pkt 3b zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 21 ust. 1",
+     "reason": "brak formuły dla: 'zdanie końcowe otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 11 lit. a tiret 14",
+     "text": "w pkt 120 zdanie końcowe otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 26 ust. 1",
+     "reason": "brak formuły dla: 'zdanie końcowe otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 19 lit. a tiret pierwsze",
+     "text": "w pkt 2 zdanie końcowe otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 30 ust. 1",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 23 lit. a tiret pierwsze",
+     "text": "zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 34",
+     "reason": "brak formuły dla: 'zdanie końcowe otrzymuje brzmienie: \\x000\\x00'",
+     "ref": "Art. 1 pkt 29 lit. b",
+     "text": "w ust. 9 zdanie końcowe otrzymuje brzmienie: „- podatek wynikający z rozliczenia rocznego obniżony o kwotę składki na ubezpieczenie zdrowotne, o której mowa w art. 27b, pobranej w roku podatkowym przez organ rentowy ze środków podatnika, jest podatkiem należnym od podatnika za dany rok, chyba że naczelnik urzędu skarbowego wyda decyzję określającą wysokość zobowiązania podatkowego w innej wysokości.”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 35",
+     "text": "w art. 42c w ust. 1 w pkt 1 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 44",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 38 lit. b",
+     "text": "w ust. 3 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 44",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 38 lit. e",
+     "text": "w ust. 3g zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 2 do ustawy \\x000\\x00 w lp. 8 w kol. 2 lit. c) otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 41",
+     "text": "w załączniku nr 2 do ustawy „TABELA RODZAJÓW I ROZMIARÓW DZIAŁÓW SPECJALNYCH PRODUKCJI ROLNEJ ORAZ NORM SZACUNKOWYCH DOCHODU ROCZNEGO” w lp. 8 w kol. 2 lit. c) otrzymuje brzmienie:"
+    }
+   ]
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 10,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1542",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2008-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 2"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 5 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3a-3d,",
+     "status": "ok",
+     "target": "art. 21 ust. 3a"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 5 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3a-3d,",
+     "status": "ok",
+     "target": "art. 21 ust. 3b"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 5 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3a-3d,",
+     "status": "ok",
+     "target": "art. 21 ust. 3c"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 5 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3a-3d,",
+     "status": "ok",
+     "target": "art. 21 ust. 3d"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 21b",
+     "ref": "Art. 4 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 21a dodaje się art. 21b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 4 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 31 dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 4 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 44 dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 52 w ust. 3 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 ust. 3 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1316",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

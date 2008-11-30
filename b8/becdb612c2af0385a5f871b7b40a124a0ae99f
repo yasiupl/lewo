@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1542",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2008-12-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 77c",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 77b dodaje się art. 77c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 299 w § 3 w pkt 12 kropkę zastępuje się średnikiem i dodaje się pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 12"
+    },
+    {
+     "effective": "2008-12-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 299 w § 3 w pkt 12 kropkę zastępuje się średnikiem i dodaje się pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1316",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,135 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 6,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2008-12-18",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 101 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 101"
+    },
+    {
+     "effective": "2008-12-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 114 w § 3 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 114 § 3 pkt 3"
+    },
+    {
+     "effective": "2008-12-18",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 202 (szukano: art. 202)",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4a dodaje się § 4b w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 202"
+    },
+    {
+     "effective": "2008-12-18",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 202 (szukano: art. 202 § 5)",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 202 § 5"
+    },
+    {
+     "effective": "2008-12-18",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 267 (szukano: art. 267)",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 267 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 267"
+    },
+    {
+     "effective": "2008-12-18",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 269a (szukano: art. 269a)",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 269a otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 269a"
+    },
+    {
+     "effective": "2008-12-18",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 269b (szukano: art. 269b § 1)",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 269b § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 269b § 1"
+    },
+    {
+     "effective": "2008-12-18",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 296a (szukano: art. 296a § 1)",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 296a § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 296a § 1"
+    },
+    {
+     "effective": "2008-12-18",
+     "kind": "insert_unit",
+     "message": "dodano art. 52a",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52 dodaje się art. 52a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2008-12-18",
+     "kind": "insert_unit",
+     "message": "dodano art. 611fa, art. 611fb, art. 611fc, art. 611fd, art. 611fe, art. 611ff, art. 611fg, art. 611fh, art. 611fi, art. 611fj, art. 611fk, art. 611fl, art. 611fm",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 66 dodaje się rozdziały 66a i 66b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dotychczasowy rozdział 66a oznacza się jako rozdział 66c'",
+     "ref": "Art. 2 pkt 2",
+     "text": "dotychczasowy rozdział 66a oznacza się jako rozdział 66c."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2008/1344",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

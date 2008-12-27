@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2008-12-28",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 671 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 671"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1308",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

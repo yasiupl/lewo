@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/679": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2009-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 pkt 6b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 6b"
+    },
+    {
+     "effective": "2009-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 ust. 3"
+    },
+    {
+     "effective": "2009-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1458",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

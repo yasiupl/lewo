@@ -1,0 +1,115 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2009-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3 w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "conflict": 6,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2009-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w ust. 1 w pkt 1 lit. j otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 1 lit. j"
+    },
+    {
+     "effective": "2009-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 2 (szukano: ust. 2)",
+     "ref": "Art. 15 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "ust. 2"
+    },
+    {
+     "effective": "2009-01-01",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 15 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki ust. 5 (szukano: ust. 5)",
+     "ref": "Art. 15 pkt 2 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5,",
+     "status": "conflict",
+     "target": "ust. 5"
+    },
+    {
+     "effective": "2009-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 6 (szukano: ust. 6)",
+     "ref": "Art. 15 pkt 2 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 i 7 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "ust. 6"
+    },
+    {
+     "effective": "2009-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 7 (szukano: ust. 7)",
+     "ref": "Art. 15 pkt 2 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 i 7 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "ust. 7"
+    },
+    {
+     "effective": "2009-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki ust. 44 (szukano: ust. 44)",
+     "ref": "Art. 15 pkt 2 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 44 po pkt 13 dodaje się pkt 14 w brzmieniu:",
+     "status": "conflict",
+     "target": "ust. 44"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku w części III wprowadza się następujące zmiany:'",
+     "ref": "Art. 15 pkt 2",
+     "text": "w załączniku w części III wprowadza się następujące zmiany:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2008/1367",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

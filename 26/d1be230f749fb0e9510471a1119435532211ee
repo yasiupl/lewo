@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2008/1316",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2009-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15 lit. k",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 12"
+    },
+    {
+     "effective": "2009-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 1"
+    },
+    {
+     "effective": "2009-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 37 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 1"
+    },
+    {
+     "effective": "2009-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 37 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2006/1588",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

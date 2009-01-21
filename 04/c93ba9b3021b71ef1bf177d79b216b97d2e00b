@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2009-01-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 244 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 244 § 2"
+    },
+    {
+     "effective": "2009-01-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 261 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 261 § 3"
+    },
+    {
+     "effective": "2009-01-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 263 § 4"
+    },
+    {
+     "effective": "2009-01-22",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4a,",
+     "status": "ok",
+     "target": "art. 263 § 4a"
+    },
+    {
+     "effective": "2009-01-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 263 § 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1485",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

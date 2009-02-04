@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2009-02-05",
+     "kind": "insert_unit",
+     "message": "dodano art. 611fn, art. 611fo, art. 611fp, art. 611fr, art. 611fs, art. 611ft, art. 611fu, art. 611fw, art. 611fx, art. 611fy, art. 611fz, art. 611fza, art. 611fzb, art. 611fzc, art. 611fzd, art. 611fze",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 66b dodaje się rozdziały 66c i 66d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-02-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 613 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 613 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dotychczasowy rozdział 66c oznacza się jako rozdział 66e'",
+     "ref": "Art. 1 pkt 2",
+     "text": "dotychczasowy rozdział 66c oznacza się jako rozdział 66e;"
+    }
+   ]
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2009-02-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 122 w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 122 § 1 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/39",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

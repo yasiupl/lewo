@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2009-02-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w ust. 1 w pkt 1 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 1 lit. b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/120",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

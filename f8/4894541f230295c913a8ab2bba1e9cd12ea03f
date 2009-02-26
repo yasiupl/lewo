@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2009-02-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5a pkt 18 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5a pkt 18"
+    },
+    {
+     "effective": "2009-02-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 122 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 122"
+    },
+    {
+     "effective": "2009-02-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22 ust. 1j otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 1j"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2009-02-27",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 8 (szukano: art. 4a pkt 8)",
+     "ref": "Art. 23 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 4a pkt 8 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 4a pkt 8"
+    },
+    {
+     "effective": "2009-02-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 23 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 w ust. 4 pkt 18 i 19 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 18"
+    },
+    {
+     "effective": "2009-02-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 23 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 w ust. 4 pkt 18 i 19 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 19"
+    },
+    {
+     "effective": "2009-02-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 23 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1k pkt 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1k pkt 1a"
+    },
+    {
+     "effective": "2009-02-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 23 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1r otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1r"
+    },
+    {
+     "effective": "2009-02-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 23 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 w ust. 1 pkt 42 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 42"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/100",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

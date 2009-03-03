@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2009/459",
+     "failed": [
+      "Art. 7 pkt 7: replace_unit art. 58 § 1"
+     ],
+     "ok": 8,
+     "ops": 9
+    }
+   ],
+   "results": [
+    {
+     "effective": "2009-03-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 63 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 66 w ust. 1 pkt 36 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66 ust. 1 pkt 36"
+    },
+    {
+     "effective": "2009-03-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 63 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 75 ust. 18 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 ust. 18"
+    },
+    {
+     "effective": "2009-03-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 18",
+     "ref": "Art. 63 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 85 dodaje się ust. 18 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 85"
+    },
+    {
+     "effective": "2009-03-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 63 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 86 w ust. 1 pkt 15 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86 ust. 1 pkt 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/157",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

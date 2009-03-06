@@ -1,0 +1,151 @@
+{
+ "acts": {
+  "DU/1997/724": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2011/764",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2009-03-07",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 34a dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "patched_by": [
+    {
+     "eli": "DU/2011/764",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2009-03-07",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5",
+     "ref": "Art. 21 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 283 dodaje się § 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 283"
+    },
+    {
+     "effective": "2009-03-07",
+     "kind": "insert_unit",
+     "message": "dodano § 5a",
+     "ref": "Art. 21 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 284 po § 5 dodaje się § 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 284"
+    },
+    {
+     "effective": "2009-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 284a § 1"
+    },
+    {
+     "effective": "2009-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 284a § 1a"
+    },
+    {
+     "effective": "2009-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 284a § 3"
+    },
+    {
+     "effective": "2009-03-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 21 pkt 3 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4,",
+     "status": "ok",
+     "target": "art. 284a § 4"
+    },
+    {
+     "effective": "2009-03-07",
+     "kind": "insert_unit",
+     "message": "dodano § 5c",
+     "ref": "Art. 21 pkt 3 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5b dodaje się § 5c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 284a"
+    },
+    {
+     "effective": "2009-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 284b § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 284b § 2"
+    },
+    {
+     "effective": "2009-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 285 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 285 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'b dodaje się art. 291c w brzmieniu:'",
+     "ref": "Art. 21 pkt 6",
+     "text": "po art. 291 b dodaje się art. 291c w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2009/97",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

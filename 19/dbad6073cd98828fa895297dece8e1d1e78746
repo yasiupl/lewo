@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2009-03-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3 § 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 § 1a"
+    },
+    {
+     "effective": "2009-03-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5 w § 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 § 1 pkt 3"
+    },
+    {
+     "effective": "2009-03-13",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 2 (szukano: art. 110 § 2)",
+     "ref": "Art. 21 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 110 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 110 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/308",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

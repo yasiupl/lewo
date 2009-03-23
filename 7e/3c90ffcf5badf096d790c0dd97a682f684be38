@@ -1,0 +1,91 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1241",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2009/1706",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2009-03-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 184 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 102 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 102 ust. 2"
+    },
+    {
+     "effective": "2009-03-24",
+     "kind": "insert_unit",
+     "message": "dodano art. 102a",
+     "ref": "Art. 184 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 102 dodaje się art. 102a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-03-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 184 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 103 ust. 2"
+    },
+    {
+     "effective": "2009-03-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 184 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 103 ust. 3"
+    },
+    {
+     "effective": "2009-03-24",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 184 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5;",
+     "status": "ok",
+     "target": "art. 103 ust. 5"
+    },
+    {
+     "effective": "2009-03-24",
+     "kind": "insert_unit",
+     "message": "dodano art. 103a",
+     "ref": "Art. 184 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 103 dodaje się art. 103a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1505",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

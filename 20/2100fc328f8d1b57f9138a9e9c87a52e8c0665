@@ -1,0 +1,155 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 13,
+   "ops": 13,
+   "patched_by": [
+    {
+     "eli": "DU/2011/764",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2009-03-31",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 14 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2009-03-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 14 pkt 2 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4b,",
+     "status": "ok",
+     "target": "art. 5 ust. 4b"
+    },
+    {
+     "effective": "2009-03-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 ust. 5"
+    },
+    {
+     "effective": "2009-03-31",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a",
+     "ref": "Art. 14 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2009-03-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 2 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 ust. 6"
+    },
+    {
+     "effective": "2009-03-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 5a ust. 1"
+    },
+    {
+     "effective": "2009-03-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 5a ust. 2"
+    },
+    {
+     "effective": "2009-03-31",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 14 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2009-03-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 14 pkt 4 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 1"
+    },
+    {
+     "effective": "2009-03-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 4 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2009-03-31",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1c",
+     "ref": "Art. 14 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1b dodaje się ust. 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9"
+    },
+    {
+     "effective": "2009-03-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 4 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 6 pkt 1"
+    },
+    {
+     "effective": "2009-03-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 4 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 6 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/97",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,70 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2009-04-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 3c;",
+     "status": "ok",
+     "target": "art. 3c"
+    },
+    {
+     "effective": "2009-04-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80a § 1"
+    },
+    {
+     "effective": "2009-04-08",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 80a"
+    },
+    {
+     "effective": "2009-04-08",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 80a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części IV w kolumnie 4 dodaje się pkt 5 w brzmieniu: Art. 3. 1. Do zawiadomień i zgłoszeń, o których mowa w art. 3c § 1 i 2 ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy, złożonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy dotychczasowe. 2. Podatnicy i płatnicy posiadający potwierdzenie zgodności danych zawartych w zawiadomieniu z danymi zawartymi w zgłoszeniu, o którym mowa w art. 3c § 3 ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy, mogą składać za pomocą środków komunikacji elektronicznej deklaracje podpisane przez pełnomocnika bez konieczności składania pełnomocnictwa, o którym mowa w art. 80a § 2a ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą'",
+     "ref": "Art. 2",
+     "text": "w załączniku do ustawy w części IV w kolumnie 4 dodaje się pkt 5 w brzmieniu: Art. 3. 1. Do zawiadomień i zgłoszeń, o których mowa w art. 3c § 1 i 2 ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy, złożonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy dotychczasowe. 2. Podatnicy i płatnicy posiadający potwierdzenie zgodności danych zawartych w zawiadomieniu z danymi zawartymi w zgłoszeniu, o którym mowa w art. 3c § 3 ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy, mogą składać za pomocą środków komunikacji elektronicznej deklaracje podpisane przez pełnomocnika bez konieczności składania pełnomocnictwa, o którym mowa w art. 80a § 2a ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2009/466",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

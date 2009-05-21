@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2009-05-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 398[4] (szukano: art. 398[4])",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 398[4] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 398[4]"
+    },
+    {
+     "effective": "2009-05-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 398[6] (szukano: art. 398[6] § 1)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 398[6] § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 398[6] § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/593",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2009-05-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5a pkt 20 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5a pkt 20"
+    },
+    {
+     "effective": "2009-05-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 5d"
+    },
+    {
+     "effective": "2009-05-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 6b"
+    },
+    {
+     "effective": "2009-05-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 7b"
+    },
+    {
+     "effective": "2009-05-22",
+     "kind": "insert_unit",
+     "message": "dodano ust. 13",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 22k dodaje się ust. 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22k"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2009-05-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 10 (szukano: art. 4a pkt 10)",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 4a pkt 10 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 4a pkt 10"
+    },
+    {
+     "effective": "2009-05-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 4a"
+    },
+    {
+     "effective": "2009-05-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 4e"
+    },
+    {
+     "effective": "2009-05-22",
+     "kind": "insert_unit",
+     "message": "dodano ust. 13",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16k dodaje się ust. 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16k"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/587",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

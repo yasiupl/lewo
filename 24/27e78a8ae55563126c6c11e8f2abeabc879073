@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/724": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 7"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/668",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

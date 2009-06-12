@@ -1,0 +1,497 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 9,
+   "fuzzy": 1,
+   "ok": 34,
+   "ops": 44,
+   "results": [
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 8 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 8 § 3"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 26;",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 1 (szukano: art. 58 § 1)",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 58 § 1"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 58 § 1",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 58"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 87-89 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 87"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 87-89 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 88"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 87-89 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 89"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 89 dodaje się art. 89[1] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 90 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 90"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 1 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 90 dodaje się art. 90[1] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 93 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 93 § 2"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 12",
+     "rule": "uchylenie",
+     "source_text": "w art. 94 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 94 § 2"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 95 § 1"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 95 § 2"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 13 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 14",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 96 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 96"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 96 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 96"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 100 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 100"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 104 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 104"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 106 i 107 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 106"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 106 i 107 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 107"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109 § 2 pkt 1"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109 § 4"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 112 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 112"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 112[1] (szukano: art. 112[1])",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 112[1] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 112[1]"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_text",
+     "message": "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję",
+     "ref": "Art. 1 pkt 21",
+     "rule": "zmiana_fragmentu",
+     "source_text": "po art. 112[2] dodaje się wyrazy „Oddział 3. Kontakty z dzieckiem”;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 113 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 113"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "§ 1, § 2, § 1, § 2 już istniały – nadpisano",
+     "ref": "Art. 1 pkt 23",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 113 dodaje się art. 113[1]-113[6] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 1 (szukano: art. 119 § 1)",
+     "ref": "Art. 1 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119 § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 119 § 1"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 124[1] (szukano: art. 124[1])",
+     "ref": "Art. 1 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 124[1] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 124[1]"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 26",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 133 po § 2 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 133"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 27 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 135 § 2"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 27 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 135"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 28",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 137 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 137"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 28",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 137 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 137"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 1 pkt 29",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 144 dodaje się art. 144[1] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 148 § 1"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 30 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 148"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 149 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 149 § 3"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 32",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 150;",
+     "status": "ok",
+     "target": "art. 150"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 158 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 158"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 162 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 162"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 35",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 163 po § 2 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 163"
+    },
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 179 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 179 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'tytułowi II nadaje się tytuł: \\x000\\x00'",
+     "ref": "Art. 1 pkt 4",
+     "text": "tytułowi II nadaje się tytuł: „Pokrewieństwo i powinowactwo”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w tytule II dotychczasową treść działu I oznacza się jako dział Ia i po wyrazach \\x000\\x00 dodaje się dział I w brzmieniu:'",
+     "ref": "Art. 1 pkt 5",
+     "text": "w tytule II dotychczasową treść działu I oznacza się jako dział Ia i po wyrazach „Tytuł II. Pokrewieństwo i powinowactwo” dodaje się dział I w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w tytule II w dziale Ia rozdział I otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 6",
+     "text": "w tytule II w dziale Ia rozdział I otrzymuje brzmienie:"
+    }
+   ]
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2009-06-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 79a",
+     "ref": "Art. 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 79 dodaje się pkt 79a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1431",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

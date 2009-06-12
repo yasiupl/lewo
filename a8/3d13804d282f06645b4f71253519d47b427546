@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2009-06-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w ust. 1 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części I załącznika uchyla się ust. 6'",
+     "ref": "Art. 16 pkt 2",
+     "text": "w części I załącznika uchyla się ust. 6."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2008/1414",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

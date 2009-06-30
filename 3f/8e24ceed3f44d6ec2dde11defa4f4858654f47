@@ -1,0 +1,157 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 1"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 21 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 7"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 10"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 10b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 28 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 66 w ust. 1 w pkt 36 kropkę zastępuje się średnikiem i dodaje pkt 37 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 66 ust. 1 pkt 36"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 37",
+     "ref": "Art. 28 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 66 w ust. 1 w pkt 36 kropkę zastępuje się średnikiem i dodaje pkt 37 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 66 ust. 1"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 28 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 73 w pkt 18 kropkę zastępuje się średnikiem i dodaje pkt 19 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 73 pkt 18"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 19",
+     "ref": "Art. 28 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 73 w pkt 18 kropkę zastępuje się średnikiem i dodaje pkt 19 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 73"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 28 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 75 po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 75"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6a",
+     "ref": "Art. 28 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 81 w ust. 8 po pkt 6 dodaje się pkt 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81 ust. 8"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10a",
+     "ref": "Art. 28 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 85 po ust. 10 dodaje się ust. 10a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 85"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 28 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 87 w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 2"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 28 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 94 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 94 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/800",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

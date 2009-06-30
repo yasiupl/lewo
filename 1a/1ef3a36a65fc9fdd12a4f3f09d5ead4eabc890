@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 69a",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 69 dodaje się art. 69a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1571",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

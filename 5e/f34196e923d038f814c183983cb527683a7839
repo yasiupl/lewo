@@ -1,0 +1,857 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 7,
+   "fuzzy": 4,
+   "ok": 71,
+   "ops": 82,
+   "results": [
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 41 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 49 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3 i 4;",
+     "status": "ok",
+     "target": "art. 130[2] § 3"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3 i 4;",
+     "status": "ok",
+     "target": "art. 130[2] § 4"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 130[2] § 5"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 4",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 235 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 235"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2, § 3",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 235 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 235"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 403 § 2"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki § 3 (szukano: art. 403 § 3)",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3;",
+     "status": "conflict",
+     "target": "art. 403 § 3"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 7",
+     "rule": "uchylenie",
+     "source_text": "w art. 412 uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 412 § 3"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 424[11] (szukano: art. 424[11] § 3)",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 424[11] § 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 424[11] § 3"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 479[8a] (szukano: art. 479[8a])",
+     "ref": "Art. 1 pkt 10",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 479[8a];",
+     "status": "conflict",
+     "target": "art. 479[8a]"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[12] (szukano: art. 479[12] § 3)",
+     "ref": "Art. 1 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 479[12] § 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[12] § 3"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 598[13]",
+     "ref": "Art. 1 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 598[13] dodaje się art. 598[14] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 734 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 734"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1097 i 1098 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1097"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1097 i 1098 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1098"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 1098[1]",
+     "ref": "Art. 1 pkt 21",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1098 dodaje się art. 1098[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1099 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1099"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 1099[1]",
+     "ref": "Art. 1 pkt 23",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1099 dodaje się art. 1099[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1103 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1103"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 1103[1]-1103[10]'], treść: ['art. 1103[1]', 'art. 1103[2]', 'art. 1103[3]', 'art. 1103[4]', 'art. 1103[5]', 'art. 1103[6]', 'art. 1103[7]', 'art. 1103[8]', 'art. 1103[9]', 'art. 1103[10]']",
+     "ref": "Art. 1 pkt 26",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1103 dodaje się art. 1103[1]-1103[10] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1104 i 1105 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1104"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1104 i 1105 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1105"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 1105[1]",
+     "ref": "Art. 1 pkt 28",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1105 dodaje się art. 1105[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 29",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1106 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1106"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 1106[1]-1106[4]'], treść: ['art. 1106[1]', 'art. 1106[2]', 'art. 1106[3]', 'art. 1106[4]']",
+     "ref": "Art. 1 pkt 30",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1106 dodaje się art. 1106[1]-1106[4] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1107 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1107"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 1107[1]",
+     "ref": "Art. 1 pkt 32",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1107 dodaje się art. 1107[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1108 i 1109 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1108"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1108 i 1109 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1109"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 1109[1]",
+     "ref": "Art. 1 pkt 34",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1109 dodaje się art. 1109[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 35",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1110 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1110"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 1110[1], art. 1110[2]",
+     "ref": "Art. 1 pkt 36",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1110 dodaje się art. 1110[1] i 1110[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 39",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1111-1113 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1111"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 39",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1111-1113 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1112"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 39",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1111-1113 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1113"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 1113[1]",
+     "ref": "Art. 1 pkt 40",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1113 dodaje się art. 1113[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1114 i 1115 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1114"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1114 i 1115 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1115"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 1115[1]",
+     "ref": "Art. 1 pkt 42",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1115 dodaje się art. 1115[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 43",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1116 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1116"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 44",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1117 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1117"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1119-1121 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1119"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1119-1121 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1120"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1119-1121 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1121"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 46",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1123 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1123 § 3"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 47",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1124 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1124 § 3"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 48",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1127 i 1128 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1127"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 48",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1127 i 1128 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1128"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 49",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1129 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1129"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 51",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1130 i 1131 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1130"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 51",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1130 i 1131 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1131"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 1131[1]",
+     "ref": "Art. 1 pkt 52",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1131 dodaje się art. 1131[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 53",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1132 i 1133 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1132"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 53",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1132 i 1133 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1133"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 1133[1]",
+     "ref": "Art. 1 pkt 54",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1133 dodaje się art. 1133[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 55",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1134 i 1135 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1134"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 55",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1134 i 1135 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1135"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 1135[1]-1135[5]'], treść: ['art. 1135[1]', 'art. 1135[2]', 'art. 1135[3]', 'art. 1135[4]', 'art. 1135[5]']",
+     "ref": "Art. 1 pkt 56",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1135 dodaje się art. 1135[1]-1135[5] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 57",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1137 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1137"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 58",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1138 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1138"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 60",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1139 i 1140 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1139"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 60",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1139 i 1140 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1140"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 61",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1141 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1141 § 2"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 62",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1142 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1142 § 1"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1143 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1143"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 1144[1]",
+     "ref": "Art. 1 pkt 65",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1144 dodaje się art. 1144[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 68",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1145-1148 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1145"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 68",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1145-1148 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1146"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 68",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1145-1148 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1147"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 68",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1145-1148 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1148"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 1148[1]",
+     "ref": "Art. 1 pkt 69",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1148 dodaje się art. 1148[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 70",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1149 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1149"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 1149[1]",
+     "ref": "Art. 1 pkt 71",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1149 dodaje się art. 1149[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 73",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1150 i 1151 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1150"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 73",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1150 i 1151 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1151"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 1151[1]-1151[4]'], treść: ['art. 1151[1]', 'art. 1151[2]', 'art. 1151[3]', 'art. 1151[4]']",
+     "ref": "Art. 1 pkt 74",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1151 dodaje się art. 1151[1]-1151[4] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 75",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1152 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1152"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 76",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 1153;",
+     "status": "ok",
+     "target": "art. 1153"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 1153[2]",
+     "ref": "Art. 1 pkt 77",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1153[2] dodaje się art. 1153[3] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 1162 (szukano: art. 1162 § 2)",
+     "ref": "Art. 1 pkt 79",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1162 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 1162 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2009-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 69a",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 69 dodaje się art. 69a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1571",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2009-07-16",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 1 w pkt 133 kropkę zastępuje się przecinkiem i dodaje się pkt 134 w brzmieniu: Art. 11. 1. Świadczenie pieniężne nie przysługuje członkom rodzin, którym na podstawie art. 82 ust. 1 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych Prezes Rady Ministrów przyznał płatną jednorazowo rentę specjalną z tytułu śmierci osób, o których mowa w art.",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 133"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się pkt 134 w brzmieniu: Art. 11. 1. Świadczenie pieniężne nie przysługuje członkom rodzin, którym na podstawie art. 82 ust. 1 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych Prezes Rady Ministrów przyznał płatną jednorazowo rentę specjalną z tytułu śmierci osób, o których mowa w art. 1 ust. 1, w grudniu 1970 r. na Wybrzeżu (w Elblągu, Gdańsku, Gdyni i Szczecinie), z zastrzeżeniem ust. 2. 2. Członkom rodzin, o których mowa w ust. 1, którzy otrzymali płatną jednorazowo rentę specjalną w wysokości niższej niż określona w art. 3 ust. 1, przysługuje świadczenie pieniężne w kwocie stanowiącej różnicę między wysokością świadczenia pieniężnego przysługującego na podstawie niniejszej ustawy a wysokością przyznanej renty specjalnej'",
+     "ref": "Art. 10",
+     "text": "w art. 21 w ust. 1 w pkt 133 kropkę zastępuje się przecinkiem i dodaje się pkt 134 w brzmieniu: Art. 11. 1. Świadczenie pieniężne nie przysługuje członkom rodzin, którym na podstawie art. 82 ust. 1 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych Prezes Rady Ministrów przyznał płatną jednorazowo rentę specjalną z tytułu śmierci osób, o których mowa w art. 1 ust. 1, w grudniu 1970 r. na Wybrzeżu (w Elblągu, Gdańsku, Gdyni i Szczecinie), z zastrzeżeniem ust. 2. 2. Członkom rodzin, o których mowa w ust. 1, którzy otrzymali płatną jednorazowo rentę specjalną w wysokości niższej niż określona w art. 3 ust. 1, przysługuje świadczenie pieniężne w kwocie stanowiącej różnicę między wysokością świadczenia pieniężnego przysługującego na podstawie niniejszej ustawy a wysokością przyznanej renty specjalnej."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2009/741",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2009-08-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2c",
+     "ref": "Art. 72 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 39 po pkt 2b dodaje się pkt 2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 39"
+    },
+    {
+     "effective": "2009-08-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 41b",
+     "ref": "Art. 72 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 41a dodaje się art. 41b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2009-08-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 72 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 43 w § 1 w pkt 2 kropkę zastępuje się przecinkiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 43 § 1 pkt 2"
+    },
+    {
+     "effective": "2009-08-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 72 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 43 w § 1 w pkt 2 kropkę zastępuje się przecinkiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 43 § 1"
+    },
+    {
+     "effective": "2009-08-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 181a",
+     "ref": "Art. 73",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 181a dodaje się art. 181b w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/504",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

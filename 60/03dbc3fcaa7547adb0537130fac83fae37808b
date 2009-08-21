@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2009-08-22",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 27",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 14 w ust. 2 w pkt 12 kropkę zastępuje się przecinkiem i dodaje pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14 ust. 2 pkt 12"
+    },
+    {
+     "effective": "2009-08-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13",
+     "ref": "Art. 27",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14 w ust. 2 w pkt 12 kropkę zastępuje się przecinkiem i dodaje pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2009-08-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5b",
+     "ref": "Art. 28",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 w ust. 1 po pkt 5a dodaje się pkt 5b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1035",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

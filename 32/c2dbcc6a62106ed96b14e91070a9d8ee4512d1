@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2009-08-28",
+     "kind": "insert_unit",
+     "message": "dodano § 5a",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 156 po § 5 dodaje się § 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 156"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1051",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

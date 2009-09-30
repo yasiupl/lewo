@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2009-10-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 po wyrazach „nie przysługuje” dodaje się wyrazy „, z zastrzeżeniem ust. 3a”;",
+     "status": "ok",
+     "target": "art. 25 ust. 3"
+    },
+    {
+     "effective": "2009-10-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1177",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

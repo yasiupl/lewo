@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2009-10-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 w ust. 2 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 2 pkt 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2009-10-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 282c w § 1 w pkt 1 lit. e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 282c § 1 pkt 1 lit. e"
+    },
+    {
+     "effective": "2009-10-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 297 w § 1 pkt 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 2a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1317",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

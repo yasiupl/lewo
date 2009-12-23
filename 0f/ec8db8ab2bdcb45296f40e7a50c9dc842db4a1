@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2009-12-24",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 297 dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 297"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1652",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,535 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2010/857",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/622",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2011/779",
+     "failed": [
+      "Art. 1 pkt 10: replace_punct art. 24 ust. 2",
+      "Art. 1 pkt 15: replace_text (akt)",
+      "Art. 1 pkt 21: replace_punct art. 51 ust. 2 pkt 1"
+     ],
+     "ok": 35,
+     "ops": 38
+    },
+    {
+     "eli": "DU/2013/1036",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2014/768",
+     "failed": [
+      "Art. 19 pkt 1 lit. b: replace_punct art. 24 ust. 2"
+     ],
+     "ok": 10,
+     "ops": 11
+    },
+    {
+     "eli": "DU/2014/1717",
+     "failed": [
+      "Art. 1 pkt 2: replace_unit art. 24 ust. 2 pkt 4"
+     ],
+     "ok": 7,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2015/211",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 92 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 92 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3a § 2 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2010/857",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/622",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2011/779",
+     "failed": [
+      "Art. 1 pkt 10: replace_punct art. 24 ust. 2",
+      "Art. 1 pkt 15: replace_text (akt)",
+      "Art. 1 pkt 21: replace_punct art. 51 ust. 2 pkt 1"
+     ],
+     "ok": 35,
+     "ops": 38
+    },
+    {
+     "eli": "DU/2013/1036",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2014/768",
+     "failed": [
+      "Art. 19 pkt 1 lit. b: replace_punct art. 24 ust. 2"
+     ],
+     "ok": 10,
+     "ops": 11
+    },
+    {
+     "eli": "DU/2014/1717",
+     "failed": [
+      "Art. 1 pkt 2: replace_unit art. 24 ust. 2 pkt 4"
+     ],
+     "ok": 7,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2015/211",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 95",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 6 i 6a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 95",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 6 i 6a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 6a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2010/857",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/622",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2011/779",
+     "failed": [
+      "Art. 1 pkt 10: replace_punct art. 24 ust. 2",
+      "Art. 1 pkt 15: replace_text (akt)",
+      "Art. 1 pkt 21: replace_punct art. 51 ust. 2 pkt 1"
+     ],
+     "ok": 35,
+     "ops": 38
+    },
+    {
+     "eli": "DU/2013/1036",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2014/768",
+     "failed": [
+      "Art. 19 pkt 1 lit. b: replace_punct art. 24 ust. 2"
+     ],
+     "ok": 10,
+     "ops": 11
+    },
+    {
+     "eli": "DU/2014/1717",
+     "failed": [
+      "Art. 1 pkt 2: replace_unit art. 24 ust. 2 pkt 4"
+     ],
+     "ok": 7,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2015/211",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2d",
+     "ref": "Art. 99 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 39 po pkt 2c dodaje się pkt 2d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 39"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 41c",
+     "ref": "Art. 99 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 41b dodaje się art. 41c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 99 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43 w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 § 1 pkt 1"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 244 (szukano: art. 244)",
+     "ref": "Art. 99 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 244 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 244"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 181b",
+     "ref": "Art. 100",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 181b dodaje się art. 181c w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 11,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2010/857",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/622",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2011/779",
+     "failed": [
+      "Art. 1 pkt 10: replace_punct art. 24 ust. 2",
+      "Art. 1 pkt 15: replace_text (akt)",
+      "Art. 1 pkt 21: replace_punct art. 51 ust. 2 pkt 1"
+     ],
+     "ok": 35,
+     "ops": 38
+    },
+    {
+     "eli": "DU/2013/1036",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2014/768",
+     "failed": [
+      "Art. 19 pkt 1 lit. b: replace_punct art. 24 ust. 2"
+     ],
+     "ok": 10,
+     "ops": 11
+    },
+    {
+     "eli": "DU/2014/1717",
+     "failed": [
+      "Art. 1 pkt 2: replace_unit art. 24 ust. 2 pkt 4"
+     ],
+     "ok": 7,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2015/211",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 103 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 5 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 § 5"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5a",
+     "ref": "Art. 103 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5 dodaje się § 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 103 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 35 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 35"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 35a",
+     "ref": "Art. 103 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 35 dodaje się § 35a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 103 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 § 1"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 103 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 § 3"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 103 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 107a § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107a § 1"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 107b, art. 107c",
+     "ref": "Art. 103 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 107a dodaje się art. 107b i 107c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 103 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 109 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 103 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 110 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 110"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 110a, art. 110b",
+     "ref": "Art. 103 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 110 dodaje się art. 110a i 110b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w tytule I w dziale II tytuł rozdziału 9 otrzymuje brzmienie:'",
+     "ref": "Art. 103 pkt 3",
+     "text": "w tytule I w dziale II tytuł rozdziału 9 otrzymuje brzmienie:"
+    }
+   ]
+  },
+  "DU/2002/1204": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2010/857",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/622",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2011/779",
+     "failed": [
+      "Art. 1 pkt 10: replace_punct art. 24 ust. 2",
+      "Art. 1 pkt 15: replace_text (akt)",
+      "Art. 1 pkt 21: replace_punct art. 51 ust. 2 pkt 1"
+     ],
+     "ok": 35,
+     "ops": 38
+    },
+    {
+     "eli": "DU/2013/1036",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2014/768",
+     "failed": [
+      "Art. 19 pkt 1 lit. b: replace_punct art. 24 ust. 2"
+     ],
+     "ok": 10,
+     "ops": 11
+    },
+    {
+     "eli": "DU/2014/1717",
+     "failed": [
+      "Art. 1 pkt 2: replace_unit art. 24 ust. 2 pkt 4"
+     ],
+     "ok": 7,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2015/211",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 109",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9 w ust. 3 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 3 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1540",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a, pkt 4b",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 po pkt 4 dodaje się pkt 4a i 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1664",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

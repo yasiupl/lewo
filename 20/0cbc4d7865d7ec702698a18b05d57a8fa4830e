@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 90 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33 w § 4 pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 § 4 pkt 7"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 2 (szukano: art. 51 § 2)",
+     "ref": "Art. 90 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 51 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 51 § 2"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 90 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 70 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 70 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 323 (szukano: art. 323 § 3)",
+     "ref": "Art. 92 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 323 § 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 323 § 3"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 338 (szukano: art. 338)",
+     "ref": "Art. 92 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 338 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 338"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 93 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 659 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 659"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 93 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 671 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 671"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1474",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

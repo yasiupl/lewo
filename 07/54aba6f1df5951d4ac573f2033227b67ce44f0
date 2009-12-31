@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 137 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 137 § 3"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 194a",
+     "ref": "Art. 6 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 194 dodaje się art. 194a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1676",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

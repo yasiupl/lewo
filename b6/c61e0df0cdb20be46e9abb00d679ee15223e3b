@@ -1,0 +1,695 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1706",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/685",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/1020",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1078",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1475",
+     "failed": [
+      "Art. 6 pkt 2: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 2,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2010/1578",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2011/1061",
+     "failed": [],
+     "ok": 13,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2011/1016",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1170",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/986",
+     "failed": [
+      "Art. 2 pkt 3 lit. a: replace_unit art. 33 ust. 9a",
+      "Art. 2 pkt 3 lit. b: insert_unit art. 33",
+      "Art. 2 pkt 3 lit. c: replace_unit art. 33 ust. 10",
+      "Art. 2 pkt 5: replace_unit art. 33 ust. 9",
+      "Art. 2 pkt 6: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 3,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2014/1457",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a, pkt 1b",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w § 1 po pkt 1 dodaje się pkt 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 § 1"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 1 (szukano: art. 8 ust. 1 pkt 15)",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 8 w ust. 1 pkt 15 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 8 ust. 1 pkt 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 1,
+   "ok": 5,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1706",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/685",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/1020",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1078",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1475",
+     "failed": [
+      "Art. 6 pkt 2: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 2,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2010/1578",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2011/1061",
+     "failed": [],
+     "ok": 13,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2011/1016",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1170",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/986",
+     "failed": [
+      "Art. 2 pkt 3 lit. a: replace_unit art. 33 ust. 9a",
+      "Art. 2 pkt 3 lit. b: insert_unit art. 33",
+      "Art. 2 pkt 3 lit. c: replace_unit art. 33 ust. 10",
+      "Art. 2 pkt 5: replace_unit art. 33 ust. 9",
+      "Art. 2 pkt 6: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 3,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2014/1457",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 46 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 46 lit. a"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie; w treści także pkt 47d – dodano jako rodzeństwo",
+     "ref": "Art. 12 pkt 1 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 47c i 47d otrzymują brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 21 ust. 1 pkt 47c"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 1 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 47c i 47d otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 47d"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 114 (szukano: art. 21 ust. 1 pkt 114)",
+     "ref": "Art. 12 pkt 1 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 114 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 21 ust. 1 pkt 114"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 136, pkt 137",
+     "ref": "Art. 12 pkt 1 lit. a tiret piąte",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 136 i 137 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 32",
+     "ref": "Art. 12 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 32 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23 w ust. 1 pkt 56 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 56"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 21 ust. 1",
+     "reason": "brak formuły dla: 'dodany przez art. 20 ustawy z dnia 19 czerwca 2009 r. o pomocy państwa w spłacie niektórych kredytów udzielonych osobom, które utraciły pracę (Dz. U. Nr 115, poz. 964) oznacza się jako pkt 135'",
+     "ref": "Art. 12 pkt 1 lit. a tiret czwarte",
+     "text": "pkt 134 dodany przez art. 20 ustawy z dnia 19 czerwca 2009 r. o pomocy państwa w spłacie niektórych kredytów udzielonych osobom, które utraciły pracę (Dz. U. Nr 115, poz. 964) oznacza się jako pkt 135,"
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1706",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/685",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/1020",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1078",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1475",
+     "failed": [
+      "Art. 6 pkt 2: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 2,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2010/1578",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2011/1061",
+     "failed": [],
+     "ok": 13,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2011/1016",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1170",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/986",
+     "failed": [
+      "Art. 2 pkt 3 lit. a: replace_unit art. 33 ust. 9a",
+      "Art. 2 pkt 3 lit. b: insert_unit art. 33",
+      "Art. 2 pkt 3 lit. c: replace_unit art. 33 ust. 10",
+      "Art. 2 pkt 5: replace_unit art. 33 ust. 9",
+      "Art. 2 pkt 6: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 3,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2014/1457",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 17 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2;",
+     "status": "ok",
+     "target": "art. 6 ust. 2"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 pkt 14 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 14"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16 w ust. 1 pkt 58 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 58"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 4 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 23 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 23"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 48 (szukano: art. 17 ust. 1 pkt 48)",
+     "ref": "Art. 17 pkt 4 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 48 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 17 ust. 1 pkt 48"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 51 (szukano: art. 17 ust. 1 pkt 51)",
+     "ref": "Art. 17 pkt 4 lit. a tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 51 kropkę zastępuje się przecinkiem i dodaje się pkt 52 i 53 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 17 ust. 1 pkt 51"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 17 ust. 1 pkt 51",
+     "ref": "Art. 17 pkt 4 lit. a tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 51 kropkę zastępuje się przecinkiem i dodaje się pkt 52 i 53 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1c pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1c pkt 3"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1706",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/685",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/1020",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1078",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1475",
+     "failed": [
+      "Art. 6 pkt 2: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 2,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2010/1578",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2011/1061",
+     "failed": [],
+     "ok": 13,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2011/1016",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1170",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/986",
+     "failed": [
+      "Art. 2 pkt 3 lit. a: replace_unit art. 33 ust. 9a",
+      "Art. 2 pkt 3 lit. b: insert_unit art. 33",
+      "Art. 2 pkt 3 lit. c: replace_unit art. 33 ust. 10",
+      "Art. 2 pkt 5: replace_unit art. 33 ust. 9",
+      "Art. 2 pkt 6: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 3,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2014/1457",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 42",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1706",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/685",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/1020",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1078",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1475",
+     "failed": [
+      "Art. 6 pkt 2: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 2,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2010/1578",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2011/1061",
+     "failed": [],
+     "ok": 13,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2011/1016",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1170",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/986",
+     "failed": [
+      "Art. 2 pkt 3 lit. a: replace_unit art. 33 ust. 9a",
+      "Art. 2 pkt 3 lit. b: insert_unit art. 33",
+      "Art. 2 pkt 3 lit. c: replace_unit art. 33 ust. 10",
+      "Art. 2 pkt 5: replace_unit art. 33 ust. 9",
+      "Art. 2 pkt 6: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 3,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2014/1457",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 44",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1241",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

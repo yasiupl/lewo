@@ -1,0 +1,75 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2011/897",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2011/1016",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16d; numeracja poza porządkiem",
+     "ref": "Art. 105",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 23 w ust. 1 po pkt 16c dodaje się pkt 16d w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 23 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2011/897",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2011/1016",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 19d; numeracja poza porządkiem",
+     "ref": "Art. 106",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16 w ust. 1 po pkt 19c dodaje się pkt 19d w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 16 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/666",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

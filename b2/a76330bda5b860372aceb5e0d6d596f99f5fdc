@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 14 w ust. 2 w pkt 13 kropkę zastępuje się przecinkiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14 ust. 2 pkt 13"
+    },
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14 w ust. 2 w pkt 13 kropkę zastępuje się przecinkiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2010-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. c",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 w ust. 1 w pkt 4 po lit. b dodaje się lit. c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1541",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

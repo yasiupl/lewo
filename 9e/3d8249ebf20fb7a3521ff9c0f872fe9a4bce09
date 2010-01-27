@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2010-01-28",
+     "kind": "insert_unit",
+     "message": "dodano § 4[1]",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1046 po § 4 dodaje się § 4[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1046"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/13",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

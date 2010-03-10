@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2010-03-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 110 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 110"
+    },
+    {
+     "effective": "2010-03-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111 § 1 pkt 1"
+    },
+    {
+     "effective": "2010-03-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111 § 2"
+    },
+    {
+     "effective": "2010-03-11",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 112.",
+     "status": "ok",
+     "target": "art. 112"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/105",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

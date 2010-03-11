@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2010-03-12",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 113 (szukano: art. 21 ust. 1 pkt 113)",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 113 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 21 ust. 1 pkt 113"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/146",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

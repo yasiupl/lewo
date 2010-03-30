@@ -1,0 +1,101 @@
+{
+ "acts": {
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1706",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-03-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 7b ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7b ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1706",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-03-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 45 uchyla się § 1c.",
+     "status": "ok",
+     "target": "art. 45 § 1c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/679": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1706",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-03-31",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 6 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 po wyrazach „Prezes Najwyższej Izby Kontroli,” dodaje się wyrazy „Prokurator Generalny,”,",
+     "status": "ok",
+     "target": "art. 8 ust. 3"
+    },
+    {
+     "effective": "2010-03-31",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 6 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 po wyrazach „wiceprezesa Najwyższej Izby Kontroli,” dodaje się wyrazy „Prokuratora Generalnego,”.",
+     "status": "ok",
+     "target": "art. 8 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1375",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

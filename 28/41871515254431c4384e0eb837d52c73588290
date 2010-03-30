@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2010-03-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 8 w § 1 uchyla się pkt 12;",
+     "status": "ok",
+     "target": "art. 8 § 1 pkt 12"
+    },
+    {
+     "effective": "2010-03-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2010-03-31",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 225 (szukano: art. 225)",
+     "ref": "Art. 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 225 dodaje się § 4 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 225"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/229",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

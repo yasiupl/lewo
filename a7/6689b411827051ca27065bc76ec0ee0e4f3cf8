@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 4,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2010-04-19",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 189 (szukano: art. 189 § 2)",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 189 § 2"
+    },
+    {
+     "effective": "2010-04-19",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 189 (szukano: art. 189)",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 189"
+    },
+    {
+     "effective": "2010-04-19",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 240 (szukano: art. 240 § 1)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 240 § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 240 § 1"
+    },
+    {
+     "effective": "2010-04-19",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 252 (szukano: art. 252)",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 252 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 252"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2010-04-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 § 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/46",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

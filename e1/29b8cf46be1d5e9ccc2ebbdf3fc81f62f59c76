@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1997/724": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2010-06-30",
+     "kind": "replace_punct",
+     "message": "jednostka nie kończy się znakiem „.”",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 4 w pkt 23 kropkę zastępuje się średnikiem i dodaje się pkt 24 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 4 pkt 23"
+    },
+    {
+     "effective": "2010-06-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 24",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 4 w pkt 23 kropkę zastępuje się średnikiem i dodaje się pkt 24 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4"
+    },
+    {
+     "effective": "2010-06-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 12a, art. 12b, art. 12c, art. 12d, art. 12e, art. 12f, art. 12g, art. 12h, art. 12i, art. 12j",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 12 dodaje się art. 12a-12j w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2010-06-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 37d",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 37c dodaje się art. 37d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/668",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

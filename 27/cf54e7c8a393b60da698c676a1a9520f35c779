@@ -1,0 +1,127 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 11,
+   "ops": 11,
+   "results": [
+    {
+     "effective": "2010-07-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 1",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 9 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 9 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 157 § 1"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 157"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 158 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 158"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 159;",
+     "status": "ok",
+     "target": "art. 159"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 5",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 160 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 160"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 160 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 160"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 238 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 238 § 1"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 273 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 273 § 1"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 525 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 525"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/684",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

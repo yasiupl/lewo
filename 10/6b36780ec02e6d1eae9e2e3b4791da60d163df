@@ -1,0 +1,71 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2011/202",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2011/734",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 § 3"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 4 (szukano: art. 58 § 4)",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 58 § 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 58 § 4"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 69 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 69 § 4"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 178a (szukano: art. 178a)",
+     "ref": "Art. 1 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 178a dodaje się § 4 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 178a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/227",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

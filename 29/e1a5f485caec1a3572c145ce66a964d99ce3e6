@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2010-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 434 § 3"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 434"
+    },
+    {
+     "effective": "2010-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 443 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 443"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/669",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

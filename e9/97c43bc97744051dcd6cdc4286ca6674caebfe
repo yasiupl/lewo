@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2003/592": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2010-07-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 4"
+    },
+    {
+     "effective": "2010-07-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 4 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/725",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

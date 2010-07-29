@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2010-07-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6b",
+     "ref": "Art. 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 298 po pkt 6a dodaje się pkt 6b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 298"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2010-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 § 2"
+    },
+    {
+     "effective": "2010-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 34 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 § 2"
+    },
+    {
+     "effective": "2010-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 38 w § 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38 § 2 pkt 1"
+    },
+    {
+     "effective": "2010-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 49 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49 § 2"
+    },
+    {
+     "effective": "2010-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 114a",
+     "ref": "Art. 5 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 114 dodaje się art. 114a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/858",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,181 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2010/1466",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-09-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 174 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 174"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "patched_by": [
+    {
+     "eli": "DU/2010/1466",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-09-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 86 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86 § 1"
+    },
+    {
+     "effective": "2010-09-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 87 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 § 2"
+    },
+    {
+     "effective": "2010-09-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 88 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 88"
+    },
+    {
+     "effective": "2010-09-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 90 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 90"
+    },
+    {
+     "effective": "2010-09-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 94 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 94"
+    },
+    {
+     "effective": "2010-09-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 95 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 95"
+    },
+    {
+     "effective": "2010-09-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 96 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 96 § 1"
+    },
+    {
+     "effective": "2010-09-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 97 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97"
+    },
+    {
+     "effective": "2010-09-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 98 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 98"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2010/1466",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-09-04",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 178a (szukano: art. 178a § 2)",
+     "ref": "Art. 6 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 178a § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 178a § 2"
+    },
+    {
+     "effective": "2010-09-04",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 179 (szukano: art. 179)",
+     "ref": "Art. 6 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 179 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 179"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/1018",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

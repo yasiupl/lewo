@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2010-09-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 41b w § 3 wyraz „ukarany” zastępuje się wyrazem „skazany”;",
+     "status": "ok",
+     "target": "art. 41b § 3"
+    },
+    {
+     "effective": "2010-09-04",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 244",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 244 dodaje się art. 244a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/1021",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

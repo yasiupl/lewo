@@ -1,0 +1,227 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 15,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 19,
+   "results": [
+    {
+     "effective": "2010-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 113 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 113"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 13 w pkt 8 kropkę zastępuje się przecinkiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 115 § 13 pkt 8"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 13 w pkt 8 kropkę zastępuje się przecinkiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 115 § 13"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 22, § 23",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 21 dodaje się § 22 i 23 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 115"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 117 (szukano: art. 117 § 3)",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 117 § 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 117 § 3"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 118",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 118 dodaje się art. 118a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 119 (szukano: art. 119 § 2)",
+     "ref": "Art. 1 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "w art. 119 uchyla się § 2;",
+     "status": "conflict",
+     "target": "art. 119 § 2"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 122 (szukano: art. 122 § 1)",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 122 § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 122 § 1"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 124 (szukano: art. 124)",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 124 i 125 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 124"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 125 (szukano: art. 125)",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 124 i 125 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 125"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 126",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 126 dodaje się art. 126a i 126b w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 189",
+     "ref": "Art. 1 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 189 dodaje się art. 189a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 204 (szukano: art. 204 § 4)",
+     "ref": "Art. 1 pkt 10",
+     "rule": "uchylenie",
+     "source_text": "w art. 204 uchyla się § 4;",
+     "status": "conflict",
+     "target": "art. 204 § 4"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 211",
+     "ref": "Art. 1 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 211 dodaje się art. 211a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "renumber",
+     "message": "brak jednostki art. 232 (szukano: art. 232)",
+     "ref": "Art. 1 pkt 12",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 232 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 232"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 232 (szukano: art. 232)",
+     "ref": "Art. 1 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 232 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 232"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 240 (szukano: art. 240 § 1)",
+     "ref": "Art. 1 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 240 § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 240 § 1"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 247",
+     "ref": "Art. 1 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 247 dodaje się art. 247a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2010-09-08",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 253 (szukano: art. 253)",
+     "ref": "Art. 1 pkt 15",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 253.",
+     "status": "conflict",
+     "target": "art. 253"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2010-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 § 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/626",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

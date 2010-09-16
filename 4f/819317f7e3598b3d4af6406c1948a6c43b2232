@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2010-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 60[1] (szukano: art. 60[1] § 4)",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 60[1] w § 4 dodaje się pkt 5 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 60[1] § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się art. 138d w brzmieniu: Art. 3. 1. Upoważnienia do szkolenia dla kandydatów na przewodników turystycznych i pilotów wycieczek wydane na podstawie przepisów ustawy, o której mowa w art. 1, zachowują ważność i stają się wpisami do rejestru organizatorów szkoleń. 2. W postępowaniach dotyczących udzielenia upoważnienia do wykonywania działalności w zakresie organizowania szkoleń dla kandydatów na przewodników turystycznych lub pilotów wycieczek, wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy w brzmieniu nadanym niniejszą ustawą'",
+     "ref": "Art. 2 pkt 2",
+     "text": "po art. 138c dodaje się art. 138d w brzmieniu: Art. 3. 1. Upoważnienia do szkolenia dla kandydatów na przewodników turystycznych i pilotów wycieczek wydane na podstawie przepisów ustawy, o której mowa w art. 1, zachowują ważność i stają się wpisami do rejestru organizatorów szkoleń. 2. W postępowaniach dotyczących udzielenia upoważnienia do wykonywania działalności w zakresie organizowania szkoleń dla kandydatów na przewodników turystycznych lub pilotów wycieczek, wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy w brzmieniu nadanym niniejszą ustawą."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2010/672",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,95 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2011/586",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-09-18",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 125",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5 w pkt 45 kropkę zastępuje się średnikiem i dodaje się pkt 46 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5 pkt 45"
+    },
+    {
+     "effective": "2010-09-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 46",
+     "ref": "Art. 125",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 w pkt 45 kropkę zastępuje się średnikiem i dodaje się pkt 46 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 118 pkt 1",
+     "text": "w art. 3 w pkt 4 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 3 pozycja 106 otrzymuje brzmienie:'",
+     "ref": "Art. 123",
+     "text": "w załączniku nr 3 pozycja 106 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części III w kolumnie 2 w ust. 35 pkt 3 otrzymuje brzmienie:'",
+     "ref": "Art. 127",
+     "text": "w załączniku do ustawy w części III w kolumnie 2 w ust. 35 pkt 3 otrzymuje brzmienie:"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 118 pkt 1",
+     "text": "w art. 3 w pkt 4 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 3 pozycja 106 otrzymuje brzmienie:'",
+     "ref": "Art. 123",
+     "text": "w załączniku nr 3 pozycja 106 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części III w kolumnie 2 w ust. 35 pkt 3 otrzymuje brzmienie:'",
+     "ref": "Art. 127",
+     "text": "w załączniku do ustawy w części III w kolumnie 2 w ust. 35 pkt 3 otrzymuje brzmienie:"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2010/679",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

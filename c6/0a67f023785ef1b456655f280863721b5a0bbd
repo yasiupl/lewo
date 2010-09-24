@@ -1,0 +1,197 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 11,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 18,
+   "results": [
+    {
+     "effective": "2010-09-25",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 17 w pkt 4[3] kropkę zastępuje się przecinkiem i dodaje się pkt 4[4] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 pkt 4[3]"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4[4]",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w pkt 4[3] kropkę zastępuje się przecinkiem i dodaje się pkt 4[4] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 48 w § 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 48 § 1 pkt 5"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 48 w § 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 48 § 1"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 398[2] (szukano: art. 398[2] § 1)",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 398[2] § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 398[2] § 1"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 424[1] (szukano: art. 424[1])",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 424[1] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 424[1]"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 424[1]",
+     "ref": "Art. 2 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 424[1] dodaje się art. 424[1a] i 424[1b] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 424[2] (szukano: art. 424[2])",
+     "ref": "Art. 2 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 424[2]-424[4] otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 424[2]"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 424[5] (szukano: art. 424[5] § 1)",
+     "ref": "Art. 2 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 424[5] § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 424[5] § 1"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 424[6] (szukano: art. 424[6] § 1)",
+     "ref": "Art. 2 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 424[6] § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 424[6] § 1"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 424[8] (szukano: art. 424[8] § 2)",
+     "ref": "Art. 2 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 424[8] § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 424[8] § 2"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 424[11] (szukano: art. 424[11])",
+     "ref": "Art. 2 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 424[11] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 424[11]"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 519[1]",
+     "ref": "Art. 2 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 519[1] dodaje się art. 519[2] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 2 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 767[4] dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 767[4]"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1148[1] § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1148[1] § 3"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1151[1] § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1151[1] § 3"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 1214 (szukano: art. 1214 § 2)",
+     "ref": "Art. 2 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1214 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 1214 § 2"
+    },
+    {
+     "effective": "2010-09-25",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 1215 (szukano: art. 1215)",
+     "ref": "Art. 2 pkt 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1215 dodaje się § 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 1215"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/1037",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2010/1014",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2010-10-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 59 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 5a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 5a"
+    },
+    {
+     "effective": "2010-10-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 59 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1b"
+    },
+    {
+     "effective": "2010-10-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 59 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 4"
+    },
+    {
+     "effective": "2010-10-16",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "Art. 59 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/857",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

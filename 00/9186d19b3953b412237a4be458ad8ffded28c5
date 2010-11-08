@@ -1,0 +1,137 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 7,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2010-11-09",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 398[1] (szukano: art. 398[1])",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 398[1] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 398[1]"
+    },
+    {
+     "effective": "2010-11-09",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 398[3] (szukano: art. 398[3] § 2)",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 398[3] § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 398[3] § 2"
+    },
+    {
+     "effective": "2010-11-09",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 398[5] (szukano: art. 398[5] § 2)",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 398[5] § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 398[5] § 2"
+    },
+    {
+     "effective": "2010-11-09",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 398[7] (szukano: art. 398[7] § 1)",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 398[7] w § 1 zdanie drugie otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 398[7] § 1"
+    },
+    {
+     "effective": "2010-11-09",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 398[18] (szukano: art. 398[18])",
+     "ref": "Art. 2 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 398[18] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 398[18]"
+    },
+    {
+     "effective": "2010-11-09",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 424[2] (szukano: art. 424[2])",
+     "ref": "Art. 2 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 424[2] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 424[2]"
+    },
+    {
+     "effective": "2010-11-09",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 424[7] (szukano: art. 424[7])",
+     "ref": "Art. 2 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 424[7] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 424[7]"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2010-11-09",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 4 pkt 1",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 521 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 521"
+    },
+    {
+     "effective": "2010-11-09",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 521 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 521"
+    },
+    {
+     "effective": "2010-11-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 524 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 524 § 2"
+    },
+    {
+     "effective": "2010-11-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 526 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 526 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/1307",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

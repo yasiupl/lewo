@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2010-11-09",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 4 pkt 1",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 521 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 521"
+    },
+    {
+     "effective": "2010-11-09",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 521 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 521"
+    },
+    {
+     "effective": "2010-11-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 524 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 524 § 2"
+    },
+    {
+     "effective": "2010-11-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 526 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 526 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/1307",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

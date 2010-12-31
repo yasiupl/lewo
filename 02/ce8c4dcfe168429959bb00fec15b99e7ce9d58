@@ -1,0 +1,73 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2010/307 (chpt_8-arti_45c-pass_1-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 45c ust. 1 pkt 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2010/307 (chpt_8-arti_45c-pass_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 45c ust. 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2010/307 (chpt_8-arti_45c-pass_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 45c ust. 3"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2010/307 (chpt_8-arti_45c-pass_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 45c ust. 4"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2010/307 (chpt_8-arti_45c-pass_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 45c ust. 5"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2010/307 (chpt_8-arti_45c-pass_6)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 45c ust. 6"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "jednostka dodana w t.j. DU/2010/307 (chpt_8-arti_45c-pass_7)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 45c"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2010/307",
+ "kind": "future",
+ "parser": "0.2.0"
+}

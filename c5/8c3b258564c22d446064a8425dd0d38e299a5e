@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5a w pkt 23 kropkę zastępuje się średnikiem i dodaje się pkt 24 i 25 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a pkt 23"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 24, pkt 25",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5a w pkt 23 kropkę zastępuje się średnikiem i dodaje się pkt 24 i 25 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 72 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 72"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22a w ust. 2 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22a ust. 2 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16a w ust. 2 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16a ust. 2 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/1442",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

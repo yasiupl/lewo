@@ -1,0 +1,221 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1706",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/685",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/1020",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1078",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1475",
+     "failed": [
+      "Art. 6 pkt 2: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 2,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2010/1578",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2011/1061",
+     "failed": [],
+     "ok": 13,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2011/1016",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1170",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/986",
+     "failed": [
+      "Art. 2 pkt 3 lit. a: replace_unit art. 33 ust. 9a",
+      "Art. 2 pkt 3 lit. b: insert_unit art. 33",
+      "Art. 2 pkt 3 lit. c: replace_unit art. 33 ust. 10",
+      "Art. 2 pkt 5: replace_unit art. 33 ust. 9",
+      "Art. 2 pkt 6: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 3,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2014/1457",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 90 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 90 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2005/141": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1706",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/685",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/1020",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1078",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1475",
+     "failed": [
+      "Art. 6 pkt 2: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 2,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2010/1578",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2011/1061",
+     "failed": [],
+     "ok": 13,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2011/1016",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1170",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/986",
+     "failed": [
+      "Art. 2 pkt 3 lit. a: replace_unit art. 33 ust. 9a",
+      "Art. 2 pkt 3 lit. b: insert_unit art. 33",
+      "Art. 2 pkt 3 lit. c: replace_unit art. 33 ust. 10",
+      "Art. 2 pkt 5: replace_unit art. 33 ust. 9",
+      "Art. 2 pkt 6: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 3,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2014/1457",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 66 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 66 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1241",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

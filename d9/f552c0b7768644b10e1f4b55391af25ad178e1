@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 6,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45c ust. 1 pkt 2"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45c ust. 2"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45c ust. 3"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45c ust. 4"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45c ust. 5"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45c ust. 6"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "insert_unit",
+     "message": "ust. 7 już istniały – nadpisano",
+     "ref": "Art. 3 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 7 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 45c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/146",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

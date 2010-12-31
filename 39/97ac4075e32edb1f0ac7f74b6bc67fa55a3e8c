@@ -1,0 +1,143 @@
+{
+ "acts": {
+  "DU/1998/930": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 3 lit. c-e otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 3 lit. c"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 5 lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 5 lit. c"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 9"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2;",
+     "status": "ok",
+     "target": "art. 23 ust. 2"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 3 (szukano: ust. 3)",
+     "ref": "Art. 3 pkt 5 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 i 4 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "ust. 3"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 4 (szukano: ust. 4)",
+     "ref": "Art. 3 pkt 5 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 i 4 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "ust. 4"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki ust. 5 (szukano: ust. 5)",
+     "ref": "Art. 3 pkt 5 lit. b tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5.",
+     "status": "conflict",
+     "target": "ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'załączniki nr 1 i 2 do ustawy otrzymują brzmienie określone odpowiednio w załącznikach nr 1 i 2 do niniejszej ustawy'",
+     "ref": "Art. 3 pkt 4",
+     "text": "załączniki nr 1 i 2 do ustawy otrzymują brzmienie określone odpowiednio w załącznikach nr 1 i 2 do niniejszej ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 3 do ustawy:'",
+     "ref": "Art. 3 pkt 5",
+     "text": "w załączniku nr 3 do ustawy:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części I w Objaśnieniach do tabeli \\x000\\x00 ust. 5 otrzymuje brzmienie:'",
+     "ref": "Art. 3 pkt 5 lit. a",
+     "text": "w części I w Objaśnieniach do tabeli „Usługi inne, gdzie indziej w załączniku niewymienione” ust. 5 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części II w Objaśnieniach:'",
+     "ref": "Art. 3 pkt 5 lit. b",
+     "text": "w części II w Objaśnieniach:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2010/1442",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

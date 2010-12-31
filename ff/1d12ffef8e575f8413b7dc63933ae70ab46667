@@ -1,0 +1,277 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 2,
+   "fuzzy": 2,
+   "ok": 20,
+   "ops": 24,
+   "patched_by": [
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2013/35",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2013/1027",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14a; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 14 dodaje się pkt 14a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 26a; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 26 dodaje się pkt 26a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 27 i 27a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 27"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 27 i 27a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 27a"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 w ust. 1 pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 9"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 13 w ust. 4 pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 4 pkt 9"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 2"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 5 pkt 2"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 19 w ust. 13 w pkt 1 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 13 pkt 1 lit. a"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22 w ust. 1 pkt 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22 w ust. 1 pkt 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 28l (szukano: art. 28l pkt 11)",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 11 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 28l pkt 11"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 28l (szukano: art. 28l pkt 12)",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 12 dodaje się lit. c w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 28l pkt 12"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 1"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4b pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 4b pkt 3"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 8 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 22;",
+     "status": "ok",
+     "target": "art. 29 ust. 22"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 45 w ust. 1 pkt 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 1 pkt 10"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 11 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3-7a,",
+     "status": "ok",
+     "target": "art. 86 ust. 3"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7b",
+     "ref": "Art. 1 pkt 11 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7a dodaje się ust. 7b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 86"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 13 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w ust. 1 uchyla się pkt 3,",
+     "status": "ok",
+     "target": "art. 88 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 90a",
+     "ref": "Art. 1 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 90 dodaje się art. 90a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 96a",
+     "ref": "Art. 1 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 96 dodaje się art. 96a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 18",
+     "rule": "uchylenie",
+     "source_text": "w art. 99 uchyla się ust. 13 i 15;",
+     "status": "ok",
+     "target": "art. 99 ust. 13"
+    },
+    {
+     "effective": "2011-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 18",
+     "rule": "uchylenie",
+     "source_text": "w art. 99 uchyla się ust. 13 i 15;",
+     "status": "ok",
+     "target": "art. 99 ust. 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/1652",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

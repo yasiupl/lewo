@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2011-01-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 13a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13a"
+    },
+    {
+     "effective": "2011-01-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 97 ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/1723",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 5,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 3,
+     "refs": [
+      "Art. 3"
+     ],
+     "target": "ustawie z dnia 12 lutego 2010 r. o zmianie ustawy - Kodeks karny, ustawy - Kodeks karny wykonawczy oraz ustawy - Prawo ochrony środowiska (Dz. U. Nr 40, poz. 227)"
+    }
+   ],
+   "ok": 0,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2011-03-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 1 (szukano: art. 43 § 3 pkt 1)",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43 w § 3 pkt 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 43 § 3 pkt 1"
+    },
+    {
+     "effective": "2011-03-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 123 (szukano: art. 123 § 2)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 123 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 123 § 2"
+    },
+    {
+     "effective": "2011-03-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 125 (szukano: art. 125 § 1)",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 125 § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 125 § 1"
+    },
+    {
+     "effective": "2011-03-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 218 (szukano: art. 218 § 2)",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 218 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 218 § 2"
+    },
+    {
+     "effective": "2011-03-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 242 (szukano: art. 242 § 15)",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 242 § 15 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 242 § 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/202",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

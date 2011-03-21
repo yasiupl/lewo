@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 4,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2011-03-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 § 2"
+    },
+    {
+     "effective": "2011-03-22",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 25 dodaje się § 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2011-03-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 148 (szukano: art. 148)",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 148 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 148"
+    },
+    {
+     "effective": "2011-03-22",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 217",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 217 dodaje się art. 217a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2011-03-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 223 (szukano: art. 223)",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 223 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 223"
+    },
+    {
+     "effective": "2011-03-22",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 231",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 231 dodaje się art. 231a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/1602",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

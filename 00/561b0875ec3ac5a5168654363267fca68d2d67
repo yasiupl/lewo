@@ -1,0 +1,81 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2011/764",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1016",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-04-04",
+     "kind": "insert_unit",
+     "message": "dodano pkt 67a",
+     "ref": "Art. 65 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 67 dodaje się pkt 67a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2011-04-04",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 65 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 9 w pkt 5 kropkę zastępuje się średnikiem i dodaje pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22 ust. 9 pkt 5"
+    },
+    {
+     "effective": "2011-04-04",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 65 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 9 w pkt 5 kropkę zastępuje się średnikiem i dodaje pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22 ust. 9"
+    },
+    {
+     "effective": "2011-04-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 65 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 10"
+    },
+    {
+     "effective": "2011-04-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1c, ust. 1d, ust. 1e, ust. 1f",
+     "ref": "Art. 65 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 44 po ust. 1b dodaje się ust. 1c-1f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/235",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

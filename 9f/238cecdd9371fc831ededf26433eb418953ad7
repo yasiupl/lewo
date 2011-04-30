@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2011-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 28 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2011-05-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 28 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 3;",
+     "status": "ok",
+     "target": "art. 89 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2011-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 28 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2011-05-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 28 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 7;",
+     "status": "ok",
+     "target": "art. 89 ust. 1 pkt 7"
+    },
+    {
+     "effective": "2011-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 28 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 1 pkt 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/1578",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2011/397 (chpt_5-arti_19a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 19a"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2011/397",
+ "kind": "future",
+ "parser": "0.2.0"
+}

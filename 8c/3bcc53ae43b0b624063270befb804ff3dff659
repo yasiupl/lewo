@@ -1,0 +1,73 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1175",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-05-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 59b",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 59a dodaje się pkt 59b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2011-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 1 pkt 6"
+    },
+    {
+     "effective": "2011-05-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9a",
+     "ref": "Art. 3 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 9 dodaje się pkt 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30a ust. 1"
+    },
+    {
+     "effective": "2011-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 1 pkt 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 30c",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 3 pkt 5 lit. b",
+     "text": "w ust. 3 zdanie wstępne otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2011/398",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

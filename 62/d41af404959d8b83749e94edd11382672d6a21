@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2011-05-11",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479[22] (szukano: art. 479[22])",
+     "ref": "Art. 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[22] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 479[22]"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/482",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

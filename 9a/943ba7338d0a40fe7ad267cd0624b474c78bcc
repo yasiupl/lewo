@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2011-05-17",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 477[14] (szukano: art. 477[14] § 3)",
+     "ref": "Art. 12 pkt 1",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 477[14] w § 3 dodaje się zdanie drugie w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 477[14] § 3"
+    },
+    {
+     "effective": "2011-05-17",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 479[31a] (szukano: art. 479[31a] § 3)",
+     "ref": "Art. 12 pkt 2",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 479[31a] w § 3 dodaje się zdanie drugie w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 479[31a] § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2011-05-17",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 13",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 141 w § 2 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 141 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/173",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,95 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2013/1027",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-05-18",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 19,",
+     "status": "ok",
+     "target": "art. 5a pkt 19"
+    },
+    {
+     "effective": "2011-05-18",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 5c;",
+     "status": "ok",
+     "target": "art. 5c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2013/1027",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-05-18",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 1 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 9,",
+     "status": "ok",
+     "target": "art. 4a pkt 9"
+    },
+    {
+     "effective": "2011-05-18",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 4b;",
+     "status": "ok",
+     "target": "art. 4b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/585",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

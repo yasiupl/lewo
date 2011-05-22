@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2002/1204": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2011-05-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/459",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,125 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2013/1027",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-06-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 24 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 1"
+    },
+    {
+     "effective": "2011-06-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 45 ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2013/1027",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-06-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 3 pkt 3 lit. b"
+    },
+    {
+     "effective": "2011-06-02",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 4 lit. a tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się lit. c,",
+     "status": "ok",
+     "target": "art. 21 ust. 3 pkt 3 lit. c"
+    },
+    {
+     "effective": "2011-06-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 3b"
+    },
+    {
+     "effective": "2011-06-02",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3c",
+     "ref": "Art. 3 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3b dodaje się ust. 3c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2011-06-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 ust. 1f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 1f"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/585",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

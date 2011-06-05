@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2011-06-06",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 190",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 190 dodaje się art. 190a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'a § 1 otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 1",
+     "text": "w art. 41 a § 1 otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2011/381",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

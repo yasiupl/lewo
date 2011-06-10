@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2011-06-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 237 § 2"
+    },
+    {
+     "effective": "2011-06-11",
+     "kind": "insert_unit",
+     "message": "dodano § 8",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 237"
+    },
+    {
+     "effective": "2011-06-11",
+     "kind": "insert_unit",
+     "message": "dodano art. 237a, art. 237b",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 237 dodaje się art. 237a i art. 237b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2011-06-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 238 § 3"
+    },
+    {
+     "effective": "2011-06-11",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 i § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 238"
+    },
+    {
+     "effective": "2011-06-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 239 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 239"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/273",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

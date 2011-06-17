@@ -1,0 +1,71 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2011-06-18",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 505[27]",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 505[27] dodaje się art. 505[27a] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2011-06-18",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 820[1] po § 2 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 820[1]"
+    },
+    {
+     "effective": "2011-06-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 820[2] § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 820[2] § 1"
+    },
+    {
+     "effective": "2011-06-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 840[3] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 840[3]"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części czwartej w księdze drugiej po tytule IX dodaje się tytuł X w brzmieniu:'",
+     "ref": "Art. 1 pkt 5",
+     "text": "w części czwartej w księdze drugiej po tytule IX dodaje się tytuł X w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części czwartej w księdze trzeciej po tytule V dodaje się tytuł VI w brzmieniu:'",
+     "ref": "Art. 1 pkt 6",
+     "text": "w części czwartej w księdze trzeciej po tytule V dodaje się tytuł VI w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2011/735",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

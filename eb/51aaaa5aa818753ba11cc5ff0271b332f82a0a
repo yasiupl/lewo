@@ -1,0 +1,53 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2012/95",
+     "failed": [
+      "Art. 1 pkt 4 lit. a: delete_text art. 47 ust. 14"
+     ],
+     "ok": 8,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2012/742",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-06-28",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 63 pkt 26",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 102 w ust. 5 w pkt 25 kropkę zastępuje się średnikiem i dodaje się pkt 26-32 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5 pkt 25"
+    },
+    {
+     "effective": "2011-06-28",
+     "kind": "insert_unit",
+     "message": "dodano pkt 26, pkt 27, pkt 28, pkt 29, pkt 30, pkt 31, pkt 32",
+     "ref": "Art. 63 pkt 26",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 102 w ust. 5 w pkt 25 kropkę zastępuje się średnikiem i dodaje się pkt 26-32 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/696",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

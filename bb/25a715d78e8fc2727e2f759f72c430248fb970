@@ -1,0 +1,525 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 14,
+   "ops": 14,
+   "patched_by": [
+    {
+     "eli": "DU/2011/764",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/767",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1110",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 9 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1e w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22 ust. 1e pkt 4"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 9 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1e w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22 ust. 1e"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1ł",
+     "ref": "Art. 9 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 1ł w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22ł ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22ł ust. 6"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23b ust. 1"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 9 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23b"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 23e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23e"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23f w ust. 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23f ust. 1 pkt 3"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23j ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23j ust. 1"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 23l otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23l"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3f",
+     "ref": "Art. 9 pkt 8 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3e dodaje się ust. 3f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 5d"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_punct",
+     "message": "dodano „,” na końcu",
+     "ref": "Art. 9 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 30b w ust. 2 w pkt 5 na końcu dodaje się przecinek oraz dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30b ust. 2 pkt 5"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 9 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 30b w ust. 2 w pkt 5 na końcu dodaje się przecinek oraz dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30b ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 12,
+   "ops": 12,
+   "patched_by": [
+    {
+     "eli": "DU/2011/764",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/767",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1110",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1w, ust. 1x",
+     "ref": "Art. 12 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 po ust. 1u dodaje się ust. 1w i 1x w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4b",
+     "ref": "Art. 12 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 4a dodaje się pkt 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16g ust. 1"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 21",
+     "ref": "Art. 12 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 21 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16g"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16h ust. 3d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16h ust. 3d"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16ł ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16ł ust. 6"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17b ust. 1"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 12 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17b"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 17e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17e"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17f w ust. 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17f ust. 1 pkt 3"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17j ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17j ust. 1"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 17l otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17l"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 w ust. 13 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 13 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2011/764",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/767",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1110",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 112b",
+     "ref": "Art. 23 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 112a dodaje się art. 112b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 299c",
+     "ref": "Art. 23 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 299b dodaje się art. 299c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 23 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 306d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 306d"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2011/764",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/767",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1110",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "Art. 25 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 20 dodaje się ust. 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 25 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 36 po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 36"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2011/764",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/767",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1110",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b",
+     "ref": "Art. 57",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 33a po ust. 2 dodaje się ust. 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2011/764",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/767",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1110",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2",
+     "ref": "Art. 80",
+     "rule": "dodanie_jednostki",
+     "source_text": "w załączniku do ustawy w części I w ust. 36 w kolumnie 4 dotychczasową treść oznacza się jako pkt 1 i dodaje się pkt 2 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części I w ust. 36 w kolumnie 4 dotychczasową treść oznacza się jako pkt 1'",
+     "ref": "Art. 80",
+     "text": "w załączniku do ustawy w części I w ust. 36 w kolumnie 4 dotychczasową treść oznacza się jako pkt 1 i dodaje się pkt 2 w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2011/622",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

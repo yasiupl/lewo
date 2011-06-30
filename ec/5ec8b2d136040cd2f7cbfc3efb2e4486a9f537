@@ -1,0 +1,566 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1039",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1092",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 144",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 ust. 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 3a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1039",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1092",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 152",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 618 w § 1 pkt 9a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 618 § 1 pkt 9a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 19,
+   "ops": 20,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1039",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1092",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 pkt 2"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 33a",
+     "ref": "Art. 172 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 33 dodaje się pkt 33a w brzmieniu:„33a) transport sanitarny - przewóz osób albo materiałów biologicznych i materiałów wykorzystywanych do udzielania świadczeń zdrowotnych, wymagających specjalnych warunków transportu;”,",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 1 lit. c tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 pkt 41 lit. a"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 172 pkt 1 lit. c tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się lit. c;",
+     "status": "ok",
+     "target": "art. 5 pkt 41 lit. c"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 172 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 2a"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 7"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 33a",
+     "ref": "Art. 172 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 33 dodaje się art. 33a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 35 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 41 ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 1"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 41 ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 2"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 47a ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 47a ust. 1"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 47a ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 47a ust. 2"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 97 ust. 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 6"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 97 ust. 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 7"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 112 w ust. 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 112 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "art. 161b już istnieje w (akt)",
+     "ref": "Art. 172 pkt 11",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po dziale VI dodaje się dział VIa w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 173 ust. 5 pkt 2"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 173 ust. 5 pkt 6"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 172 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 185 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 185"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1039",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1092",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 18 (szukano: art. 43 ust. 1 pkt 18)",
+     "ref": "Art. 170 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 18 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 43 ust. 1 pkt 18"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 18a (szukano: art. 43 ust. 1 pkt 18a)",
+     "ref": "Art. 170 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 18a otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 43 ust. 1 pkt 18a"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 19 (szukano: art. 43 ust. 1 pkt 19)",
+     "ref": "Art. 170 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 19 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 43 ust. 1 pkt 19"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'zymuje brzmienie:'",
+     "ref": "Art. 125 pkt 3",
+     "text": "w art. 56b w ust. 1 tiret otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'zymuje brzmienie:'",
+     "ref": "Art. 125 pkt 4",
+     "text": "w art. 69b w ust. 1 tiret otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: ', art. 25a § 2, art. 30 § 5, art. 32 § 3, art. 68, art. 70 § 2, art. 72, art. 73 § 1, art. 76 § 1, art. 77 § 1, art. 80 § 1, art. 82 § 1 i art. 95a § 8 użyte w różnej liczbie i przypadku wyrazy \\x000\\x00 zastępuje się użytymi w odpowiedniej liczbie i przypadku wyrazami \\x001\\x00'",
+     "ref": "Art. 128",
+     "text": "w art. 25 § 2, art. 25a § 2, art. 30 § 5, art. 32 § 3, art. 68, art. 70 § 2, art. 72, art. 73 § 1, art. 76 § 1, art. 77 § 1, art. 80 § 1, art. 82 § 1 i art. 95a § 8 użyte w różnej liczbie i przypadku wyrazy „publiczny zakład opieki zdrowotnej” zastępuje się użytymi w odpowiedniej liczbie i przypadku wyrazami „podmiot leczniczy niebędący przedsiębiorcą w rozumieniu przepisów ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. Nr 112, poz. 654)”."
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'a otrzymuje brzmienie:'",
+     "ref": "Art. 130 pkt 7",
+     "text": "w art. 20a ust. 1 a otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'c ust. 1 otrzymuje brzmienie:'",
+     "ref": "Art. 135 pkt 4",
+     "text": "w art. 71 c ust. 1 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'uchyla się art. 24a-25b oraz 25d-27'",
+     "ref": "Art. 147 pkt 1",
+     "text": "uchyla się art. 24a-25b oraz 25d-27;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części I uchyla się ust. 18'",
+     "ref": "Art. 180",
+     "text": "w załączniku do ustawy w części I uchyla się ust. 18."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 14,
+   "ops": 14,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1039",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1092",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 181 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 181 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 181 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 181 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 4 w ust. 3 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 3 pkt 1"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 181 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 181 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 22 dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 181 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 26 w ust. 3 po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 ust. 3"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 181 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 28 w ust. 4 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 4 pkt 3"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 181 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 1"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 181 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 35 - 39 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 35"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 181 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 35 - 39 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 36"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 181 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 35 - 39 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 37"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 181 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 35 - 39 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 38"
+    },
+    {
+     "effective": "2011-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 181 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 35 - 39 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 39"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/654",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

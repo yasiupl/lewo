@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2011-07-13",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 296 (szukano: art. 296)",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 296"
+    },
+    {
+     "effective": "2011-07-13",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 296 (szukano: art. 296 § 2)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 296 § 2"
+    },
+    {
+     "effective": "2011-07-13",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 296 (szukano: art. 296)",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4 dodaje się § 4a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 296"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/767",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

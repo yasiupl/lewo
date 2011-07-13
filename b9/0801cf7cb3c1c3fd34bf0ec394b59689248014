@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2011-07-14",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7 ust. 3 pkt 5"
+    },
+    {
+     "effective": "2011-07-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7 ust. 3"
+    },
+    {
+     "effective": "2011-07-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 4a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2011-07-14",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 93a dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 93a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/781",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

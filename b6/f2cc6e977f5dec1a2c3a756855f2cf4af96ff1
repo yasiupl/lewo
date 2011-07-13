@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2002/1204": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2011-07-14",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 3a dodaje się art. 3a[1] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/779",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

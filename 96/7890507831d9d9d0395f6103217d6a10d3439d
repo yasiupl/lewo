@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2000/985": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2011-07-14",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 11 po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/777",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

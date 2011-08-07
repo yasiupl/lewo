@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2011-08-08",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 325e po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 325e"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/829",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

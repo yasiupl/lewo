@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2011-08-29",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12a",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 po pkt 12 dodaje się pkt 12a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'zdanie końcowe otrzymuje brzmienie:'",
+     "ref": "Art. 2 pkt 4",
+     "text": "w art. 16 w ust. 1 w pkt 1 zdanie końcowe otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2011/1059",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 4,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2011-09-01",
+     "kind": "insert_unit",
+     "message": "ust. 3a, ust. 3b, ust. 3c, ust. 3d już istniały – nadpisano",
+     "ref": "Art. 1 pkt 25 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a-3d w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 111"
+    },
+    {
+     "effective": "2011-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6a-6c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 111 ust. 6a"
+    },
+    {
+     "effective": "2011-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6a-6c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 111 ust. 6b"
+    },
+    {
+     "effective": "2011-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6a-6c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 111 ust. 6c"
+    },
+    {
+     "effective": "2011-09-01",
+     "kind": "insert_unit",
+     "message": "ust. 6d, ust. 6e, ust. 6f, ust. 6g, ust. 6h, ust. 6i, ust. 6j, ust. 6k, ust. 6l już istniały – nadpisano",
+     "ref": "Art. 1 pkt 25 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6c dodaje się ust. 6d-6l w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 111"
+    },
+    {
+     "effective": "2011-09-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 25 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7 dodaje się ust. 7a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 111"
+    },
+    {
+     "effective": "2011-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111 ust. 9"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/332",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

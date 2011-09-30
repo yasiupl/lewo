@@ -1,0 +1,71 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2011/764",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1016",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2011-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 73 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 66 w ust. 1 w pkt 1 lit. e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66 ust. 1 pkt 1 lit. e"
+    },
+    {
+     "effective": "2011-10-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 73 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 81 po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81"
+    },
+    {
+     "effective": "2011-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 73 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 85 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 85 ust. 4"
+    },
+    {
+     "effective": "2011-10-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13a",
+     "ref": "Art. 73 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 86 w ust. 1 po pkt 13 dodaje się pkt 13a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 86 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/235",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,105 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2011-10-24",
+     "kind": "insert_unit",
+     "message": "dodano art. 636[1]",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 636 dodaje się art. 636[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2011-10-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 665 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 665 § 1"
+    },
+    {
+     "effective": "2011-10-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 677 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 677"
+    },
+    {
+     "effective": "2011-10-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 679 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 679 § 4"
+    },
+    {
+     "effective": "2011-10-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 686 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 686"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze drugiej w tytule II w dziale IV tytuł rozdziału 8 otrzymuje brzmienie:'",
+     "ref": "Art. 3 pkt 3",
+     "text": "w części pierwszej w księdze drugiej w tytule II w dziale IV tytuł rozdziału 8 otrzymuje brzmienie:"
+    }
+   ]
+  },
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2011-10-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 57 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 57 § 2"
+    },
+    {
+     "effective": "2011-10-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 57 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 57 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/458",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

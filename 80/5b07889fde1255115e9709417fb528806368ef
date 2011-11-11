@@ -1,0 +1,207 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2011-11-12",
+     "kind": "insert_unit",
+     "message": "dodano art. 50a; numeracja poza porządkiem",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 50 dodaje się art. 50a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2011-11-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 66 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2011-11-12",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 224",
+     "ref": "Art. 5 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 224 dodaje się art. 224a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2011-11-12",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 254",
+     "ref": "Art. 5 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 254 dodaje się art. 254a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "2011-11-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 177 § 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 177 § 1a"
+    },
+    {
+     "effective": "2011-11-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 325b w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 325b § 1 pkt 2"
+    },
+    {
+     "effective": "2011-11-12",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b, § 2c, § 2d",
+     "ref": "Art. 6 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 517b po § 2 dodaje się § 2a-2d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 517b"
+    },
+    {
+     "effective": "2011-11-12",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 6 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 517c po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 517c"
+    },
+    {
+     "effective": "2011-11-12",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 517d § 1",
+     "ref": "Art. 6 pkt 5 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 517d"
+    },
+    {
+     "effective": "2011-11-12",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 4 (szukano: art. 517d § 4)",
+     "ref": "Art. 6 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 517d § 4"
+    },
+    {
+     "effective": "2011-11-12",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 517e § 1",
+     "ref": "Art. 6 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 517e po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 517e"
+    },
+    {
+     "effective": "2011-11-12",
+     "kind": "insert_unit",
+     "message": "dodano art. 517ea",
+     "ref": "Art. 6 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 517e dodaje się art. 517ea w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2011-11-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 517g § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 517g § 1"
+    },
+    {
+     "effective": "2011-11-12",
+     "kind": "insert_unit",
+     "message": "dodano art. 517ga",
+     "ref": "Art. 6 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 517g dodaje się art. 517ga w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2011-11-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 18 w ust. 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2011-11-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1280",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

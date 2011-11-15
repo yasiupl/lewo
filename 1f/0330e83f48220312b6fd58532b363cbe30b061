@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 6,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "2011-11-16",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2 i 3;",
+     "status": "ok",
+     "target": "art. 1046 § 2"
+    },
+    {
+     "effective": "2011-11-16",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2 i 3;",
+     "status": "ok",
+     "target": "art. 1046 § 3"
+    },
+    {
+     "effective": "2011-11-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1046 § 4"
+    },
+    {
+     "effective": "2011-11-16",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4[1];",
+     "status": "ok",
+     "target": "art. 1046 § 4[1]"
+    },
+    {
+     "effective": "2011-11-16",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 5 (szukano: art. 1046 § 5)",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 1046 § 5"
+    },
+    {
+     "effective": "2011-11-16",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 1046 § 5",
+     "ref": "Art. 2 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5 dodaje się § 5[1] w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 1046"
+    },
+    {
+     "effective": "2011-11-16",
+     "kind": "repeal_unit",
+     "message": "brak jednostki § 6 (szukano: art. 1046 § 6)",
+     "ref": "Art. 2 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 6-8;",
+     "status": "conflict",
+     "target": "art. 1046 § 6"
+    },
+    {
+     "effective": "2011-11-16",
+     "kind": "repeal_unit",
+     "message": "brak jednostki § 7 (szukano: art. 1046 § 7)",
+     "ref": "Art. 2 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 6-8;",
+     "status": "conflict",
+     "target": "art. 1046 § 7"
+    },
+    {
+     "effective": "2011-11-16",
+     "kind": "repeal_unit",
+     "message": "brak jednostki § 8 (szukano: art. 1046 § 8)",
+     "ref": "Art. 2 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 6-8;",
+     "status": "conflict",
+     "target": "art. 1046 § 8"
+    },
+    {
+     "effective": "2011-11-16",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 11 (szukano: art. 1046 § 11)",
+     "ref": "Art. 2 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 11 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 1046 § 11"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1342",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

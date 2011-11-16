@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2011-11-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 183[12] (szukano: art. 183[12])",
+     "ref": "Art. 1 pkt 24",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 183[12] po § 2 dodaje się § 2[1] w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 183[12]"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej tytuł III otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 8",
+     "text": "w części pierwszej w księdze pierwszej tytuł III otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej w tytule VII w dziale IVa tytuł otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 45",
+     "text": "w części pierwszej w księdze pierwszej w tytule VII w dziale IVa tytuł otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej w tytule VII w dziale IVa uchyla się rozdział 1'",
+     "ref": "Art. 1 pkt 46",
+     "text": "w części pierwszej w księdze pierwszej w tytule VII w dziale IVa uchyla się rozdział 1;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej w tytule VII w dziale IVa uchyla się oznaczenie \\x000\\x00 i tytuł tego rozdziału \\x001\\x00'",
+     "ref": "Art. 1 pkt 47",
+     "text": "w części pierwszej w księdze pierwszej w tytule VII w dziale IVa uchyla się oznaczenie „Rozdział 2” i tytuł tego rozdziału „Postępowanie w sprawach z zakresu ochrony konkurencji”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej w tytule VII w dziale IVa oznaczenie \\x000\\x00 zastępuje się oznaczeniem \\x001\\x00'",
+     "ref": "Art. 1 pkt 49",
+     "text": "w części pierwszej w księdze pierwszej w tytule VII w dziale IVa oznaczenie „Rozdział 3” zastępuje się oznaczeniem „Dział IVb”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej w tytule VII oznaczenie \\x000\\x00 zastępuje się oznaczeniem \\x001\\x00, oznaczenie \\x002\\x00 zastępuje się oznaczeniem \\x003\\x00 i oznaczenie \\x004\\x00 zastępuje się oznaczeniem \\x005\\x00'",
+     "ref": "Art. 1 pkt 52",
+     "text": "w części pierwszej w księdze pierwszej w tytule VII oznaczenie „Rozdział 4” zastępuje się oznaczeniem „Dział IVc”, oznaczenie „Rozdział 5” zastępuje się oznaczeniem „Dział IVd” i oznaczenie „Rozdział 6” zastępuje się oznaczeniem „Dział IVe”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2011/1381",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

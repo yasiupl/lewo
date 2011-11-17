@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2011-11-18",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1",
+     "ref": "Art. 2 pkt 1",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 43 dotychczasową treść oznacza się jako ust. 1 i dodaje ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 43"
+    },
+    {
+     "effective": "2011-11-18",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 43 dotychczasową treść oznacza się jako ust. 1 i dodaje ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 43"
+    },
+    {
+     "effective": "2011-11-18",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 46 dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 46"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1388",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

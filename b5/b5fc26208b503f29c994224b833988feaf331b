@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2011-11-19",
+     "kind": "insert_unit",
+     "message": "§ 2 już istnieje w (akt)",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się art. 60[3] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1340",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

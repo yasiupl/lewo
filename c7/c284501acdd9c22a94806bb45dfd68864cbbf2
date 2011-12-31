@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 24c ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24c ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 9b dodaje się ust. 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9b"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15a ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15a ust. 4"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 w ust. 1 pkt 21 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 21"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1059",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

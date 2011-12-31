@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki pkt 40 (szukano: pkt 40)",
+     "ref": "Art. 196 pkt 1 lit. a",
+     "rule": "uchylenie",
+     "source_text": "skreśla się pkt 40,",
+     "status": "conflict",
+     "target": "pkt 40"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 41 (szukano: pkt 41)",
+     "ref": "Art. 196 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 41 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "pkt 41"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 43 (szukano: pkt 43)",
+     "ref": "Art. 196 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 43 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "pkt 43"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy wprowadza się następujące zmiany:'",
+     "ref": "Art. 196",
+     "text": "w załączniku do ustawy wprowadza się następujące zmiany:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części I:'",
+     "ref": "Art. 196 pkt 1",
+     "text": "w części I:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części III pkt 43 otrzymuje brzmienie:'",
+     "ref": "Art. 196 pkt 2",
+     "text": "w części III pkt 43 otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2011/981",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

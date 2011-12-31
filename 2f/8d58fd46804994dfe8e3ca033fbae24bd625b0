@@ -1,0 +1,131 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 10,
+   "patched_by": [
+    {
+     "eli": "DU/2011/202",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2011/734",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 47 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 49 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 49a;",
+     "status": "ok",
+     "target": "art. 49a"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 57a § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57a § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 67 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67 § 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_text",
+     "message": "zmieniono tytuł: rozdział VII",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tytuł rozdziału VII otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 43 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 173 (szukano: art. 173 § 2 pkt 8)",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 173 w § 2 pkt 8 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 173 § 2 pkt 8"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 196a (szukano: art. 196a)",
+     "ref": "Art. 2 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 196a;",
+     "status": "conflict",
+     "target": "art. 196a"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 242 (szukano: art. 242 § 15)",
+     "ref": "Art. 2 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 242 § 15 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 242 § 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/227",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

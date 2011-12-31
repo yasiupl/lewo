@@ -1,0 +1,307 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 5,
+   "fuzzy": 1,
+   "ok": 6,
+   "ops": 12,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1690",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/579",
+     "failed": [
+      "Art. 1 pkt 9 lit. b: insert_unit art. 57",
+      "Art. 1 pkt 17: replace_text art. 83 ust. 1 pkt 2",
+      "Art. 1 pkt 18 lit. c: insert_unit art. 83"
+     ],
+     "ok": 55,
+     "ops": 58
+    },
+    {
+     "eli": "DU/2012/1519",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 201 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 100 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 100 § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 201 pkt 2 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109 § 2 pkt 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 201 pkt 2 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109 § 2 pkt 5"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 201 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109 § 4"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 112[1] (szukano: art. 112[1])",
+     "ref": "Art. 201 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 112[1] i 112[2] otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 112[1]"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 112[2] (szukano: art. 112[2])",
+     "ref": "Art. 201 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 112[1] i 112[2] otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 112[2]"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "§ 1, § 2, § 1, § 2 już istniały – nadpisano",
+     "ref": "Art. 201 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 112[2] dodaje art. 112[3]-112[8] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 113[1] (szukano: art. 113[1] § 2)",
+     "ref": "Art. 201 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 113[1] § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 113[1] § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 114[1] (szukano: art. 114[1] § 1)",
+     "ref": "Art. 201 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 114[1] § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 114[1] § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 120[1] (szukano: art. 120[1] § 4)",
+     "ref": "Art. 201 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 120[1] § 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 120[1] § 4"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 201 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 149 § 4"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 201 pkt 10 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 149"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się tytuł w brzmieniu: \\x000\\x00'",
+     "ref": "Art. 201 pkt 3",
+     "text": "po art. 112 dodaje się tytuł w brzmieniu: „Oddział 2a. Piecza zastępcza”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po zdaniu pierwszym dodaje się zdanie drugie w brzmieniu:'",
+     "ref": "Art. 201 pkt 8",
+     "text": "w art. 119[1] w § 1 po zdaniu pierwszym dodaje się zdanie drugie w brzmieniu:"
+    }
+   ]
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1690",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/579",
+     "failed": [
+      "Art. 1 pkt 9 lit. b: insert_unit art. 57",
+      "Art. 1 pkt 17: replace_text art. 83 ust. 1 pkt 2",
+      "Art. 1 pkt 18 lit. c: insert_unit art. 83"
+     ],
+     "ok": 55,
+     "ops": 58
+    },
+    {
+     "eli": "DU/2012/1519",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 209",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 24 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 24"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1690",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/579",
+     "failed": [
+      "Art. 1 pkt 9 lit. b: insert_unit art. 57",
+      "Art. 1 pkt 17: replace_text art. 83 ust. 1 pkt 2",
+      "Art. 1 pkt 18 lit. c: insert_unit art. 83"
+     ],
+     "ok": 55,
+     "ops": 58
+    },
+    {
+     "eli": "DU/2012/1519",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 219",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5 w pkt 3 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 pkt 3 lit. a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1690",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/579",
+     "failed": [
+      "Art. 1 pkt 9 lit. b: insert_unit art. 57",
+      "Art. 1 pkt 17: replace_text art. 83 ust. 1 pkt 2",
+      "Art. 1 pkt 18 lit. c: insert_unit art. 83"
+     ],
+     "ok": 55,
+     "ops": 58
+    },
+    {
+     "eli": "DU/2012/1519",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 222",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w ust. 1 w pkt 1 lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 1 lit. c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/887",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

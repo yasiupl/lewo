@@ -1,0 +1,95 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1690",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/579",
+     "failed": [
+      "Art. 1 pkt 9 lit. b: insert_unit art. 57",
+      "Art. 1 pkt 17: replace_text art. 83 ust. 1 pkt 2",
+      "Art. 1 pkt 18 lit. c: insert_unit art. 83"
+     ],
+     "ok": 55,
+     "ops": 58
+    },
+    {
+     "eli": "DU/2012/1519",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 209",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 24 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 24"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1690",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/579",
+     "failed": [
+      "Art. 1 pkt 9 lit. b: insert_unit art. 57",
+      "Art. 1 pkt 17: replace_text art. 83 ust. 1 pkt 2",
+      "Art. 1 pkt 18 lit. c: insert_unit art. 83"
+     ],
+     "ok": 55,
+     "ops": 58
+    },
+    {
+     "eli": "DU/2012/1519",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 222",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w ust. 1 w pkt 1 lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 1 lit. c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/887",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

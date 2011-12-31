@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 561"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 561 § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 607s § 5 otrzymuje brzmienie: „§ 5. Wykonanie kary odbywa się według przepisów prawa polskiego. Przepisy rozdziału 66g stosuje się odpowiednio, z wyjątkiem art. 611tg, art. 611ti § 2 i 3, art. 611tk, art. 611tm, art. 611to § 2 i art. 611tp.”;",
+     "status": "ok",
+     "target": "art. 607s § 5"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 611t, art. 611ta, art. 611tb, art. 611tc, art. 611td, art. 611te, art. 611tf, art. 611tg, art. 611th, art. 611ti, art. 611tj, art. 611tk, art. 611tl, art. 611tm, art. 611tn, art. 611to, art. 611tp, art. 611tr, art. 611ts, art. 611u, art. 611ua, art. 611ub, art. 611uc, art. 611ud, art. 611ue, art. 611uf, art. 611ug, art. 611uh, art. 611ui, art. 611uj",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 66e dodaje się rozdziały 66f-66i w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 613 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 613 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1430",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

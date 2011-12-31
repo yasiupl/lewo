@@ -1,0 +1,151 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1039",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2014/183",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2014/998",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2014/1138",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2014/1741",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8",
+     "ref": "Art. 49 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 23 dodaje się ust. 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 23a",
+     "ref": "Art. 49 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 23 dodaje się art. 23a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 191a",
+     "ref": "Art. 49 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 191 dodaje się art. 191a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1039",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2014/183",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2014/998",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2014/1138",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2014/1741",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 11",
+     "ref": "Art. 50 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 26 w ust. 3 dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 ust. 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 50 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 27 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 pkt 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 50 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 29 dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 29"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/657",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

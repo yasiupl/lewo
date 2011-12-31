@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2011/1054 (bran_X-chpt_1-arti_96-pass_14)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 96 ust. 14"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2011/1054 (bran_X-chpt_1-arti_96a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 96a"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2011/1054",
+ "kind": "future",
+ "parser": "0.2.0"
+}

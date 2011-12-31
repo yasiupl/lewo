@@ -1,0 +1,1715 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 23 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 25 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 44 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 98,
+   "fuzzy": 4,
+   "ok": 49,
+   "ops": 151,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 1 (szukano: art. 2 pkt 1)",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 pkt 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 2 pkt 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 1 (szukano: art. 3 § 1)",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 3 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 3 § 1",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 3 § 3",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 2 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 3 (szukano: art. 6 § 3)",
+     "ref": "Art. 1 pkt 3 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 6 § 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki § 2 (szukano: art. 8 § 2 pkt 4)",
+     "ref": "Art. 1 pkt 4 lit. a tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 4,",
+     "status": "conflict",
+     "target": "art. 8 § 2 pkt 4"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki § 2 (szukano: art. 8 § 2)",
+     "ref": "Art. 1 pkt 4 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 5 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 8 § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 3 (szukano: art. 8 § 3)",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 8 § 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 8a, art. 8b",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 8 dodaje się art. 8a i 8b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "§ 3 już istnieje w art. 9",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 i 4 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 9"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 4 (szukano: art. 11 § 4)",
+     "ref": "Art. 1 pkt 7 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 11 § 4"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 13 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4",
+     "ref": "Art. 1 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 19 dodaje się § 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 20 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 21 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 14 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 2 (szukano: art. 24 § 2)",
+     "ref": "Art. 1 pkt 15 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 24 § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 15 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 37 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 37"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 § 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 45-46 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 45-46 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 46"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki § 3 (szukano: art. 47 § 3)",
+     "ref": "Art. 1 pkt 19",
+     "rule": "uchylenie",
+     "source_text": "w art. 47 uchyla się § 3 i 4;",
+     "status": "conflict",
+     "target": "art. 47 § 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki § 4 (szukano: art. 47 § 4)",
+     "ref": "Art. 1 pkt 19",
+     "rule": "uchylenie",
+     "source_text": "w art. 47 uchyla się § 3 i 4;",
+     "status": "conflict",
+     "target": "art. 47 § 4"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 48 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 48"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 49 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 1 (szukano: art. 50 § 1)",
+     "ref": "Art. 1 pkt 22 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 50 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 22 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 50"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 51 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 51"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 52 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 25 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 61"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 26",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 62 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 27",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 63 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 63"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "renumber",
+     "message": "brak jednostki art. 63a (szukano: art. 63a)",
+     "ref": "Art. 1 pkt 28",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 63a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 63a"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 63a (szukano: art. 63a)",
+     "ref": "Art. 1 pkt 28",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 63a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 63a"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 64a",
+     "ref": "Art. 1 pkt 29",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 64 dodaje się art. 64a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 65 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 65"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 31 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 74"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 74 § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 31 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 74"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 32",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 76 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 76"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 79 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 79"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 79a (szukano: art. 79a § 1)",
+     "ref": "Art. 1 pkt 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 79a § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 79a § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 79b (szukano: art. 79b § 1)",
+     "ref": "Art. 1 pkt 35",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 79b § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 79b § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie; w treści także § 1a – dodano jako rodzeństwo",
+     "ref": "Art. 1 pkt 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 80 § 1 i 1a otrzymują brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 80 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 80 § 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 80 § 1a"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "renumber",
+     "message": "jednostka ma już podział na jednostki tego stopnia",
+     "ref": "Art. 1 pkt 37",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 86 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 86"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "§ 2 już istniały – nadpisano",
+     "ref": "Art. 1 pkt 37",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 86 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 86"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 88 § 5",
+     "ref": "Art. 1 pkt 38",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 88 po § 5 dodaje się § 5a i 5b w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 88"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 88a (szukano: art. 88a § 2 pkt 2 lit. c)",
+     "ref": "Art. 1 pkt 39 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 w pkt 2 lit. c otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 88a § 2 pkt 2 lit. c"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 88a (szukano: art. 88a)",
+     "ref": "Art. 1 pkt 39 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 i 4 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 88a"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 8 (szukano: art. 90 pkt 8)",
+     "ref": "Art. 1 pkt 40",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 90 pkt 8 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 90 pkt 8"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 100 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 100"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 11 (szukano: art. 102 pkt 11)",
+     "ref": "Art. 1 pkt 42",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 102 pkt 11 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 102 pkt 11"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 43",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 103 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 103"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 4 (szukano: art. 105 § 4)",
+     "ref": "Art. 1 pkt 44",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 105 § 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 105 § 4"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 105a (szukano: art. 105a § 2)",
+     "ref": "Art. 1 pkt 45 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 105a § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 105a (szukano: art. 105a § 6)",
+     "ref": "Art. 1 pkt 45 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 105a § 6"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 5 (szukano: art. 113 § 5)",
+     "ref": "Art. 1 pkt 46",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 113 § 5 i 6 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 113 § 5"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 6 (szukano: art. 113 § 6)",
+     "ref": "Art. 1 pkt 46",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 113 § 5 i 6 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 113 § 6"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 1 (szukano: art. 116 § 1 pkt 3)",
+     "ref": "Art. 1 pkt 47",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 w § 1 pkt 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 116 § 1 pkt 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 116a (szukano: art. 116a pkt 2)",
+     "ref": "Art. 1 pkt 48",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116a pkt 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 116a pkt 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 116a",
+     "ref": "Art. 1 pkt 49",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 116a dodaje się art. 116b w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 118 (szukano: art. 118 § 3)",
+     "ref": "Art. 1 pkt 50",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 118 § 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 118 § 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 119 (szukano: art. 119 § 2)",
+     "ref": "Art. 1 pkt 51",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 119 § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 123a (szukano: art. 123a § 2)",
+     "ref": "Art. 1 pkt 52",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 123a § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 123a § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 126 (szukano: art. 126 § 1)",
+     "ref": "Art. 1 pkt 53",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 126 § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 126 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 141a (szukano: art. 141a § 1)",
+     "ref": "Art. 1 pkt 54 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 141a § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 141a (szukano: art. 141a § 2)",
+     "ref": "Art. 1 pkt 54 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "conflict",
+     "target": "art. 141a § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 141a (szukano: art. 141a)",
+     "ref": "Art. 1 pkt 54 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 141a"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 144 (szukano: art. 144)",
+     "ref": "Art. 1 pkt 55",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 144 dodaje się § 5 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 144"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 151 (szukano: art. 151)",
+     "ref": "Art. 1 pkt 56",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 151 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 151"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "renumber",
+     "message": "brak jednostki art. 152 (szukano: art. 152)",
+     "ref": "Art. 1 pkt 57",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 152 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 152"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 152 (szukano: art. 152)",
+     "ref": "Art. 1 pkt 57",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 152 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 152"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 153 (szukano: art. 153 § 2)",
+     "ref": "Art. 1 pkt 58 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 153 § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 153 (szukano: art. 153)",
+     "ref": "Art. 1 pkt 58 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 153"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 153 (szukano: art. 153 § 4)",
+     "ref": "Art. 1 pkt 58 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4,",
+     "status": "conflict",
+     "target": "art. 153 § 4"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 153 (szukano: art. 153 § 5)",
+     "ref": "Art. 1 pkt 58 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 153 § 5"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 153",
+     "ref": "Art. 1 pkt 59",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 153 dodaje się art. 153a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 154 (szukano: art. 154 § 1)",
+     "ref": "Art. 1 pkt 60",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 154 § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 154 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 155 (szukano: art. 155)",
+     "ref": "Art. 1 pkt 61",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 155 i 156 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 155"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 156 (szukano: art. 156)",
+     "ref": "Art. 1 pkt 61",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 155 i 156 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 156"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 158",
+     "ref": "Art. 1 pkt 62",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 158 dodaje się art. 158a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 159 (szukano: art. 159)",
+     "ref": "Art. 1 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 159-163 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 159"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 160 (szukano: art. 160)",
+     "ref": "Art. 1 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 159-163 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 160"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 161 (szukano: art. 161)",
+     "ref": "Art. 1 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 159-163 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 161"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 162 (szukano: art. 162)",
+     "ref": "Art. 1 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 159-163 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 162"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 163 (szukano: art. 163)",
+     "ref": "Art. 1 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 159-163 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 163"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 165 (szukano: art. 165 § 1)",
+     "ref": "Art. 1 pkt 64",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 165 § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 165 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 166 (szukano: art. 166)",
+     "ref": "Art. 1 pkt 65",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 166 dodaje się § 4 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 166"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 167 (szukano: art. 167)",
+     "ref": "Art. 1 pkt 66",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 167;",
+     "status": "conflict",
+     "target": "art. 167"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 168 (szukano: art. 168)",
+     "ref": "Art. 1 pkt 67",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 168 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 168"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: Oddział 13",
+     "ref": "Art. 1 pkt 68",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w rozdziale X tytuł oddziału 13 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 168a (szukano: art. 168a)",
+     "ref": "Art. 1 pkt 69",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 168a otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 168a"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_text",
+     "message": "zmieniono tytuł: rozdział XI",
+     "ref": "Art. 1 pkt 70",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tytuł rozdziału XI otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: Oddział 1",
+     "ref": "Art. 1 pkt 71",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w rozdziale XI tytuł oddziału 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 169 (szukano: art. 169 § 3)",
+     "ref": "Art. 1 pkt 72",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 169 § 3 i 4 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 169 § 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 169 (szukano: art. 169 § 4)",
+     "ref": "Art. 1 pkt 72",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 169 § 3 i 4 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 169 § 4"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 173 (szukano: art. 173)",
+     "ref": "Art. 1 pkt 73",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 173 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 173"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 173",
+     "ref": "Art. 1 pkt 74",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 173 dodaje się art. 173a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 175 (szukano: art. 175)",
+     "ref": "Art. 1 pkt 75",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 175 dodaje się § 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 175"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 175",
+     "ref": "Art. 1 pkt 76",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 175 dodaje się art. 175a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 176 (szukano: art. 176)",
+     "ref": "Art. 1 pkt 77",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 176 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 176"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 177 (szukano: art. 177)",
+     "ref": "Art. 1 pkt 78",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 177 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 177"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 178 (szukano: art. 178)",
+     "ref": "Art. 1 pkt 79",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 178 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 178"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 178",
+     "ref": "Art. 1 pkt 80",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 178 dodaje się art. 178a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 179",
+     "ref": "Art. 1 pkt 81",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 179 dodaje się art. 179a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 186",
+     "ref": "Art. 1 pkt 82",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 186 dodaje się art. 186a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 197 (szukano: art. 197 § 2)",
+     "ref": "Art. 1 pkt 83",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 197 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 197 § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 201 (szukano: art. 201)",
+     "ref": "Art. 1 pkt 85",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 201 po § 2c dodaje się § 2d w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 201"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 203 (szukano: art. 203)",
+     "ref": "Art. 1 pkt 86",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 203 dodaje się § 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 203"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "renumber",
+     "message": "brak jednostki art. 204 (szukano: art. 204)",
+     "ref": "Art. 1 pkt 87",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 204 dotychczasową treść oznacza się jako § 1 i dodaje § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 204"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 204 (szukano: art. 204)",
+     "ref": "Art. 1 pkt 87",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 204 dotychczasową treść oznacza się jako § 1 i dodaje § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 204"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 206 (szukano: art. 206 § 2)",
+     "ref": "Art. 1 pkt 88",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 206 § 2 i 3 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 206 § 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 206 (szukano: art. 206 § 3)",
+     "ref": "Art. 1 pkt 88",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 206 § 2 i 3 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 206 § 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 212a (szukano: art. 212a § 4 pkt 2 lit. c)",
+     "ref": "Art. 1 pkt 89 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 4 w pkt 2 lit. c otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 212a § 4 pkt 2 lit. c"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 212a (szukano: art. 212a)",
+     "ref": "Art. 1 pkt 89 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 i 6 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 212a"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 213 (szukano: art. 213)",
+     "ref": "Art. 1 pkt 90",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 213 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 213"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 217 (szukano: art. 217 § 3)",
+     "ref": "Art. 1 pkt 91",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 217 § 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 217 § 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 217a (szukano: art. 217a § 1)",
+     "ref": "Art. 1 pkt 92",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 217a § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 217a § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 217b (szukano: art. 217b)",
+     "ref": "Art. 1 pkt 93",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 217b otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 217b"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 222 (szukano: art. 222 § 2 pkt 7)",
+     "ref": "Art. 1 pkt 94",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 222 w § 2 pkt 7 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 222 § 2 pkt 7"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 225 (szukano: art. 225 § 1 pkt 1)",
+     "ref": "Art. 1 pkt 95",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 225 w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 225 § 1 pkt 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 234 (szukano: art. 234)",
+     "ref": "Art. 1 pkt 96",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 234 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 234"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 241 (szukano: art. 241)",
+     "ref": "Art. 1 pkt 97",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 241;",
+     "status": "conflict",
+     "target": "art. 241"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 242 (szukano: art. 242)",
+     "ref": "Art. 1 pkt 98 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 242"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 242 (szukano: art. 242 § 4)",
+     "ref": "Art. 1 pkt 98 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 242 § 4"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 242 (szukano: art. 242)",
+     "ref": "Art. 1 pkt 98 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4 dodaje się § 4a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 242"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 242 (szukano: art. 242 § 10)",
+     "ref": "Art. 1 pkt 98 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 10 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 242 § 10"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 249a (szukano: art. 249a pkt 2)",
+     "ref": "Art. 1 pkt 99",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 249a pkt 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 249a pkt 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 68 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 68"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "§ 3 już istniały – nadpisano",
+     "ref": "Art. 4 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 74 dodaje się § 3 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 74"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 4 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 75"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 4 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 75"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 77 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 77 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "§ 3 już istniały – nadpisano",
+     "ref": "Art. 4 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 79 dodaje się § 3 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 79"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 80 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80 § 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 81 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 82 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 83 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 83"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 84a § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 84a § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'Środki zabezpieczające, przed art. 200 dodaje się art. 199a w brzmieniu:'",
+     "ref": "Art. 1 pkt 84",
+     "text": "w rozdziale XIII Środki zabezpieczające, przed art. 200 dodaje się art. 199a w brzmieniu:"
+    }
+   ]
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 213 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 213 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4",
+     "ref": "Art. 5 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 291 dodaje się § 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 291"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 549 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 549"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 46 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 46"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 183 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 183"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 184 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 184 § 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 185 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 6 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 185"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 186 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 186"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 189 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 189"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 6 pkt 7",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 191 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 191"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 6 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 191 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 191"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1431",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

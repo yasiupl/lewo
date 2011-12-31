@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 46 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 46"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 183 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 183"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 184 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 184 § 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 185 § 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 6 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 185"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 186 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 186"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 189 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 189"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 6 pkt 7",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 191 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 191"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 6 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 191 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 191"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1431",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

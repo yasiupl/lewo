@@ -1,0 +1,122 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 14a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części I ust. 29 otrzymuje brzmienie:'",
+     "ref": "Art. 19",
+     "text": "w załączniku do ustawy w części I ust. 29 otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 2 ust. 1",
+     "reason": "brak formuły dla: 'na końcu średnik zastępuje się przecinkiem'",
+     "ref": "Art. 21 pkt 1 lit. b",
+     "text": "w pkt 20 w lit. b na końcu średnik zastępuje się przecinkiem i dodaje się lit. c w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się ust. 4 w brzmieniu: Art. 23. 1. Z dniem 1 stycznia 2013 r. znosi się Dziennik Urzędowy Rzeczypospolitej Polskiej \\x000\\x00. 2. Sprawozdania finansowe, ogłoszenia i obwieszczenia przedsiębiorców oraz inne akty prawne, a także informacje, komunikaty, ogłoszenia i obwieszczenia organów, instytucji i osób, o których mowa w art. 11 ust. 1 ustawy wymienionej w art. 12 w brzmieniu dotychczasowym, przekazane i nieogłoszone w Dzienniku Urzędowym Rzeczypospolitej Polskiej \\x001\\x00 do dnia 31 grudnia 2012 r., ogłasza się na zasadach określonych przepisami ustaw wymienionych w art. 4, art. 7, art. 13, art. 17, art. 18 oraz art. 20 w brzmieniu nadanym niniejszą ustawą'",
+     "ref": "Art. 22",
+     "text": "w art. 7 dodaje się ust. 4 w brzmieniu: Art. 23. 1. Z dniem 1 stycznia 2013 r. znosi się Dziennik Urzędowy Rzeczypospolitej Polskiej „Monitor Polski B”. 2. Sprawozdania finansowe, ogłoszenia i obwieszczenia przedsiębiorców oraz inne akty prawne, a także informacje, komunikaty, ogłoszenia i obwieszczenia organów, instytucji i osób, o których mowa w art. 11 ust. 1 ustawy wymienionej w art. 12 w brzmieniu dotychczasowym, przekazane i nieogłoszone w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski B” do dnia 31 grudnia 2012 r., ogłasza się na zasadach określonych przepisami ustaw wymienionych w art. 4, art. 7, art. 13, art. 17, art. 18 oraz art. 20 w brzmieniu nadanym niniejszą ustawą."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. c",
+     "ref": "Art. 21 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 20 w lit. b na końcu średnik zastępuje się przecinkiem i dodaje się lit. c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 1 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 25 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 25"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 7c",
+     "ref": "Art. 21 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w dziale I po art. 7b dodaje się art. 7c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 9 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8",
+     "ref": "Art. 21 pkt 9 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1378",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

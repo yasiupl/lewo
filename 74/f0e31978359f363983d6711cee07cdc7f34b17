@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 5,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 694[3] (szukano: art. 694[3])",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3[1] i 3[2] w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 694[3]"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 694[3] (szukano: art. 694[3] § 4)",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 5 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 694[3] § 4"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 694[3] (szukano: art. 694[3] § 5)",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 5 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 694[3] § 5"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 694[4] (szukano: art. 694[4])",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 694[4] po § 2 dodaje się § 2[1] w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 694[4]"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 694[8] (szukano: art. 694[8] § 3)",
+     "ref": "Art. 2 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 694[8] uchyla się § 3.",
+     "status": "conflict",
+     "target": "art. 694[8] § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/531",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

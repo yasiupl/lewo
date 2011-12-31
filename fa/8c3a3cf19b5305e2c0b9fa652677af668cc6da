@@ -1,0 +1,103 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 3,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1542",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 38 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 6"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 38 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6f pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 6f pkt 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (pkt 1) ≠ cel (pkt 2)",
+     "ref": "Art. 1 pkt 38 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6f pkt 1 i 2 otrzymują brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 44 ust. 6f pkt 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 38 lit. k",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7i pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 7i pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1542",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 1a"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 12 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 16 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 16 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2008/1316",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 4,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 41b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41b"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 5 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 84 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 84"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 244 (szukano: art. 244)",
+     "ref": "Art. 5 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 244 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 244"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 244a (szukano: art. 244a)",
+     "ref": "Art. 5 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 244a otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 244a"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "renumber",
+     "message": "brak jednostki art. 181b (szukano: art. 181b)",
+     "ref": "Art. 7",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 181b dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 181b"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 181b (szukano: art. 181b)",
+     "ref": "Art. 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 181b dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 181b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1280",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,125 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 10,
+   "patched_by": [
+    {
+     "eli": "DU/2011/1175",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20 ust. 1 otrzymuje brzmienie; „1. Za przychody z innych źródeł, o których mowa w art. 10 ust. 1 pkt 9, uważa się w szczególności: kwoty wypłacone po śmierci członka otwartego funduszu emerytalnego wskazanej przez niego osobie lub członkowi jego najbliższej rodziny, w rozumieniu przepisów o organizacji i funkcjonowaniu funduszy emerytalnych, kwoty uzyskane z tytułu zwrotu z indywidualnego k",
+     "status": "ok",
+     "target": "art. 20 ust. 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 58b",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 58a dodaje się pkt 58b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2b",
+     "ref": "Art. 3 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 2a dodaje się pkt 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 ust. 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6g",
+     "ref": "Art. 3 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6f dodaje ust. 6g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30c ust. 2"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3b",
+     "ref": "Art. 3 pkt 5 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3a dodaje się ust. 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30c"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 3 pkt 6 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 8 kropkę zastępuje się przecinkiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35 ust. 1 pkt 8"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "Art. 3 pkt 6 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 8 kropkę zastępuje się przecinkiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35 ust. 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 6"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 11",
+     "ref": "Art. 3 pkt 6 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/398",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/2010/857": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 75 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 75 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5;",
+     "status": "ok",
+     "target": "art. 16 ust. 5"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 75 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 17-20.",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 75 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 17-20.",
+     "status": "ok",
+     "target": "art. 18"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 75 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 17-20.",
+     "status": "ok",
+     "target": "art. 19"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 75 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 17-20.",
+     "status": "ok",
+     "target": "art. 20"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1092",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

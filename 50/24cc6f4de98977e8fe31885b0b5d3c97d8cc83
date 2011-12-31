@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1 pkt 5"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26 w ust. 3 w pkt 8 kropkę zastępuje się średnikiem i dodaje pkt 9 i 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 ust. 3 pkt 8"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9, pkt 10",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 26 w ust. 3 w pkt 8 kropkę zastępuje się średnikiem i dodaje pkt 9 i 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 ust. 3"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 28 po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 28"
+    },
+    {
+     "effective": "2012-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 67a, art. 67b, art. 67c, art. 67d, art. 67e, art. 67f, art. 67g, art. 67h, art. 67i, art. 67j, art. 67k, art. 67l, art. 67m, art. 67n, art. 67o",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 13 dodaje się rozdział 13a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/660",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

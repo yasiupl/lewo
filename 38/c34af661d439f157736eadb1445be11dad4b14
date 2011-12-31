@@ -1,0 +1,109 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2009/1706",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/685",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2010/1020",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1078",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2010/1475",
+     "failed": [
+      "Art. 6 pkt 2: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 2,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2010/1578",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2011/1061",
+     "failed": [],
+     "ok": 13,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2011/1016",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2011/1170",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2012/986",
+     "failed": [
+      "Art. 2 pkt 3 lit. a: replace_unit art. 33 ust. 9a",
+      "Art. 2 pkt 3 lit. b: insert_unit art. 33",
+      "Art. 2 pkt 3 lit. c: replace_unit art. 33 ust. 10",
+      "Art. 2 pkt 5: replace_unit art. 33 ust. 9",
+      "Art. 2 pkt 6: replace_unit art. 33 ust. 1"
+     ],
+     "ok": 3,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2014/1457",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 17 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "w art. 27 uchyla się ust. 1a.",
+     "status": "ok",
+     "target": "art. 27 ust. 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2009/1241",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

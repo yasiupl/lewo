@@ -1,0 +1,147 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 13,
+   "ops": 13,
+   "results": [
+    {
+     "effective": "2012-01-02",
+     "kind": "insert_unit",
+     "message": "dodano art. 9a",
+     "ref": "Art. 21 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 9 dodaje się art. 9a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-02",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b",
+     "ref": "Art. 21 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 10"
+    },
+    {
+     "effective": "2012-01-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 5"
+    },
+    {
+     "effective": "2012-01-02",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 21 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 13 w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2012-01-02",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 21 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 13 w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13 ust. 1"
+    },
+    {
+     "effective": "2012-01-02",
+     "kind": "insert_unit",
+     "message": "dodano art. 21a",
+     "ref": "Art. 21 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 21 dodaje się art. 21a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2012-01-02",
+     "kind": "insert_unit",
+     "message": "dodano art. 31a",
+     "ref": "Art. 21 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 31 dodaje się art. 31a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-01-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 40 ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 ust. 7"
+    },
+    {
+     "effective": "2012-01-02",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 21 pkt 12",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 47 w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2012-01-02",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 21 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 47 w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2012-01-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 88 ust. 1"
+    },
+    {
+     "effective": "2012-01-02",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 21 pkt 13 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 88"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1378",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

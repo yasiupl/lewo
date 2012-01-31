@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2012-02-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w ust. 1 uchyla się pkt 1;",
+     "status": "ok",
+     "target": "art. 86 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2012-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86 ust. 2"
+    },
+    {
+     "effective": "2012-02-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2a.",
+     "status": "ok",
+     "target": "art. 86 ust. 2a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2012/123",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

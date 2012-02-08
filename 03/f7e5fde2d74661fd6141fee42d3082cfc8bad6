@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2012-02-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 7 ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 7"
+    },
+    {
+     "effective": "2012-02-09",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 40 w ust. 1 część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 ust. 1"
+    },
+    {
+     "effective": "2012-02-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 41 w ust. 6 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 6 pkt 1"
+    },
+    {
+     "effective": "2012-02-09",
+     "kind": "delete_text",
+     "message": "skreślono zdanie czwarte",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 14 uchyla się zdanie czwarte,",
+     "status": "ok",
+     "target": "art. 47 ust. 14"
+    },
+    {
+     "effective": "2012-02-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 15 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47 ust. 15"
+    },
+    {
+     "effective": "2012-02-09",
+     "kind": "insert_unit",
+     "message": "dodano ust. 16, ust. 17",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 16 i 17 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2012-02-09",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 8 i 9,",
+     "status": "ok",
+     "target": "art. 48 ust. 8"
+    },
+    {
+     "effective": "2012-02-09",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 8 i 9,",
+     "status": "ok",
+     "target": "art. 48 ust. 9"
+    },
+    {
+     "effective": "2012-02-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 10 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 48 ust. 10 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2012/95",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,71 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2012-03-07",
+     "kind": "replace_text",
+     "message": "zmieniono tytuł: rozdział 9",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tytuł rozdziału 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-03-07",
+     "kind": "insert_unit",
+     "message": "dodano art. 171a",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w rozdziale 9 po art. 171 dodaje się art. 171a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 280 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 280"
+    },
+    {
+     "effective": "2012-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 292 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 292"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w dziale IV:'",
+     "ref": "Art. 2",
+     "text": "w dziale IV:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 3. 1. W przypadku spraw, o których mowa w art. 1 i art. 2, będących w toku w dniu wejścia w życie niniejszej ustawy, metrykę sprawy zakłada się w ciągu 30 dni od dnia wejścia w życie niniejszej ustawy. 2. Metryka spraw, o których mowa w ust. 1, wskazuje osoby, które uczestniczyły w podejmowaniu czynności w postępowaniu i podejmowane przez te osoby czynności od dnia wejścia w życie niniejszej ustawy'",
+     "ref": "Art. 2 pkt 5",
+     "text": "art. 306k otrzymuje brzmienie: Art. 3. 1. W przypadku spraw, o których mowa w art. 1 i art. 2, będących w toku w dniu wejścia w życie niniejszej ustawy, metrykę sprawy zakłada się w ciągu 30 dni od dnia wejścia w życie niniejszej ustawy. 2. Metryka spraw, o których mowa w ust. 1, wskazuje osoby, które uczestniczyły w podejmowaniu czynności w postępowaniu i podejmowane przez te osoby czynności od dnia wejścia w życie niniejszej ustawy."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2011/1100",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

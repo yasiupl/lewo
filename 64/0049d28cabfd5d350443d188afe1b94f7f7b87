@@ -1,0 +1,235 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 39",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 90 dodaje się pkt 90a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 19,
+   "ops": 19,
+   "results": [
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 44b",
+     "ref": "Art. 44 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 po pkt 44a dodaje się pkt 44b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 24b, art. 24c",
+     "ref": "Art. 44 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 24a dodaje się art. 24b i art. 24c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 44 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 44 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b, ust. 1c",
+     "ref": "Art. 44 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1a dodaje się ust. 1b i 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 44 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b, ust. 2c, ust. 2d",
+     "ref": "Art. 44 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 47 po ust. 2 dodaje się ust. 2a-2d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 44 pkt 6 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47b"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 44 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47b ust. 2"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 44 pkt 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 57 w ust. 2 w pkt 12 kropkę zastępuje się średnikiem i dodaje się pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 57 ust. 2 pkt 12"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13",
+     "ref": "Art. 44 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 57 w ust. 2 w pkt 12 kropkę zastępuje się średnikiem i dodaje się pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 57 ust. 2"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 44 pkt 8 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 10 kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3 pkt 10"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 11",
+     "ref": "Art. 44 pkt 8 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3 w pkt 10 kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 44 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 7"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 44 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 102 w ust. 5 w pkt 32 kropkę zastępuje się średnikiem i dodaje się pkt 33 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5 pkt 32"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 33",
+     "ref": "Art. 44 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 102 w ust. 5 w pkt 32 kropkę zastępuje się średnikiem i dodaje się pkt 33 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a, pkt 1b",
+     "ref": "Art. 44 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 103 w ust. 8 po pkt 1 dodaje się pkt 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 103 ust. 8"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 44 pkt 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 107 w ust. 5 w pkt 12 w lit. b średnik zastępuje się przecinkiem i dodaje się lit. c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 107 ust. 5 pkt 12 lit. b"
+    },
+    {
+     "effective": "2012-03-30",
+     "kind": "insert_unit",
+     "message": "dodano lit. c",
+     "ref": "Art. 44 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 107 w ust. 5 w pkt 12 w lit. b średnik zastępuje się przecinkiem i dodaje się lit. c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 107 ust. 5 pkt 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Rozdział 9 | Przepisy końcowe'",
+     "ref": "Art. 44 pkt 12",
+     "text": "w art. 188 w ust. 4 pkt 15 otrzymuje brzmienie: Rozdział 9 | Przepisy końcowe"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2011/1203",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

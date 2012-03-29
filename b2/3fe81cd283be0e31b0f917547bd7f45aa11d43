@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 90a",
+     "ref": "jednostka dodana w t.j. DU/2012/361 (chpt_3-arti_21-pass_1-pint_90a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2012/361",
+ "kind": "future",
+ "parser": "0.2.0"
+}

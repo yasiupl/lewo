@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2012-03-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63 § 1"
+    },
+    {
+     "effective": "2012-03-31",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 4 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 63"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1707",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

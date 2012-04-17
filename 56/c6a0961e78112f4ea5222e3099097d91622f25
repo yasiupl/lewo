@@ -1,0 +1,147 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2012-04-18",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 17",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 23 w ust. 1 w pkt 61 kropkę zastępuje się średnikiem i dodaje się pkt 62 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 61"
+    },
+    {
+     "effective": "2012-04-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 62",
+     "ref": "Art. 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 23 w ust. 1 w pkt 61 kropkę zastępuje się średnikiem i dodaje się pkt 62 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2012-04-18",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 19",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 16 w ust. 1 w pkt 66 kropkę zastępuje się średnikiem i dodaje się pkt 67 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 66"
+    },
+    {
+     "effective": "2012-04-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 67",
+     "ref": "Art. 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16 w ust. 1 w pkt 66 kropkę zastępuje się średnikiem i dodaje się pkt 67 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2012-04-18",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 20 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 282c w § 1 w pkt 1 w lit. g średnik zastępuje się przecinkiem i dodaje się lit. h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 282c § 1 pkt 1 lit. g"
+    },
+    {
+     "effective": "2012-04-18",
+     "kind": "insert_unit",
+     "message": "dodano lit. h",
+     "ref": "Art. 20 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 282c w § 1 w pkt 1 w lit. g średnik zastępuje się przecinkiem i dodaje się lit. h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 282c § 1 pkt 1"
+    },
+    {
+     "effective": "2012-04-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6c",
+     "ref": "Art. 20 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 298 po pkt 6b dodaje się pkt 6c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 298"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2012-04-18",
+     "kind": "insert_unit",
+     "message": "dodano § 30e",
+     "ref": "Art. 21 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 53 po § 30d dodaje się § 30e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53"
+    },
+    {
+     "effective": "2012-04-18",
+     "kind": "insert_unit",
+     "message": "dodano art. 75a, art. 75b, art. 75c",
+     "ref": "Art. 21 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 75 dodaje się art. 75a-75c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-04-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 133 w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 133 § 1 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2012/362",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

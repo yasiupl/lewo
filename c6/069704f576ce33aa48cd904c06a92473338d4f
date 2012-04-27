@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 2,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2012-04-28",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 60[1] (szukano: art. 60[1] § 5)",
+     "ref": "Art. 45 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 60[1] uchyla się § 5 i 6;",
+     "status": "conflict",
+     "target": "art. 60[1] § 5"
+    },
+    {
+     "effective": "2012-04-28",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 60[1] (szukano: art. 60[1] § 6)",
+     "ref": "Art. 45 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 60[1] uchyla się § 5 i 6;",
+     "status": "conflict",
+     "target": "art. 60[1] § 6"
+    },
+    {
+     "effective": "2012-04-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 139a; numeracja poza porządkiem",
+     "ref": "Art. 45 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w rozdziale XV po art. 139 dodaje się art. 139a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1370",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

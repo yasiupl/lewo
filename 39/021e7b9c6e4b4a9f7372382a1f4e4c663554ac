@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2012-05-03",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 300 (szukano: art. 300 § 2)",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 300 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 300 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/1381",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

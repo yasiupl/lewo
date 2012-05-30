@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2012-05-31",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 218 (szukano: art. 218)",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 218"
+    },
+    {
+     "effective": "2012-05-31",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 218 (szukano: art. 218 § 2)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 218 § 2"
+    },
+    {
+     "effective": "2012-05-31",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 218 (szukano: art. 218 § 3)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 218 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2012/611",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

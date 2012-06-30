@@ -1,0 +1,43 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2012/95",
+     "failed": [
+      "Art. 1 pkt 4 lit. a: delete_text art. 47 ust. 14"
+     ],
+     "ok": 8,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2012/742",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 63 pkt 13",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 34;",
+     "status": "ok",
+     "target": "art. 34"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/696",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

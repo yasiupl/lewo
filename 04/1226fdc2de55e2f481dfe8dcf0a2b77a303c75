@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2012-07-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 55b",
+     "ref": "Art. 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 23 w ust. 1 po pkt 55a dodaje się pkt 55b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2012-07-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 57b",
+     "ref": "Art. 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16 w ust. 1 po pkt 57a dodaje się pkt 57b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2012/769",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

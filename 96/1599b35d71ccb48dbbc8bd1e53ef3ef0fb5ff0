@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2010/1466",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 85a; numeracja poza porządkiem",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 85 dodaje się art. 85a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/1018",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

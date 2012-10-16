@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2012-10-17",
+     "kind": "insert_unit",
+     "message": "dodano art. 592a, art. 592b, art. 592c, art. 592d, art. 592e, art. 592f",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w rozdziale 63 po art. 592 dodaje się art. 592a-592f w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2012-10-17",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 613 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 613 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2012/1091",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2012/1166",
+     "failed": [],
+     "ok": 9,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2013/613",
+     "failed": [],
+     "ok": 79,
+     "ops": 79
+    },
+    {
+     "eli": "DU/2013/1036",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2012-10-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 80a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 8 w § 1 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 8 § 1 pkt 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2012/855",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

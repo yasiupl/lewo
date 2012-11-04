@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2012-11-05",
+     "kind": "insert_unit",
+     "message": "dodano art. 618a, art. 618b, art. 618c, art. 618d, art. 618e, art. 618f, art. 618g, art. 618h, art. 618i, art. 618j, art. 618k, art. 618l",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 618 dodaje się art. 618a-618l w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2012-11-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 265 w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 265 § 1 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2012/1101",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,63 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2012-12-24",
+     "kind": "insert_unit",
+     "message": "dodano pkt 23b",
+     "ref": "Art. 7 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 23a dodaje się pkt 23b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2012-12-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16 ust. 3a-4a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 3a"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 116",
+     "reason": "brak formuły dla: 'zdanie wstępne otrzymuje brzmienie:'",
+     "ref": "Art. 7 pkt 16 lit. a",
+     "text": "w ust. 1 zdanie wstępne otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 1 po poz. 44 dodaje się poz. 45 w brzmieniu:'",
+     "ref": "Art. 7 pkt 19",
+     "text": "w załączniku nr 1 po poz. 44 dodaje się poz. 45 w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 2 po poz. 24 dodaje się poz. 24a w brzmieniu:'",
+     "ref": "Art. 7 pkt 20",
+     "text": "w załączniku nr 2 po poz. 24 dodaje się poz. 24a w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 3 po poz. 10 dodaje się poz. 11 w brzmieniu:'",
+     "ref": "Art. 7 pkt 21",
+     "text": "w załączniku nr 3 po poz. 10 dodaje się poz. 11 w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2012/1456",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

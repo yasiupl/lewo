@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2013-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 w ust. 3a pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 3a pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2012/1544",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,80 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2011/768",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2011/1689",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2012/921",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2012/1407",
+     "failed": [],
+     "ok": 19,
+     "ops": 19
+    },
+    {
+     "eli": "DU/2013/1650",
+     "failed": [
+      "Art. 501 pkt 1 lit. b: replace_punct art. 7 ust. 1 pkt 3 lit. i",
+      "Art. 501 pkt 1 lit. b: insert_unit art. 7 ust. 1 pkt 3"
+     ],
+     "ok": 3,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2014/301",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2014/1741",
+     "failed": [],
+     "ok": 11,
+     "ops": 11
+    },
+    {
+     "eli": "DU/2014/1888",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2013-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 62",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 147.",
+     "status": "ok",
+     "target": "art. 147"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/1427",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

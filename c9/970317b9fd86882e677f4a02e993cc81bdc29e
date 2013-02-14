@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2013-02-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16 w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2013-02-15",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 2 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18 ust. 2"
+    },
+    {
+     "effective": "2013-02-15",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/154",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

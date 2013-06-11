@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2013-06-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6a",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 w ust. 1 po pkt 6 dodaje się pkt 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 1"
+    },
+    {
+     "effective": "2013-06-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 26b",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 26a dodaje się pkt 26b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2013-06-12",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2a w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 2a pkt 2"
+    },
+    {
+     "effective": "2013-06-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 2a w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 2a"
+    },
+    {
+     "effective": "2013-06-12",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2e",
+     "ref": "Art. 2 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2d dodaje się ust. 2e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/613",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

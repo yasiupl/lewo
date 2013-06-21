@@ -1,0 +1,179 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2013/700",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2013-06-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 19a (szukano: art. 5a pkt 19a lit. e)",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5a w pkt 19a lit. e otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 5a pkt 19a lit. e"
+    },
+    {
+     "effective": "2013-06-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 5d (szukano: art. 5d ust. 2)",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5d ust. 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 5d ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2013/700",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2013-06-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 9a (szukano: art. 4a pkt 9a lit. e)",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 4a w pkt 9a lit. e otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 4a pkt 9a lit. e"
+    },
+    {
+     "effective": "2013-06-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 4c (szukano: art. 4c ust. 2)",
+     "ref": "Art. 3 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 4c ust. 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 4c ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2013/700",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2013-06-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 86a (szukano: art. 86a ust. 2 pkt 5)",
+     "ref": "Art. 6 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 5 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 86a ust. 2 pkt 5"
+    },
+    {
+     "effective": "2013-06-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 86a (szukano: art. 86a ust. 4)",
+     "ref": "Art. 6 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 86a ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2013/700",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2013-06-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 13 (szukano: ust. 13)",
+     "ref": "Art. 8 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 13 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "ust. 13"
+    },
+    {
+     "effective": "2013-06-22",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 8 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 13 dodaje się ust. 13a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy:'",
+     "ref": "Art. 8",
+     "text": "w załączniku do ustawy:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części I uchyla się ust. 38'",
+     "ref": "Art. 8 pkt 1",
+     "text": "w części I uchyla się ust. 38;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części III:'",
+     "ref": "Art. 8 pkt 2",
+     "text": "w części III:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2012/1448",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2013-07-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 13 po ust. 6 dodaje się ust. 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13"
+    },
+    {
+     "effective": "2013-07-04",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1",
+     "ref": "Art. 1 pkt 2",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 30 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30"
+    },
+    {
+     "effective": "2013-07-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 30 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/766",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

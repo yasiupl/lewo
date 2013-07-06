@@ -1,0 +1,157 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 4,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 14,
+   "results": [
+    {
+     "effective": "2013-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 126 § 2"
+    },
+    {
+     "effective": "2013-07-07",
+     "kind": "insert_unit",
+     "message": "dodano § 2[1]",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 126"
+    },
+    {
+     "effective": "2013-07-07",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 139 dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 139"
+    },
+    {
+     "effective": "2013-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 177 w § 1 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 177 § 1 pkt 6"
+    },
+    {
+     "effective": "2013-07-07",
+     "kind": "insert_unit",
+     "message": "dodano art. 208[1]",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 208 dodaje się art. 208[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-07-07",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 505 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 505"
+    },
+    {
+     "effective": "2013-07-07",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 505[29]",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 505[29] dodaje się art. 505[29a] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-07-07",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 505[32] (szukano: art. 505[32] § 2)",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 505[32] § 2"
+    },
+    {
+     "effective": "2013-07-07",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 505[32] (szukano: art. 505[32])",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 505[32]"
+    },
+    {
+     "effective": "2013-07-07",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 505[37] (szukano: art. 505[37] § 1)",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 505[37] § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 505[37] § 1"
+    },
+    {
+     "effective": "2013-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 805 § 1"
+    },
+    {
+     "effective": "2013-07-07",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 805"
+    },
+    {
+     "effective": "2013-07-07",
+     "kind": "insert_unit",
+     "message": "dodano art. 820[3]",
+     "ref": "Art. 1 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 820[2] dodaje się art. 820[3] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 825 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 825 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/654",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

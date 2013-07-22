@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2013-07-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 306 § 1"
+    },
+    {
+     "effective": "2013-07-23",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 306"
+    },
+    {
+     "effective": "2013-07-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 330 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 330 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/480",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

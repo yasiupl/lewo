@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2010/857": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2013-08-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 25 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 41 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41"
+    },
+    {
+     "effective": "2013-08-23",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 25 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 42.",
+     "status": "ok",
+     "target": "art. 42"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/829",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

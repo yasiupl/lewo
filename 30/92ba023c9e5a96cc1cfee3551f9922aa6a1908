@@ -1,0 +1,195 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2013-10-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 33b w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33b pkt 2"
+    },
+    {
+     "effective": "2013-10-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 33b w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33b"
+    },
+    {
+     "effective": "2013-10-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 117b",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 117a dodaje się art. 117b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 118 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 118 § 1"
+    },
+    {
+     "effective": "2013-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 133 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 133 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 2,
+     "refs": [
+      "Art. 3"
+     ],
+     "target": "ustawie z dnia 16 grudnia 2010 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy o transporcie drogowym (Dz. U. Nr 247, poz. 1652, z późn. zm.)"
+    },
+    {
+     "applied": true,
+     "ops": 6,
+     "refs": [
+      "Art. 5"
+     ],
+     "target": "ustawie z dnia 7 grudnia 2012 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw (Dz. U. z 2013 r. poz. 35)"
+    }
+   ],
+   "ok": 8,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2013-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 16 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 ust. 1 pkt 16"
+    },
+    {
+     "effective": "2013-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 ust. 12"
+    },
+    {
+     "effective": "2013-10-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 12a",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 12 dodaje się ust. 12a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 43"
+    },
+    {
+     "effective": "2013-10-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b, ust. 3c",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 99 po ust. 3 dodaje się ust. 3a-3c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 99"
+    },
+    {
+     "effective": "2013-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 103 ust. 1"
+    },
+    {
+     "effective": "2013-10-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 103"
+    },
+    {
+     "effective": "2013-10-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 105a, art. 105b, art. 105c",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po dziale X dodaje się dział Xa w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-10-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 108 dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 108"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 3 po poz. 107 w kol. 3 skreśla się wyrazy \\x000\\x00'",
+     "ref": "Art. 1 pkt 6",
+     "text": "w załączniku nr 3 po poz. 107 w kol. 3 skreśla się wyrazy „Wyroby sztuki ludowej oraz rękodzieła i rzemiosła ludowego i artystycznego, które posiadają atest Krajowej Komisji Artystycznej i Etnograficznej”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'załącznik nr 11 do ustawy otrzymuje brzmienie określone w załączniku nr 1 do niniejszej ustawy'",
+     "ref": "Art. 1 pkt 7",
+     "text": "załącznik nr 11 do ustawy otrzymuje brzmienie określone w załączniku nr 1 do niniejszej ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się załącznik nr 13 do ustawy w brzmieniu określonym w załączniku nr 2 do niniejszej ustawy'",
+     "ref": "Art. 1 pkt 8",
+     "text": "dodaje się załącznik nr 13 do ustawy w brzmieniu określonym w załączniku nr 2 do niniejszej ustawy."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2013/1027",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

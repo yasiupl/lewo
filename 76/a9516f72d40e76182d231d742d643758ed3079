@@ -1,0 +1,137 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2013-10-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 w ust. 7 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 7 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2013-10-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 18 ust. 1c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 1c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2013-10-07",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 297 (szukano: art. 297 § 1)",
+     "ref": "Art. 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 297 § 1 i 2 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 297 § 1"
+    },
+    {
+     "effective": "2013-10-07",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 297 (szukano: art. 297 § 2)",
+     "ref": "Art. 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 297 § 1 i 2 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 297 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2013-10-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 61a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2013-10-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 106j § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106j § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2002/1204": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2013-10-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 14",
+     "rule": "uchylenie",
+     "source_text": "w art. 3a w ust. 2 uchyla się pkt 2.",
+     "status": "ok",
+     "target": "art. 3a ust. 2 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1036",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

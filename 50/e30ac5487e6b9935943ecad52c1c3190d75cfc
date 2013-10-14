@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2013-10-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 70 w § 6 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 70 § 6 pkt 1"
+    },
+    {
+     "effective": "2013-10-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 70c",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 70b dodaje się art. 70c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-10-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 71 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 71"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2013-10-15",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 133 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 133"
+    },
+    {
+     "effective": "2013-10-15",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 134"
+    },
+    {
+     "effective": "2013-10-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 134 § 5"
+    },
+    {
+     "effective": "2013-10-15",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 2 pkt 3",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 134a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 134a"
+    },
+    {
+     "effective": "2013-10-15",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 134a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 134a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1149",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

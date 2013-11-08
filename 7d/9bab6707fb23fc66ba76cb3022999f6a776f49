@@ -1,0 +1,143 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 10,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1556",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2014/1778",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2015/21",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2015/396",
+     "failed": [],
+     "ok": 59,
+     "ops": 59
+    }
+   ],
+   "results": [
+    {
+     "effective": "2013-11-09",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 45 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "effective": "2013-11-09",
+     "kind": "insert_unit",
+     "message": "dodano § 9",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 47 dodaje się § 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2013-11-09",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 2 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 87"
+    },
+    {
+     "effective": "2013-11-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 § 3"
+    },
+    {
+     "effective": "2013-11-09",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 2 pkt 3 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 87"
+    },
+    {
+     "effective": "2013-11-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119 § 1"
+    },
+    {
+     "effective": "2013-11-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 120 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 120 § 1"
+    },
+    {
+     "effective": "2013-11-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 122 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 122 § 1"
+    },
+    {
+     "effective": "2013-11-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 122 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 122 § 2"
+    },
+    {
+     "effective": "2013-11-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 124 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 124 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1247",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

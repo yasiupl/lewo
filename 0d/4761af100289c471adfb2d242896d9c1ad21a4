@@ -1,0 +1,139 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1556",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2014/1778",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2015/21",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2015/396",
+     "failed": [],
+     "ok": 59,
+     "ops": 59
+    }
+   ],
+   "results": [
+    {
+     "effective": "2013-11-09",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 178a (szukano: art. 178a § 2)",
+     "ref": "Art. 12 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 178a uchyla się § 2.",
+     "status": "conflict",
+     "target": "art. 178a § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1556",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2014/1778",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2015/21",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2015/396",
+     "failed": [],
+     "ok": 59,
+     "ops": 59
+    }
+   ],
+   "results": [
+    {
+     "effective": "2013-11-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 72 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 72 § 2"
+    },
+    {
+     "effective": "2013-11-09",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 1 pkt 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 74 po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 74"
+    },
+    {
+     "effective": "2013-11-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 38",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 124 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 124"
+    },
+    {
+     "effective": "2013-11-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 232a § 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 232a § 1"
+    },
+    {
+     "effective": "2013-11-09",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 204 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 607l"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1247",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

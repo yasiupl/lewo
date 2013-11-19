@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2013-11-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 73 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 73 § 2"
+    },
+    {
+     "effective": "2013-11-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 73 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 73 § 3"
+    },
+    {
+     "effective": "2013-11-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 245 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 245 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1282",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

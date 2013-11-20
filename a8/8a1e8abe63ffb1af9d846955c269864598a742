@@ -1,0 +1,1057 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 7,
+   "fuzzy": 7,
+   "ok": 87,
+   "ops": 101,
+   "results": [
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_punct",
+     "message": "„;” → „.”",
+     "ref": "Art. 111 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 1 w pkt 2 średnik zastępuje się kropką i uchyla się pkt 3;",
+     "status": "ok",
+     "target": "art. 1 pkt 2"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "brak jednostki pkt 3 (szukano: pkt 3)",
+     "ref": "Art. 111 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 1 w pkt 2 średnik zastępuje się kropką i uchyla się pkt 3;",
+     "status": "conflict",
+     "target": "pkt 3"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 111 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 111 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 2 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 4a i 4b,",
+     "status": "ok",
+     "target": "art. 1a pkt 4a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 2 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 4a i 4b,",
+     "status": "ok",
+     "target": "art. 1a pkt 4b"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4c",
+     "ref": "Art. 111 pkt 2 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4b dodaje się pkt 4c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 2 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 5a,",
+     "status": "ok",
+     "target": "art. 1a pkt 5a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 2 lit. f",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 8a i 8b,",
+     "status": "ok",
+     "target": "art. 1a pkt 8a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 2 lit. f",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 8a i 8b,",
+     "status": "ok",
+     "target": "art. 1a pkt 8b"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8c, pkt 8d",
+     "ref": "Art. 111 pkt 2 lit. g",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 8b dodaje się pkt 8c i 8d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 2 lit. h",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 9a-9c,",
+     "status": "ok",
+     "target": "art. 1a pkt 9a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 2 lit. h",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 9a-9c,",
+     "status": "ok",
+     "target": "art. 1a pkt 9b"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 2 lit. h",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 9a-9c,",
+     "status": "ok",
+     "target": "art. 1a pkt 9c"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 17a",
+     "ref": "Art. 111 pkt 2 lit. i",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 17 dodaje się pkt 17a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 2 lit. j",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 19 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1a pkt 19"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w § 1 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 § 1 pkt 8"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "w art. 3 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 3 § 2"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 § 2"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 111 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 111 pkt 7 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 § 5"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 17a; numeracja poza porządkiem",
+     "ref": "Art. 111 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 17 dodaje się art. 17a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 19 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 § 1"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 § 2"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 111 pkt 10 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 10 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 § 3"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 111 pkt 10 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 § 6"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 11 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 7;",
+     "status": "ok",
+     "target": "art. 23 § 7"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b, § 1c, § 1d",
+     "ref": "Art. 111 pkt 12 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a-1d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 § 3"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 5a, § 5b",
+     "ref": "Art. 111 pkt 12 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5 dodaje się § 5a i 5b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 26b, art. 26c, art. 26d; numeracja poza porządkiem",
+     "ref": "Art. 111 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 26a dodaje się art. 26b-26d w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 14 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 § 1 pkt 7"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 111 pkt 14 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27 § 1 pkt 11"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12",
+     "ref": "Art. 111 pkt 14 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27 § 1"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 14 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 27 § 3"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 111 pkt 14 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 15",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 27b;",
+     "status": "ok",
+     "target": "art. 27b"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 29 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 § 2"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 29a; numeracja poza porządkiem",
+     "ref": "Art. 111 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 29 dodaje się art. 29a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 32a, art. 32b, art. 32c; numeracja poza porządkiem",
+     "ref": "Art. 111 pkt 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 32 dodaje się art. 32a-32c w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1 i w tym § pkt 10 otrzymuje brzmienie:",
+     "ref": "Art. 111 pkt 20 lit. a",
+     "rule": "przenumerowanie",
+     "source_text": "dotychczasową treść oznacza się jako § 1 i w tym § pkt 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 111 pkt 20 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 21 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 § 1"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 21 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 34 § 3"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 35 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 36 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 36 § 1"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 111 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 56 w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 56 § 1"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 57 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57 § 1"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 111 pkt 26",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 59 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 59"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 27 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64c § 2a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 27 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64c § 3"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 27 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3a i 3b,",
+     "status": "ok",
+     "target": "art. 64c § 3a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 27 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3a i 3b,",
+     "status": "ok",
+     "target": "art. 64c § 3b"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 27 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64c § 4"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 27 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4a,",
+     "status": "ok",
+     "target": "art. 64c § 4a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 27 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64c § 4b"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 27 lit. g",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4c,",
+     "status": "ok",
+     "target": "art. 64c § 4c"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 7a, § 7b",
+     "ref": "Art. 111 pkt 27 lit. h",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 7 dodaje się § 7a i 7b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 64c"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 27 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64c § 9"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 28",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 64d § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64d § 4"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 29 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64e § 4a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 4b",
+     "ref": "Art. 111 pkt 29 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4a dodaje się § 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 64e"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 4 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66 § 4 pkt 4"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 30 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66 § 6"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "nie znaleziono jednostki: DZIAŁ I Rozdział 7",
+     "ref": "Art. 111 pkt 31",
+     "rule": "uchylenie",
+     "source_text": "w dziale I uchyla się rozdział 7;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 71 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 71 § 3"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 71c; numeracja poza porządkiem",
+     "ref": "Art. 111 pkt 33",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 71b dodaje się art. 71c w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "brak jednostki § 1 (szukano: art. 110 § 1)",
+     "ref": "Art. 111 pkt 34 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1-3,",
+     "status": "conflict",
+     "target": "art. 110 § 1"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "brak jednostki § 2 (szukano: art. 110 § 2)",
+     "ref": "Art. 111 pkt 34 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1-3,",
+     "status": "conflict",
+     "target": "art. 110 § 2"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "brak jednostki § 3 (szukano: art. 110 § 3)",
+     "ref": "Art. 111 pkt 34 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1-3,",
+     "status": "conflict",
+     "target": "art. 110 § 3"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 3a (szukano: art. 110 § 3a)",
+     "ref": "Art. 111 pkt 34 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3a otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 110 § 3a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 7 (szukano: art. 110 § 7)",
+     "ref": "Art. 111 pkt 34 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 110 § 7"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 35",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 110b pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 110b pkt 2"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 111 pkt 36",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 110c w § 2 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 110c § 2"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 111f § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111f § 5"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 38",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 111g otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111g"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 39",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 111k otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111k"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 40",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 111n otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111n"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 114d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 114d"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 111 pkt 42 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115c § 1"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 42 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 115c § 2"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 111 pkt 43",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 154 w § 4 w pkt 2 kropkę zastępuje się przecinkiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 154 § 4 pkt 2"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 111 pkt 43",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 154 w § 4 w pkt 2 kropkę zastępuje się przecinkiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 154 § 4"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 44 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 155a § 1"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 111 pkt 44 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 155a"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 44 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 155a § 2"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 155b; numeracja poza porządkiem",
+     "ref": "Art. 111 pkt 45",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 155a dodaje się art. 155b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 46 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 1 pkt 6"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 46 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 1 pkt 9"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 47 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 159 § 1"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 47 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 159 § 2"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 111 pkt 48 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 164 § 1"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 48 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 164 § 2"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b, § 2c",
+     "ref": "Art. 111 pkt 48 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a-2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 164"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 49",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 166b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 166b"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 166c; numeracja poza porządkiem",
+     "ref": "Art. 111 pkt 50",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 166b dodaje się art. 166c w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 51",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 168b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 168b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2013-11-21",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 114",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 70 w § 6 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70 § 6 pkt 4"
+    },
+    {
+     "effective": "2013-11-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 114",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 70 w § 6 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70 § 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1289",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

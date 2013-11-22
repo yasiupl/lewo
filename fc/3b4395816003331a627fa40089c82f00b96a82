@@ -1,0 +1,73 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2013/1608",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2013-11-23",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 27 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 137 kropkę zastępuje się średnikiem i dodaje się pkt 138 i 139 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 137"
+    },
+    {
+     "effective": "2013-11-23",
+     "kind": "insert_unit",
+     "message": "dodano pkt 138, pkt 139",
+     "ref": "Art. 27 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 137 kropkę zastępuje się średnikiem i dodaje się pkt 138 i 139 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2013/1608",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2013-11-23",
+     "kind": "insert_unit",
+     "message": "dodano art. 76b",
+     "ref": "Art. 28",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 76a dodaje się art. 76b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1304",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

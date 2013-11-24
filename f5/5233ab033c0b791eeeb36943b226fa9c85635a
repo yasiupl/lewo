@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2013-11-25",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 8 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 4 w ust. 3 w pkt 3 kropkę zastępuje się średnikiem i dodaje pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4 ust. 3 pkt 3"
+    },
+    {
+     "effective": "2013-11-25",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 8 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 4 w ust. 3 w pkt 3 kropkę zastępuje się średnikiem i dodaje pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4 ust. 3"
+    },
+    {
+     "effective": "2013-11-25",
+     "kind": "insert_unit",
+     "message": "dodano art. 12a",
+     "ref": "Art. 8 pkt 2",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 3 dodaje się rozdział 3a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1245",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

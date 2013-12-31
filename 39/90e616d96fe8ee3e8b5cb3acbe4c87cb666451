@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2013/1608",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 27 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 123;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 123"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1304",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,95 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2013/1027",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-01-01",
+     "kind": "insert_unit",
+     "message": "pkt 19a już istniały – nadpisano",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 19 dodaje się pkt 19a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2014-01-01",
+     "kind": "insert_unit",
+     "message": "art. 5d już istniały – nadpisano",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 5c dodaje się art. 5d w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2013/1027",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9a",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 9 dodaje się pkt 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4a"
+    },
+    {
+     "effective": "2014-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 4c",
+     "ref": "Art. 3 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 4b dodaje się art. 4c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2011/585",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

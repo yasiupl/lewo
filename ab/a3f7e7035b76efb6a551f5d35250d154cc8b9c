@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2011/1054 (bran_VI-arti_32-pass_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 32 ust. 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 86a",
+     "ref": "jednostka dodana w t.j. DU/2011/1054 (bran_IX-chpt_1-arti_86a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 88a",
+     "ref": "jednostka dodana w t.j. DU/2011/1054 (bran_IX-chpt_1-arti_88a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2011/1054",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 1,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2012/1456",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2013/35",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2013/1027",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 32 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 1"
+    },
+    {
+     "effective": "2014-01-01",
+     "kind": "insert_unit",
+     "message": "art. 86a już istniały – nadpisano",
+     "ref": "Art. 1 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 86 dodaje się art. 86a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2014-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 88 dodaje się art. 88a w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2010/1652",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

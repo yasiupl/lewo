@@ -1,0 +1,63 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2015/1688",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16e",
+     "ref": "Art. 64",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 23 w ust. 1 po pkt 16d dodaje się pkt 16e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2015/1688",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 19e",
+     "ref": "Art. 65",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16 w ust. 1 po pkt 19d dodaje się pkt 19e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/888",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

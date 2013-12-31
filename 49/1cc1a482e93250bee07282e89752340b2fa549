@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 19a",
+     "ref": "jednostka dodana w t.j. DU/2012/361 (chpt_1-arti_5a-pint_19a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 5d",
+     "ref": "jednostka dodana w t.j. DU/2012/361 (chpt_1-arti_5d)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2012/361",
+ "kind": "future",
+ "parser": "0.2.0"
+}

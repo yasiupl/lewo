@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2014-01-15",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30 ust. 1 pkt 13"
+    },
+    {
+     "effective": "2014-01-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30 ust. 1"
+    },
+    {
+     "effective": "2014-01-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 3"
+    },
+    {
+     "effective": "2014-01-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30a w ust. 1 pkt 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 1 pkt 12"
+    },
+    {
+     "effective": "2014-01-15",
+     "kind": "replace_punct",
+     "message": "„,” → „”",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 8 skreśla się przecinek i uchyla się pkt 9,",
+     "status": "ok",
+     "target": "art. 35 ust. 1 pkt 8"
+    },
+    {
+     "effective": "2014-01-15",
+     "kind": "repeal_unit",
+     "message": "brak jednostki pkt 9 (szukano: art. 35 pkt 9)",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w ust. 1 w pkt 8 skreśla się przecinek i uchyla się pkt 9,",
+     "status": "conflict",
+     "target": "art. 35 pkt 9"
+    },
+    {
+     "effective": "2014-01-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 6"
+    },
+    {
+     "effective": "2014-01-15",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 11;",
+     "status": "ok",
+     "target": "art. 35 ust. 11"
+    },
+    {
+     "effective": "2014-01-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 41 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1717",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

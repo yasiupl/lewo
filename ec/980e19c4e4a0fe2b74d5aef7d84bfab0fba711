@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2010/857": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2014/811",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2015/357",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2016/35",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-01-18",
+     "kind": "insert_unit",
+     "message": "dodano art. 29a; numeracja poza porządkiem",
+     "ref": "Art. 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 29 dodaje się art. 29a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/7",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

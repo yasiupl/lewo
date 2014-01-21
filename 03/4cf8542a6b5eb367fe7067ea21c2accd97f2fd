@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2014-01-22",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 50 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 12 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 pkt 9"
+    },
+    {
+     "effective": "2014-01-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10",
+     "ref": "Art. 50 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2014-01-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 50 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 13a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/24",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

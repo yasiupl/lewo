@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2014-04-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 56a",
+     "ref": "Art. 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 56 dodaje się art. 56a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/312",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

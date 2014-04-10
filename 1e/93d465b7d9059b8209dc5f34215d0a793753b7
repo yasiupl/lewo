@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2014-04-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2b",
+     "ref": "Art. 21",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 po pkt 2a dodaje się pkt 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2014-04-11",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 23 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 12 po pkt 10 kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2014-04-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 11",
+     "ref": "Art. 23 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 po pkt 10 kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 24. 1. Dotychczasowe przepisy wykonawcze wydane na podstawie art. 13a ustawy zmienianej w art. 23 zachowują moc do dnia wejścia w życie przepisów wydanych na podstawie art. 13a ustawy zmienianej w art. 23, w brzmieniu nadanym niniejszą ustawą, nie dłużej jednak niż przez okres 12 miesięcy od dnia wejścia w życie niniejszej ustawy. 2. Minister właściwy do spraw zdrowia może, w okresie przejściowym, dokonać zmiany dotychczasowych przepisów wykonawczych, o których mowa w ust. 1'",
+     "ref": "Art. 23 pkt 2",
+     "text": "w art. 13a pkt 2 otrzymuje brzmienie: Art. 24. 1. Dotychczasowe przepisy wykonawcze wydane na podstawie art. 13a ustawy zmienianej w art. 23 zachowują moc do dnia wejścia w życie przepisów wydanych na podstawie art. 13a ustawy zmienianej w art. 23, w brzmieniu nadanym niniejszą ustawą, nie dłużej jednak niż przez okres 12 miesięcy od dnia wejścia w życie niniejszej ustawy. 2. Minister właściwy do spraw zdrowia może, w okresie przejściowym, dokonać zmiany dotychczasowych przepisów wykonawczych, o których mowa w ust. 1."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2014/295",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2014-05-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3d",
+     "ref": "Art. 9 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 97 po ust. 3c dodaje się ust. 3d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97"
+    },
+    {
+     "effective": "2014-05-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 9 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 188 w ust. 2 w pkt 5 kropkę zastępuje się średnikiem i dodaje pkt 6 w brzmieniu: Art. 10. 1. W latach 2014-2023 maksymalny limit wydatków Zakładu Ubezpieczeń Społecznych będący skutkiem finansowym ustawy wynosi w:",
+     "status": "ok",
+     "target": "art. 188 ust. 2 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1623",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

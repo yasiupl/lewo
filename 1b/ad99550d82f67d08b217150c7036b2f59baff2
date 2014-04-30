@@ -1,0 +1,231 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2014-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 477",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 611t w § 5 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 611t § 5 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2014-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 490 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2014-05-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 490 pkt 1 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 1"
+    },
+    {
+     "effective": "2014-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 490 pkt 1 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2014-05-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 490 pkt 1 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 2"
+    },
+    {
+     "effective": "2014-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 490 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2014-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 495 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w ust. 1 w pkt 1 lit. k otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 1 lit. k"
+    },
+    {
+     "effective": "2014-05-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 2 (szukano: ust. 2)",
+     "ref": "Art. 495 pkt 2 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "ust. 2"
+    },
+    {
+     "effective": "2014-05-01",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 495 pkt 2 lit. b tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2a dodaje się ust. 2b w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy:'",
+     "ref": "Art. 495 pkt 2",
+     "text": "w załączniku do ustawy:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części II w ust. 21 w kolumnie 4 dodaje się pkt 15 w brzmieniu:'",
+     "ref": "Art. 495 pkt 2 lit. a",
+     "text": "w części II w ust. 21 w kolumnie 4 dodaje się pkt 15 w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części III:'",
+     "ref": "Art. 495 pkt 2 lit. b",
+     "text": "w części III:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w kolumnie 2 otrzymuje brzmienie:'",
+     "ref": "Art. 495 pkt 2 lit. b tiret drugie",
+     "text": "ust. 2a w kolumnie 2 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w kolumnie 2 otrzymuje brzmienie:'",
+     "ref": "Art. 495 pkt 2 lit. b tiret czwarte",
+     "text": "ust. 3 w kolumnie 2 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w kolumnie 2 otrzymuje brzmienie:'",
+     "ref": "Art. 495 pkt 2 lit. b tiret piąte",
+     "text": "ust. 4 w kolumnie 2 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w kolumnie 4 uchyla się pkt 14'",
+     "ref": "Art. 495 pkt 2 lit. b tiret szóste",
+     "text": "w ust. 44 w kolumnie 4 uchyla się pkt 14."
+    }
+   ]
+  },
+  "DU/2012/161": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2014-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 500 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 1"
+    },
+    {
+     "effective": "2014-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 500 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 3"
+    },
+    {
+     "effective": "2014-05-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 500 pkt 2 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3 i 4,",
+     "status": "ok",
+     "target": "art. 62 ust. 3"
+    },
+    {
+     "effective": "2014-05-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 500 pkt 2 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3 i 4,",
+     "status": "ok",
+     "target": "art. 62 ust. 4"
+    },
+    {
+     "effective": "2014-05-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 500 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1650",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

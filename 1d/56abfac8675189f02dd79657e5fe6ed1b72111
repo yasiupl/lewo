@@ -1,0 +1,423 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 38,
+   "ops": 38,
+   "patched_by": [
+    {
+     "eli": "DU/2015/1311",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2016/1579",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2018/696",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/934",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 pkt 13"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3a § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3a § 2"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "insert_unit",
+     "message": "dodano art. 3e, art. 3f",
+     "ref": "Art. 3 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 3d dodaje się art. 3e i art. 3f w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 w § 6 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 § 6 pkt 1"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 3 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14a § 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14a § 9"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14b § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 1"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 3 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14c dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14c"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 14h otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14h"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 126 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 126"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 137 § 2"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 3 pkt 11 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 137"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "insert_unit",
+     "message": "dodano § 3b",
+     "ref": "Art. 3 pkt 11 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3a dodaje się § 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 137"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 11 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 137 § 4"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 143 § 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 143 § 1a"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 144a § 1"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b",
+     "ref": "Art. 3 pkt 13 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 144a"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 147 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 147 § 1"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 152 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 152 § 3"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 152a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 152a"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 155 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 155 § 1"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 18 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 159 § 1 pkt 4"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 18 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 159 § 2"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 19 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 168 § 1"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 19 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 168 § 3a"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "insert_unit",
+     "message": "dodano § 3b",
+     "ref": "Art. 3 pkt 19 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3a dodaje się § 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 168"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "insert_unit",
+     "message": "dodano § 4a",
+     "ref": "Art. 3 pkt 19 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4 dodaje się § 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 168"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 3 pkt 20",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 177 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 177"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 3 pkt 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 177 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 177"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 178 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 178 § 4"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 3 pkt 22",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 194a po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 194a"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 210 w § 1 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 210 § 1 pkt 8"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 211 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 211"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 217 w § 1 pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 217 § 1 pkt 7"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 26",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 218 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 218"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 282b w § 4 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 282b § 4 pkt 6"
+    },
+    {
+     "effective": "2014-05-11",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4, § 5",
+     "ref": "Art. 3 pkt 28",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 306d dodaje się § 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 306d"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/183",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

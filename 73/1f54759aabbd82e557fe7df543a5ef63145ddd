@@ -1,0 +1,147 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2014-05-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2014-05-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2014-05-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 9"
+    },
+    {
+     "effective": "2014-05-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 4 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 4 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2014-05-15",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 66 ust. 1 pkt 28a",
+     "ref": "Art. 20 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 28a dodaje się pkt 28b w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 66 ust. 1"
+    },
+    {
+     "effective": "2014-05-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66 ust. 2"
+    },
+    {
+     "effective": "2014-05-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10a",
+     "ref": "Art. 20 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 73 po pkt 10 dodaje się pkt 10a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 73"
+    },
+    {
+     "effective": "2014-05-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 75 ust. 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 ust. 11"
+    },
+    {
+     "effective": "2014-05-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9c",
+     "ref": "Art. 20 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 81 w ust. 8 po pkt 9b dodaje się pkt 9c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81 ust. 8"
+    },
+    {
+     "effective": "2014-05-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 86 w ust. 1 pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86 ust. 1 pkt 9"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/567",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

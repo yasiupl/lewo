@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 8,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2014-05-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 101 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 101 § 4"
+    },
+    {
+     "effective": "2014-05-26",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 199 (szukano: art. 199 § 3)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 199 § 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 199 § 3"
+    },
+    {
+     "effective": "2014-05-26",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 200 (szukano: art. 200 § 2)",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "conflict",
+     "target": "art. 200 § 2"
+    },
+    {
+     "effective": "2014-05-26",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 200 (szukano: art. 200)",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3-5 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 200"
+    },
+    {
+     "effective": "2014-05-26",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 202 (szukano: art. 202 § 1)",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 202 § 1"
+    },
+    {
+     "effective": "2014-05-26",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 202 (szukano: art. 202 § 2)",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "conflict",
+     "target": "art. 202 § 2"
+    },
+    {
+     "effective": "2014-05-26",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 202 (szukano: art. 202 § 3)",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3-4a otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 202 § 3"
+    },
+    {
+     "effective": "2014-05-26",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 202 (szukano: art. 202)",
+     "ref": "Art. 1 pkt 4 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4b dodaje się § 4c w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 202"
+    },
+    {
+     "effective": "2014-05-26",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 204 (szukano: art. 204 § 1)",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 204 § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 204 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/538",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

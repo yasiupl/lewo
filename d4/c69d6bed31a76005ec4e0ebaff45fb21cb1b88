@@ -1,0 +1,83 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1556",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2014/1778",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2015/21",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2015/396",
+     "failed": [],
+     "ok": 59,
+     "ops": 59
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-06-02",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 65 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 244"
+    },
+    {
+     "effective": "2014-06-02",
+     "kind": "insert_unit",
+     "message": "dodano § 8",
+     "ref": "Art. 1 pkt 79 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 263"
+    },
+    {
+     "effective": "2014-06-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 88",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 300 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 300"
+    },
+    {
+     "effective": "2014-06-02",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 204 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 607l"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1247",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

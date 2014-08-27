@@ -1,0 +1,75 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1491",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1200",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-08-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 i 4a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2014-08-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 i 4a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 1 pkt 4a"
+    },
+    {
+     "effective": "2014-08-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 15a;",
+     "status": "ok",
+     "target": "art. 15a"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 5",
+     "reason": "brak formuły dla: 'dotychczasową treść pkt 42a oznacza się jako pkt 42b'",
+     "ref": "Art. 1 pkt 3 lit. e",
+     "text": "dotychczasową treść pkt 42a oznacza się jako pkt 42b i dodaje się pkt 42a w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'rozdział 4 otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 28",
+     "text": "w dziale II rozdział 4 otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2014/1138",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

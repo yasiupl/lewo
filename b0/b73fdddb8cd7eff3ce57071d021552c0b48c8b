@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2014-09-03",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 4)",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 3 w lit. b tiret czwarte otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 2 pkt 3 lit. b tiret 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1171",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

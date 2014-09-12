@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2014-09-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 53a",
+     "ref": "Art. 74",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 53 dodaje się pkt 53a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2014-09-13",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 88",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 75 w ust. 9a część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 ust. 9a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1146",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2014-09-18",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 829 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 829 pkt 8"
+    },
+    {
+     "effective": "2014-09-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 829 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 829"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1091",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

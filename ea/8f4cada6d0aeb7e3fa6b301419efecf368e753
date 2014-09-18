@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2014-09-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 109 w § 2 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109 § 2 pkt 5"
+    },
+    {
+     "effective": "2014-09-19",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 112[1] (szukano: art. 112[1] § 1)",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 112[1] w § 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 112[1] § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2014-09-19",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 10 dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2014-09-19",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 6 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 2"
+    },
+    {
+     "effective": "2014-09-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 3"
+    },
+    {
+     "effective": "2014-09-19",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4, ust. 5, ust. 6, ust. 7",
+     "ref": "Art. 6 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4-7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18"
+    },
+    {
+     "effective": "2014-09-19",
+     "kind": "insert_unit",
+     "message": "dodano art. 18a, art. 18b, art. 18c",
+     "ref": "Art. 6 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 18 dodaje się art. 18a-18c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1188",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/2011/714": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2014-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 1"
+    },
+    {
+     "effective": "2014-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 2"
+    },
+    {
+     "effective": "2014-10-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 4 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30"
+    },
+    {
+     "effective": "2014-10-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 4 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 32 po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 32"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się ust. 3 w brzmieniu: Art. 5. 1. Powoływanie na wolne stanowiska sędziego sądu powszechnego, o których obwieszczono przed dniem wejścia w życie niniejszej ustawy, odbywa się na podstawie przepisów dotychczasowych. 2. Przepis art. 57aa § 4 ustawy, o której mowa w art. 1, w brzmieniu nadanym niniejszą ustawą, ma zastosowanie do postępowań w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim, dotyczących stanowisk, o których obwieszczono po dniu wejścia w życie niniejszej ustawy'",
+     "ref": "Art. 4 pkt 4",
+     "text": "w art. 33 dodaje się ust. 3 w brzmieniu: Art. 5. 1. Powoływanie na wolne stanowiska sędziego sądu powszechnego, o których obwieszczono przed dniem wejścia w życie niniejszej ustawy, odbywa się na podstawie przepisów dotychczasowych. 2. Przepis art. 57aa § 4 ustawy, o której mowa w art. 1, w brzmieniu nadanym niniejszą ustawą, ma zastosowanie do postępowań w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim, dotyczących stanowisk, o których obwieszczono po dniu wejścia w życie niniejszej ustawy."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2014/512",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1478",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-10-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 2 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2014-10-04",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3e",
+     "ref": "Art. 2 pkt 8 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3d dodaje się pkt 3e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2014-10-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 8 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 49 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 49"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1328",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

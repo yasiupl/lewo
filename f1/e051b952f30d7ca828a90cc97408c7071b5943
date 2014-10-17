@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1478",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-10-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 8 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 4 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 4 lit. b"
+    },
+    {
+     "effective": "2014-10-18",
+     "kind": "insert_unit",
+     "message": "dodano ust. 15a, ust. 15b",
+     "ref": "Art. 2 pkt 14 lit. g",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 15 dodaje się ust. 15a i 15b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "effective": "2014-10-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5a",
+     "ref": "Art. 2 pkt 21 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 5 dodaje się pkt 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30a ust. 1"
+    },
+    {
+     "effective": "2014-10-18",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 29",
+     "rule": "uchylenie",
+     "source_text": "w art. 52a w ust. 1 uchyla się pkt 5.",
+     "status": "ok",
+     "target": "art. 52a ust. 1 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1328",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

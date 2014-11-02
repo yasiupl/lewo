@@ -1,0 +1,569 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 13,
+   "ops": 13,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1478",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 1 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 33 kropkę zastępuje się średnikiem i dodaje się pkt 34 i 35 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a pkt 33"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano pkt 34, pkt 35",
+     "ref": "Art. 2 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 33 kropkę zastępuje się średnikiem i dodaje się pkt 34 i 35 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 7 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1a pkt 1"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 7 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1a pkt 3"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4, pkt 5",
+     "ref": "Art. 2 pkt 7 lit. b tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1a"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 8 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 47c,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 47c"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 8 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 51 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 51"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 8 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 68 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 68"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano pkt 97a",
+     "ref": "Art. 2 pkt 8 lit. h",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 97 dodaje się pkt 97a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano pkt 120a",
+     "ref": "Art. 2 pkt 8 lit. i",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 120 dodaje się pkt 120a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 9 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1f pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 1f pkt 1"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 21 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 10 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 10 pkt 1"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 22 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5c pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30b ust. 5c pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 29,
+   "ops": 29,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1478",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 7 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 2"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 5 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9a ust. 1"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9a ust. 1 pkt 5"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9a"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b, ust. 3c",
+     "ref": "Art. 1 pkt 5 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a-3c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9a"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4-5a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 9a ust. 4"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5b",
+     "ref": "Art. 1 pkt 5 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5a dodaje się ust. 5b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9a"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 1"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 1 pkt 8"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 1"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 4 pkt 2"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4a otrzymuje brzmienie: „4a. W przypadku gdy podmiot krajowy dokonuje transakcji z podmiotem mającym miejsce zamieszkania, siedzibę lub zarząd na terytorium lub w kraju wymienionym w rozporządzeniu, o którym mowa w art. 9a ust. 6, a warunki ustalone w takiej transakcji odbiegają od warunków, jakie ustaliłyby między sobą niezależne podmioty, i w wyniku tego podatnik nie wykazuje dochodów lub w",
+     "status": "ok",
+     "target": "art. 11 ust. 4a"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 8"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 7 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 8a,",
+     "status": "ok",
+     "target": "art. 11 ust. 8a"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 8d"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8e",
+     "ref": "Art. 1 pkt 7 lit. g",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8d dodaje się ust. 8e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1b pkt 1"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1b pkt 3"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4, pkt 5",
+     "ref": "Art. 1 pkt 8 lit. b tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 1b"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 1"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano art. 14a",
+     "ref": "Art. 1 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 14 dodaje się art. 14a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1k pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1k pkt 1"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 11 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1s wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1s"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1u otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1u"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16g ust. 1 pkt 4"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4c",
+     "ref": "Art. 1 pkt 14 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4b dodaje się pkt 4c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16g ust. 1"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10a i 10b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 16g ust. 10a"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10a i 10b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 16g ust. 10b"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16h ust. 3b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16h ust. 3b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1478",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 w pkt 5 lit. f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 5 lit. f"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8a",
+     "ref": "Art. 4 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8 dodaje się ust. 8a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 10"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1478",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano § 30f",
+     "ref": "Art. 5 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 53 po § 30e dodaje się § 30f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53"
+    },
+    {
+     "effective": "2014-11-03",
+     "kind": "insert_unit",
+     "message": "dodano art. 80b",
+     "ref": "Art. 5 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 80a dodaje się art. 80b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1328",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

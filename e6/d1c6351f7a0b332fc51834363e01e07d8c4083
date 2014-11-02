@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1478",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2014-11-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 306m w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 306m § 1 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1328",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

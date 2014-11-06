@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 28b; numeracja poza porządkiem",
+     "ref": "jednostka dodana w t.j. DU/2014/1619 (bran_I-chpt_3-arti_28b)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 28c; numeracja poza porządkiem",
+     "ref": "jednostka dodana w t.j. DU/2014/1619 (bran_I-chpt_3-arti_28c)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2014/1619",
+ "kind": "future",
+ "parser": "0.2.0"
+}

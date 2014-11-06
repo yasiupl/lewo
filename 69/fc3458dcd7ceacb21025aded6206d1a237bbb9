@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2014-11-07",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 111 pkt 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 28a dodaje się art. 28b i art. 28c w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1289",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

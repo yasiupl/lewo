@@ -1,0 +1,177 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 8"
+     ],
+     "target": "ustawie z dnia 22 lipca 2014 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (Dz. U. poz. 1138)"
+    }
+   ],
+   "ok": 15,
+   "ops": 15,
+   "results": [
+    {
+     "effective": "2014-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 13a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13a"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20 w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 25-26a;",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 42a, art. 42b, art. 42c, art. 42d, art. 42e, art. 42f, art. 42g, art. 42h, art. 42i, art. 42j, art. 42k",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale II po rozdziale 2 dodaje się rozdział 2a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 47a w ust. 1 skreśla się wyrazy „(Dz. U. Nr 169, poz. 1411, z 2009 r. Nr 141, poz. 1149 oraz z 2010 r. Nr 182, poz. 1228)”;",
+     "status": "ok",
+     "target": "art. 47a ust. 1"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 51 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 51"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 59a",
+     "ref": "Art. 1 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 59 dodaje się art. 59a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 3 pkt 3b"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3c",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3b dodaje się pkt 3c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 9 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3 pkt 11"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12",
+     "ref": "Art. 1 pkt 9 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 97a",
+     "ref": "Art. 1 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 97 dodaje się art. 97a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "insert_unit",
+     "message": "dodano lit. d",
+     "ref": "Art. 1 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 118 w ust. 2 w pkt 1 po lit. c dodaje się lit. d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 118 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2b",
+     "ref": "Art. 1 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 188 po ust. 2a dodaje się ust. 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188"
+    },
+    {
+     "effective": "2014-11-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 188b",
+     "ref": "Art. 1 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 188a dodaje się art. 188b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1491",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

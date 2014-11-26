@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 2"
+     ],
+     "target": "ustawie z dnia 27 września 2013 r. o zmianie ustawy - Kodeks postępowania karnego oraz niektórych innych ustaw (Dz. U. poz. 1247)"
+    }
+   ],
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2014-11-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 521 § 1"
+    },
+    {
+     "effective": "2014-11-27",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 521"
+    },
+    {
+     "effective": "2014-11-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 524 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 524 § 2"
+    },
+    {
+     "effective": "2014-11-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 526 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 526 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1556",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

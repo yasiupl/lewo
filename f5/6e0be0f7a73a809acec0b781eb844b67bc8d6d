@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2014-12-25",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 45 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 138a;",
+     "status": "ok",
+     "target": "art. 138a"
+    },
+    {
+     "effective": "2014-12-25",
+     "kind": "insert_unit",
+     "message": "dodano art. 139b; numeracja poza porządkiem",
+     "ref": "Art. 45 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 139a dodaje się art. 139b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2013/455": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2014-12-25",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 50 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 w ust. 3 w pkt 5 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 3 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Rozdział 7 | Przepisy przejściowe i końcowe'",
+     "ref": "Art. 50 pkt 2",
+     "text": "w art. 76 w ust. 1 w pkt 5 lit. d otrzymuje brzmienie: Rozdział 7 | Przepisy przejściowe i końcowe"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2014/827",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

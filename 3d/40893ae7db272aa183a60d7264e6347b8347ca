@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2015-01-01",
+     "kind": "insert_unit",
+     "message": "polecenie: ['§ 2[1]'], treść: ['ust. 2[1]']",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 694[3] po § 2 dodaje się § 2[1] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 694[3]"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1924",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

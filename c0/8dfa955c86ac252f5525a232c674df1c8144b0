@@ -1,0 +1,43 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2015/1153",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 81",
+     "reason": "brak formuły dla: 'uchyla się pkt 12. Art. 4. 1. Rolnicy i domownicy, którym przed dniem wejścia w życie niniejszej ustawy wydano decyzję o ustaniu ubezpieczenia społecznego rolników w związku z objęciem ich ubezpieczeniami na podstawie przepisów o systemie ubezpieczeń społecznych, mogą złożyć w Kasie Rolniczego Ubezpieczenia Społecznego wniosek o objęcie ich tym ubezpieczeniem w okresie, którego dotyczy decyzja, o ile spełniali w okresie objętym wnioskiem warunki określone w art. 5b ustawy zmienianej w art. 2. 2. Wniosek, o którym mowa w ust. 1, może być złożony w terminie 6 miesięcy od dnia wejścia w życie niniejszej ustawy. 3. Prezes Kasy Rolniczego Ubezpieczenia Społecznego nie wydaje decyzji o ustaniu ubezpieczenia społecznego rolników za okresy podlegania ubezpieczeniom emerytalnemu i rentowym przypadające przed dniem wejścia w życie niniejszej ustawy osobom, które spełniały warunki określone w art. 5b ustawy zmienianej w art. 2'",
+     "ref": "Art. 3 pkt 2",
+     "text": "w ust. 8 uchyla się pkt 12. Art. 4. 1. Rolnicy i domownicy, którym przed dniem wejścia w życie niniejszej ustawy wydano decyzję o ustaniu ubezpieczenia społecznego rolników w związku z objęciem ich ubezpieczeniami na podstawie przepisów o systemie ubezpieczeń społecznych, mogą złożyć w Kasie Rolniczego Ubezpieczenia Społecznego wniosek o objęcie ich tym ubezpieczeniem w okresie, którego dotyczy decyzja, o ile spełniali w okresie objętym wnioskiem warunki określone w art. 5b ustawy zmienianej w art. 2. 2. Wniosek, o którym mowa w ust. 1, może być złożony w terminie 6 miesięcy od dnia wejścia w życie niniejszej ustawy. 3. Prezes Kasy Rolniczego Ubezpieczenia Społecznego nie wydaje decyzji o ustaniu ubezpieczenia społecznego rolników za okresy podlegania ubezpieczeniom emerytalnemu i rentowym przypadające przed dniem wejścia w życie niniejszej ustawy osobom, które spełniały warunki określone w art. 5b ustawy zmienianej w art. 2."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2014/1831",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

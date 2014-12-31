@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2015-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 1 w pkt 139 kropkę zastępuje się średnikiem i dodaje się pkt 140 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 139"
+    },
+    {
+     "effective": "2015-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 140",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 w pkt 139 kropkę zastępuje się średnikiem i dodaje się pkt 140 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2015-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 2 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27f ust. 2 pkt 1"
+    },
+    {
+     "effective": "2015-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 27f ust. 2 pkt 2"
+    },
+    {
+     "effective": "2015-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 27f ust. 2 pkt 3"
+    },
+    {
+     "effective": "2015-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2d wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27f ust. 2d"
+    },
+    {
+     "effective": "2015-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8, ust. 9, ust. 10, ust. 11, ust. 12",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 8-12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27f"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2015-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 72 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 72"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1644",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

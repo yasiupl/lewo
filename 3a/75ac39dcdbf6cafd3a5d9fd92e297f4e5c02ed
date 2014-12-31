@@ -1,0 +1,51 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1491",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1200",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 dodaje się pkt 16 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    },
+    {
+     "effective": "2015-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki pkt 4p (szukano: art. 17 pkt 4p)",
+     "ref": "Art. 2 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 17 uchyla się pkt 4p.",
+     "status": "conflict",
+     "target": "art. 17 pkt 4p"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1138",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

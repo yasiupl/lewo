@@ -1,0 +1,63 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1478",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-01-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9a, ust. 9b, ust. 9c, ust. 9d",
+     "ref": "Art. 2 pkt 25 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 9 dodaje się ust. 9a-9d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1478",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-01-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1i, ust. 1j, ust. 1k, ust. 1l",
+     "ref": "Art. 1 pkt 24 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1h dodaje się ust. 1i-1l w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1328",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 4,
+     "refs": [
+      "Art. 24"
+     ],
+     "target": "ustawie z dnia 27 września 2013 r. o zmianie ustawy - Kodeks postępowania karnego oraz niektórych innych ustaw (Dz. U. poz. 1247 oraz z 2014 r. poz. 1556 i 1778)"
+    }
+   ],
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2015-01-11",
+     "kind": "insert_unit",
+     "message": "dodano art. 611w, art. 611wa, art. 611wb, art. 611wc, art. 611wd, art. 611we, art. 611wf, art. 611wg, art. 611wh, art. 611wi, art. 611wj",
+     "ref": "Art. 20 pkt 18",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 66i dodaje się rozdziały 66j i 66k w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-01-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 613 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 613 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/21",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

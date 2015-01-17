@@ -1,0 +1,115 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2015-01-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 2 pkt 2 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 479[28] § 1"
+    },
+    {
+     "effective": "2015-01-18",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 2 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 479[28] § 1 pkt 4"
+    },
+    {
+     "effective": "2015-01-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 2 pkt 2 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 479[28] § 1"
+    },
+    {
+     "effective": "2015-01-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 479[28] § 2"
+    },
+    {
+     "effective": "2015-01-18",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 479[29] uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 479[29] § 2"
+    },
+    {
+     "effective": "2015-01-18",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 479[29a];",
+     "status": "ok",
+     "target": "art. 479[29a]"
+    },
+    {
+     "effective": "2015-01-18",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5",
+     "ref": "Art. 2 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 479[31a] dodaje się § 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 479[31a]"
+    },
+    {
+     "effective": "2015-01-18",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b",
+     "ref": "Art. 2 pkt 6 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 479[33]"
+    },
+    {
+     "effective": "2015-01-18",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 2 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 479[33]"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej po tytule IIIb dodaje się tytuł IIIc w brzmieniu:'",
+     "ref": "Art. 2 pkt 1",
+     "text": "w części pierwszej w księdze pierwszej po tytule IIIb dodaje się tytuł IIIc w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2014/945",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

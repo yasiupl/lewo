@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2015-01-30",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5a w pkt 35 kropkę zastępuje się średnikiem i dodaje się pkt 36 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a pkt 35"
+    },
+    {
+     "effective": "2015-01-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 36",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5a w pkt 35 kropkę zastępuje się średnikiem i dodaje się pkt 36 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2015-01-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9 ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 6"
+    },
+    {
+     "effective": "2015-01-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 24 ust. 13 i 14 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 13"
+    },
+    {
+     "effective": "2015-01-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 24 ust. 13 i 14 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 14"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2015-01-30",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 4a w pkt 24 kropkę zastępuje się średnikiem i dodaje się pkt 25 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4a pkt 24"
+    },
+    {
+     "effective": "2015-01-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 25",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 4a w pkt 24 kropkę zastępuje się średnikiem i dodaje się pkt 25 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4a"
+    },
+    {
+     "effective": "2015-01-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 ust. 4c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 4c"
+    },
+    {
+     "effective": "2015-01-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 ust. 1n otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1n"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/73",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

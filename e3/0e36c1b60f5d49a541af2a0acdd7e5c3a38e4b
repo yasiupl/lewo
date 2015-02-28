@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/2003/592": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2012/803 (arti_7-pass_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 7 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2012/803",
+ "kind": "future",
+ "parser": "0.2.0"
+}

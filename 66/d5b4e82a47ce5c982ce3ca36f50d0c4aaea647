@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 7,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2015-03-04",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 30 (szukano: ust. 30)",
+     "ref": "Art. 134 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 30 i 31 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "ust. 30"
+    },
+    {
+     "effective": "2015-03-04",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 31 (szukano: ust. 31)",
+     "ref": "Art. 134 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 30 i 31 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "ust. 31"
+    },
+    {
+     "effective": "2015-03-04",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 134 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 52 dodaje się ust. 52a-52c w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-03-04",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 134 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 21 dodaje się ust. 21a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-03-04",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 22 (szukano: ust. 22)",
+     "ref": "Art. 134 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 22 i 23 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "ust. 22"
+    },
+    {
+     "effective": "2015-03-04",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 23 (szukano: ust. 23)",
+     "ref": "Art. 134 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 22 i 23 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "ust. 23"
+    },
+    {
+     "effective": "2015-03-04",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 134 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 23 dodaje się ust. 23a i 23b w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy wprowadza się następujące zmiany:'",
+     "ref": "Art. 134",
+     "text": "w załączniku do ustawy wprowadza się następujące zmiany:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części I:'",
+     "ref": "Art. 134 pkt 1",
+     "text": "w części I:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części III:'",
+     "ref": "Art. 134 pkt 2",
+     "text": "w części III:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2015/222",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

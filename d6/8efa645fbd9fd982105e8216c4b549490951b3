@@ -1,0 +1,657 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1a pkt 4"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1a pkt 9"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5 w § 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 § 1 pkt 4"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 107 w § 4 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 § 4 pkt 3"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 111d w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111d § 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 27,
+   "ops": 27,
+   "results": [
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5a pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5a pkt 8"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 6 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 7"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 8 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 8"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 6 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 12 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 12"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 35 ust. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 10"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 3"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie czwarte",
+     "ref": "Art. 6 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 zdanie czwarte otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 4"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 6 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38 ust. 1"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38 ust. 1a"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 6 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 39 ust. 1"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 39 ust. 2"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 39 ust. 3"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 39 ust. 4"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1-2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 1"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1-2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 2"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 4"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 42a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42a"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42c w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42c ust. 1 pkt 2"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42e ust. 4-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42e ust. 4"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42e ust. 4-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42e ust. 5"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42e ust. 4-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42e ust. 6"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 1f"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 11 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 3f"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 11 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3h otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 3h"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1b i 1c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 1b"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1b i 1c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 1c"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 4a pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4a pkt 6"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 8 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1b zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 1b"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 8 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 3"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 3b"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 8 pkt 2 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 6"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26a ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26a ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 11 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 130 w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 130 § 1"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 11 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 143 w § 2 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 143 § 2 pkt 1"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 11 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 143 w § 2 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 143 § 2 pkt 2"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 11 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 144 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 144"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 11 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 283 w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 283 § 1 pkt 1"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 11 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 294 w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 294 § 1 pkt 1"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 11 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 305c § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305c § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 4 w ust. 1 pkt 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 1 pkt 13"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 ust. 10b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 10b"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 12 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1g wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1g"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1h otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1h"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 44 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 pkt 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 13"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 22 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 9"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9a",
+     "ref": "Art. 22 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 9 dodaje się ust. 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 22 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 11"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 22 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 22 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 3"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 22 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 31 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31 ust. 4"
+    },
+    {
+     "effective": "2015-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 22 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 107 ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/211",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2015-05-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 8",
+     "rule": "uchylenie",
+     "source_text": "w art. 77 w ust. 2 uchyla się pkt 2;",
+     "status": "skip",
+     "target": "art. 77 ust. 2 pkt 2"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1491",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

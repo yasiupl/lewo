@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2015/2365",
+     "failed": [
+      "Art. 1 pkt 5 lit. b: replace_punct art. 223 pkt 1"
+     ],
+     "ok": 7,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2016/925",
+     "failed": [
+      "Art. 1 pkt 2 lit. d: insert_unit art. 2"
+     ],
+     "ok": 72,
+     "ops": 73
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 178",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 w ust. 2 pkt 14 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 2 pkt 14"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/478",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,187 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2015/2183",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2016/2001",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2018/957",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-05-18",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 94 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 94"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 4,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2015/2183",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2016/2001",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2018/957",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-05-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42 § 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42 § 2"
+    },
+    {
+     "effective": "2015-05-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42 § 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42 § 3"
+    },
+    {
+     "effective": "2015-05-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42 § 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42 § 4"
+    },
+    {
+     "effective": "2015-05-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 § 1"
+    },
+    {
+     "effective": "2015-05-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47 § 1"
+    },
+    {
+     "effective": "2015-05-18",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4, § 5",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2015-05-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 49 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49 § 2"
+    },
+    {
+     "effective": "2015-05-18",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 180",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 180 dodaje się art. 180a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-05-18",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 182",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 182 dodaje się art. 182a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-05-18",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 197 (szukano: art. 197)",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 197 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 197"
+    },
+    {
+     "effective": "2015-05-18",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 206 (szukano: art. 206 § 3)",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 206 § 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 206 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/541",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

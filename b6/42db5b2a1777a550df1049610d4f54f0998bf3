@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1997/724": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2015-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 73 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2015-05-27",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 73 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2;",
+     "status": "ok",
+     "target": "art. 2 ust. 2"
+    },
+    {
+     "effective": "2015-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 73 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 4 pkt 19 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 pkt 19"
+    },
+    {
+     "effective": "2015-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 73 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 6 w ust. 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2015-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 73 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 34 w ust. 4 w pkt 1 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 4 pkt 1 lit. a"
+    },
+    {
+     "effective": "2015-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 73 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 38 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/266",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

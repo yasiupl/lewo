@@ -1,0 +1,3155 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1556",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2014/1778",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2015/21",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2015/396",
+     "failed": [],
+     "ok": 59,
+     "ops": 59
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 59a",
+     "ref": "Art. 12 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 59 dodaje się art. 59a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 66 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 101 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 101"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 210 (szukano: art. 210)",
+     "ref": "Art. 13 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 210 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 210"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 211 (szukano: art. 211 § 6)",
+     "ref": "Art. 13 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "w art. 211 uchyla się § 6.",
+     "status": "conflict",
+     "target": "art. 211 § 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 8,
+   "fuzzy": 0,
+   "ok": 252,
+   "ops": 260,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1556",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2014/1778",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2015/21",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2015/396",
+     "failed": [],
+     "ok": 59,
+     "ops": 59
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 § 1 pkt 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 23a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23a"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 28 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 30 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 44 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49 § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 49a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49a"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 54 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 54 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 55 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 55 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 55 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 55 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 56 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 56 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 57 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 60 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 60 § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 61 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 75 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 78 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 79 i art. 80 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 79"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 79 i art. 80 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 80"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 80a",
+     "ref": "Art. 1 pkt 23",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 80 dodaje się art. 80a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 81 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 81a",
+     "ref": "Art. 1 pkt 25",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 81 dodaje się art. 81a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 82 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 84 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 84 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 87a",
+     "ref": "Art. 1 pkt 29",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 87 dodaje się art. 87a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 93a",
+     "ref": "Art. 1 pkt 30",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 93 dodaje się art. 93a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 95 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 95"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 95a, art. 95b",
+     "ref": "Art. 1 pkt 32",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 95 dodaje się art. 95a i art. 95b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 97 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 100 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 100"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 35 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 35 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 35 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 107"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 117a § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 117a § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 37",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 120 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 120"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 127a, art. 127b, art. 127c",
+     "ref": "Art. 1 pkt 39",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 127 dodaje się art. 127a-127c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 40 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 132 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 40 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 132"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 133 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 133 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 42",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 139 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 139 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 43",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 143 w § 1 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 143 § 1 pkt 8"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 44",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 144 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 144 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 45 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 156"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 45 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 45 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 45 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 45 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 6"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 46",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 157 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 157 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 46",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 157 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 157 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 47",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 159 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 159"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 48",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 162 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 162"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 49",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 163 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 163 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 50",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 164 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 164"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 51",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 167 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 167"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 168a",
+     "ref": "Art. 1 pkt 52",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 168 dodaje się art. 168a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 53",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 171 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 171 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 54",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 178 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 178 pkt 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 178a",
+     "ref": "Art. 1 pkt 55",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 178 dodaje się art. 178a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 56",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 180 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 180 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 57",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 202 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 202 § 5"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 58",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 203 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 203 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 59",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 204 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 204 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 60",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 209 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 209 § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 61",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 231 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 231 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 62",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 232 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 232 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 232a § 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 232a § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 232a § 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 232a § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 64",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 235 i art. 236 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 235"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 64",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 235 i art. 236 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 236"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 65 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 244 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 66",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 245 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 245"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 67",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 247 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 247"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 68",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 249 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 249 § 5"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 249a",
+     "ref": "Art. 1 pkt 69",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 249 dodaje się art. 249a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 70",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 250 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 250"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 71",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 251 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 251 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 72 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 252 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 72 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 252 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 73",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 254 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 254 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 74",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 257 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 257 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 75",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 258 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 258"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 76 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 259 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 76 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 259 § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 77",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 260 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 260"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 78",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 261 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 261"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4b",
+     "ref": "Art. 1 pkt 79 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 263"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 80 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 264 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 80 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 264"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 80 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 264 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 80 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 264"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 81",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 268 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 268"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 82",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 279 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 279"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 83",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 285 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 285 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 84",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 291 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 291"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 85",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 292 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 292 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 86",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 293 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 293"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 87",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 297 w § 1 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 5"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 89",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 304 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 304 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 90",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 311 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 311"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 91",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 312 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 312 pkt 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 92",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 313 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 313 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 93",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 321 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 321"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 94",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 324 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 324"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 95",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 325a § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 325a § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 96 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 325b § 1 pkt 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 96 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 325b § 1 pkt 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 96 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 325b § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 97",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 325c;",
+     "status": "ok",
+     "target": "art. 325c"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 98",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 325d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 325d"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 99 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 325e § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 99 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 325e § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 99 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 325e § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 100",
+     "rule": "uchylenie",
+     "source_text": "w art. 325f uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 325f § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 101 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 325i § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 101 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 325i § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 102",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 332 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 332"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 103 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 333 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 103 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 333 § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 104",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 334 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 334"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 105",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 336 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 336 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 106 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 337 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 106 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 337"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 106 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 337 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 106 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 337"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 107 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 338 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b",
+     "ref": "Art. 1 pkt 107 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 338"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 338a",
+     "ref": "Art. 1 pkt 108",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 338 dodaje się art. 338a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1 pkt 109 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 w pkt 3 kropkę zastępuje się przecinkiem i dodaje się pkt 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 339 § 1 pkt 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4, pkt 5",
+     "ref": "Art. 1 pkt 109 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 1 w pkt 3 kropkę zastępuje się przecinkiem i dodaje się pkt 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 339 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 109 lit. b",
+     "rule": "uchylenie",
+     "source_text": "w § 3 uchyla się pkt 4,",
+     "status": "ok",
+     "target": "art. 339 § 3 pkt 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4a",
+     "ref": "Art. 1 pkt 109 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4 dodaje się § 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 339"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 110",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 340 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 340 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 111",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 341 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 341 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 112",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 343 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 343"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 343a",
+     "ref": "Art. 1 pkt 113",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 343 dodaje się art. 343a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 114",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 345 i art. 346;",
+     "status": "ok",
+     "target": "art. 345"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 114",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 345 i art. 346;",
+     "status": "ok",
+     "target": "art. 346"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 115",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 349 i art. 350 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 349"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 115",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 349 i art. 350 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 350"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 116",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 352 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 352"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4, § 5",
+     "ref": "Art. 1 pkt 117",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 353 dodaje się § 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 353"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 118",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 366 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 366 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 119",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 370 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 370"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 120 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 374 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 120 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 374"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 121",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 376 i art. 377 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 376"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 121",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 376 i art. 377 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 377"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 122",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 378 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 378 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 123",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 381 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 381"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 123",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 381 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 381"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 124",
+     "rule": "uchylenie",
+     "source_text": "w art. 384 uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 384 § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 125",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 385 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 385"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 126 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 386 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 126 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 386"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 127",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 387 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 387"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 128",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 389 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 389"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 129 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 391 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b, § 1c, § 1d",
+     "ref": "Art. 1 pkt 129 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a-1d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 391"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 130 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 393 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 130 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 393 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 131",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 393a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 393a"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 132",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 394 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 394 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 133",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 397;",
+     "status": "ok",
+     "target": "art. 397"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 134",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 401 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 401 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 135",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 402 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 402 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 136",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 406 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 406"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 137",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 411 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 411 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 138",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 416;",
+     "status": "ok",
+     "target": "art. 416"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 139",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 418 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 418"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 140",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 418a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 418a"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 141",
+     "rule": "uchylenie",
+     "source_text": "w art. 419 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 419 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 142",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 422 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 422"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 143",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 423 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 423 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 144",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 424 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 424"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 145",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 425 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 425 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 146",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 427 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 427"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 147",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 433 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 433 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 148 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 434 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 148 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 434 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 148 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 434 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 148 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 434 § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 148 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 5;",
+     "status": "ok",
+     "target": "art. 434 § 5"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 149",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 437 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 437 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 150",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 438 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 438 pkt 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 151",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 443 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 443"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 152",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 444 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 444"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 153",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 446 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 446 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 154",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 447 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 447"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 155",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 449 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 449"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 155",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 449 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 449"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 156",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 449a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 449a"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 157",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 450 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 450 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 158",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 451 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 451"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 159 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1,",
+     "status": "ok",
+     "target": "art. 452 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 159 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 452 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 160",
+     "rule": "uchylenie",
+     "source_text": "w art. 454 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 454 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 161",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 457 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 457 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: Rozdział 50",
+     "ref": "Art. 1 pkt 162",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w dziale IX tytuł rozdziału 50 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 163",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 460 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 460"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 164",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 461 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 461 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 165",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 466 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 466 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "nie znaleziono jednostki: DZIAŁ X Rozdział 51",
+     "ref": "Art. 1 pkt 166",
+     "rule": "uchylenie",
+     "source_text": "w dziale X uchyla się rozdział 51;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 167",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 485 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 485"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 168",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 489 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 489 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 169",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 492 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 492 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 170",
+     "rule": "uchylenie",
+     "source_text": "w art. 494 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 494 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 171",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 500 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 500 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 171",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 500 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 500 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 172 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 1,",
+     "status": "ok",
+     "target": "art. 501 pkt 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 173",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 517a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 517a"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 174",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 517b § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 517b § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 175 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 517c § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 175 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 517c § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 2 (szukano: art. 517d § 2)",
+     "ref": "Art. 1 pkt 176",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 517d § 2 i 3 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 517d § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 3 (szukano: art. 517d § 3)",
+     "ref": "Art. 1 pkt 176",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 517d § 2 i 3 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 517d § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki § 2 (szukano: art. 517e § 2)",
+     "ref": "Art. 1 pkt 177 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "conflict",
+     "target": "art. 517e § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 3 (szukano: art. 517e § 3)",
+     "ref": "Art. 1 pkt 177 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 517e § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 178",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 517g § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 517g § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 179",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 517h § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 517h § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 180",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 517i § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 517i § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 1 (szukano: art. 517j § 1)",
+     "ref": "Art. 1 pkt 181",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 517j § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 517j § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 182",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 519 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 519"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 183",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 523 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 523 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 184",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 524 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 524 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 185",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 526 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 526 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 186",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 538 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 538 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 186",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 538 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 538 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 187",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 540 w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 540 § 1 pkt 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 188 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 540b § 1 pkt 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 188 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 540b § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 189",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 545 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 545"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: Rozdział 58",
+     "ref": "Art. 1 pkt 190",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w dziale XII tytuł rozdziału 58 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 191 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 552 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 191 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 552 § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 552a, art. 552b",
+     "ref": "Art. 1 pkt 192",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 552 dodaje się art. 552a i art. 552b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 193",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 553 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 553"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 553a",
+     "ref": "Art. 1 pkt 194",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 553 dodaje się art. 553a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 195",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 554 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 554"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 196",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 555 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 555"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 197",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 557 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 557 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 198",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 558 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 558"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 199",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 559;",
+     "status": "ok",
+     "target": "art. 559"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 200",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 603 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 603 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 605a",
+     "ref": "Art. 1 pkt 201",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 605 dodaje się art. 605a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 202",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 607b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 607b"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 203",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 607k po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 607k"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 205",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 607t § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 607t § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 206",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 607zm § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 607zm § 5"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 207",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 611uh § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 611uh § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 208",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 618 w § 1 pkt 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 618 § 1 pkt 11"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 209",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 622 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 622"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 210",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 623 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 623"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 211",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 626 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 626 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 637a",
+     "ref": "Art. 1 pkt 212",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 637 dodaje się art. 637a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 213",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 646 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 646"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 214",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 662 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 662 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 215",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 663.",
+     "status": "ok",
+     "target": "art. 663"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 38,
+   "ops": 38,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1556",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2014/1778",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2015/21",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2015/396",
+     "failed": [],
+     "ok": 59,
+     "ops": 59
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 113 w § 3 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 113 § 3 pkt 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 114b",
+     "ref": "Art. 15 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 114a dodaje się art. 114b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 § 5"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 117 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 117 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 117 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 117 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 118 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 118 § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 122 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 122"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 124 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 15 pkt 8 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 5;",
+     "status": "ok",
+     "target": "art. 124 § 5"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 125 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 9 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 125 § 5"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 128 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 128 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 129a",
+     "ref": "Art. 15 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 129 dodaje się art. 129a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 15 pkt 13 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 131 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 137 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 137 § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 15 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 140 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 15 pkt 15 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 140"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 150 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 150 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 151a i art. 151b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 151a"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 151a i art. 151b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 151b"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 151c",
+     "ref": "Art. 15 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 151b dodaje się art. 151c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 153 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 153 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 153a",
+     "ref": "Art. 15 pkt 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 153 dodaje się art. 153a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 154a",
+     "ref": "Art. 15 pkt 21",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się art. 154a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 155 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 155"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 156 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 157 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 157 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 25 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 158 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 15 pkt 25 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 158 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 26",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 163a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 163a"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 165 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 165"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 28",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 167 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 167 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 29",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 176 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 176 § 1"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 179 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 30 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 179 § 6"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 31",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 187 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 187 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2013/1247",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

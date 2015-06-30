@@ -1,0 +1,127 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 55b; numeracja poza porządkiem",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 55a dodaje się art. 55b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 § 2"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 § 4"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 § 5"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 31 § 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31 § 6"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 § 3"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 6 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 125 dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 125"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 163 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 163"
+    },
+    {
+     "effective": "2015-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 179a § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 179a § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/396",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

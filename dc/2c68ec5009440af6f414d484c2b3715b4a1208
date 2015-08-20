@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2011/714": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2015-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3 w ust. 1 pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/694",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

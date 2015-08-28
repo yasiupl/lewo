@@ -1,0 +1,105 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2015-08-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 509 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 509"
+    },
+    {
+     "effective": "2015-08-29",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 582[1] dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 582[1]"
+    },
+    {
+     "effective": "2015-08-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 756[2] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 756[2]"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w księdze drugiej w tytule II w dziale II w rozdziale 2 w oddziale 6 po art. 598[21] dodaje się art. 598[22] w brzmieniu:'",
+     "ref": "Art. 2 pkt 3",
+     "text": "w księdze drugiej w tytule II w dziale II w rozdziale 2 w oddziale 6 po art. 598[21] dodaje się art. 598[22] w brzmieniu:"
+    }
+   ]
+  },
+  "DU/1964/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2015-08-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 58 § 1"
+    },
+    {
+     "effective": "2015-08-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 58 § 1a"
+    },
+    {
+     "effective": "2015-08-29",
+     "kind": "insert_unit",
+     "message": "dodano § 1b",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1a dodaje się § 1b w brzmieniu: „§ 1b. Na zgodny wniosek stron sąd nie orzeka o utrzymywaniu kontaktów z dzieckiem.”;",
+     "status": "ok",
+     "target": "art. 58"
+    },
+    {
+     "effective": "2015-08-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 107 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1062",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

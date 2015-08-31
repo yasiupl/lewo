@@ -1,0 +1,89 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2015/1513",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2015/2184",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2016/394",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2016/905",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2016/1948",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-09-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 24c",
+     "ref": "Art. 54 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 24b dodaje się art. 24c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "Art. 54 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 78 po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 78"
+    },
+    {
+     "effective": "2015-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 54 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 80 po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 80"
+    },
+    {
+     "effective": "2015-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 54 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 106 po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 106"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1269",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

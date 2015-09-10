@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2015-09-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 121 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 121 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2015-09-11",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 63a"
+    },
+    {
+     "effective": "2015-09-11",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 2 (szukano: art. 63a § 2)",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 63a § 2"
+    },
+    {
+     "effective": "2015-09-11",
+     "kind": "insert_unit",
+     "message": "dodano art. 63b; numeracja poza porządkiem",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 63a dodaje się art. 63b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/774",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2015-09-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16 w ust. 1 pkt 58 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 58"
+    },
+    {
+     "effective": "2015-09-13",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 17 w ust. 1 w pkt 54 kropkę zastępuje się średnikiem i dodaje się pkt 55 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 54"
+    },
+    {
+     "effective": "2015-09-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 55",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 w pkt 54 kropkę zastępuje się średnikiem i dodaje się pkt 55 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1166",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

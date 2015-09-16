@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2015-09-17",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 78 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78 § 2"
+    },
+    {
+     "effective": "2015-09-17",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 80a dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 80a"
+    },
+    {
+     "effective": "2015-09-17",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 81 po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81"
+    },
+    {
+     "effective": "2015-09-17",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 87a § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87a § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1186",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

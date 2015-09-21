@@ -1,0 +1,93 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 3,
+     "refs": [
+      "Art. 19"
+     ],
+     "target": "ustawie z dnia 15 stycznia 2015 r. o zmianie ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw (Dz. U. poz. 218)"
+    }
+   ],
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2016/394",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2016/615",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2016/1358",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-09-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 56",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 610[3] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 610[3]"
+    },
+    {
+     "effective": "2015-09-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 58",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 626[12] § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 626[12] § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej w tytule VI w dziale III w rozdziale 2 w oddziale 2 po art. 243 dodaje się art. 243[1] w brzmieniu:'",
+     "ref": "Art. 2 pkt 26",
+     "text": "w części pierwszej w księdze pierwszej w tytule VI w dziale III w rozdziale 2 w oddziale 2 po art. 243 dodaje się art. 243[1] w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się art. 505[38]iart. 505[39]wbrzmieniu: \\x000\\x00;”'",
+     "ref": "Art. 2 pkt 53",
+     "text": "po art. 505[37]dodaje się art. 505[38]iart. 505[39]wbrzmieniu: „Art. 505[38]. Rozpoznanie zażalenia na postanowienie wydane w elektronicznym postępowaniu upominawczym następuje w składzie jednego sędziego. W postępowaniu toczącym się na skutek zażalenia przepisy art. 505[30] §2 i art. 505[31]stosuje się odpowiednio. Art. 505[39]. W razie wniesienia skargi o wznowienie postępowania sąd przekazuje sprawę do sądu według właściwości ogólnej. Do wznowienia postępowania właściwy jest sąd według właściwości ogólnej.”;”,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się art. 679[1]iart. 679[2]wbrzmieniu: \\x000\\x00;”'",
+     "ref": "Art. 2 pkt 60",
+     "text": "po art. 679 dodaje się art. 679[1]iart. 679[2]wbrzmieniu: „Art. 679[1]. Prawomocne postanowienie o stwierdzeniu nabycia spadku, prawomocne postanowienie uchylające lub zmieniające postanowienie o stwierdzeniu nabycia spadku sąd niezwłocznie wpisuje, za pośrednictwem systemu teleinformatycznego, o którym mowa w art. 95i § 1 ustawy z dnia 14 lutego 1991 r. - Prawo o notariacie (Dz. U. z 2014 r. poz. 164, z późn. zm.), do Rejestru Spadkowego. Art. 679[2]. Sąd niezwłocznie zawiadamia Krajową Radę Notarialną o wydaniu prawomocnego postanowienia uchylającego zarejestrowany akt poświadczenia dziedziczenia. Do zawiadomienia dołącza się odpis postanowienia.”;”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części trzeciej w tytule II w dziale I dodaje się rozdział 3 w brzmieniu:'",
+     "ref": "Art. 2 pkt 102",
+     "text": "w części trzeciej w tytule II w dziale I dodaje się rozdział 3 w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2015/1311",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

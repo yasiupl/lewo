@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2016/2173",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-09-26",
+     "kind": "insert_unit",
+     "message": "dodano art. 31ca",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 31c dodaje się art. 31ca w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-09-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 31o w ust. 2 w pkt 5 w lit. a wyrazy „art. 25 pkt 9 lit. c oraz art. 26 pkt 2 lit. f” zastępuje się wyrazami „art. 25 pkt 14 lit. c oraz art. 26 pkt 2 lit. h oraz i”;",
+     "status": "ok",
+     "target": "art. 31o ust. 2 pkt 5 lit. a"
+    },
+    {
+     "effective": "2015-09-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 64 w ust. 5b wyrazy „art. 5a” zastępuje się wyrazami „ust. 5a”;",
+     "status": "ok",
+     "target": "art. 64 ust. 5b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1365",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

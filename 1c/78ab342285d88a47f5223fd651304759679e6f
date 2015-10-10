@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2015/1830",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-10-11",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 22 (szukano: art. 17 pkt 22)",
+     "ref": "Art. 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 pkt 22 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 17 pkt 22"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1348",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

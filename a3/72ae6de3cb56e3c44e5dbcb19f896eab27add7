@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2015-10-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 29",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 52 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2000/985": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2015-10-14",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 32",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 30.",
+     "status": "ok",
+     "target": "art. 30"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1485",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

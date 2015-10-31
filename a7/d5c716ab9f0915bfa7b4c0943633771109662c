@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 1,
+   "fuzzy": 1,
+   "ok": 3,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2015-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 91 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 62 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62 § 2"
+    },
+    {
+     "effective": "2015-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 91 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 68 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 68"
+    },
+    {
+     "effective": "2015-11-01",
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 75[1]'], treść: ['§ 1', '§ 2', '§ 3', '§ 4']",
+     "ref": "Art. 91 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 75 dodaje się art. 75[1] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-11-01",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 91 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 81 dodaje się art. 81[1] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 91 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 85 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 85 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1087",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

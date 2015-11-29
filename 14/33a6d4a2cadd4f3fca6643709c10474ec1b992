@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2015-11-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3-4a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 3"
+    },
+    {
+     "effective": "2015-11-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 7 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7;",
+     "status": "ok",
+     "target": "art. 15 ust. 7"
+    },
+    {
+     "effective": "2015-11-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 15a, art. 15b, art. 15c, art. 15d, art. 15e, art. 15f, art. 15g, art. 15h, art. 15i, art. 15j, art. 15k, art. 15l",
+     "ref": "Art. 7 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 15 dodaje się art. 15a-15l w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-11-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1505",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

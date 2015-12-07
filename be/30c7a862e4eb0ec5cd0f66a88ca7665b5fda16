@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/2010/857": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2015/1932",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2015-12-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 44 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 3"
+    },
+    {
+     "effective": "2015-12-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 46 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 46 ust. 1"
+    },
+    {
+     "effective": "2015-12-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 48 ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 48 ust. 1"
+    },
+    {
+     "effective": "2015-12-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 48 ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 48 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1321",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

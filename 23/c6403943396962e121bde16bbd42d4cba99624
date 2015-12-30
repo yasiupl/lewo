@@ -1,0 +1,175 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 6"
+     ],
+     "target": "ustawie z dnia 23 lipca 2015 r. o zmianie ustawy o sporcie oraz ustawy o podatku dochodowym od osób fizycznych (Dz. U. poz. 1321)"
+    }
+   ],
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2015-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30a ust. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 10"
+    },
+    {
+     "effective": "2015-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30b ust. 5c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30b ust. 5c"
+    },
+    {
+     "effective": "2015-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42 ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 7"
+    },
+    {
+     "effective": "2015-12-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 9",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 42c i art. 42d;",
+     "status": "ok",
+     "target": "art. 42c"
+    },
+    {
+     "effective": "2015-12-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 9",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 42c i art. 42d;",
+     "status": "ok",
+     "target": "art. 42d"
+    },
+    {
+     "effective": "2015-12-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 44c, art. 44d, art. 44e",
+     "ref": "Art. 1 pkt 10",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 7 dodaje się rozdział 7a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2015-12-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 22c",
+     "ref": "Art. 2 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 22b dodaje się art. 22c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2015-12-31",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3aa",
+     "ref": "Art. 2 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 26 po ust. 3a dodaje się ust. 3aa w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 4 lp. 27 otrzymuje brzmienie:'",
+     "ref": "Art. 2 pkt 7",
+     "text": "w załączniku nr 4 lp. 27 otrzymuje brzmienie:"
+    }
+   ]
+  },
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2015-12-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 11 uchyla się ust. 5.",
+     "status": "ok",
+     "target": "art. 11 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2015-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 53 § 30b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 30b"
+    },
+    {
+     "effective": "2015-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 80 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1932",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

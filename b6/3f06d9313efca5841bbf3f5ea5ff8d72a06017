@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „minister właściwy do spraw wewnętrznych” w art. 14 ust. 4",
+     "ref": "Art. 10",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 14 w ust. 4-7, w różnych przypadkach, wyrazy „minister właściwy do spraw wewnętrznych” zastępuje się użytymi w odpowiednich przypadkach wyrazami „minister właściwy do spraw informatyzacji”.",
+     "status": "conflict",
+     "target": "art. 14 ust. 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „minister właściwy do spraw wewnętrznych” w art. 14 ust. 5",
+     "ref": "Art. 10",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 14 w ust. 4-7, w różnych przypadkach, wyrazy „minister właściwy do spraw wewnętrznych” zastępuje się użytymi w odpowiednich przypadkach wyrazami „minister właściwy do spraw informatyzacji”.",
+     "status": "conflict",
+     "target": "art. 14 ust. 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 10",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 14 w ust. 4-7, w różnych przypadkach, wyrazy „minister właściwy do spraw wewnętrznych” zastępuje się użytymi w odpowiednich przypadkach wyrazami „minister właściwy do spraw informatyzacji”.",
+     "status": "ok",
+     "target": "art. 14 ust. 6"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „minister właściwy do spraw wewnętrznych” w art. 14 ust. 7",
+     "ref": "Art. 10",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 14 w ust. 4-7, w różnych przypadkach, wyrazy „minister właściwy do spraw wewnętrznych” zastępuje się użytymi w odpowiednich przypadkach wyrazami „minister właściwy do spraw informatyzacji”.",
+     "status": "conflict",
+     "target": "art. 14 ust. 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/2281",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

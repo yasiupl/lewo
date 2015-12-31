@@ -1,0 +1,81 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2014/1491",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1200",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 52 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 142 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 52 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 142 ust. 5 pkt 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 53",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 146 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 146"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 54",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 148 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 148"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 55",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 149 w ust. 1 pkt 7 i 8 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 149 ust. 1 pkt 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2014/1138",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,137 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 4,
+     "refs": [
+      "Art. 8"
+     ],
+     "target": "ustawie z dnia 9 kwietnia 2015 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz niektórych innych ustaw (Dz. U. poz. 699)"
+    }
+   ],
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1c wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 1c"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1m, ust. 1n, ust. 1o, ust. 1p",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1l dodaje się ust. 1m-1p w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7c, ust. 7d, ust. 7e, ust. 7f",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 22 po ust. 7b dodaje się ust. 7c-7f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 3 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3a wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 3a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3j, ust. 3k, ust. 3l, ust. 3m",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3i dodaje się ust. 3j-3m w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4i, ust. 4j, ust. 4k, ust. 4l",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 po ust. 4h dodaje się ust. 4i-4l w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 6 ust. ld",
+     "ref": "Art. 4 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. ld dodaje się ust. 1e i 1f w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 6"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1595",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

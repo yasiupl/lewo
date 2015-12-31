@@ -1,0 +1,155 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9 ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 1a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1a dodaje się ust. 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3;",
+     "status": "ok",
+     "target": "art. 20 ust. 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 25b, art. 25c, art. 25d, art. 25e, art. 25f, art. 25g",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 5 dodaje się rozdział 5a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "w art. 30 w ust. 1 uchyla się pkt 7.",
+     "status": "ok",
+     "target": "art. 30 ust. 1 pkt 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 68 po § 4 dodaje się § 4a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 68"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 99 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 99"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 272 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 272 pkt 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 272 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 272"
+    }
+   ],
+   "skip": 1,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 3. 1. Do uzyskanych przed dniem wejścia w życie niniejszej ustawy przychodów, które nie znajdują pokrycia w ujawnionych źródłach lub pochodzą ze źródeł nieujawnionych i w stosunku do których nie upłynął termin przedawnienia prawa do ustalenia zobowiązania podatkowego, stosuje się przepisy ustaw zmienianych w art. 1 i art. 2, w brzmieniu nadanym niniejszą ustawą. 2. Czynności dokonane w postępowaniach wszczętych i niezakończonych przez organy podatkowe oraz organy kontroli skarbowej przed dniem wejścia w życie niniejszej ustawy pozostają w mocy'",
+     "ref": "Art. 2 pkt 4",
+     "text": "w art. 306f § 2 otrzymuje brzmienie: Art. 3. 1. Do uzyskanych przed dniem wejścia w życie niniejszej ustawy przychodów, które nie znajdują pokrycia w ujawnionych źródłach lub pochodzą ze źródeł nieujawnionych i w stosunku do których nie upłynął termin przedawnienia prawa do ustalenia zobowiązania podatkowego, stosuje się przepisy ustaw zmienianych w art. 1 i art. 2, w brzmieniu nadanym niniejszą ustawą. 2. Czynności dokonane w postępowaniach wszczętych i niezakończonych przez organy podatkowe oraz organy kontroli skarbowej przed dniem wejścia w życie niniejszej ustawy pozostają w mocy."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2015/251",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

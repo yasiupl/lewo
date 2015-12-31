@@ -1,0 +1,127 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 130a, pkt 130b",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 130 dodaje się pkt 130a i 130b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. ba",
+     "ref": "Art. 3 pkt 1 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 25 po lit. b dodaje się lit. ba w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 25"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. aa",
+     "ref": "Art. 3 pkt 1 lit. a tiret drugie podwójne tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po lit. a dodaje się lit. aa w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 26"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. da",
+     "ref": "Art. 3 pkt 1 lit. a tiret drugie podwójne tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po lit. d dodaje się lit. da w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 26"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 3 pkt 1 lit. a tiret drugie podwójne tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 43 wprowadzenie do wyliczenia otrzymuje brzmienie: „umorzonych kredytów (pożyczek) bankowych, w tym nabytych wierzytelności banku hipotecznego, jeżeli ich umorzenie nie jest związane z:”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 43"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2a w pkt 2 wprowadzenie do wyliczenia otrzymuje brzmienie: „w przypadku określonym w ust. 1 pkt 26 lit. a tiret pierwsze, lit. aa albo lit. b, jeżeli:”,",
+     "status": "ok",
+     "target": "art. 16 ust. 2a pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 3f"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 50a, pkt 50b",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 50 dodaje się pkt 50a i 50b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 38b ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 38b ust. 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 38b ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 38b ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1259",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

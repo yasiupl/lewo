@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2000/985": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 24 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 14a",
+     "ref": "Art. 24 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w rozdziale 3 po art. 14 dodaje się art. 14a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/112": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 390a (szukano: art. 390a)",
+     "ref": "Art. 39 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 390a otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 390a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 39 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 470 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 470"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1045",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

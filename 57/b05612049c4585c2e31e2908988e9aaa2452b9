@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/2011/112": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: Rozdział 5a",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w dziale I tytuł rozdziału 5a otrzymuje brzmienie: „Przekazywanie informacji o wyborach wyborcom”;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 37c",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 37c dodaje się art. 37d w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 78 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 21 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 157"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 22 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 158 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 158 § 1 pkt 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 158a",
+     "ref": "Art. 1 pkt 23",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 158 dodaje się art. 158a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 160 w § 1 pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 160 § 1 pkt 9"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 25",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 161 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 161"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1043",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

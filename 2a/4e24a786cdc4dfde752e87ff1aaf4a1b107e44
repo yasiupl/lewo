@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 w ust. 1a pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1a pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1224",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,3085 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2015/2183",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2015/2184",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2016/1948",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4e",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 64c po § 4d dodaje się § 4e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 64c"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 155b po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 155b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 293,
+   "ops": 296,
+   "patched_by": [
+    {
+     "eli": "DU/2015/2183",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2015/2184",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2016/1948",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 pkt 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 11 i 12 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 3 pkt 11"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 11 i 12 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 3 pkt 12"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 w § 6 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 § 6 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 13 w § 2 pkt 4a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 § 2 pkt 4a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „Europejskiego Trybunału Sprawiedliwości” zastępuje się wyrazami „Trybunału Sprawiedliwości Unii Europejskiej”,",
+     "status": "ok",
+     "target": "art. 14a § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 9 wyrazy „art. 125, art. 126, art. 129, art. 130, art. 135-137, art. 140, art. 143, art. 165 § 3b, art. 165a, art. 168, art. 169 § 1-2, art. 170 i art. 171 oraz przepisy rozdziału 5, 6, 10 i 23 działu IV stosuje się odpowiednio” zastępuje się wyrazami „art. 125, art. 126, art. 129, art. 130, art. 135, art. 140, art. 143, art. 165 § 3 i 3b, art. 165a, art. 168, art. 169 § 1-2 i 4, art. 170 i ar",
+     "status": "ok",
+     "target": "art. 14a § 9"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14b"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5a",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5 dodaje się § 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14b"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6a",
+     "ref": "Art. 1 pkt 6 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 6 dodaje się § 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14b"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 7"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14c § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14c § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 8",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 14d dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14d"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2, § 3",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14d dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14d"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 14e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14e"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2b",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2a dodaje się § 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14f"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14f § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14g § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 11 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 14g § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 14h otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14h"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14i § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14i § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5",
+     "ref": "Art. 1 pkt 13 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14i"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14j § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 14 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14j"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14j § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14k § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14k § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 16 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14m § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14m § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 1 pkt 17 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 1 po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14n § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14n § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 17 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14n"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 14r, art. 14s",
+     "ref": "Art. 1 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 14p dodaje się art. 14r i art. 14s w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 17b",
+     "ref": "Art. 1 pkt 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 17a dodaje się art. 17b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 20",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 18a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 18a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 18b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18b"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 18c, art. 18d",
+     "ref": "Art. 1 pkt 22",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 18b dodaje się art. 18c i art. 18d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 20a-20c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 20a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 20a-20c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 20b"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 20a-20c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 20c"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 20e i art. 20f otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 20e"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 20e i art. 20f otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 20f"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 20h otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20h"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 26 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1,",
+     "status": "ok",
+     "target": "art. 20i § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 26 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20i"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 26 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20i § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 26 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20i"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 26 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 20i § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 26 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 20i § 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 26 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 20i § 6"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 7",
+     "ref": "Art. 1 pkt 26 lit. g",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20i"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20j § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20j § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20k § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20k § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 29",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20l § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20l § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20m § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20m § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 30 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20m"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 20p otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20p"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 § 3-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 § 3-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 § 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 21b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21b"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 34 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 34 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 34 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 23 § 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 35 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "ok",
+     "target": "art. 28 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 35 lit. b",
+     "rule": "uchylenie",
+     "source_text": "w § 3 uchyla się pkt 2;",
+     "status": "ok",
+     "target": "art. 28 § 3 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 § 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33b pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 33b pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33b pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 33b pkt 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 38",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33c § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33c § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 39",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 34 w § 4 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 34 § 4 pkt 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 39",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 34 w § 4 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 34 § 4 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 38a",
+     "ref": "Art. 1 pkt 40",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38 dodaje się art. 38a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 43",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 52 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 52a",
+     "ref": "Art. 1 pkt 44",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52 dodaje się art. 52a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 45 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 45 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 45 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 1 pkt 45 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 46",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 54 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 54 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 47",
+     "rule": "uchylenie",
+     "source_text": "w art. 56 uchyla się § 1a-3;",
+     "status": "ok",
+     "target": "art. 56 § 1a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 56a, art. 56b, art. 56c, art. 56d",
+     "ref": "Art. 1 pkt 48",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 56 dodaje się art. 56a-56d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 49",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 57 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 50 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 w pkt 10 kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 59 § 1 pkt 10"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 11",
+     "ref": "Art. 1 pkt 50 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 1 w pkt 10 kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 59 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 50 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 59 § 2 pkt 6"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 1 pkt 50 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 2 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 59 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 51 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 60 § 1 pkt 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 51 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 60 § 1 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 51 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 60 § 1a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b, § 2c",
+     "ref": "Art. 1 pkt 51 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a-2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 60"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 52",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 61a § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61a § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 53 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 53 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 53 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62 § 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4a",
+     "ref": "Art. 1 pkt 53 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4 dodaje się § 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 53 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62 § 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 62b",
+     "ref": "Art. 1 pkt 54",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 62a dodaje się art. 62b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 55",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 63 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 63"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 56",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 67a w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67a § 1 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 57 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67b § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 57 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4 i 5;",
+     "status": "ok",
+     "target": "art. 67b § 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 57 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4 i 5;",
+     "status": "ok",
+     "target": "art. 67b § 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 58 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67d § 1 pkt 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 58 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 67d"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 59 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 70 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 1 pkt 59 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 60 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 60 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 70a § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 70d",
+     "ref": "Art. 1 pkt 61",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 70c dodaje się art. 70d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 62",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 71 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 71"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 72 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 72 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 64",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 73 w § 2 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 73 § 2 pkt 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 65",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 74 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 74"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 66 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 66 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 75"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 66 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 75 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 66 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 75 § 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4a, § 4b",
+     "ref": "Art. 1 pkt 66 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4 dodaje się § 4a i 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 75"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 66 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 § 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 66 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 § 6"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 67 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 76 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 67 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "ok",
+     "target": "art. 76 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 67 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 76 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 67 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 76 § 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 68",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 76b § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 76b § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 69 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 77 § 1 pkt 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 69 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 77 § 1 pkt 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a",
+     "ref": "Art. 1 pkt 69 lit. a tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 77 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 69 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 77 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 69 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 77 § 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 70 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 77b § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 70 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 77b § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 70 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 77b § 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 71 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 78 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 71 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 78 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 71 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78 § 3 pkt 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 71 lit. b tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 2,",
+     "status": "ok",
+     "target": "art. 78 § 3 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 71 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78 § 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 72",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 79 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 79"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2b, § 2c",
+     "ref": "Art. 1 pkt 73 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2a dodaje się § 2b i 2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 80a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 73 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80a § 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 74 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 74 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 81 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 75 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81b § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 75 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81b"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 76",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 82 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 82b",
+     "ref": "Art. 1 pkt 77",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 82a dodaje się art. 82b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 78 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 92 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 1 pkt 78 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 92"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 79 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w § 2 uchyla się pkt 2,",
+     "status": "ok",
+     "target": "art. 93a § 2 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 79 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 93a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 80",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 98 w § 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 98 § 2 pkt 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 81",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 100 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 100"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 82 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1,",
+     "status": "ok",
+     "target": "art. 102 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 82 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 102 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 83",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 104;",
+     "status": "ok",
+     "target": "art. 104"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 84 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 84 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 105 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 84 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105 § 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 85",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 106 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 86",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 107 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 107"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 1 pkt 87 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 2 w lit. d średnik zastępuje się przecinkiem i dodaje się lit. e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 108 § 2 pkt 2 lit. d"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. e",
+     "ref": "Art. 1 pkt 87 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 2 w pkt 2 w lit. d średnik zastępuje się przecinkiem i dodaje się lit. e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 108 § 2 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 87 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 108 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 88",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 109 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 112c",
+     "ref": "Art. 1 pkt 89",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 112b dodaje się art. 112c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 90 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 90 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 § 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 91 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 91 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 116"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 92",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 130 w § 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 130 § 1 pkt 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 93 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131 § 1 pkt 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 93 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 131 § 1 pkt 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 1 pkt 93 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 131 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 94 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 132 § 2 pkt 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 94 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 132 § 2 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 1 pkt 94 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 132 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 132a",
+     "ref": "Art. 1 pkt 95",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 132 dodaje się art. 132a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 96",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 136 i art. 137;",
+     "status": "ok",
+     "target": "art. 136"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 96",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 136 i art. 137;",
+     "status": "ok",
+     "target": "art. 137"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 97",
+     "rule": "uchylenie",
+     "source_text": "w art. 138 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 138 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 138a, art. 138b, art. 138c, art. 138d, art. 138e, art. 138f, art. 138g, art. 138h, art. 138i, art. 138j, art. 138k, art. 138l, art. 138m, art. 138n, art. 138o",
+     "ref": "Art. 1 pkt 98",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale IV po rozdziale 3 dodaje się rozdział 3a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 105",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 147;",
+     "status": "ok",
+     "target": "art. 147"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 106",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 147a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 147a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 107 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 148 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 107 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 148 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 107 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 148 § 2 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 108",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 149 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 149"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 109 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1a,",
+     "status": "ok",
+     "target": "art. 150 § 1a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 109 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 150 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4",
+     "ref": "Art. 1 pkt 109 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 150"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 150a",
+     "ref": "Art. 1 pkt 110",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 150 dodaje się art. 150a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 111",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 151 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 151"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 112",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 151a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 151a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 113",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 152a § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 152a § 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 114",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 153 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 153 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 115",
+     "rule": "uchylenie",
+     "source_text": "w art. 154 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 154 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 116 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 154a § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 116 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 154a § 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 117",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 155 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 155 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 118",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 156 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 156"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 157a",
+     "ref": "Art. 1 pkt 119",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 157 dodaje się art. 157a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a",
+     "ref": "Art. 1 pkt 120",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 159 w § 1 po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 159 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 121 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 5 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5-7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 165 § 5 pkt 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5, pkt 6, pkt 7",
+     "ref": "Art. 1 pkt 121 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 5 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5-7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 165 § 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 121 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 165 § 7"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 8",
+     "ref": "Art. 1 pkt 121 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 165"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 122 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 168"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 122 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 168 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 123 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 178 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 123 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 178 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4",
+     "ref": "Art. 1 pkt 124",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 180 dodaje się § 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 180"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 125 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 125 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 3a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 125 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 3a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 3a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5, § 6",
+     "ref": "Art. 1 pkt 125 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 i 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 182"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 126 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 183"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 126 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 183 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 127 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 184 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 127 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 184"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 127 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 184 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 127 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 w pkt 2 lit. b i c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 184 § 3 pkt 2 lit. b"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 127 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 w pkt 2 lit. b i c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 184 § 3 pkt 2 lit. c"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 127 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 184 § 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 128",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 185 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 185"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 129",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 189 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 189"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 131",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 200 w § 2 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 200 § 2 pkt 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 132 lit. a tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 5 i 6,",
+     "status": "ok",
+     "target": "art. 201 § 1 pkt 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 132 lit. a tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 5 i 6,",
+     "status": "ok",
+     "target": "art. 201 § 1 pkt 6"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 1 pkt 132 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 201 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b",
+     "ref": "Art. 1 pkt 132 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 201"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 132 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 201 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 132 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 201"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 132 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 201"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 133 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 210"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 133 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 2a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 210 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 133 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 2a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 210 § 2a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 134",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 213 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 213 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 135",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 214 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 214"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 136 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 240 § 1 pkt 7"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 136 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 240 § 1 pkt 11"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 137",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 241 w § 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 241 § 2 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 138",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 245 w § 1 w pkt 3 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 245 § 1 pkt 3 lit. b"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 139",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 247 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 247 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 140 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 258 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 140 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 258"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 141 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 259"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 141 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 259 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 259a",
+     "ref": "Art. 1 pkt 142",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 259 dodaje się art. 259a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 143 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 262 § 1 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 1 pkt 143 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 262 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 143 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 262"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 143 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 262 § 3 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 1 pkt 143 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 3 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 262 § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 143 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 262 § 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 1 pkt 144 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 265 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 144 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 265 § 1 pkt 5"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 1 pkt 144 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 265 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 145",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 266 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 266 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1b",
+     "ref": "Art. 1 pkt 146 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 1 po pkt 1a dodaje się pkt 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 267 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 146 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 267"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 147",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 269 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 269"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 147",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 269 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 269"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 270b",
+     "ref": "Art. 1 pkt 148",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 270a dodaje się art. 270b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 149 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 1 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 272 pkt 1 lit. b"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 4 (szukano: art. 272 pkt 4)",
+     "ref": "Art. 1 pkt 149 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 272 pkt 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 272 pkt 4",
+     "ref": "Art. 1 pkt 149 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 272"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 150 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 274 § 1 pkt 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 150 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 274 § 2 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 1 pkt 150 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 274"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 151 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 274c § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b",
+     "ref": "Art. 1 pkt 151 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 274c"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 151 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 274c § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 161 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 287 § 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 161 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 287 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 161 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 287 § 4"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 162",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 289 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 289"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 163",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 290 § 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 290 § 6"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 290b",
+     "ref": "Art. 1 pkt 164",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 290a dodaje się art. 290b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 165",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 291b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 291b"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 291d",
+     "ref": "Art. 1 pkt 166",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 291c dodaje się art. 291d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 167",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 292 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 292"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 168",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 295 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 295 pkt 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 169",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 295a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 295a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 170",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 297 w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 171",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 299 w § 3 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 8"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 299d",
+     "ref": "Art. 1 pkt 172",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 299c dodaje się art. 299d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 174 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 306e § 3"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 7",
+     "ref": "Art. 1 pkt 174 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 306e"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 1 pkt 175",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 306h dodaje się § 3-5 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 306h"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 176",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 306i po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 306i"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części IV w kolumnie 4 dodaje się pkt 6 w brzmieniu:'",
+     "ref": "Art. 14",
+     "text": "w załączniku do ustawy w części IV w kolumnie 4 dodaje się pkt 6 w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 16. 1. Do wniosków o wydanie interpretacji indywidualnych złożonych i nierozpatrzonych do dnia wejścia w życie niniejszej ustawy stosuje się przepisy ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy. 2. Skutki prawne związane z zastosowaniem się do interpretacji indywidualnej wydanej na wniosek wniesiony przed dniem wejścia w życie niniejszej ustawy ocenia się na podstawie przepisów ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy. 3. Do interpretacji indywidualnych wydanych na podstawie przepisów ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy o zmianie, uchyleniu oraz stwierdzeniu wygaśnięcia interpretacji indywidualnej w brzmieniu nadanym niniejszą ustawą. Art. 17. 1. Zastawy skarbowe powstałe przed dniem 1 lipca 2017 r. stają się zastawami skarbowymi w rozumieniu ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą. 2. Dane zawarte w rejestrach zastawów skarbowych i Centralnym Rejestrze Zastawów Skarbowych prowadzonych przed dniem 1 lipca 2017 r. stają się danymi Rejestru Zastawów Skarbowych, o którym mowa w art. 43 ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą'",
+     "ref": "Art. 15",
+     "text": "w art. 27 ust. 7 otrzymuje brzmienie: Art. 16. 1. Do wniosków o wydanie interpretacji indywidualnych złożonych i nierozpatrzonych do dnia wejścia w życie niniejszej ustawy stosuje się przepisy ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy. 2. Skutki prawne związane z zastosowaniem się do interpretacji indywidualnej wydanej na wniosek wniesiony przed dniem wejścia w życie niniejszej ustawy ocenia się na podstawie przepisów ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy. 3. Do interpretacji indywidualnych wydanych na podstawie przepisów ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy o zmianie, uchyleniu oraz stwierdzeniu wygaśnięcia interpretacji indywidualnej w brzmieniu nadanym niniejszą ustawą. Art. 17. 1. Zastawy skarbowe powstałe przed dniem 1 lipca 2017 r. stają się zastawami skarbowymi w rozumieniu ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą. 2. Dane zawarte w rejestrach zastawów skarbowych i Centralnym Rejestrze Zastawów Skarbowych prowadzonych przed dniem 1 lipca 2017 r. stają się danymi Rejestru Zastawów Skarbowych, o którym mowa w art. 43 ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/2009/11": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części IV w kolumnie 4 dodaje się pkt 6 w brzmieniu:'",
+     "ref": "Art. 14",
+     "text": "w załączniku do ustawy w części IV w kolumnie 4 dodaje się pkt 6 w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 16. 1. Do wniosków o wydanie interpretacji indywidualnych złożonych i nierozpatrzonych do dnia wejścia w życie niniejszej ustawy stosuje się przepisy ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy. 2. Skutki prawne związane z zastosowaniem się do interpretacji indywidualnej wydanej na wniosek wniesiony przed dniem wejścia w życie niniejszej ustawy ocenia się na podstawie przepisów ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy. 3. Do interpretacji indywidualnych wydanych na podstawie przepisów ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy o zmianie, uchyleniu oraz stwierdzeniu wygaśnięcia interpretacji indywidualnej w brzmieniu nadanym niniejszą ustawą. Art. 17. 1. Zastawy skarbowe powstałe przed dniem 1 lipca 2017 r. stają się zastawami skarbowymi w rozumieniu ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą. 2. Dane zawarte w rejestrach zastawów skarbowych i Centralnym Rejestrze Zastawów Skarbowych prowadzonych przed dniem 1 lipca 2017 r. stają się danymi Rejestru Zastawów Skarbowych, o którym mowa w art. 43 ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą'",
+     "ref": "Art. 15",
+     "text": "w art. 27 ust. 7 otrzymuje brzmienie: Art. 16. 1. Do wniosków o wydanie interpretacji indywidualnych złożonych i nierozpatrzonych do dnia wejścia w życie niniejszej ustawy stosuje się przepisy ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy. 2. Skutki prawne związane z zastosowaniem się do interpretacji indywidualnej wydanej na wniosek wniesiony przed dniem wejścia w życie niniejszej ustawy ocenia się na podstawie przepisów ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy. 3. Do interpretacji indywidualnych wydanych na podstawie przepisów ustawy zmienianej w art. 1, w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy o zmianie, uchyleniu oraz stwierdzeniu wygaśnięcia interpretacji indywidualnej w brzmieniu nadanym niniejszą ustawą. Art. 17. 1. Zastawy skarbowe powstałe przed dniem 1 lipca 2017 r. stają się zastawami skarbowymi w rozumieniu ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą. 2. Dane zawarte w rejestrach zastawów skarbowych i Centralnym Rejestrze Zastawów Skarbowych prowadzonych przed dniem 1 lipca 2017 r. stają się danymi Rejestru Zastawów Skarbowych, o którym mowa w art. 43 ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2015/1649",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,63 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2015/1688",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23 w ust. 1 pkt 16b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 16b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2015/1688",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16 w ust. 1 pkt 19b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 19b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/933",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

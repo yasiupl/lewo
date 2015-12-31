@@ -1,0 +1,174 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2015/978",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 19 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 22j dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22j"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 19 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 23 w ust. 1 w pkt 62 kropkę zastępuje się średnikiem i dodaje się pkt 63 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 62"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 63",
+     "ref": "Art. 19 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 23 w ust. 1 w pkt 62 kropkę zastępuje się średnikiem i dodaje się pkt 63 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2015/978",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 67a",
+     "ref": "Art. 20 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16 w ust. 1 po pkt 67 dodaje się pkt 67a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 20 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16j dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16j"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2015/978",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 21b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21b"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22 § 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 § 2a"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 53a § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53a § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 21 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 73 w § 2 po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 73 § 2"
+    },
+    {
+     "effective": "2016-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 298 pkt 6c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 298 pkt 6c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Rozdział 7 | Przepisy przejściowe i końcowe Art. 25. 1. Za przychody, o których mowa w art. 8 ust. 1, uznaje się przychody osiągnięte po dniu wejścia w życie ustawy. 2. Za wydatki kwalifikowane uznaje się wydatki poniesione po dniu wejścia w życie ustawy, z zastrzeżeniem art. 26'",
+     "ref": "Art. 24 pkt 19",
+     "text": "w art. 16 ust. 1 otrzymuje brzmienie: Rozdział 7 | Przepisy przejściowe i końcowe Art. 25. 1. Za przychody, o których mowa w art. 8 ust. 1, uznaje się przychody osiągnięte po dniu wejścia w życie ustawy. 2. Za wydatki kwalifikowane uznaje się wydatki poniesione po dniu wejścia w życie ustawy, z zastrzeżeniem art. 26."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2014/1215",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2016-01-13",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 753[1] § 1 pkt 8"
+    },
+    {
+     "effective": "2016-01-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 1 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 753[1] § 1"
+    },
+    {
+     "effective": "2016-01-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 753[1] § 2"
+    },
+    {
+     "effective": "2016-01-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 753[1] § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1587",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

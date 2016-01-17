@@ -1,0 +1,52 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2016-01-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 75",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5 pkt 18 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 pkt 18"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 6",
+     "reason": "brak formuły dla: 'na końcu średnik zastępuje się kropką'",
+     "ref": "Art. 64 pkt 4 lit. a",
+     "text": "w ust. 2 w pkt 2 na końcu średnik zastępuje się kropką i uchyla się pkt 3,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'rozdział 2a otrzymuje brzmienie:'",
+     "ref": "Art. 74",
+     "text": "rozdział 2a otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części I uchyla się ust. 25'",
+     "ref": "Art. 80",
+     "text": "w załączniku do ustawy w części I uchyla się ust. 25."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2016/65",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

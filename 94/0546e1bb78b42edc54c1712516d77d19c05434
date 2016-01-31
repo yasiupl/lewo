@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2016-02-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 12",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 16 w ust. 1 w pkt 69 kropkę zastępuje się średnikiem i dodaje się pkt 70 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 69"
+    },
+    {
+     "effective": "2016-02-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 70",
+     "ref": "Art. 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16 w ust. 1 w pkt 69 kropkę zastępuje się średnikiem i dodaje się pkt 70 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/68",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

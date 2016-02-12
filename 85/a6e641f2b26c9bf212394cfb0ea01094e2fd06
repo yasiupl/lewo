@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2016-02-13",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 165a (szukano: art. 165a)",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 165a otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 165a"
+    },
+    {
+     "effective": "2016-02-13",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 299 (szukano: art. 299 § 1)",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 299 § 1"
+    },
+    {
+     "effective": "2016-02-13",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 299 (szukano: art. 299)",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 6 dodaje się § 6a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 299"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2016-02-13",
+     "kind": "insert_unit",
+     "message": "dodano art. 304b",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 304a dodaje się art. 304b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2016-02-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 107 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 107 § 2"
+    },
+    {
+     "effective": "2016-02-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 107 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 107 § 3"
+    },
+    {
+     "effective": "2016-02-13",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 3 pkt 2",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 109 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 109"
+    },
+    {
+     "effective": "2016-02-13",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 109 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 109"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1855",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

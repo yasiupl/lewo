@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2016-03-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 102 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 102"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/189",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

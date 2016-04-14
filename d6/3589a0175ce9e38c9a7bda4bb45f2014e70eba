@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2016/2103",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1139",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1452",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-04-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 113 w § 3 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 113 § 3 pkt 2"
+    },
+    {
+     "effective": "2016-04-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 122 w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 122 § 1 pkt 1"
+    },
+    {
+     "effective": "2016-04-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 125 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 125 § 1"
+    },
+    {
+     "effective": "2016-04-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 153a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 153a"
+    },
+    {
+     "effective": "2016-04-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 154a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 154a"
+    },
+    {
+     "effective": "2016-04-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 156 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 3"
+    },
+    {
+     "effective": "2016-04-15",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 9 pkt 7",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 163a.",
+     "status": "ok",
+     "target": "art. 163a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/437",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

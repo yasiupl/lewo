@@ -1,0 +1,91 @@
+{
+ "acts": {
+  "DU/2013/455": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2016/1579",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1089",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-04-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 119 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 3 pkt 2"
+    },
+    {
+     "effective": "2016-04-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 119 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 5 pkt 4"
+    },
+    {
+     "effective": "2016-04-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 119 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 56 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 56 ust. 4"
+    },
+    {
+     "effective": "2016-04-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 119 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 58 ust. 3"
+    },
+    {
+     "effective": "2016-04-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 119 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 58 ust. 5 pkt 1"
+    },
+    {
+     "effective": "2016-04-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 119 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 62 w ust. 6 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62 ust. 6 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/542",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

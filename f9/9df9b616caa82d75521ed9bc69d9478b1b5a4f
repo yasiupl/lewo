@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2016-04-30",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 112[3] (szukano: art. 112[3])",
+     "ref": "Art. 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 112[3] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 112[3]"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/406",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

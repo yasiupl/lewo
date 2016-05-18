@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "jednostka dodana w t.j. DU/2016/476 (chpt_4-arti_15-pass_1b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 15"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2016/476",
+ "kind": "future",
+ "parser": "0.2.0"
+}

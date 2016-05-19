@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2016-05-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 116a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/112": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2016-05-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 130 w § 3 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 130 § 3 pkt 1"
+    },
+    {
+     "effective": "2016-05-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 402 w § 3 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 402 § 3 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1923",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

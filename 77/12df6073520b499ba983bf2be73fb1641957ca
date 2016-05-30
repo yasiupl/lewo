@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2016-05-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 40a",
+     "ref": "Art. 141 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 40 dodaje się art. 40a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-05-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 141 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 100 ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 100 ust. 9"
+    },
+    {
+     "effective": "2016-05-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 141 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 106 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1994",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/710 (bran_I-arti_2-pint_25-lett_b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 2 pkt 25 lit. b"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2016/710",
+ "kind": "future",
+ "parser": "0.2.0"
+}

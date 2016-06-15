@@ -1,0 +1,50 @@
+{
+ "acts": {
+  "DU/2005/141": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2016-06-16",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w pkt 1 uchyla się lit. l;",
+     "status": "ok",
+     "target": "art. 24 ust. 1 pkt 1 lit. l"
+    },
+    {
+     "effective": "2016-06-16",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 6 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/714": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'rozdział 6 otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 26",
+     "text": "rozdział 6 otrzymuje brzmienie:"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2016/749",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2011/112": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2016-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 41a",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 41 dodaje się art. 41a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 8, § 9",
+     "ref": "Art. 1 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 52 dodaje się § 8 i 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1043",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

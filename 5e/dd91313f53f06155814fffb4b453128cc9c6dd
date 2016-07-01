@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 7,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2016-07-02",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 117 (szukano: art. 117 § 2)",
+     "ref": "Art. 32 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 117 uchyla się § 2;",
+     "status": "conflict",
+     "target": "art. 117 § 2"
+    },
+    {
+     "effective": "2016-07-02",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 118 (szukano: art. 118 § 3)",
+     "ref": "Art. 32 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 118 uchyla się § 3;",
+     "status": "conflict",
+     "target": "art. 118 § 3"
+    },
+    {
+     "effective": "2016-07-02",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 126b",
+     "ref": "Art. 32 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 126b dodaje się art. 126c w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-07-02",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 224a",
+     "ref": "Art. 32 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 224a dodaje się art. 224b w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-07-02",
+     "kind": "renumber",
+     "message": "brak jednostki art. 255a (szukano: art. 255a)",
+     "ref": "Art. 32 pkt 5",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 255a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 255a"
+    },
+    {
+     "effective": "2016-07-02",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 255a (szukano: art. 255a)",
+     "ref": "Art. 32 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 255a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 255a"
+    },
+    {
+     "effective": "2016-07-02",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 259",
+     "ref": "Art. 32 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 259 dodaje się art. 259a i art. 259b w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/904",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

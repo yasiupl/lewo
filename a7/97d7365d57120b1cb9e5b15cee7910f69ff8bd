@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2016-07-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7a",
+     "ref": "Art. 16 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 13 po pkt 7 dodaje się pkt 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13"
+    },
+    {
+     "effective": "2016-07-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 17a",
+     "ref": "Art. 16 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 17 dodaje się pkt 17a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/929",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

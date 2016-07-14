@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2016-07-15",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 19",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 43 w ust. 1 w pkt 18a wyraz „przedsiębiorstw” zastępuje się wyrazami „zakładów leczniczych”.",
+     "status": "ok",
+     "target": "art. 43 ust. 1 pkt 18a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/960",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,38 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2016/1920",
+     "failed": [
+      "Art. 67 pkt 1: replace_unit art. 1 pkt 85 lit. a tiret 6 →  pkt 13",
+      "Art. 67 pkt 2 lit. a: replace_unit art. 1 pkt 85 lit. d →  ust. 8"
+     ],
+     "ok": 0,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-07-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 276 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 276"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/1020",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

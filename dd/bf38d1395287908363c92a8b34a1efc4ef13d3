@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/2010/857": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "2016-08-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2016-08-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13"
+    },
+    {
+     "effective": "2016-08-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 43 ust. 1"
+    },
+    {
+     "effective": "2016-08-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 43 ust. 2"
+    },
+    {
+     "effective": "2016-08-11",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 6;",
+     "status": "ok",
+     "target": "art. 43 ust. 6"
+    },
+    {
+     "effective": "2016-08-11",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 44 w ust. 5 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44 ust. 5 pkt 4"
+    },
+    {
+     "effective": "2016-08-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 44 w ust. 5 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44 ust. 5"
+    },
+    {
+     "effective": "2016-08-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 45c ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45c ust. 1"
+    },
+    {
+     "effective": "2016-08-11",
+     "kind": "insert_unit",
+     "message": "dodano art. 45e",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 45d dodaje się art. 45e w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-08-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 50 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 50"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/1171",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

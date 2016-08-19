@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2016-08-20",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 890 po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 890"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1964/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2016-08-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 135 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 135 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/1177",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

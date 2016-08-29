@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 0,
+     "refs": [
+      "Art. 3"
+     ],
+     "target": "ustawie z dnia 22 lipca 2014 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (Dz. U. poz. 1138 i 1491 oraz z 2015 r. poz. 2198)"
+    }
+   ],
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2016-08-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 32c",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 po pkt 32b dodaje się pkt 32c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2016-08-30",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10a",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 95a po ust. 10 dodaje się ust. 10a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95a"
+    },
+    {
+     "effective": "2016-08-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 95c-95e otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 95c"
+    },
+    {
+     "effective": "2016-08-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 95c-95e otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 95d"
+    },
+    {
+     "effective": "2016-08-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 95c-95e otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 95e"
+    },
+    {
+     "effective": "2016-08-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 95f, art. 95g, art. 95h, art. 95i, art. 95j, art. 95k",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w dziale IVa po art. 95e dodaje się art. 95f-95k w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-08-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 148 w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 148 ust. 2 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/1355",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

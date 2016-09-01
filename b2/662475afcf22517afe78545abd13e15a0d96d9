@@ -1,0 +1,40 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części III w ust. 3 w kolumnie 4 dodaje się pkt 3 w brzmieniu:'",
+     "ref": "Art. 3",
+     "text": "w załączniku do ustawy w części III w ust. 3 w kolumnie 4 dodaje się pkt 3 w brzmieniu:"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/2012/161": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2016-09-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30 w ust. 1 pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 1 pkt 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/753",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,2157 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 3,
+   "ok": 167,
+   "ops": 171,
+   "patched_by": [
+    {
+     "eli": "DU/2016/394",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2016/615",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2016/1358",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 50 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 50 § 3"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 51 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 51"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 2 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 52 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 68 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 68"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 2 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 89"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 125 § 2[1]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "polecenie: ['§ 2[2]-2[4]'], treść: ['§ 2[2]', '§ 2[3]', '§ 2[4]']",
+     "ref": "Art. 2 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2[1] dodaje się § 2[2]-2[4] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 125"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 126 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 126 § 3"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 128 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 128 § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 2[1]",
+     "ref": "Art. 2 pkt 10 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 129"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 2 pkt 10 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 129"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 130 § 6"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 7, § 8",
+     "ref": "Art. 2 pkt 11 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 130"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 130[5] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 130[5]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131[1] § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 2[1]",
+     "ref": "Art. 2 pkt 13 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 131[1]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 14 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 132 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 1[2]",
+     "ref": "Art. 2 pkt 14 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1[1] dodaje się § 1[2] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 132"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 133 § 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 133 § 2a"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 140 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 140"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 142 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 142"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 148[1]",
+     "ref": "Art. 2 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 148 dodaje się art. 148[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 149[1]",
+     "ref": "Art. 2 pkt 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 149 dodaje się art. 149[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 2 pkt 20",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 151 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 151"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 2 pkt 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 151 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 151"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 158 § 1 i 1[1] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 158 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 158 § 1 i 1[1] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 158 § 1[1]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 162[1]",
+     "ref": "Art. 2 pkt 22",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 162 dodaje się art. 162[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 2 pkt 23",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 165 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 165"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3[1]",
+     "ref": "Art. 2 pkt 24",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 177 w § 1 po pkt 3 dodaje się pkt 3[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 177 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 235 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 235 § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 244 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 244 § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 28",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 245 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 245"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 29",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 250 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 250 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 254 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 2 pkt 30 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 254"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 2[1], § 2[2]",
+     "ref": "Art. 2 pkt 30 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2[1] i 2[2] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 254"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 30 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 254 § 4"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 31",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 308 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 308"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 319[1]",
+     "ref": "Art. 2 pkt 32",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 319 dodaje się art. 319[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 2 pkt 33",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 324 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 324"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 328 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 328 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 2 pkt 35",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 331 po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 331"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 332 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 332 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 37",
+     "rule": "uchylenie",
+     "source_text": "w art. 353[1] uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 353[1] § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 38",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 397[1];",
+     "status": "ok",
+     "target": "art. 397[1]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 39",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 398[22] § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 398[22] § 5"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 40",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 398[23] § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 398[23] § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 472 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 472"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 42",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 497[1] § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 497[1] § 3"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 43",
+     "rule": "uchylenie",
+     "source_text": "w art. 505[6] uchyla się § 1;",
+     "status": "ok",
+     "target": "art. 505[6] § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 505[13a]",
+     "ref": "Art. 2 pkt 44",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 505[13] dodaje się art. 505[13a] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 505[19a]",
+     "ref": "Art. 2 pkt 45",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 505[19] dodaje się art. 505[19a] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 46",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 505[29] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 505[29]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 47",
+     "rule": "uchylenie",
+     "source_text": "w art. 505[30] uchyla się § 1;",
+     "status": "ok",
+     "target": "art. 505[30] § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 48 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 505[31] § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 48 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 505[31] § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 48 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 505[31] § 3"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 48 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 505[31] § 4"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 48 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 5;",
+     "status": "ok",
+     "target": "art. 505[31] § 5"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 49 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 505[32] § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 52",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 505[35]-505[37] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 505[35]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 2 pkt 54",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 509[1] dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 509[1]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 55",
+     "rule": "uchylenie",
+     "source_text": "w art. 598[1] uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 598[1] § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 57",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 624 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 624"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 59",
+     "rule": "uchylenie",
+     "source_text": "w art. 669[1] uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 669[1] § 4"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 2 pkt 61",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 759 po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 759"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 759[2]",
+     "ref": "Art. 2 pkt 62",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 759[1] dodaje się art. 759[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (§ 2) ≠ cel (art. 760)",
+     "ref": "Art. 2 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 760 otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 760"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 2 pkt 64 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 767"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 64 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 767 § 4"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 2 pkt 64 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 767"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 65",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 767[3] i art. 767[3a] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 767[3]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 65",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 767[3] i art. 767[3a] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 767[3a]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 66",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 768 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 768"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 67",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 770 i art. 770[1] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 770"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 67",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 770 i art. 770[1] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 770[1]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 68",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 773 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 773"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 69",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 773[2] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 773[2]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 70",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 773[3];",
+     "status": "ok",
+     "target": "art. 773[3]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 71",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 774 i art. 775 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 774"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 71",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 774 i art. 775 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 775"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 72",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 781 § 1 i 1[1] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 781 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 72",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 781 § 1 i 1[1] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 781 § 1[1]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 73",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 782 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 782 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 3[1], § 3[2]",
+     "ref": "Art. 2 pkt 74 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3[1] i 3[2] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 783"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 74 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 783 § 4"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 74 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4[1],",
+     "status": "ok",
+     "target": "art. 783 § 4[1]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 74 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 783 § 5"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 75",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 794[1] § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 794[1] § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 76",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 794[2] § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 794[2] § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 2[1]",
+     "ref": "Art. 2 pkt 77 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 795"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 77 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 795 § 3"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 795[2a]",
+     "ref": "Art. 2 pkt 78",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 795[2] dodaje się art. 795[2a] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 79",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 795[5] § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 795[5] § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 80",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 797 § 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 797 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 80",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 797 § 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 797 § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 80",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 797 § 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 797 § 3"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 81",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 797[1];",
+     "status": "ok",
+     "target": "art. 797[1]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 798[1]",
+     "ref": "Art. 2 pkt 82",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 798 dodaje się art. 798[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 83",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 799 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 799 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 84",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 801 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 801"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 801[1], art. 801[2]",
+     "ref": "Art. 2 pkt 85",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 801 dodaje się art. 801[1] i art. 801[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 804[1]",
+     "ref": "Art. 2 pkt 86",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 804 dodaje się art. 804[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 87",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 823;",
+     "status": "ok",
+     "target": "art. 823"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 88 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 824 § 1 pkt 3"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 2 pkt 88 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 1 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 824 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 2 pkt 88 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 824"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 89",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 827 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 827 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 90",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 840 w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 840 § 1 pkt 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 91",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 843 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 843 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 92",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 847 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 847 § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 93 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 855 § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 2 pkt 93 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 855"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 94",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 864 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 864 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 95 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 866[2] § 3"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 2 pkt 95 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 866[2]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "polecenie: ['§ 1[1]-1[4]'], treść: ['§ 1[1]', '§ 1[2]', '§ 1[3]', '§ 1[4]']",
+     "ref": "Art. 2 pkt 96 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1]-1[4] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 867"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 96 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 867 § 3"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 97 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 867[1] § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 2 pkt 97 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 867[1]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 867[3]",
+     "ref": "Art. 2 pkt 98",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 867[2] dodaje się art. 867[3] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 99",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 868 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 868"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 100",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 871 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 871"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 101",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 872 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 872 § 3"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 882[1]",
+     "ref": "Art. 2 pkt 103",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 882 dodaje się art. 882[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 104 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 889 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 104 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 889 § 3"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 2 pkt 105",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 889[1] dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 889[1]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 2 pkt 105",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 889[1] dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 889[1]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 106",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 890 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 890 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 107",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 891 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 891"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 108",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 891[1] § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 891[1] § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 109",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 892 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 892"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 110 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 893[1] § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 110 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 893[1] § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 110 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 893[1] § 3"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 110 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 893[1] § 4"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 4[1], § 4[2]",
+     "ref": "Art. 2 pkt 110 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4 dodaje się § 4[1] i 4[2] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 893[1]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 111",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 893[2] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 893[2]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 893[2a]",
+     "ref": "Art. 2 pkt 112",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 893[2] dodaje się art. 893[2a] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 113",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 893[4] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 893[4]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 114",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 896 w § 1 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 896 § 1 pkt 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 2 pkt 114",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 896 w § 1 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 896 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 902[2]",
+     "ref": "Art. 2 pkt 115",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 902[1] dodaje się art. 902[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 116",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 910 w § 1 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 910 § 1 pkt 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 2 pkt 116",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 910 w § 1 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 910 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 5[1]",
+     "ref": "Art. 2 pkt 117 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5 dodaje się § 5[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 911[8]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 117 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 911[8] § 6"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 118",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 920[2];",
+     "status": "ok",
+     "target": "art. 920[2]"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 119",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 947 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 947 § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 2 pkt 120",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 948 po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 948"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 121",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 967 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 967"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 122",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 968 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 968 § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 123",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 972 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 972"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 124",
+     "rule": "uchylenie",
+     "source_text": "w art. 985 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 985 § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 125",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 986 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 986"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 2 pkt 126",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1024 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1024"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 127",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1027 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1027 § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 128",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1035 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1035"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 129",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1037 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1037 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 129",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1037 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1037 § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 130",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1040 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1040 § 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 1040[1]",
+     "ref": "Art. 2 pkt 131",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1040 dodaje się art. 1040[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 132",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1064 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1064"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 133",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1081 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1081 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 134 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 1086 § 3"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 134 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1086 § 5"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 1153[23] (szukano: art. 1153[23] § 2)",
+     "ref": "Art. 2 pkt 135",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1153[23] § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 1153[23] § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 5,
+   "ok": 28,
+   "ops": 33,
+   "patched_by": [
+    {
+     "eli": "DU/2016/394",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2016/615",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2016/1358",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 8 w § 1 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 8 § 1 pkt 8"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 § 4"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 4a",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4 dodaje się § 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 62 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 62a, art. 62b, art. 62c, art. 62d, art. 62e, art. 62f; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 62 dodaje się art. 62a-62f w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 63 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 63a; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 63 dodaje się art. 63a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 3 pkt 7 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 64"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5-7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 64 § 5"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5-7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 64 § 6"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5-7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 64 § 7"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64c § 4"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64c § 9"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 11a",
+     "ref": "Art. 3 pkt 8 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 11 dodaje się § 11a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 64c"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 4c, § 4d",
+     "ref": "Art. 3 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 64e po § 4b dodaje się § 4c i 4d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 64e"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 3 pkt 10 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 67"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b, § 2c",
+     "ref": "Art. 3 pkt 10 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a-2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 67"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 69a; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 69 dodaje się art. 69a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 12",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 70a i art. 70b;",
+     "status": "ok",
+     "target": "art. 70a"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 12",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 70a i art. 70b;",
+     "status": "ok",
+     "target": "art. 70b"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 13",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 73;",
+     "status": "ok",
+     "target": "art. 73"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 79 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 79 § 5"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 80 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80 § 1"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 16",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 82;",
+     "status": "ok",
+     "target": "art. 82"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 86b; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 86a dodaje się art. 86b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 87 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 89a; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 89 dodaje się art. 89a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 20",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 94c;",
+     "status": "ok",
+     "target": "art. 94c"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 21",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 96e;",
+     "status": "ok",
+     "target": "art. 96e"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 22",
+     "rule": "uchylenie",
+     "source_text": "w art. 96h uchyla się § 5;",
+     "status": "ok",
+     "target": "art. 96h § 5"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 115a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115a"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 168c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 168c"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 168d § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 168d § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2016/394",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2016/615",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2016/1358",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 9 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 76 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 76"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 299 w § 3 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1311",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

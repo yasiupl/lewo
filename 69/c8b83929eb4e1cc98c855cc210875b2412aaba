@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/2010/857": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 1,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2015/1932",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 37 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 2"
+    },
+    {
+     "effective": "2016-09-08",
+     "kind": "insert_unit",
+     "message": "ust. 3, ust. 4, ust. 5, ust. 6 już istniały – nadpisano",
+     "ref": "Art. 1 pkt 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 82 dodaje się ust. 3-6 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 82"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1321",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

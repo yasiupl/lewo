@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2016-09-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 29 w ust. 1 po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 29 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/823",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

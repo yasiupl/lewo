@@ -1,0 +1,185 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 14,
+   "ops": 16,
+   "patched_by": [
+    {
+     "eli": "DU/2016/1997",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-10-09",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 345 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 6 w ust. 1 w pkt 16 kropkę zastępuje się średnikiem i dodaje się pkt 17 i 18 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 16"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "insert_unit",
+     "message": "dodano pkt 17, pkt 18",
+     "ref": "Art. 345 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 w pkt 16 kropkę zastępuje się średnikiem i dodaje się pkt 17 i 18 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 3 (szukano: art. 11 ust. 8 pkt 3)",
+     "ref": "Art. 345 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 11 w ust. 8 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 11 ust. 8 pkt 3"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 11 ust. 8 pkt 3",
+     "ref": "Art. 345 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 11 w ust. 8 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 11 ust. 8"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 345 pkt 3 lit. a tiret pierwsze podwójne tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 8 lit. c"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "insert_unit",
+     "message": "dodano lit. d",
+     "ref": "Art. 345 pkt 3 lit. a tiret pierwsze podwójne tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się lit. d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 8"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 345 pkt 3 lit. a tiret pierwsze podwójne tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 22 kropkę zastępuje się średnikiem i dodaje się pkt 23 i 24 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 22"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "insert_unit",
+     "message": "dodano pkt 23, pkt 24",
+     "ref": "Art. 345 pkt 3 lit. a tiret pierwsze podwójne tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 22 kropkę zastępuje się średnikiem i dodaje się pkt 23 i 24 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9a",
+     "ref": "Art. 345 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 9 dodaje się ust. 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1ha",
+     "ref": "Art. 345 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 po ust. 1h dodaje się ust. 1ha w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 345 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 10 lit. e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 10 lit. e"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 345 pkt 5 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 68,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 68"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 345 pkt 5 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 70 kropkę zastępuje się średnikiem i dodaje się pkt 71 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 70"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "insert_unit",
+     "message": "dodano pkt 71",
+     "ref": "Art. 345 pkt 5 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 70 kropkę zastępuje się średnikiem i dodaje się pkt 71 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 345 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 17 w ust. 1 w pkt 55 kropkę zastępuje się średnikiem i dodaje się pkt 56 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 55"
+    },
+    {
+     "effective": "2016-10-09",
+     "kind": "insert_unit",
+     "message": "dodano pkt 56",
+     "ref": "Art. 345 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 w pkt 55 kropkę zastępuje się średnikiem i dodaje się pkt 56 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/996",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

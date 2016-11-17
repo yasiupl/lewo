@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2016-11-18",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 18 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 57 w ust. 2 w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 57 ust. 2 pkt 13"
+    },
+    {
+     "effective": "2016-11-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14",
+     "ref": "Art. 18 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 57 w ust. 2 w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 57 ust. 2"
+    },
+    {
+     "effective": "2016-11-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 18 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 146 ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 146 ust. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/1860",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

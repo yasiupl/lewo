@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2016-11-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 66 w ust. 1 pkt 22 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66 ust. 1 pkt 22"
+    },
+    {
+     "effective": "2016-11-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 75 ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 ust. 7"
+    },
+    {
+     "effective": "2016-11-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 85 ust. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 85 ust. 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/1807",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

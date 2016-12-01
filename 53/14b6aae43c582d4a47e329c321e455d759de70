@@ -1,0 +1,213 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2016/2255",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2017/379",
+     "failed": [
+      "Art. 1 pkt 4 lit. g: insert_unit art. 83",
+      "Art. 1 pkt 4 lit. l: insert_unit art. 83"
+     ],
+     "ok": 31,
+     "ops": 33
+    },
+    {
+     "eli": "DU/2017/1537",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1926",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/2409",
+     "failed": [],
+     "ok": 17,
+     "ops": 17
+    },
+    {
+     "eli": "DU/2018/2354",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-12-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1a pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1a pkt 1"
+    },
+    {
+     "effective": "2016-12-02",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 4 pkt 11 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 6 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67c § 6"
+    },
+    {
+     "effective": "2016-12-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 67c § 8"
+    },
+    {
+     "effective": "2016-12-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 67c § 9"
+    },
+    {
+     "effective": "2016-12-02",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 4 pkt 11 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 14 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67c § 14"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 5,
+     "refs": [
+      "Art. 150"
+     ],
+     "target": "ustawie z dnia 10 września 2015 r. o zmianie ustawy - Ordynacja podatkowa oraz niektórych innych ustaw (Dz. U. poz. 1649, 2183 i 2184 oraz z 2016 r. poz. 846)"
+    }
+   ],
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2016/2255",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2017/379",
+     "failed": [
+      "Art. 1 pkt 4 lit. g: insert_unit art. 83",
+      "Art. 1 pkt 4 lit. l: insert_unit art. 83"
+     ],
+     "ok": 31,
+     "ops": 33
+    },
+    {
+     "eli": "DU/2017/1537",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1926",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/2409",
+     "failed": [],
+     "ok": 17,
+     "ops": 17
+    },
+    {
+     "eli": "DU/2018/2354",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2016-12-02",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 38 pkt 39 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "wyrazy „izby skarbowej” zastępuje się wyrazami „izby administracji skarbowej”,",
+     "status": "ok",
+     "target": "art. 130 § 1"
+    },
+    {
+     "effective": "2016-12-02",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 65 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 283 § 1 pkt 1"
+    },
+    {
+     "effective": "2016-12-02",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 38 pkt 76 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "wyrazy „pracowników izb skarbowych” zastępuje się wyrazami „pracowników izb administracji skarbowej”,",
+     "status": "ok",
+     "target": "art. 305c § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 130 § 1",
+     "reason": "brak formuły dla: 'wyraz \\x000\\x00 zastępuje się wyrazami \\x001\\x00, pracownik” oraz wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00'",
+     "ref": "Art. 38 pkt 39 lit. a tiret pierwsze",
+     "text": "wyraz „Pracownik” zastępuje się wyrazami „Funkcjonariusz Służby Celno-Skarbowej, zwany dalej „funkcjonariuszem”, pracownik” oraz wyrazy „funkcjonariusz celny lub pracownik urzędu celnego, izby celnej” zastępuje się wyrazami „Krajowej Informacji Skarbowej”,"
+    },
+    {
+     "context": "art. 305c § 3",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00 oraz wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00'",
+     "ref": "Art. 38 pkt 76 lit. b tiret pierwsze",
+     "text": "wyrazy „Minister właściwy do spraw finansów publicznych” zastępuje się wyrazami „Szef Krajowej Administracji Skarbowej” oraz wyrazy „i urzędów kontroli skarbowej” zastępuje się wyrazami „lub funkcjonariuszy”,"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2016/1948",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

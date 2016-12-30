@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2016-12-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 47e",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 47d dodaje się pkt 47e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/2048",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

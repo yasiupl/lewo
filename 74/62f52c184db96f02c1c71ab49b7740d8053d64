@@ -1,0 +1,245 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 106 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 88 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 88"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 106 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 180 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 180 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/679": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 107 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 3a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3c",
+     "ref": "Art. 107 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3b dodaje się pkt 3c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 107 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 6 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 110",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 298 w pkt 6b wyrazy „Prokuratorii Generalnej Skarbu Państwa” zastępuje się wyrazami „Prokuratorii Generalnej Rzeczypospolitej Polskiej”.",
+     "status": "ok",
+     "target": "art. 298 pkt 6b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/714": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 119",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 36 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 36"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/177": {
+   "conflict": 6,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 11,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 120 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 75 w § 2 w pkt 3 i w art. 76 w § 1-3 wyrazy „, starszego radcy i radcy Prokuratorii Generalnej Skarbu Państwa” zastępuje się wyrazami „i radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej”;",
+     "status": "ok",
+     "target": "art. 75 § 2 pkt 3"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „, starszego radcy i radcy Prokuratorii Generalnej Skarbu Państwa” w art. 76 § 1",
+     "ref": "Art. 120 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 75 w § 2 w pkt 3 i w art. 76 w § 1-3 wyrazy „, starszego radcy i radcy Prokuratorii Generalnej Skarbu Państwa” zastępuje się wyrazami „i radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej”;",
+     "status": "conflict",
+     "target": "art. 76 § 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „, starszego radcy i radcy Prokuratorii Generalnej Skarbu Państwa” w art. 76 § 2",
+     "ref": "Art. 120 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 75 w § 2 w pkt 3 i w art. 76 w § 1-3 wyrazy „, starszego radcy i radcy Prokuratorii Generalnej Skarbu Państwa” zastępuje się wyrazami „i radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej”;",
+     "status": "conflict",
+     "target": "art. 76 § 2"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „, starszego radcy i radcy Prokuratorii Generalnej Skarbu Państwa” w art. 76 § 3",
+     "ref": "Art. 120 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 75 w § 2 w pkt 3 i w art. 76 w § 1-3 wyrazy „, starszego radcy i radcy Prokuratorii Generalnej Skarbu Państwa” zastępuje się wyrazami „i radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej”;",
+     "status": "conflict",
+     "target": "art. 76 § 3"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 120 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 83 § 3"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 120 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 6 wyrazy „Skarbu Państwa” zastępuje się wyrazami „Rzeczypospolitej Polskiej”;",
+     "status": "ok",
+     "target": "art. 83 § 6"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „, starszego radcy lub radcy Prokuratorii Generalnej Skarbu Państwa” w art. 88 § 1",
+     "ref": "Art. 120 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 88 w § 1, 2 i 6 wyrazy „, starszego radcy lub radcy Prokuratorii Generalnej Skarbu Państwa” zastępuje się wyrazami „radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej”;",
+     "status": "conflict",
+     "target": "art. 88 § 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „, starszego radcy lub radcy Prokuratorii Generalnej Skarbu Państwa” w art. 88 § 2",
+     "ref": "Art. 120 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 88 w § 1, 2 i 6 wyrazy „, starszego radcy lub radcy Prokuratorii Generalnej Skarbu Państwa” zastępuje się wyrazami „radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej”;",
+     "status": "conflict",
+     "target": "art. 88 § 2"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „, starszego radcy lub radcy Prokuratorii Generalnej Skarbu Państwa” w art. 88 § 6",
+     "ref": "Art. 120 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 88 w § 1, 2 i 6 wyrazy „, starszego radcy lub radcy Prokuratorii Generalnej Skarbu Państwa” zastępuje się wyrazami „radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej”;",
+     "status": "conflict",
+     "target": "art. 88 § 6"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 120 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 89 wyrazy „Skarbu Państwa” zastępuje się wyrazami „Rzeczypospolitej Polskiej”;",
+     "status": "ok",
+     "target": "art. 89"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 120 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 119 w § 2 wyrazy „w Prokuratorii Generalnej Skarbu Państwa na stanowisku: prezesa, wiceprezesa, starszego radcy lub radcy Prokuratorii Generalnej Skarbu Państwa” zastępuje się wyrazami „w Prokuratorii Generalnej Rzeczypospolitej Polskiej na stanowisku: Prezesa, wiceprezesa, radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej”;",
+     "status": "ok",
+     "target": "art. 119 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Rozdział 11 | Przepis epizodyczny'",
+     "ref": "Art. 120 pkt 6",
+     "text": "art. 159 otrzymuje brzmienie: Rozdział 11 | Przepis epizodyczny"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2016/2261",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

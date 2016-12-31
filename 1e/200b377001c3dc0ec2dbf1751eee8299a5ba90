@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2180 (chpt_2-arti_6-pass_1f)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 6 ust. 1f"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2180 (chpt_2-arti_15-pass_1a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 15 ust. 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2016/2180",
+ "kind": "future",
+ "parser": "0.2.0"
+}

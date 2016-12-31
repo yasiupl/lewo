@@ -1,0 +1,361 @@
+{
+ "acts": {
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 22,
+   "ops": 30,
+   "patched_by": [
+    {
+     "eli": "DU/2016/65",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2016/652",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2016/580",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    },
+    {
+     "eli": "DU/2016/832",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2016/1579",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2016/2020",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2017/1524",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 18 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 3"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "ust. 3 już istniały – nadpisano",
+     "ref": "Art. 13 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 19"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 3"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 6"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 13 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a-6d w brzmieniu:",
+     "status": "skip",
+     "target": "art. 24"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 13 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "w ust. 7 uchyla się pkt 1;",
+     "status": "skip",
+     "target": "art. 24 ust. 7 pkt 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 5 lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 25 pkt 5 lit. a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 5 lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 25 pkt 5 lit. b"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 9-11 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 25 pkt 9"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 9-11 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 25 pkt 10"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 9-11 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 25 pkt 11"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 5 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 pkt 13"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 13 pkt 5 lit. d",
+     "rule": "uchylenie",
+     "source_text": "w pkt 14 uchyla się lit. b;",
+     "status": "skip",
+     "target": "art. 25 pkt 14 lit. b"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. ba",
+     "ref": "Art. 13 pkt 6 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po lit. b dodaje się lit. ba w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 pkt 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 6 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. j-l otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 26 pkt 1 lit. j"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. ba",
+     "ref": "Art. 13 pkt 6 lit. b tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po lit. b dodaje się lit. ba w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 pkt 2"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 6 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. k-m otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 26 pkt 2 lit. k"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 7 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 27 pkt 4 lit. a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 7 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 27 pkt 4 lit. b"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. ba",
+     "ref": "Art. 13 pkt 7 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po lit. b dodaje się lit. ba w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27 pkt 4"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 13 pkt 7 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 5-7;",
+     "status": "skip",
+     "target": "art. 27 pkt 5"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 13 pkt 7 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 5-7;",
+     "status": "skip",
+     "target": "art. 27 pkt 6"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 13 pkt 7 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 5-7;",
+     "status": "skip",
+     "target": "art. 27 pkt 7"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "art. 32a już istniały – nadpisano",
+     "ref": "Art. 13 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 32 dodaje się art. 32a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 13 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 9 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 2"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 9 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 8"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 9 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 9"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 36 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 36"
+    }
+   ],
+   "skip": 6,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1991",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

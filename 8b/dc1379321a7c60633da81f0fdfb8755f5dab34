@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "jednostka dodana w t.j. DU/2016/476 (chpt_3-arti_12-pass_1-pint_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 12 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2016/476",
+ "kind": "future",
+ "parser": "0.2.0"
+}

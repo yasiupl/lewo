@@ -1,0 +1,817 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 97,
+   "ops": 100,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 6a",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_1-arti_2-pass_1-pint_6a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_1-arti_3-pass_2b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 3 ust. 2b"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_1-arti_3-pass_2b-pint_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 3 ust. 2b pkt 3"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_1-arti_3-pass_2b-pint_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 3 ust. 2b pkt 4"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_1-arti_3-pass_2b-pint_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "skip",
+     "target": "art. 3 ust. 2b"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_1-arti_3-pass_2b-pint_6)",
+     "rule": "brzmienie_odroczone",
+     "status": "skip",
+     "target": "art. 3 ust. 2b"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_1-arti_3-pass_2b-pint_7)",
+     "rule": "brzmienie_odroczone",
+     "status": "skip",
+     "target": "art. 3 ust. 2b"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 2c",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_1-arti_3-pass_2c)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 2d",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_1-arti_3-pass_2d)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_1-arti_5a-pint_26)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 5a pkt 26"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_1-arti_5a-pint_28-lett_a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 5a pkt 28 lit. a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_1-arti_6-pass_4-pint_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 6 ust. 4 pkt 3"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_1-arti_6-pass_8)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 6 ust. 8"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_1-arti_6-pass_9)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 6 ust. 9"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_2-arti_14-pass_1p)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 14 ust. 1p"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_2-arti_17-pass_1-pint_9)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 9"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_2-arti_17-pass_1a-pint_2a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 17 ust. 1a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_2-arti_17-pass_1a-pint_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 17 ust. 1a pkt 4"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_2-arti_17-pass_1a-pint_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 17 ust. 1a pkt 5"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1e",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_2-arti_17-pass_1e)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_2-arti_17-pass_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 17 ust. 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_2-arti_20-pass_1c)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 20 ust. 1c"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_2-arti_20-pass_1d)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 20 ust. 1d"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_2-arti_20-pass_1e)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 20 ust. 1e"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 8b",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_3-arti_21-pass_1-pint_8b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 71a",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_3-arti_21-pass_1-pint_71a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_3-arti_21-pass_1-pint_101)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 101"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_3-arti_21-pass_1-pint_109)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 109"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_3-arti_21-pass_1-pint_129)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 129"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 15a",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_3-arti_21-pass_15a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 15b",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_3-arti_21-pass_15b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 36",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_3-arti_21-pass_36)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_4-arti_22-pass_1e-pint_2-lett_a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 22 ust. 1e pkt 2 lit. a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_4-arti_22-pass_1e-pint_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 22 ust. 1e pkt 5"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_4-arti_22-pass_1f-pint_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 22 ust. 1f pkt 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_4-arti_22-pass_1f-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 22 ust. 1f pkt 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_4-arti_22-pass_1o)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 22 ust. 1o"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_4-arti_22-pass_7f)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 22 ust. 7f"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_4-arti_22n-pass_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 22n ust. 5"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 22p",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_4-arti_22p)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 8e",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_24-pass_8e)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 19",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_24-pass_19)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 20",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_24-pass_20)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_5-arti_24a-pass_1a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 24a ust. 1a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_5-arti_25-pass_5a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25 ust. 5a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a ust. 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_1a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_1b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1c",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_1c)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1d",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_1d)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1e",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_1e)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1f",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_1f)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1g",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_1g)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a ust. 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_2a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a ust. 2a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 2b",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_2b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 2c",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_2c)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 2d",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_2d)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 2e",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_2e)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 2f",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_2f)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 2g",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_2g)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 2h",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_2h)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 2i",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_2i)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a ust. 3"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_3a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a ust. 3a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 3d",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_3d)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a ust. 4"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_4a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a ust. 5"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_7)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 8",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_5-arti_25a-pass_8)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_6-arti_26-pass_1-pint_9-lett_c)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 26 ust. 1 pkt 9 lit. c"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_6-arti_26e-pass_2-pint_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 26e ust. 2 pkt 4"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_6-arti_26e-pass_2-pint_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 26e ust. 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_6-arti_26e-pass_7)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 26e ust. 7"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_6-arti_26e-pass_8)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 26e ust. 8"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 9",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_6-arti_26e-pass_9)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 26e"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 26ea",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_6-arti_26ea)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_6-arti_26f)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 26f"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_6-arti_26g)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 26g"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_6-arti_27-pass_1a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 27"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_6-arti_27-pass_1b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 27"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1c",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_6-arti_27-pass_1c)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 27"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1d",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_6-arti_27-pass_1d)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 27"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_6-arti_30b-pass_2-pint_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 30b ust. 2 pkt 5"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_6-arti_30d-pass_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 30d ust. 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_6-arti_30f-pass_3-pint_3-lett_c)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 30f ust. 3 pkt 3 lit. c"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_7-arti_32-pass_1a-pint_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 32 ust. 1a pkt 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1e",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_7-arti_32-pass_1e)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 32"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_7-arti_33-pass_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 33 ust. 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_7-arti_34-pass_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 34 ust. 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_7-arti_35-pass_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 35 ust. 3"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_7-arti_42e-pass_3-pint_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 42e ust. 3 pkt 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_7-arti_44-pass_3-pint_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 44 ust. 3 pkt 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_7-arti_44-pass_3g-pint_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 44 ust. 3g pkt 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_7-arti_44-pass_6b-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 44 ust. 6b pkt 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/2032 (chpt_7-arti_44-pass_7c-pint_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 44 ust. 7c pkt 5"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 9",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_8-arti_45-pass_9)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 10",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_8-arti_45-pass_10)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 11",
+     "ref": "jednostka dodana w t.j. DU/2016/2032 (chpt_8-arti_45-pass_11)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 45"
+    }
+   ],
+   "skip": 3,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2016/2032",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,289 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 6,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2016/1948",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "pkt 6a już istniały – nadpisano",
+     "ref": "Art. 16 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 po pkt 6 dodaje się pkt 6a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 6 ust. 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 8"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 6 ust. 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 9"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 ust. 1p otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 1p"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22 ust. 7f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 7f"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22n ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22n ust. 5"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 24a ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2016/1948",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 17 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 17 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9 ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 1a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 ust. 3m otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 3m"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 ust. 4l otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 4l"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16g ust. 20 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16g ust. 20"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2016/1948",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 19 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 6 ust. 1f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 1f"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 19 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2016/1948",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 83 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 83 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 83 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 83 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 83 ust. 1 pkt 12"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 17 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 83 ust. 1 pkt 17"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/1206",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

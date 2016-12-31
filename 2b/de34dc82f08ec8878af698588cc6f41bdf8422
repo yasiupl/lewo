@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "art. 22p już istniały – nadpisano",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 22o dodaje się art. 22p w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "art. 15d już istniały – nadpisano",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 15c dodaje się art. 15d w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/780",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

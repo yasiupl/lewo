@@ -1,0 +1,46 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 4",
+     "reason": "brak formuły dla: 'kropkę zastępuje się przecinkiem, dodaje się wyraz \\x000\\x00'",
+     "ref": "Art. 20 pkt 1 lit. a",
+     "text": "w ust. 1 w pkt 7 kropkę zastępuje się przecinkiem, dodaje się wyraz „lub” i dodaje się pkt 8 w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'załącznik nr 3 do ustawy otrzymuje brzmienie określone w załączniku do niniejszej ustawy'",
+     "ref": "Art. 20 pkt 2",
+     "text": "załącznik nr 3 do ustawy otrzymuje brzmienie określone w załączniku do niniejszej ustawy."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2016/1860",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

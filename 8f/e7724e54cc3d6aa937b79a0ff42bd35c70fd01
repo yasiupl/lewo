@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 53 § 36 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 36"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 16 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 125 w § 1 wyrazy „art. 334 § 5” zastępuje się wyrazami „art. 334 § 3”.",
+     "status": "ok",
+     "target": "art. 125 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/2138",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

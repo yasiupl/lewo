@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 110",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 298 w pkt 6b wyrazy „Prokuratorii Generalnej Skarbu Państwa” zastępuje się wyrazami „Prokuratorii Generalnej Rzeczypospolitej Polskiej”.",
+     "status": "ok",
+     "target": "art. 298 pkt 6b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/2261",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

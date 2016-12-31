@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2015/1916": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „Główny Inspektor Sanitarny Ministerstwa Spraw Wewnętrznych” w art. 5 ust. 1",
+     "ref": "Art. 17",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 5 w ust. 1 oraz w art. 7 w ust. 1 w pkt 9 użyte w różnych przypadkach wyrazy „Główny Inspektor Sanitarny Ministerstwa Spraw Wewnętrznych” zastępuje się użytymi w odpowiednich przypadkach wyrazami „Główny Inspektor Sanitarny Ministerstwa Spraw Wewnętrznych i Administracji”.",
+     "status": "conflict",
+     "target": "art. 5 ust. 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „Główny Inspektor Sanitarny Ministerstwa Spraw Wewnętrznych” w art. 7 ust. 1 pkt 9",
+     "ref": "Art. 17",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 5 w ust. 1 oraz w art. 7 w ust. 1 w pkt 9 użyte w różnych przypadkach wyrazy „Główny Inspektor Sanitarny Ministerstwa Spraw Wewnętrznych” zastępuje się użytymi w odpowiednich przypadkach wyrazami „Główny Inspektor Sanitarny Ministerstwa Spraw Wewnętrznych i Administracji”.",
+     "status": "conflict",
+     "target": "art. 7 ust. 1 pkt 9"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/2003",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

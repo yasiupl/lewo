@@ -1,0 +1,143 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2017/1566",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14a § 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1b",
+     "ref": "Art. 8 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1a dodaje się § 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14e w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14e § 1 pkt 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 8 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14i po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14i"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5, § 6, § 7",
+     "ref": "Art. 8 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14n dodaje się § 4-7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14n"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 8 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 54 w § 3 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 54 § 3"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 165c",
+     "ref": "Art. 8 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 165b dodaje się art. 165c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2017/1566",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 4 pkt 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 10 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 6"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1k",
+     "ref": "Art. 10 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 po ust. 1j dodaje się ust. 1k w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/2255",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

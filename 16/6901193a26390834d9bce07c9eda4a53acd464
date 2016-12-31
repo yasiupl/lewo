@@ -1,0 +1,337 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 3,
+   "ok": 5,
+   "ops": 15,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 ust. 5a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 5a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25a ust. 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "ust. 1a, ust. 1b, ust. 1c, ust. 1d, ust. 1e, ust. 1f, ust. 1g już istniały – nadpisano",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a-1g w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 25a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2 i 2a,",
+     "status": "skip",
+     "target": "art. 25a ust. 2"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2 i 2a,",
+     "status": "skip",
+     "target": "art. 25a ust. 2a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "ust. 2b, ust. 2c, ust. 2d, ust. 2e, ust. 2f, ust. 2g, ust. 2h, ust. 2i już istniały – nadpisano",
+     "ref": "Art. 1 pkt 4 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2a dodaje się ust. 2b-2i w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 25a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 4 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3 i 3a,",
+     "status": "skip",
+     "target": "art. 25a ust. 3"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 4 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3 i 3a,",
+     "status": "skip",
+     "target": "art. 25a ust. 3a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 4 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3c dodaje się ust. 3d w brzmieniu:",
+     "status": "skip",
+     "target": "art. 25a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25a ust. 4"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 4 lit. h",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 25a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25a ust. 5"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "ust. 7, ust. 8 już istniały – nadpisano",
+     "ref": "Art. 1 pkt 4 lit. j",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 7 i 8 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 25a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30d ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30d ust. 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 45 dodaje się ust. 9-11 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 45"
+    }
+   ],
+   "skip": 7,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 14,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9a ust. 1"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust.1a-1g w brzmieniu:",
+     "status": "skip",
+     "target": "art. 9a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 2 pkt 1 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2 i 2a,",
+     "status": "skip",
+     "target": "art. 9a ust. 2"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 2 pkt 1 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2 i 2a,",
+     "status": "skip",
+     "target": "art. 9a ust. 2a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 1 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2a dodaje się ust. 2b-2i w brzmieniu:",
+     "status": "skip",
+     "target": "art. 9a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 2 pkt 1 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3 i 3a,",
+     "status": "skip",
+     "target": "art. 9a ust. 3"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 2 pkt 1 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3 i 3a,",
+     "status": "skip",
+     "target": "art. 9a ust. 3a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 1 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3c dodaje się ust. 3d w brzmieniu:",
+     "status": "skip",
+     "target": "art. 9a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9a ust. 4"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 1 lit. h",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 9a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9a ust. 5"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 1 lit. j",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 7 i 8 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 9a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11 ust. 5a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 5a"
+    },
+    {
+     "effective": "2017-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 19 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 4"
+    }
+   ],
+   "skip": 9,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 82 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 82"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1932",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

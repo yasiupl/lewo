@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1997/679": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2017-01-06",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 3"
+    },
+    {
+     "effective": "2017-01-06",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a i 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/177": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2017-01-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 § 1"
+    },
+    {
+     "effective": "2017-01-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 § 4"
+    },
+    {
+     "effective": "2017-01-06",
+     "kind": "insert_unit",
+     "message": "dodano § 7a",
+     "ref": "Art. 7 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 104 po § 7 dodaje się § 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 104"
+    },
+    {
+     "effective": "2017-01-06",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 7 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 148 dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 148"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/2103",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

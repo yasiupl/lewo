@@ -1,0 +1,75 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2017-01-10",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 48 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1194 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1194"
+    },
+    {
+     "effective": "2017-01-10",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 48 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 1206 w § 2 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1206 § 2 pkt 2"
+    },
+    {
+     "effective": "2017-01-10",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 48 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1206 w § 2 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1206 § 2"
+    },
+    {
+     "effective": "2017-01-10",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 48 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 1214 w § 3 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1214 § 3 pkt 2"
+    },
+    {
+     "effective": "2017-01-10",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 48 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1214 w § 3 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1214 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się art. 1164[1]wbrzmieniu: \\x000\\x00'",
+     "ref": "Art. 48 pkt 1",
+     "text": "po art. 1164 dodaje się art. 1164[1]wbrzmieniu: „Art. 1164[1]. § 1. Zapis na sąd polubowny obejmujący spory wynikające z umów, których stroną jest konsument, może być sporządzony tylko po powstaniu sporu i wymaga zachowania formy pisemnej. Przepisu art. 1162 § 2 nie stosuje się. § 2. W zapisie na sąd polubowny, o którym mowa w § 1, należy także wskazać pod rygorem nieważności, że stronom znane są skutki zapisu na sąd polubowny, w szczególności co do mocy prawnej wyroku sądu polubownego lub ugody przed nim zawartej na równi z wyrokiem sądu lub ugodą zawartą przed sądem po ich uznaniu przez sąd lub po stwierdzeniu przez sąd ich wykonalności.”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2016/1823",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

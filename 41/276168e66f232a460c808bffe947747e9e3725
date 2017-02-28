@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/476 (chpt_2-arti_5-pass_2b-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 5 ust. 2b pkt 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2016/476 (chpt_2-arti_5-pass_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 5 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2016/476",
+ "kind": "future",
+ "parser": "0.2.0"
+}

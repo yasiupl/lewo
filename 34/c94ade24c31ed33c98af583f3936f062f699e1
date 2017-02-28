@@ -1,0 +1,5735 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 21,
+   "ops": 21,
+   "patched_by": [
+    {
+     "eli": "DU/2016/2255",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2017/379",
+     "failed": [
+      "Art. 1 pkt 4 lit. g: insert_unit art. 83",
+      "Art. 1 pkt 4 lit. l: insert_unit art. 83"
+     ],
+     "ok": 31,
+     "ops": 33
+    },
+    {
+     "eli": "DU/2017/1537",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1926",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/2409",
+     "failed": [],
+     "ok": 17,
+     "ops": 17
+    },
+    {
+     "eli": "DU/2018/2354",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 § 1 pkt 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a, pkt 4b",
+     "ref": "Art. 4 pkt 2 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4 dodaje się pkt 4a i 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 4 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie trzecie",
+     "ref": "Art. 4 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 zdanie trzecie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 § 1b"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 4 pkt 3 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "w art. 19 uchyla się § 5;",
+     "status": "ok",
+     "target": "art. 19 § 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 5 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3a;",
+     "status": "ok",
+     "target": "art. 23 § 3a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 63 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63 § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 63a § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63a § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 4 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 64c w § 4d zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64c § 4d"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 66 w § 4 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66 § 4 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67c § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 67c § 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 67c § 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 11-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 67c § 11"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 11-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 67c § 12"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 11-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 67c § 13"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 13",
+     "rule": "uchylenie",
+     "source_text": "w art. 155a uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 155a § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 168e § 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 168e § 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 13,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 23,
+   "patched_by": [
+    {
+     "eli": "DU/2016/2255",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2017/379",
+     "failed": [
+      "Art. 1 pkt 4 lit. g: insert_unit art. 83",
+      "Art. 1 pkt 4 lit. l: insert_unit art. 83"
+     ],
+     "ok": 31,
+     "ops": 33
+    },
+    {
+     "eli": "DU/2017/1537",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1926",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/2409",
+     "failed": [],
+     "ok": 17,
+     "ops": 17
+    },
+    {
+     "eli": "DU/2018/2354",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono form wyrazów „lub organ kontroli skarbowej” w art. 6 ust. 13",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 6 w ust. 13, w art. 19 w ust. 1 i 4, w art. 25a w ust. 4 i 4a, w art. 25b w ust. 1 w pkt 2, w art. 26 w ust. 7c, w art. 27f w ust. 5, w art. 30f w ust. 12 w pkt 3 i w ust. 16, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 6 ust. 13"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono form wyrazów „lub organ kontroli skarbowej” w art. 19 ust. 1",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 6 w ust. 13, w art. 19 w ust. 1 i 4, w art. 25a w ust. 4 i 4a, w art. 25b w ust. 1 w pkt 2, w art. 26 w ust. 7c, w art. 27f w ust. 5, w art. 30f w ust. 12 w pkt 3 i w ust. 16, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 19 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono form wyrazów „lub organ kontroli skarbowej” w art. 19 ust. 4",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 6 w ust. 13, w art. 19 w ust. 1 i 4, w art. 25a w ust. 4 i 4a, w art. 25b w ust. 1 w pkt 2, w art. 26 w ust. 7c, w art. 27f w ust. 5, w art. 30f w ust. 12 w pkt 3 i w ust. 16, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 19 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono form wyrazów „lub organ kontroli skarbowej” w art. 25a ust. 4",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 6 w ust. 13, w art. 19 w ust. 1 i 4, w art. 25a w ust. 4 i 4a, w art. 25b w ust. 1 w pkt 2, w art. 26 w ust. 7c, w art. 27f w ust. 5, w art. 30f w ust. 12 w pkt 3 i w ust. 16, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 25a ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono form wyrazów „lub organ kontroli skarbowej” w art. 25a ust. 4a",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 6 w ust. 13, w art. 19 w ust. 1 i 4, w art. 25a w ust. 4 i 4a, w art. 25b w ust. 1 w pkt 2, w art. 26 w ust. 7c, w art. 27f w ust. 5, w art. 30f w ust. 12 w pkt 3 i w ust. 16, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 25a ust. 4a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono form wyrazów „lub organ kontroli skarbowej” w art. 25b ust. 1 pkt 2",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 6 w ust. 13, w art. 19 w ust. 1 i 4, w art. 25a w ust. 4 i 4a, w art. 25b w ust. 1 w pkt 2, w art. 26 w ust. 7c, w art. 27f w ust. 5, w art. 30f w ust. 12 w pkt 3 i w ust. 16, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 25b ust. 1 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono form wyrazów „lub organ kontroli skarbowej” w art. 26 ust. 7c",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 6 w ust. 13, w art. 19 w ust. 1 i 4, w art. 25a w ust. 4 i 4a, w art. 25b w ust. 1 w pkt 2, w art. 26 w ust. 7c, w art. 27f w ust. 5, w art. 30f w ust. 12 w pkt 3 i w ust. 16, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 26 ust. 7c"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono form wyrazów „lub organ kontroli skarbowej” w art. 27f ust. 5",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 6 w ust. 13, w art. 19 w ust. 1 i 4, w art. 25a w ust. 4 i 4a, w art. 25b w ust. 1 w pkt 2, w art. 26 w ust. 7c, w art. 27f w ust. 5, w art. 30f w ust. 12 w pkt 3 i w ust. 16, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 27f ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono form wyrazów „lub organ kontroli skarbowej” w art. 30f ust. 12 pkt 3",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 6 w ust. 13, w art. 19 w ust. 1 i 4, w art. 25a w ust. 4 i 4a, w art. 25b w ust. 1 w pkt 2, w art. 26 w ust. 7c, w art. 27f w ust. 5, w art. 30f w ust. 12 w pkt 3 i w ust. 16, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 30f ust. 12 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono form wyrazów „lub organ kontroli skarbowej” w art. 30f ust. 16",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 6 w ust. 13, w art. 19 w ust. 1 i 4, w art. 25a w ust. 4 i 4a, w art. 25b w ust. 1 w pkt 2, w art. 26 w ust. 7c, w art. 27f w ust. 5, w art. 30f w ust. 12 w pkt 3 i w ust. 16, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 30f ust. 16"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 19 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 77 wyrazy „Służby Celnej” zastępuje się wyrazami „Służby Celno-Skarbowej”,",
+     "status": "skip",
+     "target": "art. 21 ust. 1 pkt 77"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 19 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 82a wyrazy „w art. 152a ust. 3a ustawy z dnia 27 sierpnia 2009 r. o Służbie Celnej (Dz. U. z 2015 r. poz. 990, 1045 i 1217)” zastępuje się wyrazami „w art. 231 ust. 4 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. poz. 1947)”,",
+     "status": "skip",
+     "target": "art. 21 ust. 1 pkt 82a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 19 pkt 2 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 83a we wprowadzeniu do wyliczenia wyrazy „funkcjonariuszom celnym” zastępuje się wyrazami „funkcjonariuszom Służby Celno-Skarbowej”;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 83a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 19 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 6e pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 19 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 6e pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „lub właściwy organ kontroli skarbowej” w art. 25f",
+     "ref": "Art. 19 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 25f, w art. 44 ust. 6g i w art. 45 ust. 6 wyrazy „lub właściwy organ kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 25f"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „lub właściwy organ kontroli skarbowej” w art. 44",
+     "ref": "Art. 19 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 25f, w art. 44 ust. 6g i w art. 45 ust. 6 wyrazy „lub właściwy organ kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 44"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „lub właściwy organ kontroli skarbowej” w art. 45 ust. 6",
+     "ref": "Art. 19 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 25f, w art. 44 ust. 6g i w art. 45 ust. 6 wyrazy „lub właściwy organ kontroli skarbowej”;",
+     "status": "conflict",
+     "target": "art. 45 ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 19 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25g ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 19 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25g ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 19 pkt 5 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25g ust. 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 19 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30 w ust. 1 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 19 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30d ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30d ust. 1"
+    }
+   ],
+   "skip": 2,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 4,
+   "ok": 3,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2016/2255",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2017/379",
+     "failed": [
+      "Art. 1 pkt 4 lit. g: insert_unit art. 83",
+      "Art. 1 pkt 4 lit. l: insert_unit art. 83"
+     ],
+     "ok": 31,
+     "ops": 33
+    },
+    {
+     "eli": "DU/2017/1537",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1926",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/2409",
+     "failed": [],
+     "ok": 17,
+     "ops": 17
+    },
+    {
+     "eli": "DU/2018/2354",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 21 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 9a w ust. 4 i 4a, w art. 24a w ust. 11 w pkt 3 i w ust. 14, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "fuzzy",
+     "target": "art. 9a ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 21 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 9a w ust. 4 i 4a, w art. 24a w ust. 11 w pkt 3 i w ust. 14, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "fuzzy",
+     "target": "art. 9a ust. 4a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 21 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 9a w ust. 4 i 4a, w art. 24a w ust. 11 w pkt 3 i w ust. 14, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "fuzzy",
+     "target": "art. 24a ust. 11 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 21 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 9a w ust. 4 i 4a, w art. 24a w ust. 11 w pkt 3 i w ust. 14, w różnej liczbie i różnym przypadku, wyrazy „lub organ kontroli skarbowej”;",
+     "status": "fuzzy",
+     "target": "art. 24a ust. 14"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 8e pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 8e pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 19 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 10,
+   "patched_by": [
+    {
+     "eli": "DU/2016/2255",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2017/379",
+     "failed": [
+      "Art. 1 pkt 4 lit. g: insert_unit art. 83",
+      "Art. 1 pkt 4 lit. l: insert_unit art. 83"
+     ],
+     "ok": 31,
+     "ops": 33
+    },
+    {
+     "eli": "DU/2017/1537",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1926",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/2409",
+     "failed": [],
+     "ok": 17,
+     "ops": 17
+    },
+    {
+     "eli": "DU/2018/2354",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 26 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 8d w ust. 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 8d ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 26 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10a ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10a ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 26 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 26 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "w ust. 4 uchyla się pkt 2;",
+     "status": "ok",
+     "target": "art. 11 ust. 4 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 26 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 13 ust. 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 3a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 26 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 26 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 26 pkt 5 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 8"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 26 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 14a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 26 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 1,
+   "fuzzy": 3,
+   "ok": 141,
+   "ops": 157,
+   "patched_by": [
+    {
+     "eli": "DU/2016/2255",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2017/379",
+     "failed": [
+      "Art. 1 pkt 4 lit. g: insert_unit art. 83",
+      "Art. 1 pkt 4 lit. l: insert_unit art. 83"
+     ],
+     "ok": 31,
+     "ops": 33
+    },
+    {
+     "eli": "DU/2017/1537",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1926",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/2409",
+     "failed": [],
+     "ok": 17,
+     "ops": 17
+    },
+    {
+     "eli": "DU/2018/2354",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3 pkt 14 i 15 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 3 pkt 14"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3 pkt 14 i 15 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 3 pkt 15"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3a § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3a § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 3 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 § 1 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "pkt 1a już istniały – nadpisano",
+     "ref": "Art. 38 pkt 3 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 13 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 3 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 § 1 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "§ 2a, § 2b, § 2c już istniały – nadpisano",
+     "ref": "Art. 38 pkt 3 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a-2c w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 13"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie; „§ 1. Minister właściwy do spraw finansów publicznych dąży do zapewnienia jednolitego stosowania przepisów prawa podatkowego przez organy podatkowe, dokonując w szczególności ich interpretacji, z urzędu lub na wniosek, przy uwzględnieniu orzecznictwa sądów oraz Trybunału Konstytucyjnego lub Trybunału Sprawiedliwości Unii Europejskiej (interpretacje ogólne); wnioskodawcą ni",
+     "status": "ok",
+     "target": "art. 14a § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14a § 2 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 5 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14a § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 5 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14a § 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 5 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14a § 10"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 2a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 6 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 6 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 6 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 5c"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 38 pkt 6 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 6 i 6a;",
+     "status": "skip",
+     "target": "art. 14b § 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 38 pkt 6 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 6 i 6a;",
+     "status": "ok",
+     "target": "art. 14b § 6a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "art. 14da już istniały – nadpisano",
+     "ref": "Art. 38 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 14d dodaje się art. 14da w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14e § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 38 pkt 8 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 14e"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14i § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14i § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14n § 3 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 10 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 4 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14n § 4 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 18c § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 18c § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 11 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18c § 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18d § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18d § 2 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 12 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18d § 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 13 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 19 § 1 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 13 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 19 § 1 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 13 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 19 § 1 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 13 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 19 § 1 pkt 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 38 pkt 13 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 19 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 13 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 § 1 pkt 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 13 lit. a tiret czwarte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 § 1 pkt 8"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 13 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 38 pkt 14",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 20a w § 1 we wprowadzeniu do wyliczenia wyrazy „Minister właściwy do spraw finansów publicznych” zastępuje się wyrazami „Szef Krajowej Administracji Skarbowej”;",
+     "status": "ok",
+     "target": "art. 20a § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20c pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20c pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 38 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20h w § 3 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20h § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20i § 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20i § 2a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 38 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33 w § 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 38 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 39 w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 39 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 38 pkt 21",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 56a w § 3 po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 56a § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 22 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 56b pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_punct",
+     "message": "dodano „,” na końcu",
+     "ref": "Art. 38 pkt 22 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 w lit. b na końcu dodaje się przecinek i dodaje się lit. c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 56b pkt 2 lit. b"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 38 pkt 22 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 2 w lit. b na końcu dodaje się przecinek i dodaje się lit. c w brzmieniu:",
+     "status": "skip",
+     "target": "art. 56b pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 22 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 56b pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 23 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66 § 2 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 23 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66 § 3a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 75 § 4b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 § 4b"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 79 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 79 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 26",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 80a § 2c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80a § 2c"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 27 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1b-2a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 82 § 1b"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 27 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 § 2c"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 38 pkt 27 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2c dodaje się § 2d w brzmieniu:",
+     "status": "skip",
+     "target": "art. 82"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 27 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 28",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 103 w § 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 103 § 1 pkt 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 38 pkt 29 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119g § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 29 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119g § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 29 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119g § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 29 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119g § 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 29 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119g § 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 30",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 119h otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119h"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 31 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119i § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 31 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119i § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 31 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119i § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 31 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119i § 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 31 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119i § 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 31 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119i § 8"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 31 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119i § 9"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119k § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119k § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119k § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119k § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119w § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119w § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119x § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119x § 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 35",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119y § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119y § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 35",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119y § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119y § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 119z otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119z"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119zb § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119zb § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 38",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119zd § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119zd § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 39 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 130 § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 39 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 130 § 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 40 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131 § 1 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 40 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 131 § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 40 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 131 § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 131a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 42 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138d § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 42 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 138d § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 42 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 138d § 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 38 pkt 42 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 7,",
+     "status": "ok",
+     "target": "art. 138d § 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 42 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138d § 8"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 38 pkt 42 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 9;",
+     "status": "ok",
+     "target": "art. 138d § 9"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 43",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 138e § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138e § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 44",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 138h otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138h"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 138k otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138k"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 46",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 141 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 141 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 47 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 143 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 47 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 143 § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 48",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 144 w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 144 § 1 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 49 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 144b § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 49 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 144b § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 49 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 144b § 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 50",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 154a § 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 154a § 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 51",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 181 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 181"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 52",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 181a § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 181a § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 38 pkt 53",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 182 w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 54",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 200 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 200 § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 55",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 221 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 221"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 38 pkt 56",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 221 dodaje się art. 221a w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 57",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 244 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 244 § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 58",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 246 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 246 § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 38 pkt 59 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 248 § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 59 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 248 § 2 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 59 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 248 § 2 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 60",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 266 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 266 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 61",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 269 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 269 § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 62",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 272a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 272a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 275 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 275 § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 64",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 281 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 281 § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 38 pkt 65 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 1a,",
+     "status": "ok",
+     "target": "art. 283 § 1 pkt 1a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 65 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 283 § 1 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 66",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 291a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 291a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 67 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 293 § 2 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 67 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 293 § 2 pkt 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 68 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 294 § 1 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 68 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 294 § 1 pkt 1a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 38 pkt 68 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1a dodaje się pkt 1b w brzmieniu:",
+     "status": "skip",
+     "target": "art. 294 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 38 pkt 68 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 294 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 69",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 295 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 295 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 70",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 295a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 295a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 38 pkt 71 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 71 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 71 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 71 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 38 pkt 72 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 298"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 38 pkt 72 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 3 i 3a,",
+     "status": "ok",
+     "target": "art. 298 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 38 pkt 72 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 3 i 3a,",
+     "status": "ok",
+     "target": "art. 298 pkt 3a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 72 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 298 pkt 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "pkt 6e już istnieje w art. 298",
+     "ref": "Art. 38 pkt 72 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 6c dodaje się pkt 6d i 6e w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 298"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 38 pkt 73",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 299 w § 3 w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 i 15 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 13"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 38 pkt 73",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 299 w § 3 w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 i 15 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 299 § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 74",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 299b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299b"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 75",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 305 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305 § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 76 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305c § 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 76 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305c § 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 77",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 305h pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305h pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 38 pkt 78",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 305ja w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305ja § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 79",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 305l otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305l"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 80",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 305la § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305la § 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 81",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 305n otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305n"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38 pkt 82",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 305o otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305o"
+    }
+   ],
+   "skip": 12,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 8,
+   "patched_by": [
+    {
+     "eli": "DU/2016/2255",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2017/379",
+     "failed": [
+      "Art. 1 pkt 4 lit. g: insert_unit art. 83",
+      "Art. 1 pkt 4 lit. l: insert_unit art. 83"
+     ],
+     "ok": 31,
+     "ops": 33
+    },
+    {
+     "eli": "DU/2017/1537",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1926",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/2409",
+     "failed": [],
+     "ok": 17,
+     "ops": 17
+    },
+    {
+     "eli": "DU/2018/2354",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 48 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 16a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 48 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 31 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 31"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 48 pkt 2 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 31a,",
+     "status": "ok",
+     "target": "art. 53 § 31a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 48 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 37 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 37"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 48 pkt 2 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 39 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 39"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 48 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 56a § 3 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 48 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 56a § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 48 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 83 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 83 § 1"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 1,
+   "fuzzy": 21,
+   "ok": 20,
+   "ops": 42,
+   "patched_by": [
+    {
+     "eli": "DU/2016/2255",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2017/379",
+     "failed": [
+      "Art. 1 pkt 4 lit. g: insert_unit art. 83",
+      "Art. 1 pkt 4 lit. l: insert_unit art. 83"
+     ],
+     "ok": 31,
+     "ops": 33
+    },
+    {
+     "eli": "DU/2017/1537",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1926",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/2409",
+     "failed": [],
+     "ok": 17,
+     "ops": 17
+    },
+    {
+     "eli": "DU/2018/2354",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 2 w pkt 8, w art. 41 w ust. 6a w pkt 1 i 3, w art. 83 w ust. 6 w pkt 3 oraz w art. 128 w ust. 5, w różnej liczbie i różnym przypadku, wyrazy „urząd celny” zastępuje się użytymi w odpowiedniej liczbie i odpowiednim przypadku wyrazami „właściwy organ celny”;",
+     "status": "fuzzy",
+     "target": "art. 2 pkt 8"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 2 w pkt 8, w art. 41 w ust. 6a w pkt 1 i 3, w art. 83 w ust. 6 w pkt 3 oraz w art. 128 w ust. 5, w różnej liczbie i różnym przypadku, wyrazy „urząd celny” zastępuje się użytymi w odpowiedniej liczbie i odpowiednim przypadku wyrazami „właściwy organ celny”;",
+     "status": "fuzzy",
+     "target": "art. 41 ust. 6a pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 2 w pkt 8, w art. 41 w ust. 6a w pkt 1 i 3, w art. 83 w ust. 6 w pkt 3 oraz w art. 128 w ust. 5, w różnej liczbie i różnym przypadku, wyrazy „urząd celny” zastępuje się użytymi w odpowiedniej liczbie i odpowiednim przypadku wyrazami „właściwy organ celny”;",
+     "status": "fuzzy",
+     "target": "art. 41 ust. 6a pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 2 w pkt 8, w art. 41 w ust. 6a w pkt 1 i 3, w art. 83 w ust. 6 w pkt 3 oraz w art. 128 w ust. 5, w różnej liczbie i różnym przypadku, wyrazy „urząd celny” zastępuje się użytymi w odpowiedniej liczbie i odpowiednim przypadku wyrazami „właściwy organ celny”;",
+     "status": "fuzzy",
+     "target": "art. 83 ust. 6 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 2 w pkt 8, w art. 41 w ust. 6a w pkt 1 i 3, w art. 83 w ust. 6 w pkt 3 oraz w art. 128 w ust. 5, w różnej liczbie i różnym przypadku, wyrazy „urząd celny” zastępuje się użytymi w odpowiedniej liczbie i odpowiednim przypadku wyrazami „właściwy organ celny”;",
+     "status": "fuzzy",
+     "target": "art. 128 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 ust. 9f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 9f"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33 w ust. 2 i 3, w art. 33a w ust. 2 w pkt 1 we wprowadzeniu do wyliczenia, w ust. 3 i w ust. 4 we wprowadzeniu do wyliczenia, w art. 33b w ust. 2 w zdaniu pierwszym i w ust. 5 we wprowadzeniu do wyliczenia i w pkt 1, w art. 34 w ust. 1 oraz w art. 38 w ust. 2, w różnej liczbie i różnym przypadku, wyrazy „naczelnik urzędu celnego” zastępuje się użytymi w odpowiedniej liczbie i odpowie",
+     "status": "fuzzy",
+     "target": "art. 33 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33 w ust. 2 i 3, w art. 33a w ust. 2 w pkt 1 we wprowadzeniu do wyliczenia, w ust. 3 i w ust. 4 we wprowadzeniu do wyliczenia, w art. 33b w ust. 2 w zdaniu pierwszym i w ust. 5 we wprowadzeniu do wyliczenia i w pkt 1, w art. 34 w ust. 1 oraz w art. 38 w ust. 2, w różnej liczbie i różnym przypadku, wyrazy „naczelnik urzędu celnego” zastępuje się użytymi w odpowiedniej liczbie i odpowie",
+     "status": "fuzzy",
+     "target": "art. 33 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33 w ust. 2 i 3, w art. 33a w ust. 2 w pkt 1 we wprowadzeniu do wyliczenia, w ust. 3 i w ust. 4 we wprowadzeniu do wyliczenia, w art. 33b w ust. 2 w zdaniu pierwszym i w ust. 5 we wprowadzeniu do wyliczenia i w pkt 1, w art. 34 w ust. 1 oraz w art. 38 w ust. 2, w różnej liczbie i różnym przypadku, wyrazy „naczelnik urzędu celnego” zastępuje się użytymi w odpowiedniej liczbie i odpowie",
+     "status": "fuzzy",
+     "target": "art. 33a ust. 2 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33 w ust. 2 i 3, w art. 33a w ust. 2 w pkt 1 we wprowadzeniu do wyliczenia, w ust. 3 i w ust. 4 we wprowadzeniu do wyliczenia, w art. 33b w ust. 2 w zdaniu pierwszym i w ust. 5 we wprowadzeniu do wyliczenia i w pkt 1, w art. 34 w ust. 1 oraz w art. 38 w ust. 2, w różnej liczbie i różnym przypadku, wyrazy „naczelnik urzędu celnego” zastępuje się użytymi w odpowiedniej liczbie i odpowie",
+     "status": "fuzzy",
+     "target": "art. 33a ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33 w ust. 2 i 3, w art. 33a w ust. 2 w pkt 1 we wprowadzeniu do wyliczenia, w ust. 3 i w ust. 4 we wprowadzeniu do wyliczenia, w art. 33b w ust. 2 w zdaniu pierwszym i w ust. 5 we wprowadzeniu do wyliczenia i w pkt 1, w art. 34 w ust. 1 oraz w art. 38 w ust. 2, w różnej liczbie i różnym przypadku, wyrazy „naczelnik urzędu celnego” zastępuje się użytymi w odpowiedniej liczbie i odpowie",
+     "status": "fuzzy",
+     "target": "art. 33a ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33 w ust. 2 i 3, w art. 33a w ust. 2 w pkt 1 we wprowadzeniu do wyliczenia, w ust. 3 i w ust. 4 we wprowadzeniu do wyliczenia, w art. 33b w ust. 2 w zdaniu pierwszym i w ust. 5 we wprowadzeniu do wyliczenia i w pkt 1, w art. 34 w ust. 1 oraz w art. 38 w ust. 2, w różnej liczbie i różnym przypadku, wyrazy „naczelnik urzędu celnego” zastępuje się użytymi w odpowiedniej liczbie i odpowie",
+     "status": "fuzzy",
+     "target": "art. 33b ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 2× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33 w ust. 2 i 3, w art. 33a w ust. 2 w pkt 1 we wprowadzeniu do wyliczenia, w ust. 3 i w ust. 4 we wprowadzeniu do wyliczenia, w art. 33b w ust. 2 w zdaniu pierwszym i w ust. 5 we wprowadzeniu do wyliczenia i w pkt 1, w art. 34 w ust. 1 oraz w art. 38 w ust. 2, w różnej liczbie i różnym przypadku, wyrazy „naczelnik urzędu celnego” zastępuje się użytymi w odpowiedniej liczbie i odpowie",
+     "status": "fuzzy",
+     "target": "art. 33b ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33 w ust. 2 i 3, w art. 33a w ust. 2 w pkt 1 we wprowadzeniu do wyliczenia, w ust. 3 i w ust. 4 we wprowadzeniu do wyliczenia, w art. 33b w ust. 2 w zdaniu pierwszym i w ust. 5 we wprowadzeniu do wyliczenia i w pkt 1, w art. 34 w ust. 1 oraz w art. 38 w ust. 2, w różnej liczbie i różnym przypadku, wyrazy „naczelnik urzędu celnego” zastępuje się użytymi w odpowiedniej liczbie i odpowie",
+     "status": "fuzzy",
+     "target": "art. 33b ust. 5 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33 w ust. 2 i 3, w art. 33a w ust. 2 w pkt 1 we wprowadzeniu do wyliczenia, w ust. 3 i w ust. 4 we wprowadzeniu do wyliczenia, w art. 33b w ust. 2 w zdaniu pierwszym i w ust. 5 we wprowadzeniu do wyliczenia i w pkt 1, w art. 34 w ust. 1 oraz w art. 38 w ust. 2, w różnej liczbie i różnym przypadku, wyrazy „naczelnik urzędu celnego” zastępuje się użytymi w odpowiedniej liczbie i odpowie",
+     "status": "fuzzy",
+     "target": "art. 34 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33 w ust. 2 i 3, w art. 33a w ust. 2 w pkt 1 we wprowadzeniu do wyliczenia, w ust. 3 i w ust. 4 we wprowadzeniu do wyliczenia, w art. 33b w ust. 2 w zdaniu pierwszym i w ust. 5 we wprowadzeniu do wyliczenia i w pkt 1, w art. 34 w ust. 1 oraz w art. 38 w ust. 2, w różnej liczbie i różnym przypadku, wyrazy „naczelnik urzędu celnego” zastępuje się użytymi w odpowiedniej liczbie i odpowie",
+     "status": "fuzzy",
+     "target": "art. 38 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „naczelnik urzędu celnego” w art. 33 ust. 6",
+     "ref": "Art. 83 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33 w ust. 6 i w art. 37 w ust. 1a wyrazy „naczelnik urzędu celnego” zastępuje się wyrazami „naczelnik urzędu skarbowego właściwy do poboru kwoty należności celnych przywozowych wynikających z długu celnego”;",
+     "status": "conflict",
+     "target": "art. 33 ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 83 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33 w ust. 6 i w art. 37 w ust. 1a wyrazy „naczelnik urzędu celnego” zastępuje się wyrazami „naczelnik urzędu skarbowego właściwy do poboru kwoty należności celnych przywozowych wynikających z długu celnego”;",
+     "status": "ok",
+     "target": "art. 37 ust. 1a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33a ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33a ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33a w ust. 7 i 9, w różnym przypadku, wyrazy „organ celny” zastępuje się użytymi w odpowiednim przypadku wyrazami „naczelnik urzędu skarbowego właściwy do poboru kwoty należności celnych przywozowych wynikających z długu celnego”;",
+     "status": "fuzzy",
+     "target": "art. 33a ust. 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33a w ust. 7 i 9, w różnym przypadku, wyrazy „organ celny” zastępuje się użytymi w odpowiednim przypadku wyrazami „naczelnik urzędu skarbowego właściwy do poboru kwoty należności celnych przywozowych wynikających z długu celnego”;",
+     "status": "fuzzy",
+     "target": "art. 33a ust. 9"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 2× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33b w ust. 2 w zdaniu drugim, w art. 83 w ust. 5 w pkt 2 oraz w art. 128 w ust. 2 i 3, w różnej liczbie i różnym przypadku, wyrazy „urząd celny” zastępuje się użytymi w odpowiedniej liczbie i odpowiednim przypadku wyrazami „urząd celno-skarbowy”;",
+     "status": "fuzzy",
+     "target": "art. 33b ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33b w ust. 2 w zdaniu drugim, w art. 83 w ust. 5 w pkt 2 oraz w art. 128 w ust. 2 i 3, w różnej liczbie i różnym przypadku, wyrazy „urząd celny” zastępuje się użytymi w odpowiedniej liczbie i odpowiednim przypadku wyrazami „urząd celno-skarbowy”;",
+     "status": "fuzzy",
+     "target": "art. 83 ust. 5 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33b w ust. 2 w zdaniu drugim, w art. 83 w ust. 5 w pkt 2 oraz w art. 128 w ust. 2 i 3, w różnej liczbie i różnym przypadku, wyrazy „urząd celny” zastępuje się użytymi w odpowiedniej liczbie i odpowiednim przypadku wyrazami „urząd celno-skarbowy”;",
+     "status": "fuzzy",
+     "target": "art. 128 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 83 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33b w ust. 2 w zdaniu drugim, w art. 83 w ust. 5 w pkt 2 oraz w art. 128 w ust. 2 i 3, w różnej liczbie i różnym przypadku, wyrazy „urząd celny” zastępuje się użytymi w odpowiedniej liczbie i odpowiednim przypadku wyrazami „urząd celno-skarbowy”;",
+     "status": "fuzzy",
+     "target": "art. 128 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 34 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83 pkt 9 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 49 ust. 3 otrzymuje brzmienie; „3. Rzeczy, o których mowa w ust. 1, podlegają zwolnieniu od podatku, jeżeli zostały zgłoszone do procedury dopuszczenia do obrotu przed upływem 2 lat, licząc od dnia ostatecznego nabycia spadku przez osobę uprawnioną. Okres ten może być wydłużony przez właściwego naczelnika urzędu celno-skarbowego w wyjątkowych przypadkach.”;",
+     "status": "ok",
+     "target": "art. 49 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 83 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83 pkt 11 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4f pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 4f pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 99 ust. 11a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 99 ust. 11a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 83 pkt 13a",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 99 w ust. 12, w art. 109 w ust. 2 oraz w art. 110 wyrazy „naczelnik urzędu skarbowego lub organ kontroli skarbowej” zastępuje się wyrazami „organ podatkowy”;",
+     "status": "ok",
+     "target": "art. 99 ust. 12"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 83 pkt 13a",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 99 w ust. 12, w art. 109 w ust. 2 oraz w art. 110 wyrazy „naczelnik urzędu skarbowego lub organ kontroli skarbowej” zastępuje się wyrazami „organ podatkowy”;",
+     "status": "ok",
+     "target": "art. 109 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 83 pkt 13a",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 99 w ust. 12, w art. 109 w ust. 2 oraz w art. 110 wyrazy „naczelnik urzędu skarbowego lub organ kontroli skarbowej” zastępuje się wyrazami „organ podatkowy”;",
+     "status": "ok",
+     "target": "art. 110"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 83 pkt 14 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5a wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 103 ust. 5a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83 pkt 14 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 103 ust. 5b"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 105b w ust. 8 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105b ust. 8 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 105c ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105c ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 83 pkt 16a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 111 w ust. 2 w zdaniu pierwszym wyrazy „naczelnik urzędu skarbowego lub organ kontroli skarbowej” zastępuje się wyrazami „naczelnik urzędu skarbowego lub naczelnik urzędu celno-skarbowego”;",
+     "status": "ok",
+     "target": "art. 111 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83 pkt 18 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 8 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 ust. 8 pkt 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 83 pkt 18 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 ust. 11a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 258,
+   "ops": 264,
+   "patched_by": [
+    {
+     "eli": "DU/2016/2255",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2017/379",
+     "failed": [
+      "Art. 1 pkt 4 lit. g: insert_unit art. 83",
+      "Art. 1 pkt 4 lit. l: insert_unit art. 83"
+     ],
+     "ok": 31,
+     "ops": 33
+    },
+    {
+     "eli": "DU/2017/1537",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1926",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/2409",
+     "failed": [],
+     "ok": 17,
+     "ops": 17
+    },
+    {
+     "eli": "DU/2018/2354",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 10"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 114 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 23a część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 23a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 114 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 23d część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 23d"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 1 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 30a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 30a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 8 w ust. 2 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 8 ust. 2 pkt 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9a w ust. 1 w pkt 5 lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9a ust. 1 pkt 5 lit. c"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9c w ust. 1 w pkt 5 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9c ust. 1 pkt 5 lit. b"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 6 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 6 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 6 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6a pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 6a pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 1a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 114 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1a dodaje się ust. 1b w brzmieniu:",
+     "status": "skip",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 7 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 7 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 114 pkt 7 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 7 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 4a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 7 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 5 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 7 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5b-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 5b"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 114 pkt 7 lit. h",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7,",
+     "status": "ok",
+     "target": "art. 14 ust. 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 7 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8-10 otrzymują brzmienie „8. W przypadku osób fizycznych, które dokonują nabycia wewnątrzwspólnotowego, z wyjątkiem nabycia wewnątrzwspólnotowego w ramach prowadzonej działalności gospodarczej, organami podatkowymi właściwymi miejscowo są naczelnik urzędu skarbowego i dyrektor izby administracji skarbowej, właściwi ze względu na adres zamieszkania tych osób. 9. Organami podatkowymi właściwymi",
+     "status": "ok",
+     "target": "art. 14 ust. 8"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (ust. 8) ≠ cel (ust. 9)",
+     "ref": "Art. 114 pkt 7 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8-10 otrzymują brzmienie „8. W przypadku osób fizycznych, które dokonują nabycia wewnątrzwspólnotowego, z wyjątkiem nabycia wewnątrzwspólnotowego w ramach prowadzonej działalności gospodarczej, organami podatkowymi właściwymi miejscowo są naczelnik urzędu skarbowego i dyrektor izby administracji skarbowej, właściwi ze względu na adres zamieszkania tych osób. 9. Organami podatkowymi właściwymi",
+     "status": "fuzzy",
+     "target": "art. 14 ust. 9"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (ust. 8) ≠ cel (ust. 10)",
+     "ref": "Art. 114 pkt 7 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8-10 otrzymują brzmienie „8. W przypadku osób fizycznych, które dokonują nabycia wewnątrzwspólnotowego, z wyjątkiem nabycia wewnątrzwspólnotowego w ramach prowadzonej działalności gospodarczej, organami podatkowymi właściwymi miejscowo są naczelnik urzędu skarbowego i dyrektor izby administracji skarbowej, właściwi ze względu na adres zamieszkania tych osób. 9. Organami podatkowymi właściwymi",
+     "status": "fuzzy",
+     "target": "art. 14 ust. 10"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 7 lit. j",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 11 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 11 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 7 lit. j",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 11 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 11 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 7 lit. k",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 12"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1a wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 8 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 8 lit. d tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 3 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 8 lit. d tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 3 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 9 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3-3b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 9 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 i 4a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 9 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 i 4a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 4a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 10 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 11 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20a ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 13 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20a ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 13 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20a ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20c ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 20c ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20c ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 20c ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 15 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20f ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 15 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20f ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20g wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20g"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 17 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20h ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 17 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 1 lit. d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20h ust. 1 pkt 1 lit. d"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 18 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 18 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 18 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 18 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 18 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie „5. Zobowiązanie podatkowe przyjmuje się w wysokości wynikającej z deklaracji podatkowej lub z deklaracji uproszczonej, chyba że organ podatkowy określi inną wysokość tego zobowiązania.”;",
+     "status": "ok",
+     "target": "art. 21 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21a w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21a ust. 1 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21a w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21a ust. 1 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22 w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22 w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 24 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 24a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 24b w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24b ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 114 pkt 25",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 24c;",
+     "status": "ok",
+     "target": "art. 24c"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 26 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4-7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 26 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4-7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 26 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4-7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 26 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4-7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 26 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7a w pkt 1 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 7a pkt 1 lit. a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 26 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 8"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 27 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 27 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 27 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 28",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 29 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 29 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 4 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 29 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7b pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 7b pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 30 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31 ust. 6 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 31 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31a ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 31 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31a ust. 8"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 32 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31b ust. 10a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 32 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31b ust. 11"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 33 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 31d ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 33 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 31d ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 114 pkt 33 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 11 dodaje się ust. 11a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 31d"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 33 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31d ust. 12"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 36 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 36 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 35",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 39 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 39 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 36 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 1 lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 ust. 1 pkt 1 lit. c"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 36 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 2 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 ust. 1 pkt 2 lit. b"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 36 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3-5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 ust. 2 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 36 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3-5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 ust. 2 pkt 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 36 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3-5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 ust. 2 pkt 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 36 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 10 lit. d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 ust. 2 pkt 10 lit. d"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 36 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 11 lit. d i e otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 40 ust. 2 pkt 11 lit. d"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 36 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 11 lit. d i e otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 40 ust. 2 pkt 11 lit. e"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 37 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 37 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 15 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 15"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 114 pkt 38 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 41a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 38 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41a ust. 3 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 38 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41a ust. 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 39",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 41b w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41b ust. 1 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 40 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41e ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 40 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41e ust. 3a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 40 lit. c tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41e ust. 4 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 114 pkt 40 lit. c tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41e ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 40 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41e ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 40 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 41e ust. 8"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 40 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 41e ust. 9"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 41 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41f ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 41 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41f ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 41 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41f ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 42",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 41g otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41g"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 43",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 41h ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41h ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 114 pkt 44 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 44 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 114 pkt 44 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 44 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 44 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 44 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 9"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 45 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 45 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 46 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 46 ust. 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 46 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 8 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 46 ust. 8 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 47",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 47 ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47 ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 48",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 48a ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 48a ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 48",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 48a ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 48a ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 49 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 49 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 49 ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 49 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 49 ust. 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 50 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 50 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 50 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 50 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 51 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 51 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 51 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 51 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 52 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 51 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 52 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 51 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 52 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 52 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 54 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 52 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 10 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 54 ust. 10"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 52 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 11 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 54 ust. 11"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 52 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 i 13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 54 ust. 12"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 52 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 i 13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 54 ust. 13"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 52 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 15 i 16 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 54 ust. 15"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 52 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 15 i 16 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 54 ust. 16"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 53 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 56 ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 53 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 11 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 56 ust. 11"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 53 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 12 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 56 ust. 12"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 53 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 13 i 14 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 56 ust. 13"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 53 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 13 i 14 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 56 ust. 14"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 54 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 54 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2b i 2c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 57 ust. 2b"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 54 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2b i 2c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 57 ust. 2c"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 54 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 54 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57 ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 55",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 58 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 58 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 56 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62a ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 56 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62a ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 57",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 62b ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62b ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 58",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 63 w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 59 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 59 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 59 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64 ust. 1a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 59 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 64 ust. 5a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 59 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 64 ust. 8"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 59 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 64 ust. 9"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 60 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 65 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 60 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 65 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 60 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7a pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 65 ust. 7a pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 60 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7b-10 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 65 ust. 7b"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 61",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 69 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 69 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 62",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 71 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 71"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 72 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 72 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 64 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 64 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 64 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 114 pkt 64 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4a;",
+     "status": "ok",
+     "target": "art. 78 ust. 4a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 65 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 65 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 114 pkt 65 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2a;",
+     "status": "ok",
+     "target": "art. 80 ust. 2a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 66 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 66 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 114 pkt 67 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 114 pkt 67 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 114 pkt 67 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2a część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 2a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 67 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2b-2d otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 2b"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 67 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2b-2d otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 2c"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 67 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2b-2d otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 2d"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 67 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 2f"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 67 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 67 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 67 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4a wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 4a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 67 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 i 6a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 67 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 i 6a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 6a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 68 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 83a ust. 2 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 68 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 83a ust. 2a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 68 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 83a ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 69 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 85 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 69 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 85 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 69 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 85 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 69 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 85 ust. 5 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 70",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 87 w ust. 3 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 3 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 70",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 87 w ust. 3 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 3 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 71",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 88 ust. 2b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 88 ust. 2b"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 72 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 8a pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 8a pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 72 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11 otrzymuje brzmienie „11. Importer wyrobów akcyzowych określonych w ust. 1 pkt 9, 10 i pkt 15 lit. a składa właściwemu naczelnikowi urzędu celno-skarbowego, a podmiot dokonujący nabycia wewnątrzwspólnotowego tych wyrobów - właściwemu naczelnikowi urzędu skarbowego, oświadczenie, że przywożone wyroby zostaną przeznaczone do celów opałowych lub będą sprzedane z przeznaczeniem do celów opałowy",
+     "status": "ok",
+     "target": "art. 89 ust. 11"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 72 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 13 i 14 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 13"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 72 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 13 i 14 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 14"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 72 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 16 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 16"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 73",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 99 w ust. 9 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 99 ust. 9 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 74 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 100 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 74 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 100 ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 75",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 101 ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 101 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 76",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 103 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 103 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 77 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 104 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 77 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 104 ust. 8"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 77 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 104 ust. 9"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 78 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 106 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 78 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 106 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 78 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 106 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 78 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 106 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 114 pkt 78 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3a;",
+     "status": "ok",
+     "target": "art. 106 ust. 3a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 79 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 79 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 80",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 109 ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 109 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 80",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 109 ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 109 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 81 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 110 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 81 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 110 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 81 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 110 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 81 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 110 ust. 6"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 82",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 110a ust. 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 110a ust. 2a"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 83 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111 ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 83 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111 ust. 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 84",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 112 w ust. 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 112 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 85",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 113 ust. 3 otrzymuje brzmienie „3. W przypadku zwolnienia od akcyzy realizowanego przez zwrot zapłaconej kwoty akcyzy, właściwy naczelnik urzędu skarbowego określa, w drodze decyzji, wysokość kwoty zwrotu akcyzy.”;",
+     "status": "ok",
+     "target": "art. 113 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 86",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 115 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 87",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 88",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 118 ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 118 ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 89",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 121 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 121 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 90 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 123 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 90 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 123 ust. 3 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 91",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 126 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 126 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 92 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 114 pkt 92 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 92 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 93 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 128 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 93 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 128 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 94",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 130 w ust. 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 130 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 95",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 131 w ust. 9 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131 ust. 9 pkt 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 96",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 133 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 133 ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 97",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 136 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 136 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 98",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 138 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138 ust. 2"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 99",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 138m ust. 3-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 138m ust. 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 99",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 138m ust. 3-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 138m ust. 4"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 99",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 138m ust. 3-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 138m ust. 5"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 100",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 138n otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138n"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 101 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138r ust. 1"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114 pkt 101 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138r ust. 4"
+    }
+   ],
+   "skip": 4,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/1948",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

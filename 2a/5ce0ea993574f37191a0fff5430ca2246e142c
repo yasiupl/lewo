@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 3,
+   "ok": 3,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2017-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 § 7"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "dodano § 7a",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 7 dodaje się § 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 115"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "dodano § 14a",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 14 dodaje się § 14a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 115"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 270a; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 270 dodaje się art. 270a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 271a; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 271 dodaje się art. 271a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 277a, art. 277b, art. 277c, art. 277d; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 277 dodaje się art. 277a-277d w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12a",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 12 dodaje się pkt 12a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 237 § 3"
+    },
+    {
+     "effective": "2017-03-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16a, pkt 16b, pkt 16c, pkt 16d, pkt 16e, pkt 16f, pkt 16g",
+     "ref": "Art. 4 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 16 dodaje się pkt 16a-16g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 237 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/244",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

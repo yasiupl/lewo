@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 3,
+   "ok": 0,
+   "ops": 3,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 505'], treść: ['§ 4']",
+     "ref": "jednostka dodana w t.j. DU/2016/1822 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_VIII-chpt_1-arti_505_32-para_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "§ 3 już istniały – nadpisano",
+     "ref": "jednostka dodana w t.j. DU/2016/1822 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_VIII-chpt_1-arti_505_33-para_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "§ 3 już istniały – nadpisano",
+     "ref": "jednostka dodana w t.j. DU/2016/1822 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_VIII-chpt_1-arti_505_34-para_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2016/1822",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2017-04-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16a",
+     "ref": "Art. 36 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 16 dodaje się pkt 16a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2017-04-18",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 36 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 4 wyrazy „w ust. 1 pkt 14-16” zastępuje się wyrazami „w ust. 1 pkt 14-16a”;",
+     "status": "ok",
+     "target": "art. 2 ust. 2 pkt 4"
+    },
+    {
+     "effective": "2017-04-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 36 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67 ust. 2"
+    },
+    {
+     "effective": "2017-04-18",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 36 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 67"
+    },
+    {
+     "effective": "2017-04-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 36 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/708",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

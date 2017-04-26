@@ -1,0 +1,717 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 3,
+   "fuzzy": 5,
+   "ok": 12,
+   "ops": 20,
+   "results": [
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano art. 44a; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 44 dodaje się art. 44a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 § 2"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 3",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 45a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45a"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 45a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45a"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 47 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 § 9"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 24",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 24 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 115"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 165a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 165a"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 269a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 269a"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 269b § 1"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 269b"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano art. 269c; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 269b dodaje się art. 269c w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 29b (szukano: art. 29b § 1)",
+     "ref": "Art. 7 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 29b § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 29b § 1"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano art. 187a; numeracja poza porządkiem",
+     "ref": "Art. 7 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 187 dodaje się art. 187a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 188 § 2",
+     "ref": "Art. 7 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 188 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 188"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano art. 188a; numeracja poza porządkiem",
+     "ref": "Art. 7 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 188 dodaje się art. 188a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "art. 189a już istniały – nadpisano",
+     "ref": "Art. 7 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 189 dodaje się art. 189a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 7 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 192 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 192"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 195b",
+     "ref": "Art. 7 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 195b dodaje się art. 195c w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 1,
+   "fuzzy": 3,
+   "ok": 22,
+   "ops": 26,
+   "results": [
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 6 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5",
+     "ref": "Art. 6 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 22 dodaje się § 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: DZIAŁ III",
+     "ref": "Art. 6 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tytuł działu III otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano art. 91a, art. 91b; numeracja poza porządkiem",
+     "ref": "Art. 6 pkt 4",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale III po rozdziale 10 dodaje się rozdziały 10a i 10b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 6 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 237 po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 237"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 291 § 1"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 291 § 2"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 6 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 291"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 292 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 292 § 2"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano art. 292a, art. 292b; numeracja poza porządkiem",
+     "ref": "Art. 6 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 292 dodaje się art. 292a i art. 292b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 323 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 323 § 3"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 6 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 333 dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 333"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 6 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 334 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 334"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 340 § 2"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 6 pkt 12 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 340"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 12 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 340 § 3"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano art. 415a; numeracja poza porządkiem",
+     "ref": "Art. 6 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 415 dodaje się art. 415a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 6 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 422 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 422"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 6 pkt 15",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 444 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 444"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 6 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 444 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 444"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 605a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 605a"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 17 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 607k § 2a"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 17 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 607k § 3a"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 611t § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 611t § 2"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 611tg § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 611tg § 2"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9b",
+     "ref": "Art. 6 pkt 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 618 w § 1 po pkt 9a dodaje się pkt 9b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 618 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 298 pkt 5b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 298 pkt 5b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 31 § 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31 § 1a"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 10 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 § 2"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano art. 43a",
+     "ref": "Art. 10 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 43 dodaje się art. 43a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 10 pkt 4",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 132 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 132"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 10 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 132 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 132"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 12,
+   "ops": 13,
+   "results": [
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 22 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 15 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 15"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "pkt 16a już istniały – nadpisano",
+     "ref": "Art. 22 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 16 dodaje się pkt 16a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 22 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 w ust. 1 pkt 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 22 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 w ust. 1 pkt 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 22 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33 w ust. 1 pkt 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 1 pkt 11"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 22 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 113 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 113 ust. 1"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 22 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 114 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 114 ust. 1"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 22 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 115 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 ust. 1"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 22 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 117 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 117 ust. 1"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_punct",
+     "message": "dodano „,” na końcu",
+     "ref": "Art. 22 pkt 8",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 118 w ust. 1 w pkt 8 na końcu dodaje się przecinek i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 118 ust. 1 pkt 8"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "Art. 22 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 118 w ust. 1 w pkt 8 na końcu dodaje się przecinek i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 118 ust. 1"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 22 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 133 w ust. 1 we wprowadzeniu do wyliczenia wyrazy „13-16” zastępuje się wyrazami „13-16a”;",
+     "status": "ok",
+     "target": "art. 133 ust. 1"
+    },
+    {
+     "effective": "2017-04-27",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 22 pkt 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 137 w ust. 1 wyrazy „13-16” zastępuje się wyrazami „13-16a”.",
+     "status": "ok",
+     "target": "art. 137 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/768",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

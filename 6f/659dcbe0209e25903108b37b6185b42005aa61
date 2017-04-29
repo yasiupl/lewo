@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 0,
+     "refs": [
+      "Art. 97"
+     ],
+     "target": "ustawie z dnia 9 października 2015 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (Dz. U. poz. 1932)"
+    }
+   ],
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2017-04-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 92 pkt 1 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 10,",
+     "status": "ok",
+     "target": "art. 30a ust. 10"
+    },
+    {
+     "effective": "2017-04-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 92 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 11"
+    },
+    {
+     "effective": "2017-04-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 92 pkt 2 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5c,",
+     "status": "ok",
+     "target": "art. 30b ust. 5c"
+    },
+    {
+     "effective": "2017-04-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 92 pkt 2 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 8;",
+     "status": "ok",
+     "target": "art. 30b ust. 8"
+    },
+    {
+     "effective": "2017-04-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 92 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7,",
+     "status": "ok",
+     "target": "art. 42 ust. 7"
+    },
+    {
+     "effective": "2017-04-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 92 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 8"
+    },
+    {
+     "effective": "2017-04-30",
+     "kind": "repeal_unit",
+     "message": "uchylono rozdział 7a (3 art.)",
+     "ref": "Art. 92 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "uchyla się rozdział 7a.",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/648",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2017-05-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 94 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 293 w § 2 w pkt 6 kropkę zastępuje się średnikiem oraz dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 293 § 2 pkt 6"
+    },
+    {
+     "effective": "2017-05-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 94 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 293 w § 2 w pkt 6 kropkę zastępuje się średnikiem oraz dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 293 § 2"
+    },
+    {
+     "effective": "2017-05-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 295b",
+     "ref": "Art. 94 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 295a dodaje się art. 295b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-05-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 80c, art. 80d",
+     "ref": "Art. 95 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 80b dodaje się art. 80c i art. 80d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/648",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

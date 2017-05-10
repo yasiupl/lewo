@@ -1,0 +1,497 @@
+{
+ "acts": {
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 47,
+   "ops": 48,
+   "results": [
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 8-10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8, pkt 9, pkt 10; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 8-10 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 3 ust. 1"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 2"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 4"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 5"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 7"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 4"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 2"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano art. 20a",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 20 dodaje się art. 20a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 24 ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 2"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 24 ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 3"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1",
+     "ref": "Art. 1 pkt 8",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 25 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2, ust. 3",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 25 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 2"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 3 pkt 2"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2b",
+     "ref": "Art. 1 pkt 9 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2a dodaje się pkt 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 ust. 3"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 3 pkt 8"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 9 lit. b tiret czwarte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 ust. 3 pkt 11"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12",
+     "ref": "Art. 1 pkt 9 lit. b tiret czwarte",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 ust. 3"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b",
+     "ref": "Art. 1 pkt 9 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a i 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 27 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 1"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 3"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 4"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 1 pkt 11 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 28"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 2 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 29 ust. 2"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 30a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30a"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 14 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 2 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 32 ust. 2"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b",
+     "ref": "Art. 1 pkt 14 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 32"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 14 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 32"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9a",
+     "ref": "Art. 1 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 47 w ust. 1 po pkt 9 dodaje się pkt 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 1 pkt 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 52 w ust. 2 po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52 ust. 2"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 17 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 ust. 5"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 67c po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 67c"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 19 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 w pkt 2 wyrazy „Rzecznik Praw Pacjenta” zastępuje się wyrazem „Rzecznik”,",
+     "status": "ok",
+     "target": "art. 67e ust. 5 pkt 2"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 19 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 6 wyrazy „Rzecznik Praw Pacjenta” zastępuje się wyrazem „Rzecznik”,",
+     "status": "ok",
+     "target": "art. 67e ust. 6"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 11a",
+     "ref": "Art. 1 pkt 19 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 11 dodaje się ust. 11a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 67e"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b, ust. 2c",
+     "ref": "Art. 1 pkt 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 67f po ust. 2 dodaje się ust. 2a-2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 67f"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a",
+     "ref": "Art. 1 pkt 21",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 67i po ust. 6 dodaje się ust. 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 67i"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 67n otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67n"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano art. 67p",
+     "ref": "Art. 1 pkt 23",
+     "rule": "dodanie_jednostki",
+     "source_text": "w rozdziale 13a po art. 67o dodaje się art. 67p w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano art. 69a",
+     "ref": "Art. 1 pkt 24",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 69 dodaje się art. 69a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-05-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 25",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 71 po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 71"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/836",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

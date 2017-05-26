@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "2017-05-27",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 16 w ust. 1 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2017-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30 w ust. 9 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 9 pkt 1"
+    },
+    {
+     "effective": "2017-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 63 w ust. 1 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2017-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 65 w ust. 1a pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 65 ust. 1a pkt 1"
+    },
+    {
+     "effective": "2017-05-27",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 76 wyrazy „pkt 2” zastępuje się wyrazami „pkt 2a”;",
+     "status": "ok",
+     "target": "art. 76"
+    },
+    {
+     "effective": "2017-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2017-05-27",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 1 pkt 6 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 78 ust. 1"
+    },
+    {
+     "effective": "2017-05-27",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „pkt 2” zastępuje się wyrazami „pkt 2a”,",
+     "status": "ok",
+     "target": "art. 78 ust. 2"
+    },
+    {
+     "effective": "2017-05-27",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 6 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 78"
+    },
+    {
+     "effective": "2017-05-27",
+     "kind": "insert_unit",
+     "message": "dodano art. 138t",
+     "ref": "Art. 1 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 138s dodaje się art. 138t w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/937",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

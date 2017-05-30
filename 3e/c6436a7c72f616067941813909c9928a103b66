@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2017-05-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 209 § 1"
+    },
+    {
+     "effective": "2017-05-31",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 209"
+    },
+    {
+     "effective": "2017-05-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 209 § 2"
+    },
+    {
+     "effective": "2017-05-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 209 § 3"
+    },
+    {
+     "effective": "2017-05-31",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 209"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/952",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,93 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2018/149",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 505[1]pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 505[1] pkt 1"
+    },
+    {
+     "effective": "2017-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 752[3]otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 752[3]"
+    },
+    {
+     "effective": "2017-06-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 752[3a]",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 752[3]dodaje się art. 752[3a] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 754[1]otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 754[1]"
+    },
+    {
+     "effective": "2017-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 757 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 757"
+    },
+    {
+     "effective": "2017-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 913 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 913 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się art. 756[3]iart. 756[4]wbrzmieniu: \\x000\\x00'",
+     "ref": "Art. 2 pkt 5",
+     "text": "po art. 756[2]dodaje się art. 756[3]iart. 756[4]wbrzmieniu: „Art. 756[3]. § 1. Postanowienie o udzieleniu zabezpieczenia ustanawiające zakaz zbywania lub obciążania nieruchomości albo spółdzielczego własnościowego prawa do lokalu stanowi podstawę wpisu w księdze wieczystej ostrzeżenia o zakazie zbywania lub obciążania tych praw. § 2. Sąd, który wydał postanowienie, o którym mowa w § 1, przekazuje to postanowienie sądowi dokonującemu wpisu ostrzeżenia w księdze wieczystej. Wpisu dokonuje się z urzędu. § 3. Sąd, który dokonał wpisu ostrzeżenia w księdze wieczystej, doręcza postanowienie, o którym mowa w § 1, obowiązanemu. Postanowienie, o którym mowa w § 1, dotyczące spółdzielczego własnościowego prawa do lokalu doręcza się także spółdzielni mieszkaniowej. § 4. Spółdzielnia mieszkaniowa ponosi odpowiedzialność za szkodę spowodowaną czynnościami zmierzającymi do zbycia spółdzielczego własnościowego prawa do lokalu mimo ustanowionego zakazu. Art. 756[4]. § 1. Czynność prawna dokonana wbrew zakazowi zbywania lub obciążania nieruchomości, która nie ma urządzonej księgi wieczystej lub której księga wieczysta zaginęła lub uległa zniszczeniu, jest nieważna. § 2. Czynność prawna dokonana wbrew zakazowi zbywania lub obciążania nieruchomości, która ma urządzoną księgę wieczystą, albo spółdzielczego własnościowego prawa do lokalu jest nieważna, jeżeli dokonano wpisu w księdze wieczystej ostrzeżenia o zakazie zbywania lub obciążania tych praw.”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2017/933",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

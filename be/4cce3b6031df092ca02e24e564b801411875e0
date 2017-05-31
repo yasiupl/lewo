@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 45 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 3,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2017-06-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 42 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42"
+    },
+    {
+     "effective": "2017-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 178 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 178 § 1"
+    },
+    {
+     "effective": "2017-06-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 178b; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 178a dodaje się art. 178b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 244 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 244"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-06-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1b",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 213 po § 1a dodaje się § 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 213"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/966",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

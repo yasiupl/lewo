@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-06-20",
+     "kind": "insert_unit",
+     "message": "dodano lit. ba",
+     "ref": "Art. 63 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po lit. b dodaje się lit. ba w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33 ust. 1 pkt 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 33 ust. 1 pkt 10",
+     "reason": "brak formuły dla: 'dodaje się lit. da w brzmieniu: Rozdział 8 | Przepisy przejściowe, przepis dostosowujący i końcowy'",
+     "ref": "Art. 63 pkt 2",
+     "text": "po lit. d dodaje się lit. da w brzmieniu: Rozdział 8 | Przepisy przejściowe, przepis dostosowujący i końcowy"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2017/1086",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

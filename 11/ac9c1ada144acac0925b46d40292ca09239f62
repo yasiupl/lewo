@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2017/1428",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5e, ust. 5f, ust. 5g",
+     "ref": "Art. 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 188 po ust. 5d dodaje się ust. 5e-5g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/777",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

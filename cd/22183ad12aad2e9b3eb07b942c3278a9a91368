@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2017-07-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 13 i 14,",
+     "status": "skip",
+     "target": "art. 43 ust. 13"
+    },
+    {
+     "effective": "2017-07-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 13 i 14,",
+     "status": "skip",
+     "target": "art. 43 ust. 14"
+    },
+    {
+     "effective": "2017-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 15 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 ust. 15"
+    }
+   ],
+   "skip": 2,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/2024",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/2010/857": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2017-07-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 50 pkt 1",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 9 w ust. 7 uchyla się zdanie drugie;",
+     "status": "ok",
+     "target": "art. 9 ust. 7"
+    },
+    {
+     "effective": "2017-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 50 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 13 ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 5"
+    },
+    {
+     "effective": "2017-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono rozdział 9 (3 art.)",
+     "ref": "Art. 50 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się rozdział 9;",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'uchyla się art. 50. Rozdział 9 | Przepisy dostosowujące, przejściowe i końcowe'",
+     "ref": "Art. 50 pkt 4",
+     "text": "uchyla się art. 50. Rozdział 9 | Przepisy dostosowujące, przejściowe i końcowe"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2017/1051",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

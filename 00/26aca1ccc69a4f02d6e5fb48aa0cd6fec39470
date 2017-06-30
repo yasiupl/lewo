@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2015/2183",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2015/2184",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2016/1948",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 42-46 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42"
+    },
+    {
+     "effective": "2017-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 42-46 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 43"
+    },
+    {
+     "effective": "2017-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 42-46 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 44"
+    },
+    {
+     "effective": "2017-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 42-46 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "effective": "2017-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 42-46 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 46"
+    },
+    {
+     "effective": "2017-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 42",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 46 dodaje się art. 46a-46i w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2015/1649",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

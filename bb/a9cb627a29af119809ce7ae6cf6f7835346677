@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2017-07-12",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: DZIAŁ IVa",
+     "ref": "Art. 40 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tytuł działu IVa otrzymuje brzmienie: „Postępowanie w sprawach z zakresu ochrony konkurencji i konsumentów oraz w sprawie praktyk nieuczciwie wykorzystujących przewagę kontraktową”;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-07-12",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 40 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 479[28] w § 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 479[28] § 1 pkt 5"
+    },
+    {
+     "effective": "2017-07-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 40 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 479[28] w § 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 479[28] § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej w tytule VII:'",
+     "ref": "Art. 40",
+     "text": "w części pierwszej w księdze pierwszej w tytule VII:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2017/67",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

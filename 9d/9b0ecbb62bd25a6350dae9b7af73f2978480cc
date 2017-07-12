@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2017-07-13",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3[1],",
+     "status": "ok",
+     "target": "art. 694[3] § 3[1]"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 694[3] § 4"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 694[4]uchyla się § 2[1].",
+     "status": "ok",
+     "target": "art. 694[4] § 2[1]"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/1133",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,167 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 13,
+   "ops": 13,
+   "results": [
+    {
+     "effective": "2017-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 53 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 2"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 1"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 3"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 189"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 189 § 3"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 207 § 1"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 207"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 207 § 2"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 207 § 3"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 210 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 210"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 211 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 211"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 240 § 1"
+    },
+    {
+     "effective": "2017-07-13",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 240"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-07-13",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 25 w § 1 w pkt 2 skreśla się wyrazy „art. 156 § 3,”.",
+     "status": "ok",
+     "target": "art. 25 § 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/773",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

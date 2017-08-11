@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2017-08-12",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1s",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 22 po ust. 1r dodaje się ust. 1s w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2017-08-12",
+     "kind": "insert_unit",
+     "message": "dodano ust. 14, ust. 15, ust. 16, ust. 17, ust. 18, ust. 19, ust. 20, ust. 21",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 22k dodaje się ust. 14-21 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22k"
+    },
+    {
+     "effective": "2017-08-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 29 w ust. 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 1 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2017-08-12",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1zd",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 po ust. 1zc dodaje się ust. 1zd w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2017-08-12",
+     "kind": "insert_unit",
+     "message": "dodano ust. 14, ust. 15, ust. 16, ust. 17, ust. 18, ust. 19, ust. 20, ust. 21",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16k dodaje się ust. 14-21 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16k"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 3. 1. Przepisy ustaw zmienianych w art. 1 i art. 2, w brzmieniu nadanym niniejszą ustawą, mają zastosowanie do środków trwałych nabytych od dnia 1 stycznia 2017 r. i dokonanych od tego dnia wpłat na poczet nabycia tych środków. 2. Podatnicy podatku dochodowego od osób prawnych, których rok podatkowy jest inny niż kalendarzowy i zakończył się po dniu 31 grudnia 2016 r., a przed dniem wejścia w życie niniejszej ustawy, stosują przepisy ustawy zmienianej w art. 2, w brzmieniu nadanym niniejszą ustawą, do środków trwałych nabytych od dnia 1 stycznia 2017 r. i dokonanych od tego dnia wpłat na poczet nabycia tych środków'",
+     "ref": "Art. 2 pkt 3",
+     "text": "w art. 21 w ust. 1 pkt 4 otrzymuje brzmienie: Art. 3. 1. Przepisy ustaw zmienianych w art. 1 i art. 2, w brzmieniu nadanym niniejszą ustawą, mają zastosowanie do środków trwałych nabytych od dnia 1 stycznia 2017 r. i dokonanych od tego dnia wpłat na poczet nabycia tych środków. 2. Podatnicy podatku dochodowego od osób prawnych, których rok podatkowy jest inny niż kalendarzowy i zakończył się po dniu 31 grudnia 2016 r., a przed dniem wejścia w życie niniejszej ustawy, stosują przepisy ustawy zmienianej w art. 2, w brzmieniu nadanym niniejszą ustawą, do środków trwałych nabytych od dnia 1 stycznia 2017 r. i dokonanych od tego dnia wpłat na poczet nabycia tych środków."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2017/1448",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

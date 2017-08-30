@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2017-08-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 5 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2017-08-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 22a",
+     "ref": "Art. 5 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 22 dodaje się pkt 22a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2017-08-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 47c ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47c ust. 1"
+    },
+    {
+     "effective": "2017-08-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 57 w ust. 2 pkt 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57 ust. 2 pkt 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/1386",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

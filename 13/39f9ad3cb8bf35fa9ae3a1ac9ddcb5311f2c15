@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/2010/857": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2017/1463 (chpt_8-arti_41-pass_3-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 41 ust. 3 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2017/1463",
+ "kind": "future",
+ "parser": "0.2.0"
+}

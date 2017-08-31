@@ -1,0 +1,119 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2017/1503",
+     "failed": [
+      "Art. 6 pkt 4 lit. d: replace_punct art. 22 pkt 20",
+      "Art. 6 pkt 5 lit. c: insert_unit art. 25"
+     ],
+     "ok": 30,
+     "ops": 32
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 9 pkt 1 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 9,",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 9"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 9 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 13,",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 13"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 9 pkt 1 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 18 kropkę zastępuje się średnikiem i dodaje się pkt 19 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 18"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 19",
+     "ref": "Art. 9 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 18 kropkę zastępuje się średnikiem i dodaje się pkt 19 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 9 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 36a wyrazy „agencjom płatniczym” zastępuje się wyrazami „agencji płatniczej”,",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 36a"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1d pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1d pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2017/1503",
+     "failed": [
+      "Art. 6 pkt 4 lit. d: replace_punct art. 22 pkt 20",
+      "Art. 6 pkt 5 lit. c: insert_unit art. 25"
+     ],
+     "ok": 30,
+     "ops": 32
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 31",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 3 wyrazy „Agencję Rynku Rolnego w sprawach z zakresu wykonywania przez te agencje” zastępuje się wyrazami „Krajowy Ośrodek Wsparcia Rolnictwa w sprawach z zakresu wykonywania przez te podmioty”.",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/624",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

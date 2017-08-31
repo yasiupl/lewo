@@ -1,0 +1,540 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2017/949",
+     "failed": [
+      "Art. 5 pkt 10: renumber art. 345",
+      "Art. 5 pkt 10: insert_unit art. 345"
+     ],
+     "ok": 16,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2017/2203",
+     "failed": [
+      "Art. 87 pkt 10: insert_text (akt)"
+     ],
+     "ok": 20,
+     "ops": 21
+    },
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 41 pkt 11 lit. a: delete_text art. 272 ust. 19"
+     ],
+     "ok": 38,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 12 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5a w pkt 40 kropkę zastępuje się średnikiem i dodaje się pkt 41 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a pkt 40"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 41",
+     "ref": "Art. 12 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5a w pkt 40 kropkę zastępuje się średnikiem i dodaje się pkt 41 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 40c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 40c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2017/949",
+     "failed": [
+      "Art. 5 pkt 10: renumber art. 345",
+      "Art. 5 pkt 10: insert_unit art. 345"
+     ],
+     "ok": 16,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2017/2203",
+     "failed": [
+      "Art. 87 pkt 10: insert_text (akt)"
+     ],
+     "ok": 20,
+     "ops": 21
+    },
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 41 pkt 11 lit. a: delete_text art. 272 ust. 19"
+     ],
+     "ok": 38,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 w ust. 1 pkt 45 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 45"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/724": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2017/949",
+     "failed": [
+      "Art. 5 pkt 10: renumber art. 345",
+      "Art. 5 pkt 10: insert_unit art. 345"
+     ],
+     "ok": 16,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2017/2203",
+     "failed": [
+      "Art. 87 pkt 10: insert_text (akt)"
+     ],
+     "ok": 20,
+     "ops": 21
+    },
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 41 pkt 11 lit. a: delete_text art. 272 ust. 19"
+     ],
+     "ok": 38,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12a w ust. 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12a ust. 1 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2003/592": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2017/949",
+     "failed": [
+      "Art. 5 pkt 10: renumber art. 345",
+      "Art. 5 pkt 10: insert_unit art. 345"
+     ],
+     "ok": 16,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2017/2203",
+     "failed": [
+      "Art. 87 pkt 10: insert_text (akt)"
+     ],
+     "ok": 20,
+     "ops": 21
+    },
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 41 pkt 11 lit. a: delete_text art. 272 ust. 19"
+     ],
+     "ok": 38,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 50 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. a wyrazy „zasadnicze zawodowe, średnie” zastępuje się wyrazami „zasadnicze zawodowe, zasadnicze branżowe, średnie, średnie branżowe”,",
+     "status": "ok",
+     "target": "art. 6 ust. 2 pkt 2 lit. a"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 50 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. c wyraz „średnie” zastępuje się wyrazami „średnie lub średnie branżowe”,",
+     "status": "ok",
+     "target": "art. 6 ust. 2 pkt 2 lit. c"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 50 pkt 1 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. d wyrazy „podstawowe, gimnazjalne lub zasadnicze zawodowe” zastępuje się wyrazami „podstawowe, gimnazjalne, zasadnicze zawodowe lub zasadnicze branżowe”;",
+     "status": "ok",
+     "target": "art. 6 ust. 2 pkt 2 lit. d"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 50 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 7 w ust. 8 w pkt 2 wyrazy „średnie rolnicze lub wykształcenie zasadnicze zawodowe rolnicze” zastępuje się wyrazami „średnie rolnicze, średnie branżowe rolnicze, zasadnicze zawodowe rolnicze lub zasadnicze branżowe rolnicze”.",
+     "status": "ok",
+     "target": "art. 7 ust. 8 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2017/949",
+     "failed": [
+      "Art. 5 pkt 10: renumber art. 345",
+      "Art. 5 pkt 10: insert_unit art. 345"
+     ],
+     "ok": 16,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2017/2203",
+     "failed": [
+      "Art. 87 pkt 10: insert_text (akt)"
+     ],
+     "ok": 20,
+     "ops": 21
+    },
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 41 pkt 11 lit. a: delete_text art. 272 ust. 19"
+     ],
+     "ok": 38,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 64 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 27 w ust. 3 wyraz „ponadgimnazjalnych” zastępuje się wyrazem „ponadpodstawowych”;",
+     "status": "ok",
+     "target": "art. 27 ust. 3"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 64 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 67 w ust. 5 w pkt 1 wyraz „ponadgimnazjalną” zastępuje się wyrazem „ponadpodstawową”.",
+     "status": "ok",
+     "target": "art. 67 ust. 5 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2017/949",
+     "failed": [
+      "Art. 5 pkt 10: renumber art. 345",
+      "Art. 5 pkt 10: insert_unit art. 345"
+     ],
+     "ok": 16,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2017/2203",
+     "failed": [
+      "Art. 87 pkt 10: insert_text (akt)"
+     ],
+     "ok": 20,
+     "ops": 21
+    },
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 41 pkt 11 lit. a: delete_text art. 272 ust. 19"
+     ],
+     "ok": 38,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 59 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 24 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 ust. 1 pkt 24 lit. a"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 59 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 26 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 ust. 1 pkt 26 lit. a"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 59 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 27 wyrazy „gimnazjalnym, ponadgimnazjalnym” zastępuje się wyrazem „ponadpodstawowym”;",
+     "status": "skip",
+     "target": "art. 43 ust. 1 pkt 27"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 59 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 29 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 ust. 1 pkt 29 lit. b"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2017/949",
+     "failed": [
+      "Art. 5 pkt 10: renumber art. 345",
+      "Art. 5 pkt 10: insert_unit art. 345"
+     ],
+     "ok": 16,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2017/2203",
+     "failed": [
+      "Art. 87 pkt 10: insert_text (akt)"
+     ],
+     "ok": 20,
+     "ops": 21
+    },
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 41 pkt 11 lit. a: delete_text art. 272 ust. 19"
+     ],
+     "ok": 38,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 78 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 31a w ust. 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31a ust. 1 pkt 3"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 78 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 31b w ust. 2 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31b ust. 2 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2010/857": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2017/949",
+     "failed": [
+      "Art. 5 pkt 10: renumber art. 345",
+      "Art. 5 pkt 10: insert_unit art. 345"
+     ],
+     "ok": 16,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2017/2203",
+     "failed": [
+      "Art. 87 pkt 10: insert_text (akt)"
+     ],
+     "ok": 20,
+     "ops": 21
+    },
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 41 pkt 11 lit. a: delete_text art. 272 ust. 19"
+     ],
+     "ok": 38,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 2× – wiele wystąpień, sprawdź zakres",
+     "ref": "Art. 86",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 41 w ust. 3 w pkt 2 wyraz „średnie” zastępuje się wyrazami „średnie lub średnie branżowe”.",
+     "status": "fuzzy",
+     "target": "art. 41 ust. 3 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2013/455": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2017/949",
+     "failed": [
+      "Art. 5 pkt 10: renumber art. 345",
+      "Art. 5 pkt 10: insert_unit art. 345"
+     ],
+     "ok": 16,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2017/2203",
+     "failed": [
+      "Art. 87 pkt 10: insert_text (akt)"
+     ],
+     "ok": 20,
+     "ops": 21
+    },
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 41 pkt 11 lit. a: delete_text art. 272 ust. 19"
+     ],
+     "ok": 38,
+     "ops": 39
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 98",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 64 w ust. 4 w pkt 1 i w ust. 6 w pkt 1 wyraz „ponadgimnazjalną” zastępuje się wyrazem „ponadpodstawową”.",
+     "status": "ok",
+     "target": "art. 64 ust. 4 pkt 1"
+    },
+    {
+     "effective": "2017-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 98",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 64 w ust. 4 w pkt 1 i w ust. 6 w pkt 1 wyraz „ponadgimnazjalną” zastępuje się wyrazem „ponadpodstawową”.",
+     "status": "ok",
+     "target": "art. 64 ust. 6 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/60",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

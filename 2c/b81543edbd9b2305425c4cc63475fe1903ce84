@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2017-09-11",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 122",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 7"
+    },
+    {
+     "effective": "2017-09-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8",
+     "ref": "Art. 122",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/1529",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

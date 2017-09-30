@@ -1,0 +1,83 @@
+{
+ "acts": {
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2017/1452",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 w ust. 3a pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 3a pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/177": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2017/1452",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 § 5"
+    },
+    {
+     "effective": "2017-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 § 2"
+    },
+    {
+     "effective": "2017-10-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 16 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/38",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

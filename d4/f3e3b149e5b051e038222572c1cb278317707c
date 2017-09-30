@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/2016/177": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2017/1767 (bran_II-chpt_2-arti_43-para_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 43 § 5"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2017/1767 (bran_IV-chpt_2-arti_127-para_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 127 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2017/1767",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2016/1948",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 26",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 41 § 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 § 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/862",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

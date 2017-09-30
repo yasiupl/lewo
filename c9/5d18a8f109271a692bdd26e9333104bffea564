@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2017-10-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 39a",
+     "ref": "Art. 34 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 39 dodaje się pkt 39a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2017-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 34 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 40d.",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 40d"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/1530",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

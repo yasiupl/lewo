@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2017-11-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 6"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/1458",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

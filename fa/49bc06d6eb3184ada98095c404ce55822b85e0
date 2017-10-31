@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a",
+     "ref": "jednostka dodana w t.j. DU/2017/1844 (chpt_2-arti_6-pass_5a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2017/1844",
+ "kind": "future",
+ "parser": "0.2.0"
+}

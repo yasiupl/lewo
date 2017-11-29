@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1544",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2018/2429",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2019/60",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-11-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 29 pkt 7",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 55 i art. 56;",
+     "status": "ok",
+     "target": "art. 55"
+    },
+    {
+     "effective": "2017-11-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 29 pkt 7",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 55 i art. 56;",
+     "status": "ok",
+     "target": "art. 56"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/2217",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

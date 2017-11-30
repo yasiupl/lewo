@@ -1,0 +1,187 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 15,
+   "ops": 15,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1544",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2018/2429",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2019/60",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-12-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13a",
+     "ref": "Art. 29 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 13 dodaje się pkt 13a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 29 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 25 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 pkt 25"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 29 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 27 i 28 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 5 pkt 27"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 29 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 27 i 28 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 5 pkt 28"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 29 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 28;",
+     "status": "ok",
+     "target": "art. 28"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 29 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32a ust. 1"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 29 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32a ust. 4"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 29 pkt 3 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 16 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32a ust. 16"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 29 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32b ust. 3"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 29 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32b ust. 4 pkt 3"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 29 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43a ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43a ust. 1"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 17, ust. 18",
+     "ref": "Art. 29 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 48a dodaje się ust. 17 i 18 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 48a"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 132b",
+     "ref": "Art. 29 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 132a dodaje się art. 132b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 29 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 136c w ust. 4 po wyrazach „świadczeniodawcy, która” dodaje się wyrazy „będzie mieć albo”;",
+     "status": "ok",
+     "target": "art. 136c ust. 4"
+    },
+    {
+     "effective": "2017-12-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 29 pkt 12",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 244.",
+     "status": "ok",
+     "target": "art. 244"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/2217",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

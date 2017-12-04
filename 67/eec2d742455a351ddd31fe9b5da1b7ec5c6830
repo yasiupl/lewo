@@ -1,0 +1,81 @@
+{
+ "acts": {
+  "DU/2003/592": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2017-12-05",
+     "kind": "insert_unit",
+     "message": "dodano lit. ca",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2a w ust. 3 w pkt 1 po lit. c dodaje się lit. ca w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2a ust. 3 pkt 1"
+    },
+    {
+     "effective": "2017-12-05",
+     "kind": "insert_unit",
+     "message": "dodano lit. ba",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 w ust. 5 w pkt 1 po lit. b dodaje się lit. ba w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 5 pkt 1"
+    },
+    {
+     "effective": "2017-12-05",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3a w ust. 2 w pkt 3 na końcu kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2017-12-05",
+     "kind": "insert_unit",
+     "message": "dodano lit. e",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 4 w pkt 2 w lit. d na końcu średnik zastępuje się przecinkiem i dodaje się lit. e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4"
+    },
+    {
+     "effective": "2017-12-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się średnikiem'",
+     "ref": "Art. 1 pkt 3",
+     "text": "w art. 3a w ust. 2 w pkt 3 na końcu kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:"
+    },
+    {
+     "context": "art. 4",
+     "reason": "brak formuły dla: 'na końcu średnik zastępuje się przecinkiem'",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "text": "w ust. 4 w pkt 2 w lit. d na końcu średnik zastępuje się przecinkiem i dodaje się lit. e w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2017/2233",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

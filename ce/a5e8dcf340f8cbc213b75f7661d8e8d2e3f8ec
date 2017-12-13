@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 44 pkt 3: replace_text (akt)",
+      "Art. 44 pkt 6 lit. a tiret pierwsze: replace_text (akt)",
+      "Art. 44 pkt 17 lit. a tiret drugie podwójne tiret piąte: replace_text art. 35 ust. 1 pkt 1",
+      "Art. 44 pkt 17 lit. a tiret drugie podwójne tiret szóste: replace_unit art. 35 ust. 1 pkt 1 lit. c",
+      "Art. 44 pkt 31: replace_text (akt)"
+     ],
+     "ok": 86,
+     "ops": 91
+    },
+    {
+     "eli": "DU/2019/1287",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2017-12-14",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „oraz art. 159 ust. 1-3” w art. 29 ust. 2 pkt 2",
+     "ref": "Art. 86 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 29 w ust. 2 w pkt 2 wyrazy „oraz art. 159 ust. 1-3” zastępuje się wyrazami „, art. 159 ust. 1-3 oraz art. 165 ust. 6”;",
+     "status": "conflict",
+     "target": "art. 29 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2017-12-14",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 86 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 53 po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53"
+    },
+    {
+     "effective": "2017-12-14",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 86 pkt 12 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 68"
+    },
+    {
+     "effective": "2017-12-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 86 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 68 ust. 4"
+    },
+    {
+     "effective": "2017-12-14",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 86 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 145 dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 145"
+    },
+    {
+     "effective": "2017-12-14",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 86 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 153 dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 153"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/2203",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

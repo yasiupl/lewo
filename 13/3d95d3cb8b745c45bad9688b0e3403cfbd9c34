@@ -1,0 +1,147 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 12,
+   "ops": 13,
+   "results": [
+    {
+     "effective": "2017-12-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9b ust. 1 pkt 2"
+    },
+    {
+     "effective": "2017-12-15",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2a wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9b ust. 2a"
+    },
+    {
+     "effective": "2017-12-15",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9b"
+    },
+    {
+     "effective": "2017-12-15",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63 ust. 3"
+    },
+    {
+     "effective": "2017-12-15",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 63"
+    },
+    {
+     "effective": "2017-12-15",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 63"
+    },
+    {
+     "effective": "2017-12-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 65 ust. 9a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 65 ust. 9a"
+    },
+    {
+     "effective": "2017-12-15",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138g ust. 1 pkt 3"
+    },
+    {
+     "effective": "2017-12-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138g ust. 1"
+    },
+    {
+     "effective": "2017-12-15",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 1 pkt 8 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 w lit. h średnik zastępuje się przecinkiem i dodaje się lit. i oraz j w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138g ust. 2 pkt 1 lit. h"
+    },
+    {
+     "effective": "2017-12-15",
+     "kind": "insert_unit",
+     "message": "polecenie: ['lit. i oraz j'], treść: ['lit. i', 'lit. j']",
+     "ref": "Art. 1 pkt 8 lit. b tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 1 w lit. h średnik zastępuje się przecinkiem i dodaje się lit. i oraz j w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 138g ust. 2 pkt 1"
+    },
+    {
+     "effective": "2017-12-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138g ust. 2 pkt 3"
+    },
+    {
+     "effective": "2017-12-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 1 pkt 8 lit. b tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138g ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/2216",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

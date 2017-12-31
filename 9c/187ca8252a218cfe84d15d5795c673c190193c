@@ -1,0 +1,147 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2354",
+     "failed": [
+      "Art. 20 pkt 1: repeal_unit art. 2 pkt 5",
+      "Art. 20 pkt 2: repeal_unit art. 2 pkt 7 lit. b",
+      "Art. 20 pkt 3: repeal_unit art. 2 pkt 8 lit. b"
+     ],
+     "ok": 0,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 po wyrazach „dyrektora Szkoły” skreśla się przecinek i wyrazy „dyrektora Centrum”;",
+     "status": "ok",
+     "target": "art. 14 ust. 3"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 18 po wyrazach „dyrektora Szkoły” skreśla się przecinek i wyrazy „dyrektora Centrum”;",
+     "status": "ok",
+     "target": "art. 18"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_punct",
+     "message": "„;” → „.”",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 36 w ust. 1 w pkt 6 średnik zastępuje się kropką i uchyla się pkt 7;",
+     "status": "ok",
+     "target": "art. 36 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki pkt 7 (szukano: pkt 7)",
+     "ref": "Art. 1 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 36 w ust. 1 w pkt 6 średnik zastępuje się kropką i uchyla się pkt 7;",
+     "status": "conflict",
+     "target": "pkt 7"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 39 wyrazy „urzędu celno-skarbowego, Szkoły i Centrum” zastępuje się wyrazami „urzędu celno-skarbowego i Szkoły”;",
+     "status": "ok",
+     "target": "art. 39"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "repeal_unit",
+     "message": "nie znaleziono jednostki: DZIAŁ III Rozdział 3",
+     "ref": "Art. 1 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "w dziale III uchyla się rozdział 3;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 145 w ust. 2 po wyrazach „dyrektora Szkoły” skreśla się przecinek i wyrazy „dyrektora Centrum”;",
+     "status": "ok",
+     "target": "art. 145 ust. 2"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 147 w ust. 5 wyrazy „naczelnik urzędu celno-skarbowego, dyrektor Szkoły i dyrektor Centrum” zastępuje się wyrazami „naczelnik urzędu celno-skarbowego i dyrektor Szkoły”;",
+     "status": "ok",
+     "target": "art. 147 ust. 5"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „izbie administracji skarbowej, Szkole oraz Centrum” zastępuje się wyrazami „izbie administracji skarbowej oraz Szkole”,",
+     "status": "ok",
+     "target": "art. 149 ust. 1"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 w zdaniu drugim skreśla się wyrazy „i Centrum”,",
+     "status": "ok",
+     "target": "art. 149 ust. 4"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 8 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 wyrazy „dyrektor Szkoły, dyrektor Centrum” zastępuje się wyrazami „dyrektor Szkoły”.",
+     "status": "ok",
+     "target": "art. 149 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 14",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00 \\x001\\x00,”'",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "text": "w ust. 1 w pkt 1 po wyrazach „zwanej dalej „Szkołą” „skreśla się wyrazy „dyrektora Centrum Informatyki KAS, zwanego dalej „Centrum”,”,"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2017/2409",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

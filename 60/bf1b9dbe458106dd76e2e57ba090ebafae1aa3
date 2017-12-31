@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 4c",
+     "ref": "jednostka dodana w t.j. DU/2017/2343 (chpt_1-arti_6-pass_1-pint_4c)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 11",
+     "ref": "jednostka dodana w t.j. DU/2017/2343 (chpt_2-arti_12-pass_1-pint_11)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 12 ust. 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1aa",
+     "ref": "jednostka dodana w t.j. DU/2017/2343 (chpt_3-arti_15-pass_1aa)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 15"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2017/2343",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,247 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 44 pkt 3: replace_text (akt)",
+      "Art. 44 pkt 6 lit. a tiret pierwsze: replace_text (akt)",
+      "Art. 44 pkt 17 lit. a tiret drugie podwójne tiret piąte: replace_text art. 35 ust. 1 pkt 1",
+      "Art. 44 pkt 17 lit. a tiret drugie podwójne tiret szóste: replace_unit art. 35 ust. 1 pkt 1 lit. c",
+      "Art. 44 pkt 31: replace_text (akt)"
+     ],
+     "ok": 86,
+     "ops": 91
+    },
+    {
+     "eli": "DU/2019/1287",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 79",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5a pkt 41 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5a pkt 41"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2017/59": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 16,
+   "ops": 17,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 44 pkt 3: replace_text (akt)",
+      "Art. 44 pkt 6 lit. a tiret pierwsze: replace_text (akt)",
+      "Art. 44 pkt 17 lit. a tiret drugie podwójne tiret piąte: replace_text art. 35 ust. 1 pkt 1",
+      "Art. 44 pkt 17 lit. a tiret drugie podwójne tiret szóste: replace_unit art. 35 ust. 1 pkt 1 lit. c",
+      "Art. 44 pkt 31: replace_text (akt)"
+     ],
+     "ok": 86,
+     "ops": 91
+    },
+    {
+     "eli": "DU/2019/1287",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 86 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 4 w pkt 43 kropkę zastępuje się średnikiem i dodaje się pkt 44 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4 pkt 43"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 44",
+     "ref": "Art. 86 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 4 w pkt 43 kropkę zastępuje się średnikiem i dodaje się pkt 44 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 86 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 10 uchyla się ust. 3 i 3a;",
+     "status": "ok",
+     "target": "art. 10 ust. 3"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki ust. 3a (szukano: art. 10 ust. 3a)",
+     "ref": "Art. 86 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 10 uchyla się ust. 3 i 3a;",
+     "status": "conflict",
+     "target": "art. 10 ust. 3a"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 86 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1,",
+     "status": "ok",
+     "target": "art. 11 ust. 1"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 86 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5 i 6;",
+     "status": "ok",
+     "target": "art. 11 ust. 5"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 86 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5 i 6;",
+     "status": "ok",
+     "target": "art. 11 ust. 6"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 86 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 9 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31 ust. 9 pkt 3"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 86 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 i 11 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 31 ust. 10"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 86 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 i 11 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 31 ust. 11"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 86 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 32 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 3"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 86 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 45 w ust. 5 wyrazy „niniejszej ustawie oraz ustawie o systemie oświaty” zastępuje się wyrazami „niniejszej ustawie, ustawie o systemie oświaty oraz ustawie o finansowaniu zadań oświatowych”;",
+     "status": "ok",
+     "target": "art. 45 ust. 5"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 86 pkt 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 47 w ust. 5 wyrazy „niniejszej ustawy i ustawy o systemie oświaty” zastępuje się wyrazami „niniejszej ustawy, ustawy o systemie oświaty oraz ustawy o finansowaniu zadań oświatowych”;",
+     "status": "ok",
+     "target": "art. 47 ust. 5"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 86 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 165 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 165 ust. 1"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 86 pkt 16",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 168 w ust. 11 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 168 ust. 11 pkt 6"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 86 pkt 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 168 w ust. 11 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 168 ust. 11"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 86 pkt 17",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 181 w ust. 1 wyrazy „wpisu do ewidencji prowadzonej przez gminę” zastępuje się wyrazami „wpisu do ewidencji, o której mowa w art. 168 ust. 1, prowadzonej przez gminę”.",
+     "status": "ok",
+     "target": "art. 181 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/2203",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

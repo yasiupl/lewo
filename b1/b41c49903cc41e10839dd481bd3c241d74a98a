@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 90 po ust. 10 dodaje się ust. 10a i 10b w brzmieniu:",
+     "status": "skip",
+     "target": "art. 90"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie trzecie",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 90a w ust. 1 zdanie trzecie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 90a ust. 1"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 91 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 91 ust. 1"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/2024",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

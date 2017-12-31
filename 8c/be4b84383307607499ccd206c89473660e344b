@@ -1,0 +1,161 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2017/2180",
+     "failed": [
+      "Art. 5 pkt 3: replace_unit art. 286 ust. 6 pkt 1"
+     ],
+     "ok": 5,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2018/710",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2018/650",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2018/1669",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2018/1479",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2018/1722",
+     "failed": [
+      "Art. 1 pkt 23: renumber art. 304",
+      "Art. 1 pkt 23: insert_unit art. 304"
+     ],
+     "ok": 55,
+     "ops": 57
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 487",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 po pkt 4b dodaje się pkt 4c w brzmieniu:",
+     "status": "skip",
+     "target": "art. 6 ust. 1"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w tytule II uchyla się dział III'",
+     "ref": "Art. 493 pkt 3",
+     "text": "w tytule II uchyla się dział III;"
+    },
+    {
+     "context": "art. 290",
+     "reason": "brak formuły dla: 'uchyla się pkt 2, 3 i 5-8'",
+     "ref": "Art. 493 pkt 23 lit. a",
+     "text": "w ust. 1 uchyla się pkt 2, 3 i 5-8,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w tytule V w dziale II tytuł rozdziału 4 otrzymuje brzmienie:'",
+     "ref": "Art. 493 pkt 25",
+     "text": "w tytule V w dziale II tytuł rozdziału 4 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w tytule V w dziale III tytuł rozdziału 3 otrzymuje brzmienie:'",
+     "ref": "Art. 493 pkt 36",
+     "text": "w tytule V w dziale III tytuł rozdziału 3 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części III uchyla się ust. 24'",
+     "ref": "Art. 503",
+     "text": "w załączniku do ustawy w części III uchyla się ust. 24."
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Rozdział 2 | Przepisy przejściowe, dostosowujące i końcowe Art. 525. 1. Z dniem wejścia w życie ustawy:'",
+     "ref": "Art. 524 pkt 3",
+     "text": "w art. 35 pkt 2 otrzymuje brzmienie: Rozdział 2 | Przepisy przejściowe, dostosowujące i końcowe Art. 525. 1. Z dniem wejścia w życie ustawy:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'znosi się Prezesa Krajowego Zarządu Gospodarki Wodnej'",
+     "ref": "Art. 524 pkt 1",
+     "text": "znosi się Prezesa Krajowego Zarządu Gospodarki Wodnej;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'znosi się dyrektorów regionalnych zarządów gospodarki wodnej. 2. Tworzy się Państwowe Gospodarstwo Wodne Wody Polskie, zwane dalej \\x000\\x00. 3. Minister właściwy do spraw gospodarki wodnej, w terminie 14 dni od dnia wejścia w życie tego przepisu, powołuje pełnomocnika do spraw organizacji Wód Polskich. 4. Pełnomocnik, o którym mowa w ust. 3, wykonuje także określone w ustawie zadania i kompetencje Prezesa Wód Polskich do czasu powołania Prezesa Wód Polskich, nie dłużej jednak niż przez okres 6 miesięcy od dnia wejścia w życie ustawy. 5. Wynagrodzenie pełnomocnika, o którym mowa w ust. 3, jest płatne z części budżetu państwa, której dysponentem jest minister właściwy do spraw gospodarki wodnej. 6. Powołując pełnomocnika, o którym mowa w ust. 3, minister właściwy do spraw gospodarki wodnej określi zakres jego zadań oraz terminy ich realizacji. 7. Krajowy Zarząd Gospodarki Wodnej oraz regionalne zarządy gospodarki wodnej będące państwowymi jednostkami budżetowymi stają się jednostkami organizacyjnymi Wód Polskich. 8. Pełnomocnik, o którym mowa w ust. 3, jest obowiązany do realizacji zadań mających na celu prawidłowe i terminowe przeprowadzenie procesu włączenia Krajowego Zarządu Gospodarki Wodnej oraz regionalnych zarządów gospodarki wodnej do Wód Polskich, w szczególności do:'",
+     "ref": "Art. 524 pkt 2",
+     "text": "znosi się dyrektorów regionalnych zarządów gospodarki wodnej. 2. Tworzy się Państwowe Gospodarstwo Wodne Wody Polskie, zwane dalej „Wodami Polskimi”. 3. Minister właściwy do spraw gospodarki wodnej, w terminie 14 dni od dnia wejścia w życie tego przepisu, powołuje pełnomocnika do spraw organizacji Wód Polskich. 4. Pełnomocnik, o którym mowa w ust. 3, wykonuje także określone w ustawie zadania i kompetencje Prezesa Wód Polskich do czasu powołania Prezesa Wód Polskich, nie dłużej jednak niż przez okres 6 miesięcy od dnia wejścia w życie ustawy. 5. Wynagrodzenie pełnomocnika, o którym mowa w ust. 3, jest płatne z części budżetu państwa, której dysponentem jest minister właściwy do spraw gospodarki wodnej. 6. Powołując pełnomocnika, o którym mowa w ust. 3, minister właściwy do spraw gospodarki wodnej określi zakres jego zadań oraz terminy ich realizacji. 7. Krajowy Zarząd Gospodarki Wodnej oraz regionalne zarządy gospodarki wodnej będące państwowymi jednostkami budżetowymi stają się jednostkami organizacyjnymi Wód Polskich. 8. Pełnomocnik, o którym mowa w ust. 3, jest obowiązany do realizacji zadań mających na celu prawidłowe i terminowe przeprowadzenie procesu włączenia Krajowego Zarządu Gospodarki Wodnej oraz regionalnych zarządów gospodarki wodnej do Wód Polskich, w szczególności do:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'sporządzenia szczegółowego harmonogramu procesu włączenia Krajowego Zarządu Gospodarki Wodnej oraz regionalnych zarządów gospodarki wodnej do Wód Polskich, w uzgodnieniu z ministrem właściwym do spraw gospodarki wodnej'",
+     "ref": "Art. 524 pkt 1",
+     "text": "sporządzenia szczegółowego harmonogramu procesu włączenia Krajowego Zarządu Gospodarki Wodnej oraz regionalnych zarządów gospodarki wodnej do Wód Polskich, w uzgodnieniu z ministrem właściwym do spraw gospodarki wodnej;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'oszacowania kosztów czynności, o których mowa w pkt 1, i opracowania preliminarza wydatków'",
+     "ref": "Art. 524 pkt 2",
+     "text": "oszacowania kosztów czynności, o których mowa w pkt 1, i opracowania preliminarza wydatków;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'realizacji budżetu państwa w okresie włączania'",
+     "ref": "Art. 524 pkt 3",
+     "text": "realizacji budżetu państwa w okresie włączania;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'powiadomienia właściwego banku'",
+     "ref": "Art. 524 pkt 4",
+     "text": "powiadomienia właściwego banku;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'przeprowadzenia inwentaryzacji aktywów i pasywów zgodnie z przepisami ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2016 r. poz. 1047 i 2255 oraz z 2017 r. poz. 61, 245, 791 i 1089)'",
+     "ref": "Art. 524 pkt 5",
+     "text": "przeprowadzenia inwentaryzacji aktywów i pasywów zgodnie z przepisami ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2016 r. poz. 1047 i 2255 oraz z 2017 r. poz. 61, 245, 791 i 1089);"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'sporządzenia bilansu zamknięcia na dzień zakończenia czynności. 9. Pełnomocnik, w terminie nie dłuższym niż do dnia 1 stycznia 2018 r., przekaże do urzędu zapewniającego obsługę ministra właściwego do spraw gospodarki wodnej dokumentację niezbędną do wykonywania zadań określonych w ustawie'",
+     "ref": "Art. 524 pkt 6",
+     "text": "sporządzenia bilansu zamknięcia na dzień zakończenia czynności. 9. Pełnomocnik, w terminie nie dłuższym niż do dnia 1 stycznia 2018 r., przekaże do urzędu zapewniającego obsługę ministra właściwego do spraw gospodarki wodnej dokumentację niezbędną do wykonywania zadań określonych w ustawie."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2017/1566",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/2016/177": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2017/1767 (bran_V-chpt_2-arti_179-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 179 § 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "jednostka dodana w t.j. DU/2017/1767 (bran_V-chpt_2-arti_179-para_1a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 179"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2017/1767",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,103 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2017/2422",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 14 w ust. 2 w pkt 17 w lit. b kropkę zastępuje się średnikiem i dodaje się pkt 18 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14 ust. 2 pkt 17 lit. b"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 18",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14 w ust. 2 w pkt 17 w lit. b kropkę zastępuje się średnikiem i dodaje się pkt 18 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 22 po ust. 1a dodaje się ust. 1aa w brzmieniu:",
+     "status": "skip",
+     "target": "art. 22"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2017/2422",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 12 w ust. 1 w pkt 10 w lit. b kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 10 lit. b"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 11",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 w ust. 1 w pkt 10 w lit. b kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 po ust. 1a dodaje się ust. 1aa w brzmieniu:",
+     "status": "skip",
+     "target": "art. 15"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/2056",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

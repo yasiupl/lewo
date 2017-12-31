@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 27b",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 27a dodaje się art. 27b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/2369",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

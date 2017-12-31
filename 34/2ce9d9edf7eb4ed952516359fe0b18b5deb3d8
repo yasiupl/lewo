@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 2,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2018/149",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1 dodaje się pkt 4 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 1"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 18a, art. 18b, art. 18c, art. 18d, art. 18e, art. 18f, art. 18g, art. 18h, art. 18i, art. 18j, art. 18k, art. 18l, art. 18m, art. 18n, art. 18o, art. 18p, art. 18q, art. 18r, art. 18s, art. 18t, art. 18u; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale I po rozdziale 1 dodaje się rozdział 1a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 27 w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 § 1 pkt 2"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 67 w § 2a pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67 § 2a pkt 2"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 168b dodaje się § 3 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 168b"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 168f, art. 168g, art. 168h; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 6",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale IVa po rozdziale 2 dodaje się rozdział 3 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 2,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/933",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

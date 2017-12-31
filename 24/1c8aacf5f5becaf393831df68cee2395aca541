@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 4,
+   "ops": 5,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "jednostka dodana w t.j. DU/2017/1201 (bran_I-chpt_1-arti_1-pint_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2017/1201 (bran_I-chpt_3-arti_27-para_1-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 27 § 1 pkt 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2017/1201 (bran_II-chpt_1-arti_67-para_2a-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 67 § 2a pkt 2"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 107e; numeracja poza porządkiem",
+     "ref": "jednostka dodana w t.j. DU/2017/1201 (bran_II-chpt_6-schp_2-arti_107e)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "jednostka dodana w t.j. DU/2017/1201 (bran_IVA-chpt_1-arti_168b-para_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 168b"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2017/1201",
+ "kind": "future",
+ "parser": "0.2.0"
+}

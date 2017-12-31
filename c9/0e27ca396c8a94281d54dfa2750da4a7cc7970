@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 6 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2b dodaje się ust. 2c w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części III wprowadza się następujące zmiany:'",
+     "ref": "Art. 6",
+     "text": "w załączniku do ustawy w części III wprowadza się następujące zmiany:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w kolumnie 2 ust. 2 otrzymuje brzmienie:'",
+     "ref": "Art. 6 pkt 1",
+     "text": "w kolumnie 2 ust. 2 otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2017/1543",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

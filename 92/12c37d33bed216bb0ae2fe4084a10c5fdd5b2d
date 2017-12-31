@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 9"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 4 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 4 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 5e pkt 1 lit. a"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 5e pkt 1 lit. c"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 2 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 5e pkt 2 lit. a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/1428",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

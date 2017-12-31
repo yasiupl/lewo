@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 218",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 14b w ust. 2 wyrazy „podmioty uprawnione do ich badania” zastępuje się wyrazami „firmy audytorskie”.",
+     "status": "ok",
+     "target": "art. 14b ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 219 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9b w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9b ust. 1 pkt 2"
+    },
+    {
+     "effective": "2018-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 219 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 27 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/1089",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

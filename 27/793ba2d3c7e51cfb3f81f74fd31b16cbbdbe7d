@@ -1,0 +1,68 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2016/2255",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2017/379",
+     "failed": [
+      "Art. 1 pkt 4 lit. g: insert_unit art. 83",
+      "Art. 1 pkt 4 lit. l: insert_unit art. 83"
+     ],
+     "ok": 31,
+     "ops": 33
+    },
+    {
+     "eli": "DU/2017/1537",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/1926",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2017/2409",
+     "failed": [],
+     "ok": 17,
+     "ops": 17
+    },
+    {
+     "eli": "DU/2018/2354",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 4 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 107d dodaje się art. 107e w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2016/1948",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

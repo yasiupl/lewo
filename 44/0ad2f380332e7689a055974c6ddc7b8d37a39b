@@ -1,0 +1,49 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 3,
+   "ok": 0,
+   "ops": 4,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (§ 1) ≠ cel (art. 570)",
+     "ref": "brzmienie odroczone w t.j. DU/2018/155 (part_PIERWSZA-book_DRUGA-titl_II-bran_II-chpt_2-schp_1-arti_570_1-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 570"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 570'], treść: ['§ 1[1]']",
+     "ref": "jednostka dodana w t.j. DU/2018/155 (part_PIERWSZA-book_DRUGA-titl_II-bran_II-chpt_2-schp_1-arti_570_1-para_1_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 570 (szukano: art. 570)",
+     "ref": "brzmienie odroczone w t.j. DU/2018/155 (part_PIERWSZA-book_DRUGA-titl_II-bran_II-chpt_2-schp_1-arti_570_1-para_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 570"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 570'], treść: ['art. 570[1a]']",
+     "ref": "jednostka dodana w t.j. DU/2018/155 (part_PIERWSZA-book_DRUGA-titl_II-bran_II-chpt_2-schp_1-arti_570_1_a)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2018/155",
+ "kind": "future",
+ "parser": "0.2.0"
+}

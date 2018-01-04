@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2018-01-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 570[1] § 1"
+    },
+    {
+     "effective": "2018-01-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 570[1] § 3"
+    },
+    {
+     "effective": "2018-01-05",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 570[1]dodaje się art. 570[1a] w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 1,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 570[1]",
+     "reason": "brak formuły dla: 'dodaje się § 1[1]wbrzmieniu: \\x000\\x00'",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "text": "po § 1 dodaje się § 1[1]wbrzmieniu: „§ 1[1]. Przepis § 1 stosuje się także wtedy, gdy sąd opiekuńczy powziął wiadomość o zdarzeniu uzasadniającym wszczęcie postępowania z urzędu, oraz w toku postępowania wykonawczego.”,"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2017/2245",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,3455 @@
+{
+ "acts": {
+  "DU/2011/112": {
+   "conflict": 38,
+   "fuzzy": 2,
+   "ok": 303,
+   "ops": 343,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1349",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5 w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 i 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5 pkt 11"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12, pkt 13",
+     "ref": "Art. 5 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 i 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 5 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 8 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 8"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 5 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 11 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 § 9"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 5 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 11-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12 § 11"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 5 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 11-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12 § 12"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 5 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 11-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12 § 13"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 14",
+     "ref": "Art. 5 pkt 5 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 12a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12a"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 13b",
+     "ref": "Art. 5 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 13a dodaje się art. 13b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 5 pkt 10",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 14 w § 2 uchyla się zdanie drugie;",
+     "status": "ok",
+     "target": "art. 14 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 13",
+     "rule": "uchylenie",
+     "source_text": "w art. 26 uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 26 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 26 § 12",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 26 § 12"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 37c § 2",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 37c § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 39 § 1",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 39 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 39 § 4",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 39 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 40 § 4",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 40 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "ok",
+     "target": "art. 42 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 44 § 1",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 44 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 44 § 3",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 44 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 2× – wiele wystąpień, sprawdź zakres",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "fuzzy",
+     "target": "art. 47 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "ok",
+     "target": "art. 47 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 47 § 3",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 47 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "ok",
+     "target": "art. 47 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 47 § 6",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 47 § 6"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 49 § 1",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 49 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 49 § 2",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 49 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 49 § 3",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 49 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 51 § 2",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 51 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "ok",
+     "target": "art. 51 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 52 § 1",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 52 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 52 § 3",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 52 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 53g § 1a",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 53g § 1a"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 53h § 6",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 53h § 6"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 58 § 1",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 58 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "ok",
+     "target": "art. 58 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 59 § 2",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 59 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 59 § 3",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 59 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "ok",
+     "target": "art. 59 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 73",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 73"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 223",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 223"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 266",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 266"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 307",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 307"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 452 § 1",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 452 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 461 § 1 pkt 1",
+     "ref": "Art. 5 pkt 14",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26 w § 12, w art. 37c w § 2, w art. 39 w § 1 i w § 4 w zdaniu pierwszym, w art. 40 w § 4, w art. 42 w § 1, w art. 44 w § 1 i 3, w art. 47 w § 1, w § 2 we wprowadzeniu do wyliczenia, w § 3 w zdaniu pierwszym, w § 4 i 6, w art. 49 w § 1-3, w art. 51 w § 2 we wprowadzeniu do wyliczenia i w § 3, w art. 52 w § 1 i w § 3 w zdaniu pierwszym, w art. 53g w § 1a, w art. 53h w § 6, w art. 58 w §",
+     "status": "conflict",
+     "target": "art. 461 § 1 pkt 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 37d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37d"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 38 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 17 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 39 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 5 pkt 17 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 39"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 17 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 39 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 17 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 39 § 7"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 39a",
+     "ref": "Art. 5 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 39 dodaje się art. 39a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 19 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 § 3a"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 19 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3b,",
+     "status": "ok",
+     "target": "art. 40 § 3b"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 5 pkt 19 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 40"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 41 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 21 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 21 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4,",
+     "status": "ok",
+     "target": "art. 42 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 21 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 21 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42 § 6"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 21 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 7;",
+     "status": "ok",
+     "target": "art. 42 § 7"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 22",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 43;",
+     "status": "ok",
+     "target": "art. 43"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 5 pkt 23 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 5a",
+     "ref": "Art. 5 pkt 23 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5 dodaje się § 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 23 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 § 6"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 6a",
+     "ref": "Art. 5 pkt 23 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 6 dodaje się § 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 23 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 § 7"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 7a",
+     "ref": "Art. 5 pkt 23 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 7 dodaje się § 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 23 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 § 8"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 23 lit. h",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 9,",
+     "status": "ok",
+     "target": "art. 52 § 9"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 10",
+     "ref": "Art. 5 pkt 23 lit. i",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: Rozdział 6a",
+     "ref": "Art. 5 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w dziale I tytuł rozdziału 6a otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 25 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53a § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 25 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2 i 3,",
+     "status": "ok",
+     "target": "art. 53a § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 25 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2 i 3,",
+     "status": "ok",
+     "target": "art. 53a § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 25 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53a § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 26 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53b § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 5 pkt 26 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53b"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 26 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53b § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 5 pkt 26 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53b"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 26 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4-6,",
+     "status": "ok",
+     "target": "art. 53b § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 26 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4-6,",
+     "status": "ok",
+     "target": "art. 53b § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 26 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4-6,",
+     "status": "ok",
+     "target": "art. 53b § 6"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 26 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53b § 7"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 26 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53b § 10"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 53c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53c"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 28 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53d § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 28 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 53d § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 29 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53e § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 29 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53e § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 29 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 53e § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 29 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 4 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53e § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 29 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 5,",
+     "status": "ok",
+     "target": "art. 53e § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 29 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6-9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53e § 6"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 29 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6-9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53e § 7"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 29 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6-9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53e § 8"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 29 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6-9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53e § 9"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 9a",
+     "ref": "Art. 5 pkt 29 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 9 dodaje się § 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53e"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 29 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 10 i 11 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53e § 10"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 29 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 10 i 11 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53e § 11"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 30",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 53f;",
+     "status": "ok",
+     "target": "art. 53f"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 31 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53g § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 31 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53g § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 31 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53g § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 6a",
+     "ref": "Art. 5 pkt 31 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 6 dodaje się § 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53g"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 32 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53h § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 32 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53h § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 32 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 53h § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 32 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53h § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 32 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53h § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 33 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53i § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 33 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 53i § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 5 pkt 34 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53j § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 34 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53j § 1 pkt 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 34 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "ok",
+     "target": "art. 53j § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 5 pkt 34 lit. c tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53j § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 34 lit. c tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53j § 3 pkt 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 34 lit. c tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53j § 3 pkt 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 34 lit. c tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53j § 3 pkt 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 34 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4 i 5;",
+     "status": "ok",
+     "target": "art. 53j § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 34 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4 i 5;",
+     "status": "ok",
+     "target": "art. 53j § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 35",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 53k § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53k § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 53l otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53l"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 54 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 54 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 38",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 55 w § 4 wyrazy „komisji obwodowej” zastępuje się wyrazami „obwodowej komisji wyborczej”;",
+     "status": "ok",
+     "target": "art. 55 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "ok",
+     "target": "art. 69 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 69 § 3",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "conflict",
+     "target": "art. 69 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 69 § 3a",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "conflict",
+     "target": "art. 69 § 3a"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "ok",
+     "target": "art. 76 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "ok",
+     "target": "art. 76 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "ok",
+     "target": "art. 228 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "ok",
+     "target": "art. 270 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 271",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "conflict",
+     "target": "art. 271"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 313",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "conflict",
+     "target": "art. 313"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 314 § 1",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "conflict",
+     "target": "art. 314 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 349 § 2",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "conflict",
+     "target": "art. 349 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 350",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "conflict",
+     "target": "art. 350"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 441",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "conflict",
+     "target": "art. 441"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "ok",
+     "target": "art. 452"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „obwodowa komisja wyborcza” w art. 468 § 1",
+     "ref": "Art. 5 pkt 39",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 69 w § 1, 3 i 3a, w art. 76 w § 2 i 3, w art. 228 w § 1 we wprowadzeniu do wyliczenia, w art. 270 w § 1 we wprowadzeniu do wyliczenia, w art. 271, w art. 313, w art. 314 w § 1 w zdaniu drugim, w art. 349 w § 2, w art. 350 w zdaniu drugim, w art. 441, w art. 452 w § 2, w art. 468 w § 1 w różnej liczbie i różnych przypadkach wyrazy „obwodowa komisja wyborcza” zastępuje się użytymi w odp",
+     "status": "conflict",
+     "target": "art. 468 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 40",
+     "rule": "uchylenie",
+     "source_text": "w art. 69 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 69 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 41 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 70 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b",
+     "ref": "Art. 5 pkt 41 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 41 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 70 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 41 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 70 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 42 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 71 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 5 pkt 42 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 71"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 43",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 72 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 72 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 43",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 72 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 72 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 44 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 75 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 44 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 75 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 5 pkt 44 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 75"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 44 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 44 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 6,",
+     "status": "ok",
+     "target": "art. 75 § 6"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 44 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 § 7"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 77-80 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 77"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 77-80 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 78"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 77-80 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 79"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 77-80 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 80"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 46",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 103;",
+     "status": "ok",
+     "target": "art. 103"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 103a, art. 103b, art. 103c",
+     "ref": "Art. 5 pkt 47",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale I po rozdziale 11 dodaje się rozdział 11a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 48",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 105 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 49",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 106 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 50",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 108 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 108"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 108a",
+     "ref": "Art. 5 pkt 51",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 108 dodaje się art. 108a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 6a",
+     "ref": "Art. 5 pkt 52",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 110 po § 6 dodaje się § 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 110"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 53",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 124 w § 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 i 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 124 § 1 pkt 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6, pkt 7",
+     "ref": "Art. 5 pkt 53",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 124 w § 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 i 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 124 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 54",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 132 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 132 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 55",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 153 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 153"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 56 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 154 § 1 pkt 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 56 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 154 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 56 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 154 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 5a",
+     "ref": "Art. 5 pkt 56 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5 dodaje się § 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 154"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 57",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 155;",
+     "status": "ok",
+     "target": "art. 155"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 58",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 156 w § 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 59 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 2a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 157 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 59 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 2a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 157 § 2a"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 2b, § 2c",
+     "ref": "Art. 5 pkt 59 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2a dodaje się § 2b i 2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 157"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 59 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 157 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 4a, § 4b, § 4c, § 4d, § 4e",
+     "ref": "Art. 5 pkt 59 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4 dodaje się § 4a-4e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 157"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 5 pkt 59 lit. e",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 5 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 157 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 60 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 158 § 1 pkt 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 5 pkt 60 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 158"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 60 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 158 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 5 pkt 60 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 158"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 61 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 159 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 61 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 159 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8a",
+     "ref": "Art. 5 pkt 62 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 8 dodaje się pkt 8a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 160 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9a",
+     "ref": "Art. 5 pkt 62 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 9 dodaje się pkt 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 160 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 63 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 161 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 63 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 161 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 63 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 161 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 161a",
+     "ref": "Art. 5 pkt 64",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 161 dodaje się art. 161a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 5 pkt 65 lit. a tiret pierwsze podwójne tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 162 § 1 pkt 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 65 lit. a tiret pierwsze podwójne tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 162 § 1 pkt 1 lit. b"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 65 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 162 § 1 pkt 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 65 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 162 § 1 pkt 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 65 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 162 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 5 pkt 65 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 162"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: Rozdział 3",
+     "ref": "Art. 5 pkt 66",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w dziale II tytuł rozdziału 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 67 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 166 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 67 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 166 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 5 pkt 67 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 166"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 67 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 166 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (§ 4) ≠ cel (§ 5)",
+     "ref": "Art. 5 pkt 67 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 5 otrzymują brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 166 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 67 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 7 pkt 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 166 § 7 pkt 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 67 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 7 pkt 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 166 § 7 pkt 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 67 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 166 § 8"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 68 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 167 § 1 pkt 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 68 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 167 § 1 pkt 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a, pkt 3b, pkt 3c, pkt 3d",
+     "ref": "Art. 5 pkt 68 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3 dodaje się pkt 3a-3d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 167 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 68 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 167 § 1 pkt 7"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 5 pkt 68 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 167"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 69 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 178 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 69 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 178 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 69 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 178 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 69 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 178 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 69 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 5,",
+     "status": "ok",
+     "target": "art. 178 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 69 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 178 § 6"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 69 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 178 § 7"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 69 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 8,",
+     "status": "ok",
+     "target": "art. 178 § 8"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 69 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 178 § 11"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 70 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w § 1 uchyla się pkt 5,",
+     "status": "ok",
+     "target": "art. 179 § 1 pkt 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 70 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 179 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 70 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 179 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 71",
+     "rule": "uchylenie",
+     "source_text": "w art. 180 w § 1 uchyla się pkt 3;",
+     "status": "ok",
+     "target": "art. 180 § 1 pkt 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 72",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 181;",
+     "status": "ok",
+     "target": "art. 181"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: Rozdział 7",
+     "ref": "Art. 5 pkt 73",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w dziale II tytuł rozdziału 7 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 181a",
+     "ref": "Art. 5 pkt 74",
+     "rule": "dodanie_jednostki",
+     "source_text": "w dziale II w rozdziale 7 dodaje się art. 181a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 75 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 75 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 75 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2a,",
+     "status": "ok",
+     "target": "art. 182 § 2a"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 75 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 75 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "delete_text",
+     "message": "skreślono zdanie pierwsze",
+     "ref": "Art. 5 pkt 75 lit. d",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 5 uchyla się zdanie pierwsze,",
+     "status": "ok",
+     "target": "art. 182 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 75 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 i 8 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 7"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 75 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 i 8 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 8"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 8a",
+     "ref": "Art. 5 pkt 75 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 8 dodaje się § 8a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 182"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 75 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 9"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 75 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 11"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 76 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 184 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 76 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 184 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 77",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 185 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 185"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 78",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 187 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 187 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 5 pkt 79",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 188 w § 5 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 80",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 189 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 189 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 81 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 190 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b, § 2c",
+     "ref": "Art. 5 pkt 81 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a-2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 190"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 191a, art. 191b, art. 191c, art. 191d, art. 191e, art. 191f, art. 191g, art. 191h",
+     "ref": "Art. 5 pkt 82",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale II po rozdziale 8 dodaje się rozdział 9 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 83 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 204 § 3 pkt 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 5 pkt 83 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 3 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 204 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 83 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 5 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 204 § 5 pkt 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 5 pkt 83 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 5 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 204 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 83 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 7 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 204 § 7 pkt 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 5 pkt 83 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 7 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 204 § 7"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 84",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 224 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 224"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 85",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 227 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 227 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 86",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 229 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 229"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 87",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 268 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 268 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 88",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 283 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 283 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 89",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 311 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 311"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 90",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 321 w § 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 321 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 91",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 324 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 324 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 92 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4,",
+     "status": "ok",
+     "target": "art. 351 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 5 pkt 92 lit. b",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 5 uchyla się zdanie drugie;",
+     "status": "ok",
+     "target": "art. 351 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 93 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 371 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 93 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 371 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 94",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 383 w § 2a zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 383 § 2a"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 383a",
+     "ref": "Art. 5 pkt 95",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 383 dodaje się art. 383a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 96",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 384 w § 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 384 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 97",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 385 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 385 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 98",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 387 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 387 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 98",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 387 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 387 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 100",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 392 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 392 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 101 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 400 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 101 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 400 § 2 pkt 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 5 pkt 101 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 2 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 400 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 102 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 401 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 102 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 401 § 2 pkt 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 5 pkt 102 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 2 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 401 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 103 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 402 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 103 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 402 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 103 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 402 § 3 pkt 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 5 pkt 103 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 3 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 402 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 5 pkt 104 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 403 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 104 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 403 § 4 pkt 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 5 pkt 104 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 4 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 403 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 5 pkt 104 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 5 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 403 § 5"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 105",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 415 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 415"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 106",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 416 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 416 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 107",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 417 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 417 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 108",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 418 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 418"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 111",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 422 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 422"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 112",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 425 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 425 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 113 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 427 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 113 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 427 § 4"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 114",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 428 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 428 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 115 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 431 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 115 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 431 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 116",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 432 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 432"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 117",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 435 w § 2 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 435 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 118",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 436 § 2 i 2a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 436 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 118",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 436 § 2 i 2a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 436 § 2a"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 119",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 437 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 437 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 120",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 438 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 438 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 121",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 439 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 439 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 122",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 440 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 440 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 123",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 442 w § 2 pkt 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 442 § 2 pkt 6"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 123",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 442 w § 2 pkt 6 i 7 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 442 § 2 pkt 7"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 124",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 443 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 443 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 5 pkt 125",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 444 w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 444 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 5 pkt 126",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 445 w § 6 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 445 § 6"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 127",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 447 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 447 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 128",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 450 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 450"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 131",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 457 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 457 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 458a",
+     "ref": "Art. 5 pkt 132",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 458 dodaje się art. 458a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 133",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 459 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 459 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 467a",
+     "ref": "Art. 5 pkt 136",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 467 dodaje się art. 467a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 137",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 472 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 472"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 138",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 478 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 478 § 3"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 5 pkt 139",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 479 w § 2 po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 479 § 2"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 140",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 483 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 483 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 141",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 484 i art. 485 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 484"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 141",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 484 i art. 485 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 485"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 142",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 486 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 486 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 143",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 488 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 488 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 144",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 492 w § 2a zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 492 § 2a"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 492a",
+     "ref": "Art. 5 pkt 145",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 492 dodaje się art. 492a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 146",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 493 w § 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 493 § 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 147",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 495 w § 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 495 § 2 pkt 1"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 497a",
+     "ref": "Art. 5 pkt 148",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 497 dodaje się art. 497a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 149",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 499;",
+     "status": "ok",
+     "target": "art. 499"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 150",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 504a;",
+     "status": "ok",
+     "target": "art. 504a"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 151",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 507 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 507"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "insert_unit",
+     "message": "dodano art. 513b, art. 513c",
+     "ref": "Art. 5 pkt 152",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 513a dodaje się art. 513b i art. 513c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 153",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 516 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 516"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/130",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,457 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2018/730",
+     "failed": [
+      "Art. 37 pkt 14: repeal_unit (akt)"
+     ],
+     "ok": 17,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 252 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 48 w § 5 wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”;",
+     "status": "ok",
+     "target": "art. 48 § 5"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 252 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 50 § 2"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 252 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 50 § 3 pkt 2"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 252 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 153 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 153"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2018/730",
+     "failed": [
+      "Art. 37 pkt 14: repeal_unit (akt)"
+     ],
+     "ok": 17,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję",
+     "ref": "Art. 262 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w pkt 49a i 77 użyte w różnym przypadku wyrazy „Biuro Ochrony Rządu” zastępuje się użytymi w odpowiednim przypadku wyrazami „Służba Ochrony Państwa”;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 262 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 80 skreśla się wyrazy „Biura Ochrony Rządu”;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 80"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 262 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 82a wyrazy „w art. 108a ust. 3a ustawy z dnia 16 marca 2001 r. o Biurze Ochrony Rządu (Dz. U. z 2016 r. poz. 552, 904, 960 i 1250)” zastępuje się wyrazami „w art. 193 ust. 4 ustawy z dnia 8 grudnia 2017 r. o Służbie Ochrony Państwa (Dz. U. z 2018 r. poz. 138)”.",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 82a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/730",
+     "failed": [
+      "Art. 37 pkt 14: repeal_unit (akt)"
+     ],
+     "ok": 17,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 271",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 25 w ust. 3a w pkt 2 wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”.",
+     "status": "ok",
+     "target": "art. 25 ust. 3a pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2018/730",
+     "failed": [
+      "Art. 37 pkt 14: repeal_unit (akt)"
+     ],
+     "ok": 17,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-02-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 275 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 134 w § 1 po wyrazach „Centralnego Biura Antykorupcyjnego,” dodaje się wyrazy „Służby Ochrony Państwa,”;",
+     "status": "ok",
+     "target": "art. 134 § 1"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 275 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 309 w pkt 2 po wyrazach „Służby Wywiadu Wojskowego,” dodaje się wyrazy „Służby Ochrony Państwa,”.",
+     "status": "ok",
+     "target": "art. 309 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2018/730",
+     "failed": [
+      "Art. 37 pkt 14: repeal_unit (akt)"
+     ],
+     "ok": 17,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 280",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 297 w § 1 w pkt 7 oraz w art. 298 w pkt 5a wyrazy „Biuru Ochrony Rządu” zastępuje się wyrazami „Służbie Ochrony Państwa”.",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 7"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 280",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 297 w § 1 w pkt 7 oraz w art. 298 w pkt 5a wyrazy „Biuru Ochrony Rządu” zastępuje się wyrazami „Służbie Ochrony Państwa”.",
+     "status": "ok",
+     "target": "art. 298 pkt 5a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2018/730",
+     "failed": [
+      "Art. 37 pkt 14: repeal_unit (akt)"
+     ],
+     "ok": 17,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 288 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 3 w pkt 1, w art. 15 w ust. 6, w art. 16 w ust. 2 oraz w art. 49 wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”;",
+     "status": "ok",
+     "target": "art. 3 pkt 1"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 288 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 3 w pkt 1, w art. 15 w ust. 6, w art. 16 w ust. 2 oraz w art. 49 wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”;",
+     "status": "ok",
+     "target": "art. 15 ust. 6"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 288 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 3 w pkt 1, w art. 15 w ust. 6, w art. 16 w ust. 2 oraz w art. 49 wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”;",
+     "status": "ok",
+     "target": "art. 16 ust. 2"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 288 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 3 w pkt 1, w art. 15 w ust. 6, w art. 16 w ust. 2 oraz w art. 49 wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”;",
+     "status": "ok",
+     "target": "art. 49"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 288 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 39 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 39 ust. 2"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 288 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 41 po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 5,
+   "ok": 0,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2018/730",
+     "failed": [
+      "Art. 37 pkt 14: repeal_unit (akt)"
+     ],
+     "ok": 17,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 308",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 42 w ust. 2, w art. 47 w ust. 2c, w art. 66 w ust. 1 w pkt 4 i 9 oraz w art. 87 w ust. 10f w różnym przypadku wyrazy „Biuro Ochrony Rządu” zastępuje się użytymi w odpowiednim przypadku wyrazami „Służba Ochrony Państwa”.",
+     "status": "fuzzy",
+     "target": "art. 42 ust. 2"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 308",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 42 w ust. 2, w art. 47 w ust. 2c, w art. 66 w ust. 1 w pkt 4 i 9 oraz w art. 87 w ust. 10f w różnym przypadku wyrazy „Biuro Ochrony Rządu” zastępuje się użytymi w odpowiednim przypadku wyrazami „Służba Ochrony Państwa”.",
+     "status": "fuzzy",
+     "target": "art. 47 ust. 2c"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 308",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 42 w ust. 2, w art. 47 w ust. 2c, w art. 66 w ust. 1 w pkt 4 i 9 oraz w art. 87 w ust. 10f w różnym przypadku wyrazy „Biuro Ochrony Rządu” zastępuje się użytymi w odpowiednim przypadku wyrazami „Służba Ochrony Państwa”.",
+     "status": "fuzzy",
+     "target": "art. 66 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 308",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 42 w ust. 2, w art. 47 w ust. 2c, w art. 66 w ust. 1 w pkt 4 i 9 oraz w art. 87 w ust. 10f w różnym przypadku wyrazy „Biuro Ochrony Rządu” zastępuje się użytymi w odpowiednim przypadku wyrazami „Służba Ochrony Państwa”.",
+     "status": "fuzzy",
+     "target": "art. 66 ust. 1 pkt 9"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 308",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 42 w ust. 2, w art. 47 w ust. 2c, w art. 66 w ust. 1 w pkt 4 i 9 oraz w art. 87 w ust. 10f w różnym przypadku wyrazy „Biuro Ochrony Rządu” zastępuje się użytymi w odpowiednim przypadku wyrazami „Służba Ochrony Państwa”.",
+     "status": "fuzzy",
+     "target": "art. 87 ust. 10f"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/112": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2018/730",
+     "failed": [
+      "Art. 37 pkt 14: repeal_unit (akt)"
+     ],
+     "ok": 17,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 325",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 30 w § 3 i 4 wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”.",
+     "status": "ok",
+     "target": "art. 30 § 3"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 325",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 30 w § 3 i 4 wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”.",
+     "status": "ok",
+     "target": "art. 30 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2018/730",
+     "failed": [
+      "Art. 37 pkt 14: repeal_unit (akt)"
+     ],
+     "ok": 17,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 342",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 56 w ust. 1 oraz w art. 95 w ust. 5 wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”.",
+     "status": "ok",
+     "target": "art. 56 ust. 1"
+    },
+    {
+     "effective": "2018-02-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 342",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 56 w ust. 1 oraz w art. 95 w ust. 5 wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”.",
+     "status": "ok",
+     "target": "art. 95 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/138",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

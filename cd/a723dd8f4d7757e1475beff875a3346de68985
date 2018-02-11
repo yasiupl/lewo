@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2018-02-12",
+     "kind": "insert_text",
+     "message": "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję",
+     "ref": "Art. 7 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "po wyrazach „art. 114 ust. 1” dodaje się wyrazy „i 1a”;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-02-12",
+     "kind": "insert_text",
+     "message": "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję",
+     "ref": "Art. 7 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "po wyrazach „art. 127” dodaje się wyrazy „, art. 139a ust. 1 i art. 139o ust. 1”.",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części III w kolumnie 2 w ust. 2b:'",
+     "ref": "Art. 7",
+     "text": "w załączniku do ustawy w części III w kolumnie 2 w ust. 2b:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2018/107",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

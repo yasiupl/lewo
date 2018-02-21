@@ -1,0 +1,138 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1356",
+     "failed": [
+      "Art. 9 pkt 14: renumber art. 74",
+      "Art. 9 pkt 14: insert_unit art. 74"
+     ],
+     "ok": 27,
+     "ops": 29
+    },
+    {
+     "eli": "DU/2018/2348",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-02-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 51",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23 w ust. 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1356",
+     "failed": [
+      "Art. 9 pkt 14: renumber art. 74",
+      "Art. 9 pkt 14: insert_unit art. 74"
+     ],
+     "ok": 27,
+     "ops": 29
+    },
+    {
+     "eli": "DU/2018/2348",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-02-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 52",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16 w ust. 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/11": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1356",
+     "failed": [
+      "Art. 9 pkt 14: renumber art. 74",
+      "Art. 9 pkt 14: insert_unit art. 74"
+     ],
+     "ok": 27,
+     "ops": 29
+    },
+    {
+     "eli": "DU/2018/2348",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-02-22",
+     "kind": "insert_unit",
+     "message": "dodano art. 109a",
+     "ref": "Art. 58 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 109 dodaje się art. 109a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-02-22",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: Rozdział 2",
+     "ref": "Art. 58 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w dziale VII tytuł rozdziału 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-02-22",
+     "kind": "insert_unit",
+     "message": "dodano art. 163a",
+     "ref": "Art. 58 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 163 dodaje się art. 163a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/317",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

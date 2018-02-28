@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-03-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 218a; numeracja poza porządkiem",
+     "ref": "Art. 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 218 dodaje się art. 218a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/305",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

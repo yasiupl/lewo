@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 15 w ust. 4 wyrazy „art. 10 ust. 2 pkt 1 i 2” zastępuje się wyrazami „art. 10 ust. 2 pkt 1-3”.",
+     "status": "ok",
+     "target": "art. 15 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/651",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

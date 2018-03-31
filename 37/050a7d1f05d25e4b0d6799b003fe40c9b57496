@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 44 pkt 3: replace_text (akt)",
+      "Art. 44 pkt 6 lit. a tiret pierwsze: replace_text (akt)",
+      "Art. 44 pkt 17 lit. a tiret drugie podwójne tiret piąte: replace_text art. 35 ust. 1 pkt 1",
+      "Art. 44 pkt 17 lit. a tiret drugie podwójne tiret szóste: replace_unit art. 35 ust. 1 pkt 1 lit. c",
+      "Art. 44 pkt 31: replace_text (akt)"
+     ],
+     "ok": 86,
+     "ops": 91
+    },
+    {
+     "eli": "DU/2019/1287",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 86 pkt 8",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 37 w ust. 7 w pkt 2 w lit. a wyrazy „art. 22ac ustawy o systemie oświaty” zastępuje się wyrazami „art. 54 ust. 1 ustawy o finansowaniu zadań oświatowych”;",
+     "status": "ok",
+     "target": "art. 37 ust. 7 pkt 2 lit. a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/2203",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

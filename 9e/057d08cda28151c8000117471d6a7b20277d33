@@ -1,0 +1,713 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2018/650",
+     "failed": [
+      "Art. 186 pkt 1: replace_unit art. 83 § 2",
+      "Art. 186 pkt 2: replace_unit art. 89 § 2"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2018/771",
+     "failed": [
+      "Art. 279: replace_punct art. 27 § 1 pkt 1 lit. b tiret 7"
+     ],
+     "ok": 0,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 105 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 40 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 § 3"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 105 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 652 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 652 pkt 3"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 105 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 655 § 1"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 105 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 655 § 2"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 105 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 672a;",
+     "status": "ok",
+     "target": "art. 672a"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 105 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 673 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 673"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/177": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 58,
+   "ops": 58,
+   "patched_by": [
+    {
+     "eli": "DU/2018/650",
+     "failed": [
+      "Art. 186 pkt 1: replace_unit art. 83 § 2",
+      "Art. 186 pkt 2: replace_unit art. 89 § 2"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2018/771",
+     "failed": [
+      "Art. 279: replace_punct art. 27 § 1 pkt 1 lit. b tiret 7"
+     ],
+     "ok": 0,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 § 3"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 45 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 pkt 3"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 47 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47 pkt 4"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 85 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 85 § 3"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 86 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86 § 3"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 110 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "w art. 93 uchyla się § 5;",
+     "status": "ok",
+     "target": "art. 93 § 5"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 135 § 10-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 135 § 10"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 135 § 10-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 135 § 11"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 135 § 10-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 135 § 12"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 135 § 10-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 135 § 13"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 142 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 142 § 5"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 145 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 145"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 110 pkt 10",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 146;",
+     "status": "ok",
+     "target": "art. 146"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 147 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 147"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 148 § 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 148 § 4"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 148 § 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 148 § 5"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 149 § 4"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 13 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 149 § 6"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 13 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 149 § 8"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 14 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 150 § 2"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 14 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 150 § 3"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 14 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 150 § 4"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 14 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 150 § 5"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 110 pkt 14 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 6 i 7,",
+     "status": "ok",
+     "target": "art. 150 § 6"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 110 pkt 14 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 6 i 7,",
+     "status": "ok",
+     "target": "art. 150 § 7"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 14 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 150 § 8"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 151 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 151 § 1"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 152 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 152 § 1"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "insert_unit",
+     "message": "dodano art. 153a, art. 153b",
+     "ref": "Art. 110 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 153 dodaje się art. 153a i art. 153b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 18 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 154 § 1"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 18 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 154 § 3"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 18 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 154 § 4"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 18 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3-5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 154 § 5"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 18 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8-10 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 154 § 8"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 18 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8-10 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 154 § 9"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 18 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8-10 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 154 § 10"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "insert_unit",
+     "message": "dodano § 10a",
+     "ref": "Art. 110 pkt 18 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 10 dodaje się § 10a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 154"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 155 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 155 § 1"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 20 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 1"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4, § 5",
+     "ref": "Art. 110 pkt 20 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 156"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "insert_unit",
+     "message": "dodano art. 158a, art. 158b",
+     "ref": "Art. 110 pkt 21",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 158 dodaje się art. 158a i art. 158b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 110 pkt 22",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 159 wyraz „wyrok” zastępuje się wyrazem „orzeczenie”;",
+     "status": "ok",
+     "target": "art. 159"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 23 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 160 § 1"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 23 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 160 § 3"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "insert_unit",
+     "message": "dodano art. 160a",
+     "ref": "Art. 110 pkt 24",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 160 dodaje się art. 160a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 25 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 162 § 1"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 110 pkt 25 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2-4,",
+     "status": "ok",
+     "target": "art. 162 § 2"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 110 pkt 25 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2-4,",
+     "status": "ok",
+     "target": "art. 162 § 3"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 110 pkt 25 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2-4,",
+     "status": "ok",
+     "target": "art. 162 § 4"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 25 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 162 § 5"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 110 pkt 26",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 163;",
+     "status": "ok",
+     "target": "art. 163"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "insert_unit",
+     "message": "dodano art. 163a",
+     "ref": "Art. 110 pkt 27",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 163 dodaje się art. 163a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 28 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 167 § 1"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 110 pkt 28 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 167 § 2"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 29",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 168 i art. 169 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 168"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 29",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 168 i art. 169 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 169"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 110 pkt 30",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 170 w § 2 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 170 § 2 pkt 3"
+    },
+    {
+     "effective": "2018-04-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 110 pkt 31",
+     "rule": "uchylenie",
+     "source_text": "w art. 171 uchyla się pkt 2;",
+     "status": "ok",
+     "target": "art. 171 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Rozdział 11 | Przepisy przejściowe i dostosowujące Art. 111. § 1. Sędziowie Sądu Najwyższego, którzy do dnia wejścia w życie niniejszej ustawy ukończyli 65. rok życia albo ukończą 65. rok życia w okresie trzech miesięcy od dnia wejścia w życie niniejszej ustawy, z dniem następującym po upływie trzech miesięcy od dnia wejścia w życie niniejszej ustawy przechodzą w stan spoczynku, chyba że w terminie miesiąca od dnia wejścia w życie niniejszej ustawy złożą oświadczenie i zaświadczenie, o których mowa w art. 37 § 1, a Prezydent Rzeczypospolitej Polskiej wyrazi zgodę na dalsze zajmowanie stanowiska sędziego Sądu Najwyższego. Przepisy art. 37 § 2-4 stosuje się odpowiednio. § 2. W terminie sześciu miesięcy od dnia wejścia w życie niniejszej ustawy sędzia Sądu Najwyższego może przejść w stan spoczynku, składając za pośrednictwem Pierwszego Prezesa Sądu Najwyższego oświadczenie Prezydentowi Rzeczypospolitej Polskiej. § 3. Z dniem wejścia w życie niniejszej ustawy sędziowie orzekający w Izbie Wojskowej przechodzą w stan spoczynku. § 4. Jeżeli w przypadku wystąpienia okoliczności, o której mowa w § 1, dojdzie do konieczności wyboru Pierwszego Prezesa Sądu Najwyższego lub Prezesa Sądu Najwyższego, do czasu objęcia stanowiska przez wybranego prezesa Prezydent Rzeczypospolitej Polskiej powierzy kierowanie izbą lub Sądem Najwyższym wskazanemu sędziemu Sądu Najwyższego. Zgromadzenie Ogólne Sędziów Sądu Najwyższego niezwłocznie wybiera i przedstawia Prezydentowi Rzeczypospolitej Polskiej kandydatów, o których mowa w art. 12 § 1, po obsadzeniu 110 stanowisk sędziowskich w Sądzie Najwyższym. Zgromadzenie sędziów izby Sądu Najwyższego wybiera i przedstawia Prezydentowi Rzeczypospolitej Polskiej kandydatów, o których mowa w art. 15 § 2, po powołaniu przez Prezydenta Rzeczypospolitej Polskiej Pierwszego Prezesa Sądu Najwyższego'",
+     "ref": "Art. 110 pkt 32",
+     "text": "art. 188 otrzymuje brzmienie: Rozdział 11 | Przepisy przejściowe i dostosowujące Art. 111. § 1. Sędziowie Sądu Najwyższego, którzy do dnia wejścia w życie niniejszej ustawy ukończyli 65. rok życia albo ukończą 65. rok życia w okresie trzech miesięcy od dnia wejścia w życie niniejszej ustawy, z dniem następującym po upływie trzech miesięcy od dnia wejścia w życie niniejszej ustawy przechodzą w stan spoczynku, chyba że w terminie miesiąca od dnia wejścia w życie niniejszej ustawy złożą oświadczenie i zaświadczenie, o których mowa w art. 37 § 1, a Prezydent Rzeczypospolitej Polskiej wyrazi zgodę na dalsze zajmowanie stanowiska sędziego Sądu Najwyższego. Przepisy art. 37 § 2-4 stosuje się odpowiednio. § 2. W terminie sześciu miesięcy od dnia wejścia w życie niniejszej ustawy sędzia Sądu Najwyższego może przejść w stan spoczynku, składając za pośrednictwem Pierwszego Prezesa Sądu Najwyższego oświadczenie Prezydentowi Rzeczypospolitej Polskiej. § 3. Z dniem wejścia w życie niniejszej ustawy sędziowie orzekający w Izbie Wojskowej przechodzą w stan spoczynku. § 4. Jeżeli w przypadku wystąpienia okoliczności, o której mowa w § 1, dojdzie do konieczności wyboru Pierwszego Prezesa Sądu Najwyższego lub Prezesa Sądu Najwyższego, do czasu objęcia stanowiska przez wybranego prezesa Prezydent Rzeczypospolitej Polskiej powierzy kierowanie izbą lub Sądem Najwyższym wskazanemu sędziemu Sądu Najwyższego. Zgromadzenie Ogólne Sędziów Sądu Najwyższego niezwłocznie wybiera i przedstawia Prezydentowi Rzeczypospolitej Polskiej kandydatów, o których mowa w art. 12 § 1, po obsadzeniu 110 stanowisk sędziowskich w Sądzie Najwyższym. Zgromadzenie sędziów izby Sądu Najwyższego wybiera i przedstawia Prezydentowi Rzeczypospolitej Polskiej kandydatów, o których mowa w art. 15 § 2, po powołaniu przez Prezydenta Rzeczypospolitej Polskiej Pierwszego Prezesa Sądu Najwyższego."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2018/5",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-04-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42b w ust. 10 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42b ust. 10 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2018-04-18",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 7 pkt 1 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 2 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45 ust. 2"
+    },
+    {
+     "effective": "2018-04-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 5"
+    },
+    {
+     "effective": "2018-04-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 10"
+    },
+    {
+     "effective": "2018-04-18",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 7 pkt 1 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 14;",
+     "status": "ok",
+     "target": "art. 45 ust. 14"
+    },
+    {
+     "effective": "2018-04-18",
+     "kind": "insert_unit",
+     "message": "dodano art. 45a, art. 45b",
+     "ref": "Art. 7 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 45 dodaje się art. 45a i art. 45b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/697",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

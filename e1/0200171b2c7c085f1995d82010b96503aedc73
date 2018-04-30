@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2011/1385": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2018-05-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 8 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1;",
+     "status": "ok",
+     "target": "art. 28 ust. 1"
+    },
+    {
+     "effective": "2018-05-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 2"
+    },
+    {
+     "effective": "2018-05-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 8 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 28"
+    },
+    {
+     "effective": "2018-05-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 8 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3.",
+     "status": "ok",
+     "target": "art. 28 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/756",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

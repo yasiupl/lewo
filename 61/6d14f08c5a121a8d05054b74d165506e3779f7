@@ -1,0 +1,137 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 12,
+   "ops": 12,
+   "results": [
+    {
+     "effective": "2018-05-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 23a",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5a po pkt 23 dodaje się pkt 23a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2018-05-18",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 20 w ust. 1 po wyrazie „stypendia” dodaje się przecinek oraz wyrazy „świadczenia otrzymane z tytułu umowy o pomocy przy zbiorach”;",
+     "status": "ok",
+     "target": "art. 20 ust. 1"
+    },
+    {
+     "effective": "2018-05-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 8a"
+    },
+    {
+     "effective": "2018-05-18",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 3 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 143 kropkę zastępuje się średnikiem i dodaje się pkt 144 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 143"
+    },
+    {
+     "effective": "2018-05-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 144",
+     "ref": "Art. 2 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 143 kropkę zastępuje się średnikiem i dodaje się pkt 144 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2018-05-18",
+     "kind": "insert_unit",
+     "message": "dodano ust. 21",
+     "ref": "Art. 2 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 24 dodaje się ust. 21 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "effective": "2018-05-18",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 2 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 1"
+    },
+    {
+     "effective": "2018-05-18",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1",
+     "ref": "Art. 2 pkt 6",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 42a dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42a"
+    },
+    {
+     "effective": "2018-05-18",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2",
+     "ref": "Art. 2 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 42a dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42a"
+    },
+    {
+     "effective": "2018-05-18",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1g",
+     "ref": "Art. 2 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 44 po ust. 1f dodaje się ust. 1g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44"
+    },
+    {
+     "effective": "2018-05-18",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 8",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 45b w pkt 1 wyrazy „art. 42a” zastępuje się wyrazami „art. 42a ust. 1”;",
+     "status": "ok",
+     "target": "art. 45b pkt 1"
+    },
+    {
+     "effective": "2018-05-18",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 45ba w ust. 1 wyrazy „art. 42a” zastępuje się wyrazami „art. 42a ust. 1”.",
+     "status": "ok",
+     "target": "art. 45ba ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/858",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

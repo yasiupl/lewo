@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2018-05-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 134 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 134 § 1"
+    },
+    {
+     "effective": "2018-05-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 309 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 309 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2018-05-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 pkt 1"
+    },
+    {
+     "effective": "2018-05-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 6"
+    },
+    {
+     "effective": "2018-05-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 16 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2018-05-20",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10a",
+     "ref": "Art. 24 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 66 w ust. 1 po pkt 10 dodaje się pkt 10a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 66 ust. 1"
+    },
+    {
+     "effective": "2018-05-20",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 24 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "po wyrazach „Straży Granicznej,” dodaje się wyrazy „Straży Marszałkowskiej,”,",
+     "status": "ok",
+     "target": "art. 87 ust. 10f"
+    },
+    {
+     "effective": "2018-05-20",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „Biura Ochrony Rządu” w art. 87 ust. 10f",
+     "ref": "Art. 24 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”.",
+     "status": "conflict",
+     "target": "art. 87 ust. 10f"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/730",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

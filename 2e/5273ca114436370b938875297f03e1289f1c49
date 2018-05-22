@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2011/714": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2018-05-23",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 14 w ust. 1 uchyla się pkt 4;",
+     "status": "ok",
+     "target": "art. 14 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2018-05-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 3"
+    },
+    {
+     "effective": "2018-05-23",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4, ust. 5",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/848",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

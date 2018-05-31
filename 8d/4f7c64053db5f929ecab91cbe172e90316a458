@@ -1,0 +1,49 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "jednostka dodana w t.j. DU/2018/1114 (bran_III-chpt_6-arti_67-pass_1-pint_6)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 67 ust. 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 69a",
+     "ref": "jednostka dodana w t.j. DU/2018/1114 (bran_III-chpt_6-arti_69a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "jednostka dodana w t.j. DU/2018/1114 (bran_III-chpt_6-arti_70-pass_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 70"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2018/1114 (bran_III-chpt_6-arti_73-pass_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 73 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2018/1114",
+ "kind": "future",
+ "parser": "0.2.0"
+}

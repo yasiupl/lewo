@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 2,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2018-06-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 67 w ust. 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 67 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2018-06-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 67 w ust. 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 67 ust. 1"
+    },
+    {
+     "effective": "2018-06-01",
+     "kind": "insert_unit",
+     "message": "art. 69a już istniały – nadpisano",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 69 dodaje się art. 69a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-06-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 70 dodaje się ust. 3 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 70"
+    },
+    {
+     "effective": "2018-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 73 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 73 ust. 2"
+    }
+   ],
+   "skip": 2,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/2216",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

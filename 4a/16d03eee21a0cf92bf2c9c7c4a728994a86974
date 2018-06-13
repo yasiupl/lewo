@@ -1,0 +1,135 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-06-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14a",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 299 w § 3 po pkt 14 dodaje się pkt 14a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-06-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 138t ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138t ust. 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2018-06-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 18a",
+     "ref": "Art. 9 pkt 1 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 18 dodaje się pkt 18a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2018-06-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 2 pkt 4"
+    },
+    {
+     "effective": "2018-06-14",
+     "kind": "insert_unit",
+     "message": "dodano art. 46a",
+     "ref": "Art. 9 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 46 dodaje się art. 46a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-06-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 9 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 5 po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62 ust. 5"
+    },
+    {
+     "effective": "2018-06-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62 ust. 9"
+    },
+    {
+     "effective": "2018-06-14",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2b",
+     "ref": "Art. 9 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 67 po ust. 2a dodaje się ust. 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 67"
+    },
+    {
+     "effective": "2018-06-14",
+     "kind": "insert_unit",
+     "message": "dodano art. 89a",
+     "ref": "Art. 9 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 89 dodaje się art. 89a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 2 ust. 1",
+     "reason": "brak formuły dla: 'dodanym na mocy art. 36 pkt 1 lit. a ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego przewozu towarów (Dz. U. poz. 708) wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00 i umieszcza się go po pkt 16a dodanym na mocy art. 22 pkt 1 lit. b ustawy z dnia 23 marca 2017 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw (Dz. U. poz. 768) jako pkt 16b'",
+     "ref": "Art. 9 pkt 1 lit. a tiret pierwsze",
+     "text": "w pkt 16a dodanym na mocy art. 36 pkt 1 lit. a ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego przewozu towarów (Dz. U. poz. 708) wyrazy „systemie monitorowania drogowego przewozu towarów” zastępuje się wyrazami „systemie monitorowania drogowego i kolejowego przewozu towarów” i umieszcza się go po pkt 16a dodanym na mocy art. 22 pkt 1 lit. b ustawy z dnia 23 marca 2017 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw (Dz. U. poz. 768) jako pkt 16b,"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2018/1039",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

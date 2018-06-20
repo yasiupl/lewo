@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/2016/2259": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2018/1182 (chpt_1-arti_2-pint_9)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 2 pkt 9"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 25",
+     "ref": "jednostka dodana w t.j. DU/2018/1182 (chpt_2-arti_13-pint_25)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 13"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2018/1182",
+ "kind": "future",
+ "parser": "0.2.0"
+}

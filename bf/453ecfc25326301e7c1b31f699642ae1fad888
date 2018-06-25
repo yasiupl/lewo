@@ -1,0 +1,185 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1942",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2018/2130",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2400",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2401",
+     "failed": [],
+     "ok": 19,
+     "ops": 19
+    },
+    {
+     "eli": "DU/2021/2445",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/2770",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2023/1972",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-06-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a, ust. 4b",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 136c po ust. 4 dodaje się ust. 4a i 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 136c"
+    },
+    {
+     "effective": "2018-06-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 161d ust. 1 pkt 1"
+    },
+    {
+     "effective": "2018-06-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 161d ust. 6"
+    },
+    {
+     "effective": "2018-06-26",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 2 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7-9.",
+     "status": "ok",
+     "target": "art. 161d ust. 7"
+    },
+    {
+     "effective": "2018-06-26",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 2 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7-9.",
+     "status": "ok",
+     "target": "art. 161d ust. 8"
+    },
+    {
+     "effective": "2018-06-26",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 2 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7-9.",
+     "status": "ok",
+     "target": "art. 161d ust. 9"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1942",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2018/2130",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2400",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2401",
+     "failed": [],
+     "ok": 19,
+     "ops": 19
+    },
+    {
+     "eli": "DU/2021/2445",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/2770",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2023/1972",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-06-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 19 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1115",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

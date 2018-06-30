@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1075",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w pkt 36 kropkę zastępuje się średnikiem i dodaje się pkt 37 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 pkt 36"
+    },
+    {
+     "effective": "2018-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 37",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w pkt 36 kropkę zastępuje się średnikiem i dodaje się pkt 37 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2018-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 2"
+    },
+    {
+     "effective": "2018-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a, ust. 6b",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a i 6b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 87"
+    },
+    {
+     "effective": "2018-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 103a",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 103 dodaje się art. 103a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 108a, art. 108b, art. 108c, art. 108d",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po art. 108 dodaje się rozdział 1a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/62",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

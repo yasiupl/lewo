@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2018-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 47 po ust. 1a dodaje się ust. 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2018-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 47c ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47c ust. 1"
+    },
+    {
+     "effective": "2018-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 57 w ust. 2 pkt 14 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57 ust. 2 pkt 14"
+    },
+    {
+     "effective": "2018-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 4 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 136 w ust. 2 po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 136 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/932",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

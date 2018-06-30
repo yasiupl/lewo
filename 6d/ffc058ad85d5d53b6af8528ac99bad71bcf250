@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (pkt 5) ≠ cel (art. 60)",
+     "ref": "brzmienie odroczone w t.j. DU/2018/618 (part_SZCZEGÓLNA-chpt_VIII-arti_60_1-para_4-pint_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 60"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2018/618 (part_SZCZEGÓLNA-chpt_XV-arti_138d-para_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 138d § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2018/618",
+ "kind": "future",
+ "parser": "0.2.0"
+}

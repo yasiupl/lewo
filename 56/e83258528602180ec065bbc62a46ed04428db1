@@ -1,0 +1,53 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2018/650",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-07-01",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 69 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 35 dodaje się ust. 35a i 35b w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-07-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki ust. 36 (szukano: ust. 36 pkt 6)",
+     "ref": "Art. 69 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w ust. 36 uchyla się pkt 6.",
+     "status": "conflict",
+     "target": "ust. 36 pkt 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części I wprowadza się następujące zmiany:'",
+     "ref": "Art. 69",
+     "text": "w załączniku do ustawy w części I wprowadza się następujące zmiany:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2017/2361",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

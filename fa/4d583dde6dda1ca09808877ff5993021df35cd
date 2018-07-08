@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2018/1314 (bran_II-chpt_4-arti_80-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 80 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2018/1314",
+ "kind": "future",
+ "parser": "0.2.0"
+}

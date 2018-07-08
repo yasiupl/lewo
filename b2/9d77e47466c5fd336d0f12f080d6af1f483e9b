@@ -1,0 +1,75 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2018-07-09",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 187 w § 1 po pkt 1 dodaje się pkt 1[1] w brzmieniu:",
+     "status": "skip",
+     "target": "art. 187 § 1"
+    },
+    {
+     "effective": "2018-07-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 889 w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 889 § 1 pkt 1"
+    },
+    {
+     "effective": "2018-07-09",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 889[1]dodaje się art. 889[2] w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 2,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w§ 2 uchyla się pkt 3'",
+     "ref": "Art. 2 pkt 2",
+     "text": "w art. 505[32]w§ 2 uchyla się pkt 3;"
+    }
+   ]
+  },
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-07-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 80 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1104",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

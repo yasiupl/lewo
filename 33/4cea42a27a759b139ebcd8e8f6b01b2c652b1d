@@ -1,0 +1,49 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 3,
+   "ok": 1,
+   "ops": 4,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['pkt 1'], treść: ['pkt 1[1]']",
+     "ref": "jednostka dodana w t.j. DU/2018/1360 (part_PIERWSZA-book_PIERWSZA-titl_VI-bran_II-chpt_2-arti_187-para_1-pint_1_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 187 § 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (pkt 3) ≠ cel (art. 505)",
+     "ref": "brzmienie odroczone w t.j. DU/2018/1360 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_VIII-chpt_1-arti_505_32-para_2-pint_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 505"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2018/1360 (part_TRZECIA-titl_I-titl_II-bran_III-arti_889-para_1-pint_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 889 § 1 pkt 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 889'], treść: ['art. 889[2]']",
+     "ref": "jednostka dodana w t.j. DU/2018/1360 (part_TRZECIA-titl_I-titl_II-bran_III-arti_889_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2018/1360",
+ "kind": "future",
+ "parser": "0.2.0"
+}

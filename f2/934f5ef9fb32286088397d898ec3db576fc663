@@ -1,0 +1,169 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1075",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2018/1499",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/125",
+     "failed": [],
+     "ok": 9,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2019/730",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 165 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119zo w § 4 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119zo § 4 pkt 1"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 165 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119zr w § 1 w pkt 5 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119zr § 1 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1075",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2018/1499",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/125",
+     "failed": [],
+     "ok": 9,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2019/730",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-07-13",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 179 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 2 w ust. 1 uchyla się pkt 11;",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 11"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 179 pkt 2 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 8,",
+     "status": "ok",
+     "target": "art. 14 ust. 1 pkt 8"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 179 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 1 pkt 9"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 179 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 54 w ust. 1 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 54 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 179 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 54 w ust. 1 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 54 ust. 1"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 179 pkt 4 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w ust. 1 w pkt 1 uchyla się lit. c,",
+     "status": "ok",
+     "target": "art. 148 ust. 1 pkt 1 lit. c"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 179 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 148 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/723",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

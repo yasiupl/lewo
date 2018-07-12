@@ -1,0 +1,207 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 0,
+     "refs": [
+      "Art. 3"
+     ],
+     "target": "ustawie z dnia 21 lipca 2016 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (Dz. U. poz. 1355)"
+    }
+   ],
+   "ok": 18,
+   "ops": 18,
+   "results": [
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 95d ust. 1"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b, ust. 1c, ust. 1d, ust. 1e",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a-1e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95d"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95d ust. 2 pkt 4"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 2 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95d ust. 2"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 95d ust. 3 pkt 1"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 95d ust. 4"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 95e ust. 1"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5a",
+     "ref": "Art. 1 pkt 2 lit. b tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 5 dodaje się pkt 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95e ust. 3"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 95e ust. 3 pkt 6"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6a",
+     "ref": "Art. 1 pkt 2 lit. b tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 6 dodaje się pkt 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95e ust. 3"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 95e ust. 6"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "Art. 1 pkt 2 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95e"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1",
+     "ref": "Art. 1 pkt 3",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 95h dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95h"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 95h dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95h"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 95i ust. 3 pkt 5"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95i"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8a, ust. 8b",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8 dodaje się ust. 8a i 8b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95i"
+    },
+    {
+     "effective": "2018-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 95i ust. 9"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1128",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

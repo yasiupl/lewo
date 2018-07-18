@@ -1,0 +1,271 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 13,
+   "ops": 14,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2193",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-07-19",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 8 uchyla się ust. 7;",
+     "status": "ok",
+     "target": "art. 8 ust. 7"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 9a uchyla się ust. 9;",
+     "status": "ok",
+     "target": "art. 9a ust. 9"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 6a"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. a tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 6b,",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 6b"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "insert_unit",
+     "message": "dodano pkt 83c",
+     "ref": "Art. 1 pkt 3 lit. a tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 83b dodaje się pkt 83c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 6a,",
+     "status": "ok",
+     "target": "art. 21 ust. 6a"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 23 skreśla się wyrazy „i 6b”;",
+     "status": "ok",
+     "target": "art. 21 ust. 23"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22 ust. 9b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 9b"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 w pkt 45a w lit. a wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 45a lit. a"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 24 ust. 12a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 12a"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "replace_punct",
+     "message": "jednostka nie kończy się znakiem „,”",
+     "ref": "Art. 1 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 45b w pkt 5 na końcu skreśla się przecinek i uchyla się pkt 6;",
+     "status": "conflict",
+     "target": "art. 45b pkt 5"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 9",
+     "rule": "uchylenie",
+     "source_text": "w art. 45b w pkt 5 na końcu skreśla się przecinek i uchyla się pkt 6;",
+     "status": "ok",
+     "target": "pkt 6"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "insert_unit",
+     "message": "dodano art. 52i",
+     "ref": "Art. 1 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52h dodaje się art. 52i w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2193",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-07-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 w ust. 1 pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 7"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "insert_unit",
+     "message": "dodano art. 38d",
+     "ref": "Art. 2 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38c dodaje się art. 38d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2193",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-07-19",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 9 uchyla się ust. 7;",
+     "status": "ok",
+     "target": "art. 9 ust. 7"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 12 uchyla się ust. 8b;",
+     "status": "ok",
+     "target": "art. 12 ust. 8b"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "replace_punct",
+     "message": "„,” → „”",
+     "ref": "Art. 3 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 5 na końcu skreśla się przecinek i uchyla się pkt 6,",
+     "status": "ok",
+     "target": "art. 52 ust. 3 pkt 5"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w pkt 5 na końcu skreśla się przecinek i uchyla się pkt 6,",
+     "status": "ok",
+     "target": "art. 52 ust. 3 pkt 6"
+    },
+    {
+     "effective": "2018-07-19",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 3 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1291",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

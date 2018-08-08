@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2401",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-08-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 47 ust. 1b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47 ust. 1b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1532",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

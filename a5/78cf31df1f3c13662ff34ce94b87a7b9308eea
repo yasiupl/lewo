@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/2018/646": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2018-08-18",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b",
+     "ref": "Art. 15 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 49 po ust. 3 dodaje się ust. 3a i 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 49"
+    },
+    {
+     "effective": "2018-08-18",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 15 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 65 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu: Art. 16. 1. Z dniem wejścia w życie ustawy laboratoria wojewódzkich inspektoratów ochrony środowiska stają się centralnym laboratorium badawczym Głównego Inspektoratu Ochrony Środowiska. 2. Z dniem wejścia w życie ustawy zadania z zakresu państwowego monitoringu środowiska i działalności laboratoriów wykonywane przed",
+     "status": "ok",
+     "target": "art. 65 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się pkt 3 w brzmieniu: Art. 16. 1. Z dniem wejścia w życie ustawy laboratoria wojewódzkich inspektoratów ochrony środowiska stają się centralnym laboratorium badawczym Głównego Inspektoratu Ochrony Środowiska. 2. Z dniem wejścia w życie ustawy zadania z zakresu państwowego monitoringu środowiska i działalności laboratoriów wykonywane przed dniem wejścia w życie ustawy przez wojewódzkiego inspektora ochrony środowiska stają się zadaniami Głównego Inspektora Ochrony Środowiska'",
+     "ref": "Art. 15 pkt 2",
+     "text": "w art. 65 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu: Art. 16. 1. Z dniem wejścia w życie ustawy laboratoria wojewódzkich inspektoratów ochrony środowiska stają się centralnym laboratorium badawczym Głównego Inspektoratu Ochrony Środowiska. 2. Z dniem wejścia w życie ustawy zadania z zakresu państwowego monitoringu środowiska i działalności laboratoriów wykonywane przed dniem wejścia w życie ustawy przez wojewódzkiego inspektora ochrony środowiska stają się zadaniami Głównego Inspektora Ochrony Środowiska."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2018/1479",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

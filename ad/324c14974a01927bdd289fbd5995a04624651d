@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2401",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-08-24",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8a",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8 dodaje się ust. 8a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97"
+    },
+    {
+     "effective": "2018-08-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 w ust. 1 pkt 5 i 5a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 1 pkt 5a"
+    },
+    {
+     "effective": "2018-08-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 131c ust. 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 131c ust. 1"
+    },
+    {
+     "effective": "2018-08-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 131c ust. 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 131c ust. 2"
+    },
+    {
+     "effective": "2018-08-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 131c ust. 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 131c ust. 3"
+    },
+    {
+     "effective": "2018-08-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 131d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131d"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1532",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

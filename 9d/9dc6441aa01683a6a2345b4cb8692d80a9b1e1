@@ -1,0 +1,113 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 2,
+   "fuzzy": 10,
+   "ok": 0,
+   "ops": 12,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 518'], treść: ['art. 518[2]']",
+     "ref": "jednostka dodana w t.j. DU/2018/1360 (part_PIERWSZA-book_DRUGA-titl_I-arti_518_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 519'], treść: ['§ 2[1]']",
+     "ref": "jednostka dodana w t.j. DU/2018/1360 (part_PIERWSZA-book_DRUGA-titl_I-arti_519_1-para_2_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 569'], treść: ['art. 569[1]']",
+     "ref": "jednostka dodana w t.j. DU/2018/1360 (part_PIERWSZA-book_DRUGA-titl_II-bran_II-chpt_2-schp_1-arti_569_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 578'], treść: ['art. 578[2]']",
+     "ref": "jednostka dodana w t.j. DU/2018/1360 (part_PIERWSZA-book_DRUGA-titl_II-bran_II-chpt_2-schp_1-arti_578_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 579'], treść: ['art. 579[4]']",
+     "ref": "jednostka dodana w t.j. DU/2018/1360 (part_PIERWSZA-book_DRUGA-titl_II-bran_II-chpt_2-schp_2-arti_579_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (§ 1) ≠ cel (art. 598)",
+     "ref": "brzmienie odroczone w t.j. DU/2018/1360 (part_PIERWSZA-book_DRUGA-titl_II-bran_II-chpt_2-schp_5-arti_598_2-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 598"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 598 (szukano: art. 598)",
+     "ref": "brzmienie odroczone w t.j. DU/2018/1360 (part_PIERWSZA-book_DRUGA-titl_II-bran_II-chpt_2-schp_5-arti_598_9)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 598"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 598'], treść: ['art. 598[11a]']",
+     "ref": "jednostka dodana w t.j. DU/2018/1360 (part_PIERWSZA-book_DRUGA-titl_II-bran_II-chpt_2-schp_5-arti_598_11_a)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 598 (szukano: art. 598)",
+     "ref": "brzmienie odroczone w t.j. DU/2018/1360 (part_PIERWSZA-book_DRUGA-titl_II-bran_II-chpt_2-schp_5-arti_598_14-para_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 598"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 1106'], treść: ['art. 1106[5]']",
+     "ref": "jednostka dodana w t.j. DU/2018/1360 (part_CZWARTA-book_PIERWSZA-titl_IV-arti_1106_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 1106'], treść: ['art. 1106[6]']",
+     "ref": "jednostka dodana w t.j. DU/2018/1360 (part_CZWARTA-book_PIERWSZA-titl_IV-arti_1106_6)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 1106'], treść: ['art. 1106[7]']",
+     "ref": "jednostka dodana w t.j. DU/2018/1360 (part_CZWARTA-book_PIERWSZA-titl_IV-arti_1106_7)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2018/1360",
+ "kind": "future",
+ "parser": "0.2.0"
+}

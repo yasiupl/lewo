@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2000/985": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-09-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie trzecie",
+     "ref": "Art. 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 35 w ust. 3 zdanie trzecie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1579",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

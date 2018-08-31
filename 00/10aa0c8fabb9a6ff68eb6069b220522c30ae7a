@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2245",
+     "failed": [
+      "Art. 44 pkt 3: replace_text (akt)",
+      "Art. 44 pkt 6 lit. a tiret pierwsze: replace_text (akt)",
+      "Art. 44 pkt 17 lit. a tiret drugie podwójne tiret piąte: replace_text art. 35 ust. 1 pkt 1",
+      "Art. 44 pkt 17 lit. a tiret drugie podwójne tiret szóste: replace_unit art. 35 ust. 1 pkt 1 lit. c",
+      "Art. 44 pkt 31: replace_text (akt)"
+     ],
+     "ok": 86,
+     "ops": 91
+    },
+    {
+     "eli": "DU/2019/1287",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 86 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 3"
+    },
+    {
+     "effective": "2018-09-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 86 pkt 4 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7-9;",
+     "status": "skip",
+     "target": "art. 15 ust. 7"
+    },
+    {
+     "effective": "2018-09-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 86 pkt 4 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7-9;",
+     "status": "skip",
+     "target": "art. 15 ust. 8"
+    },
+    {
+     "effective": "2018-09-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 86 pkt 4 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7-9;",
+     "status": "skip",
+     "target": "art. 15 ust. 9"
+    }
+   ],
+   "skip": 3,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2017/2203",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-09-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 739 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 739 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się art. 755[1]wbrzmieniu: \\x000\\x00'",
+     "ref": "Art. 2 pkt 2",
+     "text": "po art. 755 dodaje się art. 755[1]wbrzmieniu: „Art. 755[1]. W sprawach dotyczących roszczeń z tytułu czynów nieuczciwej konkurencji polegających na naruszeniu tajemnicy przedsiębiorstwa, w których udzielono zabezpieczenia polegającego na ustanowieniu zakazów, nakazów lub zajęciu rzeczy ruchomych, mającego na celu zaprzestanie wykorzystywania tajemnicy przedsiębiorstwa, sąd może, na wniosek obowiązanego, zamiast tych środków nakazać obowiązanemu złożenie na rachunek depozytowy Ministra Finansów odpowiedniej sumy pieniężnej dla zabezpieczenia roszczeń uprawnionego z tytułu dalszego wykorzystywania tajemnicy przedsiębiorstwa. Postanowienie może zapaść tylko po przeprowadzeniu rozprawy.”."
+    }
+   ]
+  },
+  "DU/2003/592": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-09-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3a w ust. 3 wyrazy „art. 11 ust. 4 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2018 r. poz. 419)” zastępuje się wyrazami „art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2018 r. poz. 419 i 1637)”.",
+     "status": "fuzzy",
+     "target": "art. 3a ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1637",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

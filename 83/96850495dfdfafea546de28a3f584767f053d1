@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2003/592": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-09-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3a w ust. 3 wyrazy „art. 11 ust. 4 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2018 r. poz. 419)” zastępuje się wyrazami „art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2018 r. poz. 419 i 1637)”.",
+     "status": "fuzzy",
+     "target": "art. 3a ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1637",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

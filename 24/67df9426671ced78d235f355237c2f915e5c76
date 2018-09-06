@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2003/592": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2018-09-07",
+     "kind": "insert_unit",
+     "message": "dodano art. 1b",
+     "ref": "Art. 50 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1a dodaje się art. 1b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-09-07",
+     "kind": "insert_unit",
+     "message": "dodano art. 9a",
+     "ref": "Art. 50 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 9 dodaje się art. 9a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1496",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

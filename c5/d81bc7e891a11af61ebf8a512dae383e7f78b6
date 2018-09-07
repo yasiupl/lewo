@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/2018/646": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2018-09-08",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 48 w ust. 11 w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 48 ust. 11 pkt 11"
+    },
+    {
+     "effective": "2018-09-08",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12",
+     "ref": "Art. 5 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 48 w ust. 11 w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 48 ust. 11"
+    },
+    {
+     "effective": "2018-09-08",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 54 w ust. 1 w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu: Art. 6. 1. Do postępowań, do których mają zastosowanie przepisy art. 7 ust. 3 i 4, art. 24 pkt 3, art. 24a i art. 25 ust. 2 pkt 4 ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą, rozpoczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy zmien",
+     "status": "ok",
+     "target": "art. 54 ust. 1 pkt 11"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się pkt 12 w brzmieniu: Art. 6. 1. Do postępowań, do których mają zastosowanie przepisy art. 7 ust. 3 i 4, art. 24 pkt 3, art. 24a i art. 25 ust. 2 pkt 4 ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą, rozpoczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy zmienianej w art. 1, w brzmieniu dotychczasowym. 2. Do działalności osób wpisanych do rejestru rzeczoznawców, o którym mowa w art. 35 ustawy zmienianej w art. 1, stosuje się przepisy ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą'",
+     "ref": "Art. 5 pkt 2",
+     "text": "w art. 54 w ust. 1 w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu: Art. 6. 1. Do postępowań, do których mają zastosowanie przepisy art. 7 ust. 3 i 4, art. 24 pkt 3, art. 24a i art. 25 ust. 2 pkt 4 ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą, rozpoczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy zmienianej w art. 1, w brzmieniu dotychczasowym. 2. Do działalności osób wpisanych do rejestru rzeczoznawców, o którym mowa w art. 35 ustawy zmienianej w art. 1, stosuje się przepisy ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2018/1633",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

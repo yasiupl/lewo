@@ -1,0 +1,135 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-09-19",
+     "kind": "insert_unit",
+     "message": "dodano art. 778[2]",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 778[1]dodaje się art. 778[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: ', w art. 783 w § 3[2] i 4 oraz w art. 795 w § 2[1]po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 2 pkt 2",
+     "text": "w art. 781 w § 1 i 1[2], w art. 783 w § 3[2] i 4 oraz w art. 795 w § 2[1]po wyrazach „art. 778[1]” dodaje się wyrazy „, art. 778[2]”."
+    }
+   ]
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-09-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 ust. 19 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 19"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2018-09-19",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 6 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 18 po wyrazach „art. 14 ust. 1” dodaje się wyrazy „albo 1a”,",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 18"
+    },
+    {
+     "effective": "2018-09-19",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 6 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 19 po wyrazach „art. 14 ust. 1” dodaje się wyrazy „albo 1a”;",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 19"
+    },
+    {
+     "effective": "2018-09-19",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 6 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 15 w ust. 1r po wyrazach „art. 14 ust. 1” dodaje się wyrazy „albo 1a”;",
+     "status": "ok",
+     "target": "art. 15 ust. 1r"
+    },
+    {
+     "effective": "2018-09-19",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 6 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 42 po wyrazach „ust. 1” dodaje się wyrazy „albo 1a”,",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 42"
+    },
+    {
+     "effective": "2018-09-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-09-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 14s otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14s"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1693",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

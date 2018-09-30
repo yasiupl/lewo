@@ -1,0 +1,149 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2018/650",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/55",
+     "failed": [],
+     "ok": 18,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2019/1214",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/288",
+     "failed": [
+      "Art. 12 pkt 4: replace_text art. 55 pkt 4"
+     ],
+     "ok": 3,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2020/1747",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/187",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2021/1080",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 5"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 8 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8 dodaje się ust. 8a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 45"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/650",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/55",
+     "failed": [],
+     "ok": 18,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2019/1214",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/288",
+     "failed": [
+      "Art. 12 pkt 4: replace_text art. 55 pkt 4"
+     ],
+     "ok": 3,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2020/1747",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/187",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2021/1080",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 27 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/398",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

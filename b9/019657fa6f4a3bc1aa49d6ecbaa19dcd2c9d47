@@ -1,0 +1,215 @@
+{
+ "acts": {
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 19,
+   "ops": 19,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2429",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-10-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 25a",
+     "ref": "Art. 6 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 po pkt 25 dodaje się pkt 25a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 6 pkt 2 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 1 skreśla się zdanie drugie,",
+     "status": "ok",
+     "target": "art. 38 ust. 1"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38 ust. 4a"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 2 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4b,",
+     "status": "ok",
+     "target": "art. 38 ust. 4b"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38 ust. 5"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 2 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5a-5e,",
+     "status": "ok",
+     "target": "art. 38 ust. 5a"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 2 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5a-5e,",
+     "status": "ok",
+     "target": "art. 38 ust. 5b"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 2 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5a-5e,",
+     "status": "ok",
+     "target": "art. 38 ust. 5c"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 2 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5a-5e,",
+     "status": "ok",
+     "target": "art. 38 ust. 5d"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 2 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5a-5e,",
+     "status": "ok",
+     "target": "art. 38 ust. 5e"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38 ust. 6"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 2 lit. g",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 6a i 6b,",
+     "status": "ok",
+     "target": "art. 38 ust. 6a"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 2 lit. g",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 6a i 6b,",
+     "status": "ok",
+     "target": "art. 38 ust. 6b"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38 ust. 7"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 38a i art. 38b;",
+     "status": "ok",
+     "target": "art. 38a"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 38a i art. 38b;",
+     "status": "ok",
+     "target": "art. 38b"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 38c, art. 38d",
+     "ref": "Art. 6 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38b dodaje się art. 38c i art. 38d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 13a",
+     "ref": "Art. 6 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 45 po ust. 13 dodaje się ust. 13a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "effective": "2018-10-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7c",
+     "ref": "Art. 6 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 48 po ust. 7b dodaje się ust. 7c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 48"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1515",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

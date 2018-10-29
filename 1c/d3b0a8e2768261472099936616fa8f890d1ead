@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-10-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 45 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 45"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2018-10-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 19a",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 po pkt 19 dodaje się pkt 19a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2018-10-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 47c ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47c ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 4. 1. Szef Urzędu do Spraw Kombatantów i Osób Represjonowanych wydaje legitymację osoby deportowanej do pracy przymusowej lub osadzonej w obozie pracy przez III Rzeszę lub Związek Socjalistycznych Republik Radzieckich na wniosek osoby deportowanej do pracy przymusowej lub osadzonej w obozie pracy przez III Rzeszę lub Związek Socjalistycznych Republik Radzieckich, która w dniu wejścia w życie niniejszej ustawy posiada uprawnienie stwierdzone decyzją, o której mowa w art. 4 ust. 1 ustawy zmienianej w art. 1. 2. Wniosek o wydanie legitymacji, o którym mowa w ust. 1, powinien zawierać imię (imiona), nazwisko, datę i miejsce urodzenia, PESEL, adres miejsca zamieszkania lub adres korespondencyjny wnioskodawcy, numer telefonu lub adres poczty elektronicznej. 3. Legitymacja osoby deportowanej do pracy przymusowej lub osadzonej w obozie pracy przez III Rzeszę lub Związek Socjalistycznych Republik Radzieckich wydawana jest w terminie 30 dni od dnia złożenia wniosku o jej wydanie'",
+     "ref": "Art. 3 pkt 3",
+     "text": "w art. 57 w ust. 2 pkt 10 otrzymuje brzmienie: Art. 4. 1. Szef Urzędu do Spraw Kombatantów i Osób Represjonowanych wydaje legitymację osoby deportowanej do pracy przymusowej lub osadzonej w obozie pracy przez III Rzeszę lub Związek Socjalistycznych Republik Radzieckich na wniosek osoby deportowanej do pracy przymusowej lub osadzonej w obozie pracy przez III Rzeszę lub Związek Socjalistycznych Republik Radzieckich, która w dniu wejścia w życie niniejszej ustawy posiada uprawnienie stwierdzone decyzją, o której mowa w art. 4 ust. 1 ustawy zmienianej w art. 1. 2. Wniosek o wydanie legitymacji, o którym mowa w ust. 1, powinien zawierać imię (imiona), nazwisko, datę i miejsce urodzenia, PESEL, adres miejsca zamieszkania lub adres korespondencyjny wnioskodawcy, numer telefonu lub adres poczty elektronicznej. 3. Legitymacja osoby deportowanej do pracy przymusowej lub osadzonej w obozie pracy przez III Rzeszę lub Związek Socjalistycznych Republik Radzieckich wydawana jest w terminie 30 dni od dnia złożenia wniosku o jej wydanie."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2018/1552",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

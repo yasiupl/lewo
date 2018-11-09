@@ -1,0 +1,53 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1835",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-11-10",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 7 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34 ust. 7 pkt 4"
+    },
+    {
+     "effective": "2018-11-10",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 1 pkt 7 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34 ust. 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 44",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00, b) w ust. 1f wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00, c) w ust. 3a w zdaniu pierwszym wyrazy \\x004\\x00 zastępuje się wyrazami \\x005\\x00, d) w ust. 6 skreśla się zdanie czwarte, e) w ust. 7 w zdaniu drugim wyrazy \\x006\\x00 zastępuje się wyrazami \\x007\\x00, f) w ust. 7i w pkt 2 i 3 wyrazy \\x008\\x00 zastępuje się wyrazami \\x009\\x00'",
+     "ref": "Art. 1 pkt 15 lit. a",
+     "text": "w ust. 1b w zdaniu drugim wyrazy „w terminie złożenia” zastępuje się wyrazami „przed upływem terminu określonego na złożenie”, b) w ust. 1f wyrazy „w terminie złożenia zeznania podatkowego” zastępuje się wyrazami „przed upływem terminu określonego na złożenie zeznania”, c) w ust. 3a w zdaniu pierwszym wyrazy „w terminie złożenia zeznania podatkowego” zastępuje się wyrazami „przed upływem terminu określonego na złożenie zeznania”, d) w ust. 6 skreśla się zdanie czwarte, e) w ust. 7 w zdaniu drugim wyrazy „w terminie złożenia” zastępuje się wyrazami „przed upływem terminu określonego na złożenie”, f) w ust. 7i w pkt 2 i 3 wyrazy „terminem określonym dla złożenia” zastępuje się wyrazami „upływem terminu określonego na złożenie”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2018/2126",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

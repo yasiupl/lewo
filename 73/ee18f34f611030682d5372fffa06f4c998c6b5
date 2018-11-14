@@ -1,0 +1,167 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 11,
+   "ops": 12,
+   "results": [
+    {
+     "effective": "2018-11-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 10a; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 10 dodaje się art. 10a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2018-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 27 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 § 1"
+    },
+    {
+     "effective": "2018-11-15",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 47 uchyla się § 9;",
+     "status": "ok",
+     "target": "art. 47 § 9"
+    },
+    {
+     "effective": "2018-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 65 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 65 § 1"
+    },
+    {
+     "effective": "2018-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 77 i art. 78 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 77"
+    },
+    {
+     "effective": "2018-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 77 i art. 78 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 78"
+    },
+    {
+     "effective": "2018-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 108 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 108"
+    },
+    {
+     "effective": "2018-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119 § 1"
+    },
+    {
+     "effective": "2018-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 120 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 120 § 1"
+    },
+    {
+     "effective": "2018-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 122 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 122 § 1"
+    },
+    {
+     "effective": "2018-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 122 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 122 § 2"
+    },
+    {
+     "effective": "2018-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 124 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 124 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2018-11-15",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 3",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 12 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2018-11-15",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/2077",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

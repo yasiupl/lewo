@@ -1,0 +1,82 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2432",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/1287",
+     "failed": [],
+     "ok": 22,
+     "ops": 22
+    },
+    {
+     "eli": "DU/2019/2248",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/1116",
+     "failed": [
+      "Art. 8 pkt 3: renumber art. 127",
+      "Art. 8 pkt 3: insert_unit art. 127"
+     ],
+     "ok": 4,
+     "ops": 6
+    }
+   ],
+   "results": [
+    {
+     "effective": "2018-12-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "Art. 1 pkt 20 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 39"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 147",
+     "reason": "brak formuły dla: 'wyraz \\x000\\x00 zastąpić wyrazem \\x001\\x00'",
+     "ref": "Art. 1 pkt 66 lit. b",
+     "text": "w ust. 2 wyraz „ośrodku” zastąpić wyrazem „centrum”,"
+    },
+    {
+     "context": "art. 147",
+     "reason": "brak formuły dla: 'użyte w ust. 5-7, w różnej liczbie i różnym przypadku, wyrazy \\x000\\x00 zastępuje się, użytymi w odpowiedniej liczbie i odpowiednim przypadku, wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 66 lit. d",
+     "text": "użyte w ust. 5-7, w różnej liczbie i różnym przypadku, wyrazy „publiczny ośrodek” zastępuje się, użytymi w odpowiedniej liczbie i odpowiednim przypadku, wyrazami „publiczne centrum”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'użyte w art. 159, w różnym przypadku, wyrazy \\x000\\x00 zastępuje się, użytymi w odpowiednim przypadku, wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 72",
+     "text": "użyte w art. 159, w różnym przypadku, wyrazy „publiczny ośrodek” zastępuje się, użytymi w odpowiednim przypadku, wyrazami „publiczne centrum”;"
+    },
+    {
+     "context": "art. 168 ust. 11",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00, - pkt 5 i 6 otrzymują brzmienie:'",
+     "ref": "Art. 1 pkt 77 lit. g tiret drugie",
+     "text": "w pkt 3 wyrazy „typ i rodzaj” zastępuje się wyrazami „typ lub rodzaj”, - pkt 5 i 6 otrzymują brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2018/2245",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

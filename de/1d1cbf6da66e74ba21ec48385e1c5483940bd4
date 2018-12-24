@@ -1,0 +1,147 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2018-12-25",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 227 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 227"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2018/729": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 11,
+   "ops": 11,
+   "results": [
+    {
+     "effective": "2018-12-25",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2018-12-25",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a, pkt 4b",
+     "ref": "Art. 14 pkt 1 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4 dodaje się pkt 4a i 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 1"
+    },
+    {
+     "effective": "2018-12-25",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b",
+     "ref": "Art. 14 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2018-12-25",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 6"
+    },
+    {
+     "effective": "2018-12-25",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a",
+     "ref": "Art. 14 pkt 1 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2018-12-25",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 1 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 7"
+    },
+    {
+     "effective": "2018-12-25",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7a, ust. 7b, ust. 7c, ust. 7d, ust. 7e, ust. 7f, ust. 7g",
+     "ref": "Art. 14 pkt 1 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7 dodaje się ust. 7a-7g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2018-12-25",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 1 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 8"
+    },
+    {
+     "effective": "2018-12-25",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „pkt 1-4” zastępuje się wyrazami „pkt 1-4b”,",
+     "status": "ok",
+     "target": "art. 13 ust. 1"
+    },
+    {
+     "effective": "2018-12-25",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „pkt 1” zastępuje się wyrazami „pkt 1 lub 2”;",
+     "status": "ok",
+     "target": "art. 13 ust. 3"
+    },
+    {
+     "effective": "2018-12-25",
+     "kind": "insert_unit",
+     "message": "dodano art. 14a",
+     "ref": "Art. 14 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 14 dodaje się art. 14a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/2399",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2018/1987 (bran_I-arti_21-para_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 21 § 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2018/1987 (bran_III-chpt_8-arti_78-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 78 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2018/1987",
+ "kind": "future",
+ "parser": "0.2.0"
+}

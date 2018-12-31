@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2016/2259": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 13"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 12 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 30 kropkę zastępuje się średnikiem i dodaje się pkt 31 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 30"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 31",
+     "ref": "Art. 12 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 30 kropkę zastępuje się średnikiem i dodaje się pkt 31 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/2024",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

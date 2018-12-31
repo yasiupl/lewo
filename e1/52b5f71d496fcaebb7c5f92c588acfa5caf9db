@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2018/1509 (chpt_6-arti_30g)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 30g"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 3d",
+     "ref": "jednostka dodana w t.j. DU/2018/1509 (chpt_8-arti_45-pass_3d)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 45"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2018/1509",
+ "kind": "future",
+ "parser": "0.2.0"
+}

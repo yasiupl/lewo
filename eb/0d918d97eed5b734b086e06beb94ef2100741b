@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2018/1510 (bran_VIII-arti_188-pass_5a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 188 ust. 5a"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2018/1510",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,233 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2432",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/1287",
+     "failed": [],
+     "ok": 22,
+     "ops": 22
+    },
+    {
+     "eli": "DU/2019/2248",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/1116",
+     "failed": [
+      "Art. 8 pkt 3: renumber art. 127",
+      "Art. 8 pkt 3: insert_unit art. 127"
+     ],
+     "ok": 4,
+     "ops": 6
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 9 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 23 w ust. 1 w pkt 55 po wyrazach „o których mowa w ustawie z dnia 17 lipca 2009 r. o praktykach absolwenckich (Dz. U. z 2018 r. poz. 1244),” dodaje się wyrazy „świadczeń pieniężnych z tytułu odbywania stażu uczniowskiego, o którym mowa w art. 121a ustawy z dnia 14 grudnia 2016 r. - Prawo oświatowe,”;",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 55"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6ea, ust. 6eb",
+     "ref": "Art. 9 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6e dodaje się ust. 6ea i 6eb w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 13a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 13a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 9 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30c ust. 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 9 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30c ust. 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 3 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30c ust. 3a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 35 w ust. 1 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 1 pkt 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 26",
+     "reason": "brak formuły dla: 'dodaje się na końcu przecinek i lit. d w brzmieniu:'",
+     "ref": "Art. 9 pkt 2 lit. a",
+     "text": "w ust. 1 w pkt 9 w lit. c dodaje się na końcu przecinek i lit. d w brzmieniu:"
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2432",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/1287",
+     "failed": [],
+     "ok": 22,
+     "ops": 22
+    },
+    {
+     "eli": "DU/2019/2248",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/1116",
+     "failed": [
+      "Art. 8 pkt 3: renumber art. 127",
+      "Art. 8 pkt 3: insert_unit art. 127"
+     ],
+     "ok": 4,
+     "ops": 6
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 10 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 16 w ust. 1 w pkt 57 po wyrazach „o których mowa w ustawie z dnia 17 lipca 2009 r. o praktykach absolwenckich (Dz. U. poz. 1052 oraz z 2017 r. poz. 60),” dodaje się wyrazy „świadczeń pieniężnych z tytułu odbywania stażu uczniowskiego, o którym mowa w art. 121a ustawy z dnia 14 grudnia 2016 r. - Prawo oświatowe (Dz. U. z 2018 r. poz. 996, 1000, 1290, 1669 i 2245),”;",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 57"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 10 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18 ust. 1 pkt 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8",
+     "ref": "Art. 10 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 10 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1a wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 1a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 1c"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1ca",
+     "ref": "Art. 10 pkt 2 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1c dodaje się ust. 1ca w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 2 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1g otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 1g"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/2245",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

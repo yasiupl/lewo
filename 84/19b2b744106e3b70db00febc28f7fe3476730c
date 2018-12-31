@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 146aa",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 146a dodaje się art. 146aa w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 146b-146e wyrazy „art. 146a” zastępuje się wyrazami „art. 146aa”.",
+     "status": "ok",
+     "target": "art. 146b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 146b-146e wyrazy „art. 146a” zastępuje się wyrazami „art. 146aa”.",
+     "status": "ok",
+     "target": "art. 146c"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 146b-146e wyrazy „art. 146a” zastępuje się wyrazami „art. 146aa”.",
+     "status": "ok",
+     "target": "art. 146d"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 146b-146e wyrazy „art. 146a” zastępuje się wyrazami „art. 146aa”.",
+     "status": "ok",
+     "target": "art. 146e"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/2392",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,1007 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 2,
+   "fuzzy": 3,
+   "ok": 41,
+   "ops": 63,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1669",
+     "failed": [
+      "Art. 167: replace_unit art. 79 ust. 1 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2018/1443",
+     "failed": [
+      "Art. 9 pkt 1 lit. a tiret pierwsze: replace_unit art. 269 pkt 1 lit. a",
+      "Art. 9 pkt 1 lit. a tiret drugie: replace_unit art. 269 pkt 1 lit. b",
+      "Art. 9 pkt 1 lit. b: replace_text art. 269 pkt 2 lit. b",
+      "Art. 9 pkt 1 lit. c: replace_text art. 269 pkt 3",
+      "Art. 9 pkt 2: replace_text art. 297",
+      "Art. 9 pkt 3: replace_unit art. 306"
+     ],
+     "ok": 0,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2018/2244",
+     "failed": [
+      "Art. 33: replace_text art. 301 ust. 2"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/55",
+     "failed": [
+      "Art. 26 pkt 1: replace_unit art. 158 ust. 1",
+      "Art. 26 pkt 3: insert_unit art. 202 ust. 1",
+      "Art. 26 pkt 4 lit. a: replace_unit art. 221 ust. 2",
+      "Art. 26 pkt 4 lit. b: insert_unit art. 221"
+     ],
+     "ok": 1,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "skip",
+     "target": "art. 346"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 346 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 759 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 759"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 760 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "skip",
+     "target": "art. 760"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 761 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "skip",
+     "target": "art. 761"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "§ 2[1], § 2[2] już istniały – nadpisano",
+     "ref": "Art. 261 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2[1]i2[2] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 761"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 763 dodaje się art. 763[1]-763[3] w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 765 po § 1 dodaje się § 1[1] i 1[2] w brzmieniu:",
+     "status": "skip",
+     "target": "art. 765"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 767 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3[1]-3[3] w brzmieniu:",
+     "status": "skip",
+     "target": "art. 767"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 7 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 767"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 796 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 8 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 796"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 801 (szukano: art. 801)",
+     "ref": "Art. 261 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 801-801[2]otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 801"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_text",
+     "message": "brak jednostki § 1 (szukano: art. 805 § 1)",
+     "ref": "Art. 261 pkt 10 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 1 dodaje się zdanie drugie w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 805 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 10 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1[1]wyrazy „art. 825 pkt 2” zastępuje się wyrazami „art. 824 § 1 pkt 5”;",
+     "status": "skip",
+     "target": "art. 805 § 1[1]"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 809 dodaje się art. 809[1] w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 810 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 810"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 820 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 820"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 821[1]otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 821[1]"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 261 pkt 15",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 824 w § 1 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 i 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 824 § 1 pkt 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 824 w § 1 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 i 6 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 824 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 261 pkt 16",
+     "rule": "uchylenie",
+     "source_text": "w art. 825 uchyla się pkt 2 i 3;",
+     "status": "ok",
+     "target": "art. 825 pkt 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 261 pkt 16",
+     "rule": "uchylenie",
+     "source_text": "w art. 825 uchyla się pkt 2 i 3;",
+     "status": "ok",
+     "target": "art. 825 pkt 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 17 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 829 pkt 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 17 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1[1] w brzmieniu:",
+     "status": "skip",
+     "target": "art. 829"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 18 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1[1]i§ 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 833 § 1[1]"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 18 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1[1]i§ 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 833 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2[1]",
+     "ref": "Art. 261 pkt 18 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 833"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 18 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 833 § 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 844 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 844 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 20 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 845 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 20 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2[1]dodaje się § 2[2]-2[4] w brzmieniu:",
+     "status": "skip",
+     "target": "art. 845"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 847 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 847 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 853 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 853"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 23 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 855 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "§ 1[1], § 1[2], § 1[3], § 1[4] już istniały – nadpisano",
+     "ref": "Art. 261 pkt 23 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1]-1[4] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 855"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 864[1]otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 864[1]"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 25 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 867 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 25 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 867 § 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 261 pkt 25 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4 i 5;",
+     "status": "ok",
+     "target": "art. 867 § 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 261 pkt 25 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4 i 5;",
+     "status": "ok",
+     "target": "art. 867 § 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 26",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 879[2]otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 879[2]"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 879[6]§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 879[6] § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 28 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "skip",
+     "target": "art. 913"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "§ 3 już istniały – nadpisano",
+     "ref": "Art. 261 pkt 28 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 913"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 29",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 916 dodaje się § 3 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 916"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 30",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 921[1]otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 921[1]"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 31",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 945 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 945 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 955 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 955 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 955 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 955 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 956 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 956"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 261 pkt 34",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 972 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 972"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 261 pkt 34",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 972 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 972"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 35",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 987 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 987"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1003 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1003 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1019 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1019"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 38",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1027 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1027 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 261 pkt 38",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1027 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 1027 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 261 pkt 39",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1083 dodaje się § 4 i 5 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 1083"
+    }
+   ],
+   "skip": 17,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 845",
+     "reason": "brak formuły dla: 'oznacza się jako § 2[1]'",
+     "ref": "Art. 261 pkt 20 lit. b",
+     "text": "§ 2a oznacza się jako § 2[1],"
+    }
+   ]
+  },
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1669",
+     "failed": [
+      "Art. 167: replace_unit art. 79 ust. 1 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2018/1443",
+     "failed": [
+      "Art. 9 pkt 1 lit. a tiret pierwsze: replace_unit art. 269 pkt 1 lit. a",
+      "Art. 9 pkt 1 lit. a tiret drugie: replace_unit art. 269 pkt 1 lit. b",
+      "Art. 9 pkt 1 lit. b: replace_text art. 269 pkt 2 lit. b",
+      "Art. 9 pkt 1 lit. c: replace_text art. 269 pkt 3",
+      "Art. 9 pkt 2: replace_text art. 297",
+      "Art. 9 pkt 3: replace_unit art. 306"
+     ],
+     "ok": 0,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2018/2244",
+     "failed": [
+      "Art. 33: replace_text art. 301 ust. 2"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/55",
+     "failed": [
+      "Art. 26 pkt 1: replace_unit art. 158 ust. 1",
+      "Art. 26 pkt 3: insert_unit art. 202 ust. 1",
+      "Art. 26 pkt 4 lit. a: replace_unit art. 221 ust. 2",
+      "Art. 26 pkt 4 lit. b: insert_unit art. 221"
+     ],
+     "ok": 1,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 262",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 w ust. 2 pkt 1c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 2 pkt 1c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1669",
+     "failed": [
+      "Art. 167: replace_unit art. 79 ust. 1 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2018/1443",
+     "failed": [
+      "Art. 9 pkt 1 lit. a tiret pierwsze: replace_unit art. 269 pkt 1 lit. a",
+      "Art. 9 pkt 1 lit. a tiret drugie: replace_unit art. 269 pkt 1 lit. b",
+      "Art. 9 pkt 1 lit. b: replace_text art. 269 pkt 2 lit. b",
+      "Art. 9 pkt 1 lit. c: replace_text art. 269 pkt 3",
+      "Art. 9 pkt 2: replace_text art. 297",
+      "Art. 9 pkt 3: replace_unit art. 306"
+     ],
+     "ok": 0,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2018/2244",
+     "failed": [
+      "Art. 33: replace_text art. 301 ust. 2"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/55",
+     "failed": [
+      "Art. 26 pkt 1: replace_unit art. 158 ust. 1",
+      "Art. 26 pkt 3: insert_unit art. 202 ust. 1",
+      "Art. 26 pkt 4 lit. a: replace_unit art. 221 ust. 2",
+      "Art. 26 pkt 4 lit. b: insert_unit art. 221"
+     ],
+     "ok": 1,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 264",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1669",
+     "failed": [
+      "Art. 167: replace_unit art. 79 ust. 1 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2018/1443",
+     "failed": [
+      "Art. 9 pkt 1 lit. a tiret pierwsze: replace_unit art. 269 pkt 1 lit. a",
+      "Art. 9 pkt 1 lit. a tiret drugie: replace_unit art. 269 pkt 1 lit. b",
+      "Art. 9 pkt 1 lit. b: replace_text art. 269 pkt 2 lit. b",
+      "Art. 9 pkt 1 lit. c: replace_text art. 269 pkt 3",
+      "Art. 9 pkt 2: replace_text art. 297",
+      "Art. 9 pkt 3: replace_unit art. 306"
+     ],
+     "ok": 0,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2018/2244",
+     "failed": [
+      "Art. 33: replace_text art. 301 ust. 2"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/55",
+     "failed": [
+      "Art. 26 pkt 1: replace_unit art. 158 ust. 1",
+      "Art. 26 pkt 3: insert_unit art. 202 ust. 1",
+      "Art. 26 pkt 4 lit. a: replace_unit art. 221 ust. 2",
+      "Art. 26 pkt 4 lit. b: insert_unit art. 221"
+     ],
+     "ok": 1,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 265",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 299 w § 3 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1669",
+     "failed": [
+      "Art. 167: replace_unit art. 79 ust. 1 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2018/1443",
+     "failed": [
+      "Art. 9 pkt 1 lit. a tiret pierwsze: replace_unit art. 269 pkt 1 lit. a",
+      "Art. 9 pkt 1 lit. a tiret drugie: replace_unit art. 269 pkt 1 lit. b",
+      "Art. 9 pkt 1 lit. b: replace_text art. 269 pkt 2 lit. b",
+      "Art. 9 pkt 1 lit. c: replace_text art. 269 pkt 3",
+      "Art. 9 pkt 2: replace_text art. 297",
+      "Art. 9 pkt 3: replace_unit art. 306"
+     ],
+     "ok": 0,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2018/2244",
+     "failed": [
+      "Art. 33: replace_text art. 301 ust. 2"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/55",
+     "failed": [
+      "Art. 26 pkt 1: replace_unit art. 158 ust. 1",
+      "Art. 26 pkt 3: insert_unit art. 202 ust. 1",
+      "Art. 26 pkt 4 lit. a: replace_unit art. 221 ust. 2",
+      "Art. 26 pkt 4 lit. b: insert_unit art. 221"
+     ],
+     "ok": 1,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "art. 57a, art. 57b już istniały – nadpisano",
+     "ref": "Art. 267",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 57 dodaje się art. 57a i art. 57b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/1669",
+     "failed": [
+      "Art. 167: replace_unit art. 79 ust. 1 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2018/1443",
+     "failed": [
+      "Art. 9 pkt 1 lit. a tiret pierwsze: replace_unit art. 269 pkt 1 lit. a",
+      "Art. 9 pkt 1 lit. a tiret drugie: replace_unit art. 269 pkt 1 lit. b",
+      "Art. 9 pkt 1 lit. b: replace_text art. 269 pkt 2 lit. b",
+      "Art. 9 pkt 1 lit. c: replace_text art. 269 pkt 3",
+      "Art. 9 pkt 2: replace_text art. 297",
+      "Art. 9 pkt 3: replace_unit art. 306"
+     ],
+     "ok": 0,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2018/2244",
+     "failed": [
+      "Art. 33: replace_text art. 301 ust. 2"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/55",
+     "failed": [
+      "Art. 26 pkt 1: replace_unit art. 158 ust. 1",
+      "Art. 26 pkt 3: insert_unit art. 202 ust. 1",
+      "Art. 26 pkt 4 lit. a: replace_unit art. 221 ust. 2",
+      "Art. 26 pkt 4 lit. b: insert_unit art. 221"
+     ],
+     "ok": 1,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 271",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 188 ust. 5a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 5a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/771",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

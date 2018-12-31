@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 50",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 31 w § 5 wyraz „kosmetyków” zastępuje się wyrazami „produktów kosmetycznych”.",
+     "status": "ok",
+     "target": "art. 31 § 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 57",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 7c w ust. 2 w pkt 1 wyraz „kosmetykach” zastępuje się wyrazami „produktach kosmetycznych”.",
+     "status": "ok",
+     "target": "art. 7c ust. 2 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/2227",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

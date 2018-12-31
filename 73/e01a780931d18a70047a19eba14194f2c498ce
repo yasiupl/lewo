@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2019/875",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 22 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 22"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 30a",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 30 dodaje się pkt 30a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/2243",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

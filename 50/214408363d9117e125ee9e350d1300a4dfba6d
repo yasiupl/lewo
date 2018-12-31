@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 39b, pkt 39c, pkt 39d",
+     "ref": "Art. 19 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 39a dodaje się pkt 39b-39d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1669",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

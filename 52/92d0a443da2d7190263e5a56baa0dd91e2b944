@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 3,
+     "refs": [
+      "Art. 20"
+     ],
+     "target": "ustawie z dnia 24 listopada 2017 r. o zmianie ustawy o Krajowej Administracji Skarbowej oraz ustawy - Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej (Dz. U. poz. 2409)"
+    }
+   ],
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 9 i 10 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 1 pkt 10"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 w ust. 1 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 38",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 96 ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 96 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 38",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 96 ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 96 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/2354",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

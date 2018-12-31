@@ -1,0 +1,103 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2244",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3[1], § 3[2]",
+     "ref": "Art. 49 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 626[4]po § 3 dodaje się § 3[1] i 3[2] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 626[4]"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 49 pkt 2",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 763 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 763"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2, § 3",
+     "ref": "Art. 49 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 763 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 763"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 49 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1025 § 1 pkt 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 49 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1025 § 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 49 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1033 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1033 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 49 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1035 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1035"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'i art. 770[1]otrzymują brzmienie:'",
+     "ref": "Art. 49 pkt 3",
+     "text": "art. 770 i art. 770[1]otrzymują brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2018/770",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

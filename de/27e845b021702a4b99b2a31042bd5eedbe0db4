@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 5",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 78 w § 1 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 78 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1467",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

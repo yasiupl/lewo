@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 57a",
+     "ref": "jednostka dodana w t.j. DU/2018/1958 (titl_I-bran_II-chpt_6-arti_57a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 57b",
+     "ref": "jednostka dodana w t.j. DU/2018/1958 (titl_I-bran_II-chpt_6-arti_57b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2018/1958",
+ "kind": "future",
+ "parser": "0.2.0"
+}

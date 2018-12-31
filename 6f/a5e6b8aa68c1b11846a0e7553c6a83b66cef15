@@ -1,0 +1,3769 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 § 1 pkt 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 § 1 pkt 4a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4c",
+     "ref": "Art. 4 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4b dodaje się pkt 4c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 17"
+     ],
+     "target": "ustawie z dnia 15 czerwca 2018 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne (Dz. U. poz. 1291)"
+    }
+   ],
+   "ok": 92,
+   "ops": 92,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w ust. 2b w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 2b pkt 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 w ust. 2b w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 2b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 33a, pkt 33b, pkt 33c, pkt 33d",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5a po pkt 33 dodaje się pkt 33a-33d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1a wyrazy „art. 29-30c, art. 30e, art. 30f” zastępuje się wyrazami „art. 29-30cb, art. 30da-30f”,",
+     "status": "ok",
+     "target": "art. 9 ust. 1a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „art. 24-25” zastępuje się wyrazami „art. 23o, art. 23u, art. 24-24b, art. 24c, art. 24e, art. 30ca, art. 30da”,",
+     "status": "ok",
+     "target": "art. 9 ust. 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 3a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 1 pkt 8a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8b",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 8a dodaje się pkt 8b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 10 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2c",
+     "ref": "Art. 1 pkt 5 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2b dodaje się ust. 2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1ca",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1c dodaje się ust. 1ca w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1o otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 1o"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 2 pkt 8"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2g",
+     "ref": "Art. 1 pkt 6 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2f dodaje się ust. 2g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 10 kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 10"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 11",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 10 kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1f, ust. 1g",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1e dodaje się ust. 1f i 1g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 19 dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 130c",
+     "ref": "Art. 1 pkt 9 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 130b dodaje się pkt 130c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 9 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 145 kropkę zastępuje się średnikiem i dodaje się pkt 146 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 145"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 146",
+     "ref": "Art. 1 pkt 9 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 145 kropkę zastępuje się średnikiem i dodaje się pkt 146 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5cb wyrazy „art. 25” zastępuje się wyrazami „rozdziału 4b oddziału 2”,",
+     "status": "ok",
+     "target": "art. 21 ust. 5cb"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 37, ust. 38",
+     "ref": "Art. 1 pkt 9 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 37 i 38 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1ab",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1aa dodaje się ust. 1ab w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1n otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 1n"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1na",
+     "ref": "Art. 1 pkt 10 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1n dodaje się ust. 1na w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 7e"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7g",
+     "ref": "Art. 1 pkt 10 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7f dodaje się ust. 7g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 14, ust. 15, ust. 16",
+     "ref": "Art. 1 pkt 10 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 14-16 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 1 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 22b w ust. 2 po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22b ust. 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22c pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22c pkt 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22g ust. 1 pkt 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8",
+     "ref": "Art. 1 pkt 13 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22g ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6a",
+     "ref": "Art. 1 pkt 14 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 6 dodaje się pkt 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 34a, pkt 34b",
+     "ref": "Art. 1 pkt 14 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 34 dodaje się pkt 34a i 34b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 38d",
+     "ref": "Art. 1 pkt 14 lit. a tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 38c dodaje się pkt 38d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3f",
+     "ref": "Art. 1 pkt 14 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3e dodaje się ust. 3f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23b w ust. 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23b ust. 2 pkt 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 23m, art. 23n, art. 23o, art. 23p, art. 23q, art. 23r, art. 23s, art. 23t, art. 23u, art. 23v, art. 23w, art. 23x, art. 23y, art. 23z, art. 23za, art. 23zb, art. 23zc, art. 23zd, art. 23ze, art. 23zf",
+     "ref": "Art. 1 pkt 16",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 4a dodaje się rozdział 4b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 24ba",
+     "ref": "Art. 1 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 24b dodaje się art. 24ba w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 24e",
+     "ref": "Art. 1 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 24d dodaje się art. 24e w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 19",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 25 i art. 25a;",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 19",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 25 i art. 25a;",
+     "status": "ok",
+     "target": "art. 25a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 21 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 wyrazy „art. 25 ust. 1 i 4” zastępuje się wyrazami „art. 23m ust. 1 pkt 4”,",
+     "status": "ok",
+     "target": "art. 26e ust. 2 pkt 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 21 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4a wyrazy „art. 25” zastępuje się wyrazami „art. 23m ust. 1 pkt 4”;",
+     "status": "ok",
+     "target": "art. 26e ust. 2 pkt 4a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 22",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 27g w ust. 3 wyrazy „art. 25a ust. 6” zastępuje się wyrazami „art. 23v ust. 2”;",
+     "status": "ok",
+     "target": "art. 27g ust. 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b",
+     "ref": "Art. 1 pkt 23 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 23 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w zdaniu pierwszym po wyrazach „ust. 1” dodaje się wyrazy „i 1a”,",
+     "status": "ok",
+     "target": "art. 30b ust. 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5d, ust. 5e, ust. 5f",
+     "ref": "Art. 1 pkt 23 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5c dodaje się ust. 5d-5f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30b ust. 6"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a",
+     "ref": "Art. 1 pkt 23 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30b ust. 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 24 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w zdaniu pierwszym wyrazy „art. 25” zastępuje się wyrazami „art. 23o”,",
+     "status": "ok",
+     "target": "art. 30c ust. 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 24 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 6 po wyrazach „art. 30b,” dodaje się wyrazy „art. 30ca, art. 30da,”;",
+     "status": "ok",
+     "target": "art. 30c ust. 6"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 30ca, art. 30cb",
+     "ref": "Art. 1 pkt 25",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 30c dodaje się art. 30ca i art. 30cb w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 26",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 30d;",
+     "status": "ok",
+     "target": "art. 30d"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 30da, art. 30db, art. 30dc, art. 30dd, art. 30de, art. 30df, art. 30dg, art. 30dh, art. 30di",
+     "ref": "Art. 1 pkt 27",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 30d dodaje się art. 30da-30di w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30f ust. 2 pkt 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a, pkt 1b",
+     "ref": "Art. 1 pkt 28 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30f ust. 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 30f ust. 2 pkt 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 30f ust. 2 pkt 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b",
+     "ref": "Art. 1 pkt 28 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30f"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30f ust. 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3b, ust. 3c",
+     "ref": "Art. 1 pkt 28 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3a dodaje się ust. 3b i 3c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30f"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30f ust. 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a",
+     "ref": "Art. 1 pkt 28 lit. g",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30f"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8-10 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 30f ust. 8"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8-10 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 30f ust. 9"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8-10 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 30f ust. 10"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 i 13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 30f ust. 12"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 i 13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 30f ust. 13"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 28 lit. j",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 17 wyrazy „art. 25 ust. 5b” zastępuje się wyrazami „art. 23m ust. 3”,",
+     "status": "ok",
+     "target": "art. 30f ust. 17"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. k",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 20 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30f ust. 20"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 22",
+     "ref": "Art. 1 pkt 28 lit. l",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 22 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30f"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 29",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 33 w ust. 3 skreśla się wyrazy „z dnia 15 lutego 1992 r.”;",
+     "status": "ok",
+     "target": "art. 33 ust. 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 30 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 wyrazy „z zastrzeżeniem ust. 4d, 5 oraz 10” zastępuje się wyrazami „z zastrzeżeniem ust. 4d, 5, 10, 12 i 21”,",
+     "status": "ok",
+     "target": "art. 41 ust. 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4aa",
+     "ref": "Art. 1 pkt 30 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4a dodaje się ust. 4aa w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 30 lit. c",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 4d dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41 ust. 4d"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 30 lit. d",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 10 dodaje się zdanie trzecie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41 ust. 10"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 12, ust. 13, ust. 14, ust. 15, ust. 16, ust. 17, ust. 18, ust. 19, ust. 20, ust. 21, ust. 22, ust. 23, ust. 24, ust. 25, ust. 26, ust. 27, ust. 28, ust. 29",
+     "ref": "Art. 1 pkt 30 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 12-29 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9, ust. 10",
+     "ref": "Art. 1 pkt 31",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 42 dodaje się ust. 9 i 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 44f",
+     "ref": "Art. 1 pkt 32",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 7a dodaje się rozdział 7b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1aa otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 1aa"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5a i 5b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 5a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5a i 5b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 5b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 33 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 9-11;",
+     "status": "ok",
+     "target": "art. 45 ust. 9"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 33 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 9-11;",
+     "status": "ok",
+     "target": "art. 45 ust. 10"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 33 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 9-11;",
+     "status": "ok",
+     "target": "art. 45 ust. 11"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 45d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45d"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 30c",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 24 lit. a",
+     "text": "w ust. 1 wyrazy „art. 29, 30 i 30d”zastępuje się wyrazami „art. 29 i art. 30”,"
+    },
+    {
+     "context": "art. 30f",
+     "reason": "brak formuły dla: 'użyte w ust. 1, 3a, 7, 11, 15, 15a, 18 i 20a, w różnej liczbie i różnym przypadku, wyrazy \\x000\\x00 oraz \\x001\\x00 zastępuje się użytymi w odpowiedniej liczbie i odpowiednim przypadku odpowiednio wyrazami \\x002\\x00 oraz \\x003\\x00'",
+     "ref": "Art. 1 pkt 28 lit. a",
+     "text": "użyte w ust. 1, 3a, 7, 11, 15, 15a, 18 i 20a, w różnej liczbie i różnym przypadku, wyrazy „zagraniczna spółka” oraz „zagraniczna spółka kontrolowana” zastępuje się użytymi w odpowiedniej liczbie i odpowiednim przypadku odpowiednio wyrazami „zagraniczna jednostka” oraz „zagraniczna jednostka kontrolowana”,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się załącznik nr 4 do ustawy w brzmieniu określonym w załączniku nr 1 do niniejszej ustawy'",
+     "ref": "Art. 1 pkt 35",
+     "text": "dodaje się załącznik nr 4 do ustawy w brzmieniu określonym w załączniku nr 1 do niniejszej ustawy."
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 17"
+     ],
+     "target": "ustawie z dnia 15 czerwca 2018 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne (Dz. U. poz. 1291)"
+    }
+   ],
+   "ok": 100,
+   "ops": 100,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1a w ust. 2 w pkt 3 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1a ust. 2 pkt 3 lit. b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w ust. 3 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 3 pkt 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 w ust. 3 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 22a, pkt 22b",
+     "ref": "Art. 2 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 22 dodaje się pkt 22a i 22b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 29 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4a pkt 29"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „art. 11, art. 24a i art. 24b” zastępuje się wyrazami „art. 11c, art. 11i, art. 24a, art. 24b, art. 24d i art. 24f”,",
+     "status": "ok",
+     "target": "art. 7 ust. 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 2 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 2 pkt 5 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 6 w lit. e kropkę zastępuje się przecinkiem i dodaje się lit. f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7b ust. 1 pkt 6 lit. e"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. f",
+     "ref": "Art. 2 pkt 5 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 6 w lit. e kropkę zastępuje się przecinkiem i dodaje się lit. f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7b ust. 1 pkt 6"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 2 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2d",
+     "ref": "Art. 2 pkt 6 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2c dodaje się ust. 2d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 2 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 7",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 9a;",
+     "status": "ok",
+     "target": "art. 9a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 8",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 11;",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 11a, art. 11b, art. 11c, art. 11d, art. 11e, art. 11f, art. 11g, art. 11h, art. 11i, art. 11j, art. 11k, art. 11l, art. 11m, art. 11n, art. 11o, art. 11p, art. 11q, art. 11r, art. 11s, art. 11t",
+     "ref": "Art. 2 pkt 9",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 1 dodaje się rozdział 1a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1e",
+     "ref": "Art. 2 pkt 10 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1d dodaje się ust. 1e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3aa",
+     "ref": "Art. 2 pkt 10 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3a dodaje się ust. 3aa w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 10 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3l otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 3l"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 10 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 w pkt 26 kropkę zastępuje się średnikiem i dodaje się pkt 27 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 26"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 27",
+     "ref": "Art. 2 pkt 10 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 4 w pkt 26 kropkę zastępuje się średnikiem i dodaje się pkt 27 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 10 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4ba otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 4ba"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 10 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6b",
+     "ref": "Art. 2 pkt 10 lit. g",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6a dodaje się ust. 6b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 11 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 6,",
+     "status": "ok",
+     "target": "art. 14 ust. 6"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "Art. 2 pkt 11 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1ab",
+     "ref": "Art. 2 pkt 12 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1aa dodaje się ust. 1ab w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1y otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1y"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1ya",
+     "ref": "Art. 2 pkt 12 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1y dodaje się ust. 1ya w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 12 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1z otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1z"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 12 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4k otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 4k"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4m",
+     "ref": "Art. 2 pkt 12 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4l dodaje się ust. 4m w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 11, ust. 12, ust. 13",
+     "ref": "Art. 2 pkt 12 lit. g",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 11-13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 15ba",
+     "ref": "Art. 2 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 15b dodaje się art. 15ba w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 14",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 15ca;",
+     "status": "ok",
+     "target": "art. 15ca"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 2 pkt 15 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15e ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 15 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15e ust. 10"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 15 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 15 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15e ust. 15"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6a",
+     "ref": "Art. 2 pkt 16 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 6 dodaje się pkt 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 39a, pkt 39b",
+     "ref": "Art. 2 pkt 16 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 39 dodaje się pkt 39a i 39b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 2 pkt 16 lit. a tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 58 po wyrazie „55” dodaje się wyrazy „, 56”,",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 58"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 16 lit. a tiret czwarte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 74 kropkę zastępuje się średnikiem i dodaje się pkt 75 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 74"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 75",
+     "ref": "Art. 2 pkt 16 lit. a tiret czwarte",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 74 kropkę zastępuje się średnikiem i dodaje się pkt 75 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1c",
+     "ref": "Art. 2 pkt 16 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1b dodaje się ust. 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 2 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16b w ust. 2 po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16b ust. 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16c pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16c pkt 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 19 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16g ust. 1 pkt 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8",
+     "ref": "Art. 2 pkt 19 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16g ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 42a",
+     "ref": "Art. 2 pkt 20 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 42 dodaje się pkt 42a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 50c, pkt 50d",
+     "ref": "Art. 2 pkt 20 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 50b dodaje się pkt 50c i 50d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 20 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 57 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 57 lit. b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 20 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 6b wyrazy „art. 11” zastępuje się wyrazami „rozdziału 1a oddziału 2”,",
+     "status": "ok",
+     "target": "art. 17 ust. 6b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7a, ust. 7b",
+     "ref": "Art. 2 pkt 20 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7 dodaje się ust. 7a i 7b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 2 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 18 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 22 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 wyrazy „art. 11 ust. 1 i 4” zastępuje się wyrazami „art. 11a ust. 1 pkt 4”,",
+     "status": "ok",
+     "target": "art. 18d ust. 2 pkt 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 22 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4a wyrazy „art. 11 ust. 1 i 4” zastępuje się wyrazami „art. 11a ust. 1 pkt 4”;",
+     "status": "ok",
+     "target": "art. 18d ust. 2 pkt 4a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 2 pkt 23 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 23 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4;",
+     "status": "ok",
+     "target": "art. 19 ust. 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 22c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22c"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 22d",
+     "ref": "Art. 2 pkt 26",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 22c dodaje się art. 22d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 27 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 2 pkt 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a, pkt 1b",
+     "ref": "Art. 2 pkt 27 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24a ust. 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 27 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 2 pkt 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 27 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 2 pkt 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b",
+     "ref": "Art. 2 pkt 27 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 27 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3b, ust. 3c",
+     "ref": "Art. 2 pkt 27 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3a dodaje się ust. 3b i 3c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 27 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "Art. 2 pkt 27 lit. g",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 27 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7-9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 27 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7-9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 8"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 27 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7-9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 9"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 27 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11 i 12 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 11"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 27 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11 i 12 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 12"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 27 lit. j",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 15 wyrazy „art. 11 ust. 5b” zastępuje się wyrazami „art. 11a ust. 3”,",
+     "status": "ok",
+     "target": "art. 24a ust. 15"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 27 lit. k",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 18 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 18"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 20",
+     "ref": "Art. 2 pkt 27 lit. l",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 20 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 24d, art. 24e",
+     "ref": "Art. 2 pkt 28",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 24c dodaje się art. 24d i art. 24e w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 24f, art. 24g, art. 24h, art. 24i, art. 24j, art. 24k, art. 24l",
+     "ref": "Art. 2 pkt 29",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 5 dodaje się rozdział 5a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 30",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 25 w ust. 1 wyrazy „art. 22 i art. 24a” zastępuje się wyrazami „art. 22, art. 24a, art. 24d i art. 24f”;",
+     "status": "ok",
+     "target": "art. 25 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 31 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1aa, ust. 1ab, ust. 1ac, ust. 1ad",
+     "ref": "Art. 2 pkt 31 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1a dodaje się ust. 1aa-1ad w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 2 pkt 31 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1c wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 1c"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 2 pkt 31 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1f zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 1f"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 2 pkt 31 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1g wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 1g"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 31 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1m wyrazy „art. 9a ust. 6” zastępuje się wyrazami „art. 11j ust. 2”,",
+     "status": "ok",
+     "target": "art. 26 ust. 1m"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 2 pkt 31 lit. g",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 2c dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 ust. 2c"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2e, ust. 2f, ust. 2g, ust. 2h, ust. 2i, ust. 2j, ust. 2k, ust. 2l",
+     "ref": "Art. 2 pkt 31 lit. h",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2d dodaje się ust. 2e-2l w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 31 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3e, ust. 3f, ust. 3g",
+     "ref": "Art. 2 pkt 31 lit. j",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3d dodaje się ust. 3e-3g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 31 lit. k",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7a, ust. 7b, ust. 7c, ust. 7d, ust. 7e, ust. 7f, ust. 7g, ust. 7h, ust. 7i, ust. 7j",
+     "ref": "Art. 2 pkt 31 lit. l",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7 dodaje się ust. 7a-7j w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9, ust. 10",
+     "ref": "Art. 2 pkt 31 lit. m",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 9 i 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 26b",
+     "ref": "Art. 2 pkt 32",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 26a dodaje się art. 26b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 33 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2a-4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 2a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 33 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5,",
+     "status": "ok",
+     "target": "art. 27 ust. 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 33 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7 i 8;",
+     "status": "ok",
+     "target": "art. 27 ust. 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 33 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7 i 8;",
+     "status": "ok",
+     "target": "art. 27 ust. 8"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 28a ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28a ust. 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 28b",
+     "ref": "Art. 2 pkt 35",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 6 dodaje się rozdział 6a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 24a",
+     "reason": "brak formuły dla: 'użyte w ust. 1, 3a, 6, 10, 13, 13a, 16 i 18a, w różnej liczbie i różnym przypadku, wyrazy \\x000\\x00 oraz \\x001\\x00 zastępuje się użytymi w odpowiedniej liczbie i odpowiednim przypadku odpowiednio wyrazami \\x002\\x00 oraz \\x003\\x00'",
+     "ref": "Art. 2 pkt 27 lit. a",
+     "text": "użyte w ust. 1, 3a, 6, 10, 13, 13a, 16 i 18a, w różnej liczbie i różnym przypadku, wyrazy „zagraniczna spółka” oraz „zagraniczna spółka kontrolowana” zastępuje się użytymi w odpowiedniej liczbie i odpowiednim przypadku odpowiednio wyrazami „zagraniczna jednostka” oraz „zagraniczna jednostka kontrolowana”,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się załącznik nr 6 do ustawy w brzmieniu określonym w załączniku nr 2 do niniejszej ustawy'",
+     "ref": "Art. 2 pkt 36",
+     "text": "dodaje się załącznik nr 6 do ustawy w brzmieniu określonym w załączniku nr 2 do niniejszej ustawy."
+    }
+   ]
+  },
+  "DU/1997/926": {
+   "conflict": 9,
+   "fuzzy": 12,
+   "ok": 124,
+   "ops": 145,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 10-12 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 3 pkt 10"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 10-12 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 3 pkt 11"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 10-12 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 3 pkt 12"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 17 kropkę zastępuje się średnikiem i dodaje się pkt 18 i 19 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 pkt 17"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 18, pkt 19",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 17 kropkę zastępuje się średnikiem i dodaje się pkt 18 i 19 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 13 § 2 pkt 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 13 § 2 pkt 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 § 2 pkt 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8",
+     "ref": "Art. 3 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 2a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 5b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5d, § 5e",
+     "ref": "Art. 3 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5c dodaje się § 5d i 5e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14c § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14c § 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 14e w § 1 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14e § 1 pkt 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 3 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14e w § 1 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14e § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14n § 3 pkt 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14n § 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1 i w tym § w pkt 2 kropkę zastępuje się średnikiem",
+     "ref": "Art. 3 pkt 8 lit. a",
+     "rule": "przenumerowanie",
+     "source_text": "dotychczasową treść oznacza się jako § 1 i w tym § w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14na"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 3 pkt 8 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "dotychczasową treść oznacza się jako § 1 i w tym § w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14na"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 3 pkt 8 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14na"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: DZIAŁ II",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 3× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "fuzzy",
+     "target": "art. 20a § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono form wyrazów „cena transakcyjna” w art. 20a § 1 pkt 2",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "conflict",
+     "target": "art. 20a § 1 pkt 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono form wyrazów „cena transakcyjna” w art. 20a § 1 pkt 3",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "conflict",
+     "target": "art. 20a § 1 pkt 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 8× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "fuzzy",
+     "target": "art. 20f § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono form wyrazów „cena transakcyjna” w art. 20f § 1 pkt 1 lit. a",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "conflict",
+     "target": "art. 20f § 1 pkt 1 lit. a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono form wyrazów „cena transakcyjna” w art. 20f § 1 pkt 2",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "conflict",
+     "target": "art. 20f § 1 pkt 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono form wyrazów „cena transakcyjna” w art. 20f § 1 pkt 2 lit. c",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "conflict",
+     "target": "art. 20f § 1 pkt 2 lit. c"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono form wyrazów „cena transakcyjna” w art. 20f § 1 pkt 2 lit. d",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "conflict",
+     "target": "art. 20f § 1 pkt 2 lit. d"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono form wyrazów „cena transakcyjna” w art. 20f § 1 pkt 6",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "conflict",
+     "target": "art. 20f § 1 pkt 6"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "fuzzy",
+     "target": "art. 20f § 2 pkt 2 lit. b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "fuzzy",
+     "target": "art. 20f § 2 pkt 2 lit. c"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 2× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "fuzzy",
+     "target": "art. 20f § 2 pkt 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono form wyrazów „cena transakcyjna” w art. 20f § 2 pkt 3 lit. e",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "conflict",
+     "target": "art. 20f § 2 pkt 3 lit. e"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "fuzzy",
+     "target": "art. 20f § 2 pkt 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "fuzzy",
+     "target": "art. 20g § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "fuzzy",
+     "target": "art. 20h § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "fuzzy",
+     "target": "art. 20h § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "fuzzy",
+     "target": "art. 20k § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "fuzzy",
+     "target": "art. 20l § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 3 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w tytule działu IIA, w art. 20a w § 1 we wprowadzeniu do wyliczenia i w pkt 2 i 3, w art. 20f w § 1 we wprowadzeniu do wyliczenia, w pkt 1 lit. a-c, w pkt 2 we wprowadzeniu do wyliczenia i w lit. c i d oraz w pkt 6, w § 2 w pkt 2 w lit. b i c, w pkt 3 we wprowadzeniu do wyliczenia i w lit. e oraz w pkt 4, w art. 20g w § 1, w art. 20h w § 1 i 2, w art. 20k w § 1, w art. 20l w § 1 i w art. 281",
+     "status": "fuzzy",
+     "target": "art. 281 § 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5a",
+     "ref": "Art. 3 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 30 po § 5 dodaje się § 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4a, § 4b",
+     "ref": "Art. 3 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 33 po § 4 dodaje się § 4a i 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 § 1 pkt 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 2 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 § 1 pkt 2 lit. b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7b",
+     "ref": "Art. 3 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 54 w § 1 po pkt 7a dodaje się pkt 7b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 54 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 58a, art. 58b, art. 58c, art. 58d, art. 58e",
+     "ref": "Art. 3 pkt 14",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale III po rozdziale 6 dodaje się rozdział 6a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 3 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 68 po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 68"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 16 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 6 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70 § 6 pkt 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 3 pkt 16 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 6 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70 § 6"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 16 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 7 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70 § 7 pkt 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 3 pkt 16 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 7 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70 § 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 70e",
+     "ref": "Art. 3 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 70d dodaje się art. 70e w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 3 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 71 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 71"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 19 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81b § 1a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1b, § 1c, § 1d, § 1e, § 1f",
+     "ref": "Art. 3 pkt 19 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1a dodaje się § 1b-1f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 20",
+     "rule": "uchylenie",
+     "source_text": "w art. 82 uchyla się § 1a;",
+     "status": "ok",
+     "target": "art. 82 § 1a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 21",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 82a w § 1 w pkt 2 wyrazy „5%” zastępuje się wyrazami „25%”;",
+     "status": "ok",
+     "target": "art. 82a § 1 pkt 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 86a, art. 86b, art. 86c, art. 86d, art. 86e, art. 86f, art. 86g, art. 86h, art. 86i, art. 86j, art. 86k, art. 86l, art. 86m, art. 86n, art. 86o",
+     "ref": "Art. 3 pkt 22",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale III po rozdziale 11 dodaje się rozdział 11a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 23 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119a § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 23 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119a § 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6, § 7",
+     "ref": "Art. 3 pkt 23 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 i 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 3 pkt 24 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119b § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 24 lit. a tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 1,",
+     "status": "ok",
+     "target": "art. 119b § 1 pkt 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 24 lit. a tiret trzecie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 3,",
+     "status": "ok",
+     "target": "art. 119b § 1 pkt 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„;” → „.”",
+     "ref": "Art. 3 pkt 24 lit. a tiret czwarte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 średnik zastępuje się kropką i uchyla się pkt 5,",
+     "status": "ok",
+     "target": "art. 119b § 1 pkt 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 24 lit. a tiret czwarte",
+     "rule": "uchylenie",
+     "source_text": "w pkt 4 średnik zastępuje się kropką i uchyla się pkt 5,",
+     "status": "ok",
+     "target": "art. 119b § 1 pkt 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 24 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 119b § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 25 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119c § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 3 pkt 25 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119c § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 25 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119c § 2 pkt 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6, pkt 7, pkt 8",
+     "ref": "Art. 3 pkt 25 lit. b tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 6-8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119c § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 26",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 119d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119d"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 27",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 119e;",
+     "status": "ok",
+     "target": "art. 119e"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 28",
+     "rule": "uchylenie",
+     "source_text": "w art. 119f uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 119f § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 3 pkt 29 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119g § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 29 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119g § 1 pkt 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 29 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119g § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 29 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119g § 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 29 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119g § 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 29 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119g § 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 29 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119g § 6"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 7, § 8",
+     "ref": "Art. 3 pkt 29 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119g"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 119ga, art. 119gb, art. 119gc, art. 119gd",
+     "ref": "Art. 3 pkt 30",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 119g dodaje się art. 119ga-119gd w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 31 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119h § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 3 pkt 31 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119h"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 32 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119i § 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 32 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119i § 8"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 32 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119i § 9"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 32 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 10;",
+     "status": "ok",
+     "target": "art. 119i § 10"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 119j otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119j"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 34 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119k § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 3 pkt 34 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119k"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 34 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119k § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 34 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 119k § 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 34 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119k § 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 35",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 119l otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119l"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 119m otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119m"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 37 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119o § 2 pkt 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 3 pkt 37 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 2 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119o § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 37 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119o § 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 38 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119p § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 3 pkt 38 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119p"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 39 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119s § 1 pkt 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 39 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119s § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 39 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119s § 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 40",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119w § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119w § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 3 pkt 41 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119x § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 41 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119x § 1 pkt 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 3 pkt 41 lit. a tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119x § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6a, pkt 6b",
+     "ref": "Art. 3 pkt 41 lit. a tiret czwarte",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 6 dodaje się pkt 6a i 6b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119x § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 41 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119x § 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 42",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119y § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119y § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 42",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119y § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119y § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 43",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119za pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119za pkt 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 3 pkt 44",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 119zb dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119zb"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119zc § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119zc § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 46",
+     "rule": "uchylenie",
+     "source_text": "w art. 119zd uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 119zd § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 119zda",
+     "ref": "Art. 3 pkt 47",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 119zd dodaje się art. 119zda w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 48",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 119ze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119ze"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 119zea",
+     "ref": "Art. 3 pkt 49",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 119ze dodaje się art. 119zea w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 50",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 119zf otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119zf"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 119zfa, art. 119zfb, art. 119zfc, art. 119zfd, art. 119zfe, art. 119zff, art. 119zfg, art. 119zfh, art. 119zfi, art. 119zfj, art. 119zfk, art. 119zfl, art. 119zfm, art. 119zfn",
+     "ref": "Art. 3 pkt 51",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale IIIA dodaje się rozdział 5 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 52",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 157a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 157a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 53",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 165 w § 7 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 165 § 7 pkt 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 3 pkt 53",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 165 w § 7 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 165 § 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 54",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 194a § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 194a § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 55 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 200 § 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5",
+     "ref": "Art. 3 pkt 55 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 200"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 56",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 210 § 2b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 210 § 2b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 57",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 239d § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 239d § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5a",
+     "ref": "Art. 3 pkt 58 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 5 dodaje się pkt 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 240 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 58 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 240 § 1 pkt 11"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12",
+     "ref": "Art. 3 pkt 58 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 240 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 59",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 241 w § 2 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 241 § 2 pkt 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 3 pkt 59",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 241 w § 2 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 241 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 3 pkt 60",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 244 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 244"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 3 pkt 61",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 282c w § 1 w pkt 1 w lit. i średnik zastępuje się przecinkiem i dodaje się lit. j w brzmieniu:",
+     "status": "ok",
+     "target": "art. 282c § 1 pkt 1 lit. i"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. j",
+     "ref": "Art. 3 pkt 61",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 282c w § 1 w pkt 1 w lit. i średnik zastępuje się przecinkiem i dodaje się lit. j w brzmieniu:",
+     "status": "ok",
+     "target": "art. 282c § 1 pkt 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 290c",
+     "ref": "Art. 3 pkt 62",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 290b dodaje się art. 290c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 63",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 293 w § 2 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 i 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 293 § 2 pkt 8"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9, pkt 10",
+     "ref": "Art. 3 pkt 63",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 293 w § 2 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 i 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 293 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 295c",
+     "ref": "Art. 3 pkt 64",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 295b dodaje się art. 295c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 297d",
+     "ref": "Art. 3 pkt 65",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 297c dodaje się art. 297d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 34 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 9 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 36 po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 36"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 56c, art. 56d",
+     "ref": "Art. 9 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 56b dodaje się art. 56c i art. 56d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 80e, art. 80f",
+     "ref": "Art. 9 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 80d dodaje się art. 80e i art. 80f w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 133 w § 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 133 § 1 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00,” dodaje się wyrazy \\x001\\x00, \\x002\\x00, \\x003\\x00,”'",
+     "ref": "Art. 9 pkt 3",
+     "text": "w art. 53 w § 30 po wyrazach „„zwrot podatku”,” dodaje się wyrazy „„schemat podatkowy”, „schemat podatkowy standaryzowany”, „NSP”,”;"
+    }
+   ]
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 13 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 13 pkt 1 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 13 pkt 1 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3 i 4,",
+     "status": "ok",
+     "target": "art. 32 ust. 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 13 pkt 1 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3 i 4,",
+     "status": "ok",
+     "target": "art. 32 ust. 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 1 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 113 ust. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 113 ust. 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 11,
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 2 ust. 1 pkt 16b",
+     "ref": "Art. 14 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 po pkt 16b dodaje się pkt 16c w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8a",
+     "ref": "Art. 14 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 8 dodaje się pkt 8a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33 w ust. 1 pkt 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 1 pkt 11"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 49 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 82 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 82a",
+     "ref": "Art. 14 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 82 dodaje się art. 82a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 87 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 14 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 113 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 113 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 14 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 133 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 133 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 137 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 137 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/2193",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

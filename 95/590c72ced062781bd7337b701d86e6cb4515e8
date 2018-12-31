@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2401",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 13a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 8 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 8"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 w ust. 1 pkt 5 i 5a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 1 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1532",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2244",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 52 w pkt 1 lit. h otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 pkt 1 lit. h"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1577",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

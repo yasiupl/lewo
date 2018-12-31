@@ -1,0 +1,659 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 40,
+   "ops": 40,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1835",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 6 w ust. 10 wyrazy „terminie, o którym mowa w art. 45 ust. 1” zastępuje się wyrazami „upływie terminu określonego na złożenie zeznania”;",
+     "status": "ok",
+     "target": "art. 6 ust. 10"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 35 wyrazy „w terminie określonym” zastępuje się wyrazami „przed upływem terminu określonego”;",
+     "status": "ok",
+     "target": "art. 21 ust. 35"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 25a w ust. 2i wyrazy „w terminie do dnia złożenia” zastępuje się wyrazami „przed upływem terminu na złożenie”;",
+     "status": "ok",
+     "target": "art. 25a ust. 2i"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26 w ust. 6b skreśla się wyrazy „, w szczególności jego nazwę i adres”;",
+     "status": "ok",
+     "target": "art. 26 ust. 6b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26e w ust. 3i wyrazy „w terminie złożenia zeznania podatkowego” zastępuje się wyrazami „przed upływem terminu określonego na złożenie zeznania”;",
+     "status": "ok",
+     "target": "art. 26e ust. 3i"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 1e"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 6 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3b wyrazy „Zaliczkę obliczoną w sposób określony w ust. 3” zastępuje się wyrazami „Obliczoną zaliczkę”,",
+     "status": "ok",
+     "target": "art. 32 ust. 3b"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 6 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 2a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 7 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia skreśla się wyrazy „, w terminie do końca lutego, po upływie roku podatkowego,”,",
+     "status": "ok",
+     "target": "art. 34 ust. 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7a",
+     "ref": "Art. 1 pkt 7 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7 dodaje się ust. 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 7 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 8 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 8"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie czwarte",
+     "ref": "Art. 1 pkt 7 lit. e",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 12 skreśla się zdanie czwarte,",
+     "status": "ok",
+     "target": "art. 34 ust. 12"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 13, ust. 14",
+     "ref": "Art. 1 pkt 7 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 13 i 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 8",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 35 w ust. 10 skreśla się wyrazy „w terminie do końca lutego roku następującego po roku podatkowym, z zastrzeżeniem art. 45ba ust. 4,”;",
+     "status": "ok",
+     "target": "art. 35 ust. 10"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 39 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 skreśla się wyrazy „, z zastrzeżeniem ust. 5”,",
+     "status": "ok",
+     "target": "art. 39 ust. 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 skreśla się wyrazy „, w terminie do końca lutego roku następującego po roku podatkowym, z zastrzeżeniem art. 45ba ust. 4,”,",
+     "status": "ok",
+     "target": "art. 39 ust. 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 9 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5;",
+     "status": "ok",
+     "target": "art. 39 ust. 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 10 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia wyrazy „W terminie do końca lutego roku następującego po roku podatkowym, z zastrzeżeniem art. 45ba ust. 4, płatnicy” zastępuje się wyrazem „Płatnicy”,",
+     "status": "ok",
+     "target": "art. 42 ust. 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „ust. 2” zastępuje się wyrazami „ust. 2 pkt 2”;",
+     "status": "ok",
+     "target": "art. 42 ust. 3"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 42a w ust. 1 skreśla się wyrazy „w terminie do końca lutego następnego roku podatkowego, z zastrzeżeniem art. 45ba ust. 4,”;",
+     "status": "ok",
+     "target": "art. 42a ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „komornik sądowy” zastępuje się wyrazami „organ egzekucyjny”,",
+     "status": "ok",
+     "target": "art. 42e ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 6 wyrazy „W terminie do końca lutego roku następującego po roku podatkowym, z zastrzeżeniem art. 45ba ust. 4, płatnik” zastępuje się wyrazem „Płatnik”;",
+     "status": "ok",
+     "target": "art. 42e ust. 6"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 13",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 42f w ust. 6 wyrazy „art. 42 ust. 3” zastępuje się wyrazami „art. 42g ust. 2”;",
+     "status": "ok",
+     "target": "art. 42f ust. 6"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 42g",
+     "ref": "Art. 1 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 42f dodaje się art. 42g w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3e",
+     "ref": "Art. 1 pkt 16 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3d dodaje się ust. 3e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 16 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 16 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 wyrazy „w terminie złożenia” zastępuje się wyrazami „przed upływem terminu określonego na złożenie”,",
+     "status": "ok",
+     "target": "art. 45 ust. 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 1 pkt 16 lit. e",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 6 skreśla się zdanie drugie,",
+     "status": "ok",
+     "target": "art. 45 ust. 6"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 16 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 wyrazy „przed terminem” zastępuje się wyrazami „przed upływem terminu”;",
+     "status": "ok",
+     "target": "art. 45 ust. 7"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 45a pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45a pkt 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 45ba otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45ba"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 19",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 45c w ust. 1 w pkt 1 wyrazy „w terminie określonym dla jego złożenia” zastępuje się wyrazami „przed upływem terminu określonego na jego złożenie”;",
+     "status": "ok",
+     "target": "art. 45c ust. 1 pkt 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 20",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 45ca-45cc;",
+     "status": "ok",
+     "target": "art. 45ca"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 20",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 45ca-45cc;",
+     "status": "ok",
+     "target": "art. 45cb"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 20",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 45ca-45cc;",
+     "status": "ok",
+     "target": "art. 45cc"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 45cd, art. 45ce, art. 45cf",
+     "ref": "Art. 1 pkt 21",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 45cc dodaje się art. 45cd-45cf w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1835",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 9 w ust. 1d w zdaniu pierwszym wyrazy „objętą rejestrem PESEL” zastępuje się wyrazami „mającą identyfikator podatkowy, o którym mowa w art. 3 ust. 1,”;",
+     "status": "ok",
+     "target": "art. 9 ust. 1d"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1835",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 77 § 1 pkt 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5a",
+     "ref": "Art. 3 pkt 1 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 5 dodaje się pkt 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 77 § 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 3 pkt 1 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 6 część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 77 § 1 pkt 6"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 77 § 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 wyrazy „art. 77 § 1 pkt 5 i § 2” zastępuje się wyrazami „art. 77 § 1 pkt 5 i § 2 pkt 2 i 3”,",
+     "status": "ok",
+     "target": "art. 78 § 3 pkt 4"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 78 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1835",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 4 w ust. 1 w pkt 16 kropkę zastępuje się średnikiem i dodaje się pkt 17 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4 ust. 1 pkt 16"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 4 w ust. 1 w pkt 16 kropkę zastępuje się średnikiem i dodaje się pkt 17 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 4 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 2 lit. a",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w ust. 1 i 1a wyrazy „w terminie złożenia” zastępuje się wyrazami „przed upływem terminu określonego na złożenie”,",
+     "status": "skip",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 2 lit. a",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w ust. 1 i 1a wyrazy „w terminie złożenia” zastępuje się wyrazami „przed upływem terminu określonego na złożenie”,",
+     "status": "skip",
+     "target": "art. 21 ust. 1a"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2a dodaje się ust. 2b w brzmieniu:",
+     "status": "skip",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 2 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5,",
+     "status": "ok",
+     "target": "art. 21 ust. 5"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 2 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 10 wyrazy „w terminach określonych dla złożenia” zastępuje się wyrazami „przed upływem terminów określonych na złożenie”,",
+     "status": "skip",
+     "target": "art. 21 ust. 10"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 13 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 13 pkt 2"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21b w ust. 1 w pkt 1 wyrazy „w terminie określonym dla jego złożenia” zastępuje się wyrazami „przed upływem terminu określonego na jego złożenie”;",
+     "status": "skip",
+     "target": "art. 21b ust. 1 pkt 1"
+    },
+    {
+     "effective": "2019-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 21b dodaje się art. 21c i art. 21d w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 7,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/2126",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2019-01-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2ab",
+     "ref": "Art. 4 pkt 3 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2aa dodaje się ust. 2ab w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "2019-01-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2b pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 2b pkt 2"
+    },
+    {
+     "effective": "2019-01-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8a",
+     "ref": "Art. 4 pkt 3 lit. i",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8 dodaje się ust. 8a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "2019-01-11",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9a",
+     "ref": "Art. 4 pkt 3 lit. j",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 9 dodaje się ust. 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-01-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2019-01-11",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 7 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 12 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38c ust. 12"
+    },
+    {
+     "effective": "2019-01-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38c ust. 13"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/2429",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

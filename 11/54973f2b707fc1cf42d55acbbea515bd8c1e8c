@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2019-02-06",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 89 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 35 dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35"
+    },
+    {
+     "effective": "2019-02-06",
+     "kind": "insert_unit",
+     "message": "dodano art. 47a",
+     "ref": "Art. 89 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 47 dodaje się art. 47a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-02-06",
+     "kind": "insert_unit",
+     "message": "dodano art. 52a, art. 52b, art. 52c",
+     "ref": "Art. 89 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52 dodaje się art. 52a-52c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-02-06",
+     "kind": "insert_unit",
+     "message": "dodano art. 126a",
+     "ref": "Art. 89 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 126 dodaje się art. 126a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/125",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

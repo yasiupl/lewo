@@ -1,0 +1,93 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2019-02-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3 w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2019-02-09",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2b",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2a dodaje się ust. 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2019-02-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 3"
+    },
+    {
+     "effective": "2019-02-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 4"
+    },
+    {
+     "effective": "2019-02-09",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5, ust. 6, ust. 7, ust. 8",
+     "ref": "Art. 2 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 5-8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2019-02-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 2"
+    },
+    {
+     "effective": "2019-02-09",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b, ust. 2c",
+     "ref": "Art. 2 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a-2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/150",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

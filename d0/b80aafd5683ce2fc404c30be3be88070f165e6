@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1997/679": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2019-02-27",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6d",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 po pkt 6c dodaje się pkt 6d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2019-02-27",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 1"
+    },
+    {
+     "effective": "2019-02-27",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 3"
+    },
+    {
+     "effective": "2019-02-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 3a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/371",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

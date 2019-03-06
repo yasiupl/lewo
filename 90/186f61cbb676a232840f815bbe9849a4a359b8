@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2019-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 23 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 23"
+    },
+    {
+     "effective": "2019-03-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 23a",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 23 dodaje się pkt 23a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4"
+    },
+    {
+     "effective": "2019-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 24 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 24"
+    },
+    {
+     "effective": "2019-03-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 55a",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 55 dodaje się pkt 55a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "2019-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 56 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 56"
+    },
+    {
+     "effective": "2019-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 w ust. 2c pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 2c pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/326",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

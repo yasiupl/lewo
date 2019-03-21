@@ -1,0 +1,157 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2019-03-22",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 34 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 1 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1 pkt 7"
+    },
+    {
+     "effective": "2019-03-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8",
+     "ref": "Art. 34 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1"
+    },
+    {
+     "effective": "2019-03-22",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 34 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3 pkt 13"
+    },
+    {
+     "effective": "2019-03-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14",
+     "ref": "Art. 34 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3 w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3"
+    },
+    {
+     "effective": "2019-03-22",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3e, ust. 3f",
+     "ref": "Art. 34 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3d dodaje się ust. 3e i 3f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97"
+    },
+    {
+     "effective": "2019-03-22",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 34 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 131c w ust. 3 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 131c ust. 3 pkt 7"
+    },
+    {
+     "effective": "2019-03-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8",
+     "ref": "Art. 34 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 131c w ust. 3 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 131c ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2019-03-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2d",
+     "ref": "Art. 36 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 26 w ust. 3 po pkt 2c dodaje się pkt 2d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26 ust. 3"
+    },
+    {
+     "effective": "2019-03-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 36 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 28 ust. 2b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 2b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2015/1916": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-03-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 38",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/2259": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-03-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 17a",
+     "ref": "Art. 39",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 w ust. 1 po pkt 17 dodaje się pkt 17a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/447",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

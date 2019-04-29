@@ -1,0 +1,155 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 1,
+   "fuzzy": 2,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 4,
+     "refs": [
+      "Art. 5"
+     ],
+     "target": "ustawie z dnia 5 lipca 2018 r. o zmianie ustawy - Ordynacja podatkowa oraz niektórych innych ustaw (Dz. U. poz. 1499)"
+    }
+   ],
+   "ok": 5,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2019-04-30",
+     "kind": "insert_unit",
+     "message": "§ 3a, § 3b już istniały – nadpisano",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14b po § 3 dodaje się § 3a i 3b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 14b"
+    },
+    {
+     "effective": "2019-04-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14g § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14g § 1"
+    },
+    {
+     "effective": "2019-04-30",
+     "kind": "insert_unit",
+     "message": "art. 14nb już istniały – nadpisano",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 14na dodaje się art. 14nb w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-04-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 4 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "ok",
+     "target": "art. 82 § 2"
+    },
+    {
+     "effective": "2019-04-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 4 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2c,",
+     "status": "ok",
+     "target": "art. 82 § 2c"
+    },
+    {
+     "effective": "2019-04-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 4 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 7 i 8;",
+     "status": "ok",
+     "target": "art. 82 § 7"
+    },
+    {
+     "effective": "2019-04-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 4 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 7 i 8;",
+     "status": "ok",
+     "target": "art. 82 § 8"
+    },
+    {
+     "effective": "2019-04-30",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „, z wyłączeniem informacji, o których mowa w art. 82 § 2,” w art. 296 § 1 pkt 1",
+     "ref": "Art. 2 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 296 w § 1 w pkt 1 skreśla się wyrazy „, z wyłączeniem informacji, o których mowa w art. 82 § 2,”.",
+     "status": "conflict",
+     "target": "art. 296 § 1 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2019-04-30",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 3 pkt 1",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 80c dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 80c"
+    },
+    {
+     "effective": "2019-04-30",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 80c dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 80c"
+    },
+    {
+     "effective": "2019-04-30",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 3 pkt 2",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 80d dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu: @cw[pkt] 1540, 1544, 1629, 1693, 2126, 2193, 2244 i 2354 oraz z 2019 r. poz. 60 i 492.",
+     "status": "ok",
+     "target": "art. 80d"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się § 2 w brzmieniu: @cw[pkt] 1540, 1544, 1629, 1693, 2126, 2193, 2244 i 2354 oraz z 2019 r. poz. 60 i 492'",
+     "ref": "Art. 3 pkt 2",
+     "text": "w art. 80d dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu: @cw[pkt] 1540, 1544, 1629, 1693, 2126, 2193, 2244 i 2354 oraz z 2019 r. poz. 60 i 492."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2019/694",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

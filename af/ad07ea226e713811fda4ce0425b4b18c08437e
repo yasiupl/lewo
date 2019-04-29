@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "jednostka dodana w t.j. DU/2019/900 (bran_II-chpt_1a-arti_14b-para_3a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 14b"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 3b",
+     "ref": "jednostka dodana w t.j. DU/2019/900 (bran_II-chpt_1a-arti_14b-para_3b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 14b"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/900 (bran_II-chpt_1a-arti_14g-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 14g § 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 14nb",
+     "ref": "jednostka dodana w t.j. DU/2019/900 (bran_II-chpt_1a-arti_14nb)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/900 (bran_VII-arti_296-para_1-pint_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 296 § 1 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2019/900",
+ "kind": "future",
+ "parser": "0.2.0"
+}

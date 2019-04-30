@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/900 (bran_IIIB-chpt_2-arti_119zr-para_1-pint_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 119zr § 1 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2019/900",
+ "kind": "future",
+ "parser": "0.2.0"
+}

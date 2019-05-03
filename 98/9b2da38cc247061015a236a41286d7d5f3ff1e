@@ -1,0 +1,917 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano art. 5a; numeracja poza porządkiem",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 5 dodaje się art. 5a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano art. 15aa",
+     "ref": "Art. 32",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 15a dodaje się art. 15aa w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 40",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 115 § 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 § 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 12,
+   "results": [
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 44 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 1 dodaje się art. 1a w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 44 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119zn § 2"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 44 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 119zn"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 44 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 159 po § 1a dodaje się § 1b w brzmieniu:",
+     "status": "skip",
+     "target": "art. 159"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 44 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 165 dodaje się § 9 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 165"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 44 pkt 5",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 165a w § 1 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 165a § 1"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 44 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 170 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 170"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 44 pkt 7",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 171 w § 1 dodaje się zdanie trzecie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 171 § 1"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 44 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 179 dodaje się art. 179a w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 44 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 283 w § 2 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 283 § 2 pkt 8"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 44 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 283 w § 2 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 283 § 2"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 44 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 306a dodaje się art. 306aa w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 8,
+   "source": "html"
+  },
+  "DU/2002/1204": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 12,
+   "ops": 12,
+   "results": [
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 63 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 63 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 16 i art. 17;",
+     "status": "ok",
+     "target": "art. 16"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 63 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 16 i art. 17;",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 63 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 18 ust. 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 3"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 63 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 18 ust. 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 4"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 63 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "w art. 19 uchyla się ust. 1, 2, 4 i 5;",
+     "status": "ok",
+     "target": "art. 19 ust. 1"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 63 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "w art. 19 uchyla się ust. 1, 2, 4 i 5;",
+     "status": "ok",
+     "target": "art. 19 ust. 2"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 63 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "w art. 19 uchyla się ust. 1, 2, 4 i 5;",
+     "status": "ok",
+     "target": "art. 19 ust. 4"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 63 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "w art. 19 uchyla się ust. 1, 2, 4 i 5;",
+     "status": "ok",
+     "target": "art. 19 ust. 5"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 63 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 20-22.",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 63 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 20-22.",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 63 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 20-22.",
+     "status": "ok",
+     "target": "art. 22"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 21,
+   "ops": 21,
+   "results": [
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 80 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 1"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10a",
+     "ref": "Art. 80 pkt 1 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 10 dodaje się pkt 10a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 ust. 1"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 80 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1a wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 1a"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 80 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 1b"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 80 pkt 1 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 2"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 80 pkt 1 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 2a"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 80 pkt 1 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2b wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 2b"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 80 pkt 1 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 2c"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 80 pkt 1 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 3"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 80 pkt 1 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 4"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 80 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 188a wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188a"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 80 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 188b wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188b"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 80 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188ba ust. 1"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 80 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188ba ust. 2"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 80 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 188c ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188c ust. 6"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 80 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 188d wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188d"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 80 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 191 ust. 1"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 80 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 191 ust. 2"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 80 pkt 7 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 191"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 80 pkt 7 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 191 ust. 3"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 80 pkt 7 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 191 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "2019-05-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 96 pkt 1 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4,",
+     "status": "ok",
+     "target": "art. 24 ust. 4"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 96 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 5"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 96 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 6"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 96 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 w ust. 3 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 3 pkt 2"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 96 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 28 ust. 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 2a"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 96 pkt 4 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 10,",
+     "status": "ok",
+     "target": "art. 30a ust. 10"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 96 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 11"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 96 pkt 5 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 96 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano art. 47a",
+     "ref": "Art. 96 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 47 dodaje się art. 47a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/714": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 112 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w ust. 2 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 2 pkt 8"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10; numeracja poza porządkiem",
+     "ref": "Art. 112 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 w ust. 2 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 3 ust. 2"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 112 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2012/161": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6, ust. 7",
+     "ref": "Art. 99 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 dodaje się ust. 6 i 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6, ust. 7",
+     "ref": "Art. 99 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 49 dodaje się ust. 6 i 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 49"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 99 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 59 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 59 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano art. 34a",
+     "ref": "Art. 147 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 34 dodaje się art. 34a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 147 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 w pkt 1 lit. d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 3 pkt 1 lit. d"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 147 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 4"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 147 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 147 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47 ust. 2"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano art. 47b, art. 47c, art. 47d, art. 47e",
+     "ref": "Art. 147 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 47a dodaje się art. 47b-47e w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano art. 145a",
+     "ref": "Art. 147 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 145 dodaje się art. 145a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 147 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 214 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 214"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/2259": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano art. 8a",
+     "ref": "Art. 150",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 8 dodaje się art. 8a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano art. 30a",
+     "ref": "Art. 148 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 30 dodaje się art. 30a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 148 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 68 w ust. 1 w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 68 ust. 1 pkt 11"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12",
+     "ref": "Art. 148 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 68 w ust. 1 w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 68 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2018/723": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2019-05-04",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 157 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 34 uchyla się ust. 6;",
+     "status": "ok",
+     "target": "art. 34 ust. 6"
+    },
+    {
+     "effective": "2019-05-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 157 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 66 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/730",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

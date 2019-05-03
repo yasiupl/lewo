@@ -1,0 +1,89 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 1a",
+     "ref": "jednostka dodana w t.j. DU/2019/900 (bran_I-arti_1a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/900 (bran_IIIB-chpt_2-arti_119zn-para_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 119zn § 2"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "jednostka dodana w t.j. DU/2019/900 (bran_IIIB-chpt_2-arti_119zn-para_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 119zn"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 1b",
+     "ref": "jednostka dodana w t.j. DU/2019/900 (bran_IV-chpt_6-arti_159-para_1b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 159"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 9",
+     "ref": "jednostka dodana w t.j. DU/2019/900 (bran_IV-chpt_8-arti_165-para_9)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 165"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "jednostka dodana w t.j. DU/2019/900 (bran_IV-chpt_8-arti_170-para_1a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 170"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 179a",
+     "ref": "jednostka dodana w t.j. DU/2019/900 (bran_IV-chpt_10-arti_179a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "jednostka dodana w t.j. DU/2019/900 (bran_VI-arti_283-para_2-pint_9)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 283 § 2"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 306aa",
+     "ref": "jednostka dodana w t.j. DU/2019/900 (bran_VIIIA-arti_306aa)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2019/900",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-05-06",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 52c dodaje się ust. 52d w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części I wprowadza się następujące zmiany:'",
+     "ref": "Art. 3",
+     "text": "w załączniku do ustawy w części I wprowadza się następujące zmiany:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w kolumnie \\x000\\x00 pkt 4 otrzymuje brzmienie: Art. 4. 1. Do wniosków, o których mowa w art. 116 ust. 8 ustawy zmienianej w art. 1, złożonych przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą. 2. Wniosek, o którym mowa w art. 116 ust. 8 ustawy zmienianej w art. 1, w przypadku rezerwacji, których okres wykorzystywania częstotliwości upływa w terminie 3 lat od dnia wejścia w życie niniejszej ustawy, składa się w terminie określonym w art. 116 ust. 10 ustawy zmienianej w art. 1 w brzmieniu dotychczasowym'",
+     "ref": "Art. 3 pkt 2",
+     "text": "w ust. 53 w kolumnie „Zwolnienia” pkt 4 otrzymuje brzmienie: Art. 4. 1. Do wniosków, o których mowa w art. 116 ust. 8 ustawy zmienianej w art. 1, złożonych przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą. 2. Wniosek, o którym mowa w art. 116 ust. 8 ustawy zmienianej w art. 1, w przypadku rezerwacji, których okres wykorzystywania częstotliwości upływa w terminie 3 lat od dnia wejścia w życie niniejszej ustawy, składa się w terminie określonym w art. 116 ust. 10 ustawy zmienianej w art. 1 w brzmieniu dotychczasowym."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2019/643",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

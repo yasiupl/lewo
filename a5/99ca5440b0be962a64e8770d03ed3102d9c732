@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2019-05-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 25b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 25b"
+    },
+    {
+     "effective": "2019-05-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 45 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 45"
+    },
+    {
+     "effective": "2019-05-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 63 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 63"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2019-05-10",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 10 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5 w pkt 46 kropkę zastępuje się średnikiem i dodaje się pkt 47 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5 pkt 46"
+    },
+    {
+     "effective": "2019-05-10",
+     "kind": "insert_unit",
+     "message": "dodano pkt 47",
+     "ref": "Art. 10 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 w pkt 46 kropkę zastępuje się średnikiem i dodaje się pkt 47 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2019-05-10",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 10 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 47c w ust. 1 po wyrazach „inwalidzi wojenni i wojskowi” dodaje się wyrazy „, żołnierze zastępczej służby wojskowej, cywilne niewidome ofiary działań wojennych”;",
+     "status": "ok",
+     "target": "art. 47c ust. 1"
+    },
+    {
+     "effective": "2019-05-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 57 w ust. 2 pkt 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57 ust. 2 pkt 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/752",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2016/2259": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2019-05-21",
+     "kind": "replace_punct",
+     "message": "„,” → „;”",
+     "ref": "Art. 18",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w pkt 8 w lit. d przecinek zastępuje się średnikiem i uchyla się lit. e.",
+     "status": "ok",
+     "target": "art. 2 pkt 8 lit. d"
+    },
+    {
+     "effective": "2019-05-21",
+     "kind": "repeal_unit",
+     "message": "brak jednostki lit. e (szukano: lit. e)",
+     "ref": "Art. 18",
+     "rule": "uchylenie",
+     "source_text": "w art. 2 w pkt 8 w lit. d przecinek zastępuje się średnikiem i uchyla się lit. e.",
+     "status": "conflict",
+     "target": "lit. e"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/823",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

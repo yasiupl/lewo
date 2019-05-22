@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/2011/714": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2019-05-23",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 43 w ust. 2 skreśla się wyrazy „z zastrzeżeniem art. 44 ust. 1b”;",
+     "status": "ok",
+     "target": "art. 43 ust. 2"
+    },
+    {
+     "effective": "2019-05-23",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 1"
+    },
+    {
+     "effective": "2019-05-23",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1b,",
+     "status": "ok",
+     "target": "art. 44 ust. 1b"
+    },
+    {
+     "effective": "2019-05-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 2"
+    },
+    {
+     "effective": "2019-05-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 3"
+    },
+    {
+     "effective": "2019-05-23",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4.",
+     "status": "ok",
+     "target": "art. 44 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/914",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,823 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 6,
+     "refs": [
+      "Art. 7"
+     ],
+     "target": "ustawie z dnia 25 maja 2017 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (Dz. U. poz. 1200)"
+    }
+   ],
+   "ok": 38,
+   "ops": 38,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1096",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2019/999",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2019/1905",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/1493",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/2401",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2021/1292",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/1559",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-06-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 26a",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 26 dodaje się pkt 26a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 33b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 pkt 33b"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 19 w ust. 6 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 6"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23 ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 7"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4b",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 31n po pkt 4a dodaje się pkt 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31n"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 31v ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31v ust. 2"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 61a, art. 61b, art. 61c, art. 61d, art. 61e, art. 61f, art. 61g, art. 61h, art. 61i, art. 61j, art. 61k, art. 61l, art. 61m, art. 61n, art. 61o, art. 61p, art. 61q, art. 61r, art. 61s, art. 61t, art. 61u, art. 61v, art. 61w, art. 61x, art. 61y, art. 61z, art. 61za, art. 61zb",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po art. 61 dodaje się dział IIIA w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 7",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 64;",
+     "status": "ok",
+     "target": "art. 64"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 100 ust. 1 pkt 7"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7a",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 7 dodaje się pkt 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 100 ust. 1"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 21a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 102 ust. 5 pkt 21a"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 24b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 102 ust. 5 pkt 24b"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106 ust. 10 pkt 7"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 8;",
+     "status": "ok",
+     "target": "art. 106 ust. 10 pkt 8"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 ust. 5 pkt 12"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 11 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 13,",
+     "status": "ok",
+     "target": "art. 107 ust. 5 pkt 13"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 19 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 ust. 5 pkt 19"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 11 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 24;",
+     "status": "ok",
+     "target": "art. 107 ust. 5 pkt 24"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 112 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 112 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 112"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 132b po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 132b"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 173 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 173"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 15",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 174-180;",
+     "status": "ok",
+     "target": "art. 174"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 15",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 174-180;",
+     "status": "ok",
+     "target": "art. 175"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 15",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 174-180;",
+     "status": "ok",
+     "target": "art. 176"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 15",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 174-180;",
+     "status": "ok",
+     "target": "art. 177"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 15",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 174-180;",
+     "status": "ok",
+     "target": "art. 178"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 15",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 174-180;",
+     "status": "ok",
+     "target": "art. 179"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 15",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 174-180;",
+     "status": "ok",
+     "target": "art. 180"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a, pkt 4b",
+     "ref": "Art. 1 pkt 16 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 4 dodaje się pkt 4a i 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 ust. 1"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 16 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1a w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 ust. 1a pkt 4"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 1 pkt 16 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1a w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 ust. 1a"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 1b"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a",
+     "ref": "Art. 1 pkt 16 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 2 po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 ust. 2"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 192a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 192a"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 194a",
+     "ref": "Art. 1 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 194 dodaje się art. 194a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 19",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 195 wyrazy „art. 193 i 194” zastępuje się wyrazami „art. 193-194a”.",
+     "status": "ok",
+     "target": "art. 195"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 27,
+   "ops": 31,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1096",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2019/999",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2019/1905",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/1493",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/2401",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2021/1292",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/1559",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 6 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 38 w ust. 8 wyrazy „w art. 64 ustawy” zastępuje się wyrazami „w ustawie”;",
+     "status": "skip",
+     "target": "art. 38 ust. 8"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 4"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5-7;",
+     "status": "ok",
+     "target": "art. 42 ust. 5"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5-7;",
+     "status": "ok",
+     "target": "art. 42 ust. 6"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5-7;",
+     "status": "ok",
+     "target": "art. 42 ust. 7"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 6 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 43 w ust. 1 w pkt 6 po wyrazach „środków publicznych” dodaje się wyrazy „, przepisów ustawy z dnia 6 września 2001 r. - Prawo farmaceutyczne”;",
+     "status": "ok",
+     "target": "art. 43 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2,",
+     "status": "ok",
+     "target": "art. 47 ust. 2"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 6 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 4"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 5"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 6"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 7"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 8"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 9"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 10"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 11"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 12"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 13"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 14"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 15"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 16"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 4 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4-17;",
+     "status": "ok",
+     "target": "art. 47 ust. 17"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 6 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 47 dodaje się art. 47a w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 6 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 48 ust. 7"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7a pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 48 ust. 7a pkt 3"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 7 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52a ust. 1 pkt 1"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 6 pkt 7 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 i 4 w brzmieniu: „3) prowadzenia dokumentacji medycznej w sposób niezgodny z przepisami prawa; 4) nieprowadzenia dokumentacji medycznej.”,”;",
+     "status": "ok",
+     "target": "art. 52a ust. 1 pkt 2"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52a ust. 2"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 6 pkt 7 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „Okres objęty kontrolą, o której mowa w ust. 2,” zastępuje się wyrazami „Okres objęty kontrolą lub czynnościami, o których mowa w ust. 2,”;",
+     "status": "skip",
+     "target": "art. 52a ust. 3"
+    },
+    {
+     "effective": "2019-06-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 53 ust. 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 ust. 2a"
+    }
+   ],
+   "skip": 4,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 52a ust. 1",
+     "reason": "brak formuły dla: 'dodaje się pkt 3 i 4 w brzmieniu: \\x000\\x00,”'",
+     "ref": "Art. 6 pkt 7 lit. a tiret drugie",
+     "text": "w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 i 4 w brzmieniu: „3) prowadzenia dokumentacji medycznej w sposób niezgodny z przepisami prawa; 4) nieprowadzenia dokumentacji medycznej.”,”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2019/399",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

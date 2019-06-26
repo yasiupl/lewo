@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/2018/729": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2019-06-27",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 9 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 58 wyrazy „art. 186” zastępuje się wyrazami „art. 186[7]”;",
+     "status": "ok",
+     "target": "art. 58"
+    },
+    {
+     "effective": "2019-06-27",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 9 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2019-06-27",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 9 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138 ust. 1"
+    },
+    {
+     "effective": "2019-06-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 138 ust. 4"
+    },
+    {
+     "effective": "2019-06-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 138 ust. 5"
+    },
+    {
+     "effective": "2019-06-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 3 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138 ust. 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1091",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

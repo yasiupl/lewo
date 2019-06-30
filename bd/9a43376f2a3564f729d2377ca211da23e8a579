@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2019-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 9"
+    },
+    {
+     "effective": "2019-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 4 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 4 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/924",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

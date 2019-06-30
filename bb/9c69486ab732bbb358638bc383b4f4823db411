@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2019/694",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119zr § 2 pkt 2"
+    },
+    {
+     "effective": "2019-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 2 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3-5 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 119zr § 2"
+    },
+    {
+     "effective": "2019-07-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 7 lit. a tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 2 i 3,",
+     "status": "skip",
+     "target": "art. 119zs § 1 pkt 2"
+    },
+    {
+     "effective": "2019-07-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 7 lit. a tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 2 i 3,",
+     "status": "skip",
+     "target": "art. 119zs § 1 pkt 3"
+    },
+    {
+     "effective": "2019-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 7 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 4 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 119zs § 1"
+    },
+    {
+     "effective": "2019-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119zs § 2"
+    }
+   ],
+   "skip": 4,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/1499",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

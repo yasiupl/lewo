@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2019-07-03",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 po wyrazach „opiekę sprawowaną” dodaje się wyrazy „nad pacjentem małoletnim albo posiadającym orzeczenie o znacznym stopniu niepełnosprawności oraz”,",
+     "status": "ok",
+     "target": "art. 34 ust. 2"
+    },
+    {
+     "effective": "2019-07-03",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34"
+    },
+    {
+     "effective": "2019-07-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 35",
+     "reason": "brak formuły dla: 'dodaje się ust. 4 w brzmieniu: Art. 2. 1. Na wniosek dyrektora właściwego oddziału wojewódzkiego Narodowego Funduszu Zdrowia, za zgodą świadczeniodawcy, obowiązywanie umów o udzielanie świadczeń opieki zdrowotnej w zakresie ambulatoryjnej opieki specjalistycznej, realizowanych w dniu wejścia w życie niniejszej ustawy, może zostać przedłużone na okres nie dłuższy niż do dnia 30 czerwca 2021 r. 2. Wniosek, o którym mowa w ust. 1, dyrektor właściwego oddziału wojewódzkiego Narodowego Funduszu Zdrowia kieruje do wszystkich świadczeniodawców realizujących umowy o udzielanie świadczeń opieki zdrowotnej w zakresie ambulatoryjnej opieki specjalistycznej, które nie zostały wypowiedziane na dzień nadania wniosku'",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "text": "dodaje się ust. 4 w brzmieniu: Art. 2. 1. Na wniosek dyrektora właściwego oddziału wojewódzkiego Narodowego Funduszu Zdrowia, za zgodą świadczeniodawcy, obowiązywanie umów o udzielanie świadczeń opieki zdrowotnej w zakresie ambulatoryjnej opieki specjalistycznej, realizowanych w dniu wejścia w życie niniejszej ustawy, może zostać przedłużone na okres nie dłuższy niż do dnia 30 czerwca 2021 r. 2. Wniosek, o którym mowa w ust. 1, dyrektor właściwego oddziału wojewódzkiego Narodowego Funduszu Zdrowia kieruje do wszystkich świadczeniodawców realizujących umowy o udzielanie świadczeń opieki zdrowotnej w zakresie ambulatoryjnej opieki specjalistycznej, które nie zostały wypowiedziane na dzień nadania wniosku."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2019/1128",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

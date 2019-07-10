@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 96d; numeracja poza porządkiem",
+     "ref": "jednostka dodana w t.j. DU/2019/821 (part_SZCZEGÓLNA-chpt_XI-arti_96d)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2019/821",
+ "kind": "future",
+ "parser": "0.2.0"
+}

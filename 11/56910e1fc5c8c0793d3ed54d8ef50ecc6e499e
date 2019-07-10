@@ -1,0 +1,49 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/650",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2018/957",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2019/53",
+     "failed": [
+      "Art. 71 pkt 1 lit. b: replace_text art. 1 pkt 19"
+     ],
+     "ok": 3,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-07-11",
+     "kind": "insert_unit",
+     "message": "art. 96d już istniały – nadpisano",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 96c dodaje się art. 96d w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/79",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

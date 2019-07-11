@@ -1,0 +1,52 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie. \\x000\\x00'",
+     "ref": "Art. 59",
+     "text": "w art. 20a ust. 2 otrzymuje brzmienie. „2. Przy wykonywaniu czynności operacyjno-rozpoznawczych policjanci mogą posługiwać się dokumentami publicznymi w rozumieniu ustawy z dnia 22 listopada 2018 r. o dokumentach publicznych (Dz. U. z 2019 r. poz. 53) lub innymi dokumentami, które uniemożliwiają ustalenie danych identyfikujących policjanta oraz środków, którymi posługuje się przy wykonywaniu zadań służbowych.”."
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastąpić wyrazami \\x001\\x00'",
+     "ref": "Art. 61 pkt 1",
+     "text": "w art. 75a w ust. 1 wyrazy „art. 75aa-75d” zastąpić wyrazami „art. 75aa-75c”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'uchyla się art. 9. Rozdział 12 | Przepisy przejściowe, dostosowujące i końcowe'",
+     "ref": "Art. 71 pkt 3",
+     "text": "uchyla się art. 9. Rozdział 12 | Przepisy przejściowe, dostosowujące i końcowe"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-07-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 70",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 131 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/53",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

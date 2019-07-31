@@ -1,0 +1,75 @@
+{
+ "acts": {
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1495",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-08-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 143 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w pkt 1 po wyrazach „Służby Wywiadu Wojskowego” dodaje się wyrazy „funkcjonariuszy oddelegowanych do Biura Nadzoru Wewnętrznego,”;",
+     "status": "ok",
+     "target": "art. 3 pkt 1"
+    },
+    {
+     "effective": "2019-08-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 143 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 6a;",
+     "status": "ok",
+     "target": "art. 6a"
+    },
+    {
+     "effective": "2019-08-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 143 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 15 w ust. 6 i w art. 16 w ust. 2 wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”;",
+     "status": "ok",
+     "target": "art. 15 ust. 6"
+    },
+    {
+     "effective": "2019-08-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 143 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 15 w ust. 6 i w art. 16 w ust. 2 wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”;",
+     "status": "ok",
+     "target": "art. 16 ust. 2"
+    },
+    {
+     "effective": "2019-08-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 143 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43a ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43a ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1214",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,83 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2255",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/255",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-08-09",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 19 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 297 w § 1 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 9"
+    },
+    {
+     "effective": "2019-08-09",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10",
+     "ref": "Art. 19 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 297 w § 1 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 297 § 1"
+    },
+    {
+     "effective": "2019-08-09",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 19 pkt 3",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 299e dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299e"
+    },
+    {
+     "effective": "2019-08-09",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 19 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 299e dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299e"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1495",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

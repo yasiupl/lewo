@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/2011/112": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2019-08-10",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 244 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 244"
+    },
+    {
+     "effective": "2019-08-10",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 250 w § 2 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 250 § 2"
+    },
+    {
+     "effective": "2019-08-10",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 282 w § 2 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 282 § 2"
+    },
+    {
+     "effective": "2019-08-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 324 § 1"
+    },
+    {
+     "effective": "2019-08-10",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 324"
+    },
+    {
+     "effective": "2019-08-10",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 367 w § 2 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 367 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1504",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

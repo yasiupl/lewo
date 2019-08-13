@@ -1,0 +1,109 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 9"
+     ],
+     "target": "ustawie z dnia 20 lipca 2018 r. o zmianie ustawy o podatku akcyzowym oraz ustawy - Prawo celne (Dz. U. z 2019 r. poz. 1169)"
+    }
+   ],
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-08-14",
+     "kind": "insert_unit",
+     "message": "dodano art. 163b",
+     "ref": "Art. 6 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 163a dodaje się art. 163b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-14",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 11",
+     "rule": "uchylenie",
+     "source_text": "w art. 164 uchyla się ust. 2;",
+     "status": "ok",
+     "target": "art. 164 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 1 do ustawy po poz. 39 dodaje się poz. 39a w brzmieniu: @cw[pkt] ”'",
+     "ref": "Art. 6 pkt 12",
+     "text": "w załączniku nr 1 do ustawy po poz. 39 dodaje się poz. 39a w brzmieniu: @cw[pkt] ”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 2 do ustawy po poz. 24a dodaje się poz. 24b w brzmieniu: @cw[pkt] ”'",
+     "ref": "Art. 6 pkt 13",
+     "text": "w załączniku nr 2 do ustawy po poz. 24a dodaje się poz. 24b w brzmieniu: @cw[pkt] ”."
+    }
+   ]
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-08-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 145a ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 145a ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1520",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

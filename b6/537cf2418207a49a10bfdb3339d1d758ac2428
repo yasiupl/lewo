@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2019-08-15",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 6 w ust. 1 w pkt 20 kropkę zastępuje się średnikiem i dodaje się pkt 21 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 20"
+    },
+    {
+     "effective": "2019-08-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 21",
+     "ref": "Art. 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 w pkt 20 kropkę zastępuje się średnikiem i dodaje się pkt 21 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1309",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

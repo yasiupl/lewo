@@ -1,0 +1,82 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 272 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 272 pkt 5"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 272 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 272"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 56b § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 56b § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'tytuł ustawy otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 1",
+     "text": "tytuł ustawy otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 37av ust. 16",
+     "reason": "brak formuły dla: 'na końcu dodaje się wyrazy \\x000\\x00 „'",
+     "ref": "Art. 9 pkt 1 lit. c tiret drugie",
+     "text": "na końcu dodaje się wyrazy „, zwanej dalej „ustawą o systemie monitorowania” „,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części IV w kolumnie 4 dodaje się pkt 7 w brzmieniu:'",
+     "ref": "Art. 10",
+     "text": "w załączniku do ustawy w części IV w kolumnie 4 dodaje się pkt 7 w brzmieniu:"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2019/1556",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

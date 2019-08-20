@@ -1,0 +1,3181 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 3,
+   "fuzzy": 2,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 6"
+     ],
+     "target": "ustawie z dnia 10 lipca 2015 r. o zmianie ustawy - Kodeks cywilny, ustawy - Kodeks postępowania cywilnego oraz niektórych innych ustaw (Dz. U. poz. 1311 i 1513 oraz z 2016 r. poz. 178, 394, 615 i 1358)"
+    }
+   ],
+   "ok": 304,
+   "ops": 309,
+   "patched_by": [
+    {
+     "eli": "DU/2019/2089",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 4[1]",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 4 dodaje się art. 4[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 6 w § 2 wyrazy „okoliczności faktyczne” zastępuje się wyrazem „fakty”;",
+     "status": "ok",
+     "target": "art. 6 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 9[1]",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 9 dodaje się art. 9[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 pkt 4[2] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 pkt 4[2]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 18 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 8",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 31 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 31 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 34 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 35[1]",
+     "ref": "Art. 1 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 35 dodaje się art. 35[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 37[2]",
+     "ref": "Art. 1 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 37[1] dodaje się art. 37[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 38"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 44 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 44[1], art. 44[2]",
+     "ref": "Art. 1 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 44 dodaje się art. 44[1] i art. 44[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 45 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 3[1], § 3[2]",
+     "ref": "Art. 1 pkt 16 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3[1] i 3[2] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47 § 4"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 47[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 48[1]",
+     "ref": "Art. 1 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 48 dodaje się art. 48[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 19",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 49 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 49"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 49 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 49"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 52 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 53[1] i art. 54 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 53[1] i art. 54 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 54"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 63[3] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63[3]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 69 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 69 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 77 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 24 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 77"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 78 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 78 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 78 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 78 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1], § 1[2]",
+     "ref": "Art. 1 pkt 26",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 98 po § 1 dodaje się § 1[1] i 1[2] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 98"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 98[1] § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 98[1] § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4",
+     "ref": "Art. 1 pkt 28",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 103 dodaje się § 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 103"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 29",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 108[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 108[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 110 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 110"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 117 § 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 117 § 6"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 117[2] § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 117[2] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 123 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 123 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2[1a]",
+     "ref": "Art. 1 pkt 34",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 125 po § 2[1] dodaje się § 2[1a] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 125"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 35 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 126 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 35 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 126"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 127 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 130 § 1[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 130 § 1[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 130[1a]",
+     "ref": "Art. 1 pkt 38",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 130[1] dodaje się art. 130[1a] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 39 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 130[3] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 39 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 130[3]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 1 pkt 40",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 130[4] w § 2 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 130[4] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 131 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 131 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 131 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 131 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 42 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 132 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 42 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1[2] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 132 § 1[2]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1[3]",
+     "ref": "Art. 1 pkt 42 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1[2] dodaje się § 1[3] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 132"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2[1], § 2[2]",
+     "ref": "Art. 1 pkt 43 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2[1] i 2[2] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 133"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 43 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2a,",
+     "status": "ok",
+     "target": "art. 133 § 2a"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 43 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 133 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 44 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 139 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 44 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 139 § 5"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 139[1]",
+     "ref": "Art. 1 pkt 45",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 139 dodaje się art. 139[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 46",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 148 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 148"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 47",
+     "rule": "uchylenie",
+     "source_text": "w art. 148[1] uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 148[1] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 48",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 152 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 152"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 156[1], art. 156[2]",
+     "ref": "Art. 1 pkt 49",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 156 dodaje się art. 156[1] i art. 156[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 50",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 162 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 162"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 51",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 162[1];",
+     "status": "ok",
+     "target": "art. 162[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 52",
+     "rule": "uchylenie",
+     "source_text": "w art. 169 uchyla się § 5;",
+     "status": "ok",
+     "target": "art. 169 § 5"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 53",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 172 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 172"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 178[1]",
+     "ref": "Art. 1 pkt 54",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 178 dodaje się art. 178[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 55",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 182 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 55",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 182 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 182 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 56",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 183;",
+     "status": "ok",
+     "target": "art. 183"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 57",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 183[5] dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 183[5]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 57",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 183[5] dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 183[5]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 58",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 183[8] § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 183[8] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 59",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 183[14] § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 183[14] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 60 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 185 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 60 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 185"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 60 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 185 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 61",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 186 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 186 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 63 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 187 § 1 pkt 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 63 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 187 § 2 pkt 4"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 64",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 187[1];",
+     "status": "ok",
+     "target": "art. 187[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 191[1]",
+     "ref": "Art. 1 pkt 65",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 191 dodaje się art. 191[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 66",
+     "rule": "uchylenie",
+     "source_text": "w art. 199 uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 199 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 67 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1,",
+     "status": "ok",
+     "target": "art. 200 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "polecenie: ['§ 1[1] - 1[4]'], treść: ['§ 1[1]', '§ 1[2]', '§ 1[3]', '§ 1[4]']",
+     "ref": "Art. 1 pkt 67 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] - 1[4] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 200"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 68",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 202 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 202"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 203[1]",
+     "ref": "Art. 1 pkt 69",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 203 dodaje się art. 203[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 70",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 204 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 204 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 72",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 206 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 206"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 206[1]",
+     "ref": "Art. 1 pkt 73",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 206 dodaje się art. 206[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 74",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 207;",
+     "status": "ok",
+     "target": "art. 207"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 75 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 208 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 75 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 208 § 1 pkt 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 75 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 208 § 1 pkt 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 75 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 208 § 1 pkt 4"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 75 lit. a tiret trzecie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 5,",
+     "status": "ok",
+     "target": "art. 208 § 1 pkt 5"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 75 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 208 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 75 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 208"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 76",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 210 § 2 i 2[1] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 210 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 76",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 210 § 2 i 2[1] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 210 § 2[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 77",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 212 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 212 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 78",
+     "rule": "uchylenie",
+     "source_text": "w art. 213 uchyla się § 1;",
+     "status": "ok",
+     "target": "art. 213 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 79",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 217;",
+     "status": "ok",
+     "target": "art. 217"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 80",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 224 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 224 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 226[1], art. 226[2]",
+     "ref": "Art. 1 pkt 81",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 226 dodaje się art. 226[1] i art. 226[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 82",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 228 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 228"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 235[1], art. 235[2]",
+     "ref": "Art. 1 pkt 83",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 235 dodaje się art. 235[1] i art. 235[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 84",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 236 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 236"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 85",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 240 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 240 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 242[1], art. 242[2]",
+     "ref": "Art. 1 pkt 86",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 242 dodaje się art. 242[1] i art. 242[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 243[2]",
+     "ref": "Art. 1 pkt 87",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 243[1] dodaje się art. 243[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 88",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 258;",
+     "status": "ok",
+     "target": "art. 258"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 89",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 263 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 263"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 90",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 266 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 266 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 91",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 270;",
+     "status": "ok",
+     "target": "art. 270"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 271[1]",
+     "ref": "Art. 1 pkt 92",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 271 dodaje się art. 271[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 272[1]",
+     "ref": "Art. 1 pkt 93",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 272 dodaje się art. 272[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 94",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 275 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 275"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 278[1]",
+     "ref": "Art. 1 pkt 95",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 278 dodaje się art. 278[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 96",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 279;",
+     "status": "ok",
+     "target": "art. 279"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 97",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 281 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 281"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 97",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 281 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 281"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1], § 1[2]",
+     "ref": "Art. 1 pkt 98",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 282 po § 1 dodaje się § 1[1] i 1[2] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 282"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 99",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 283;",
+     "status": "ok",
+     "target": "art. 283"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 100",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 284 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 284"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 101",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 286 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 286"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 102",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 288 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 288"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4, § 5",
+     "ref": "Art. 1 pkt 103",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 290 dodaje się § 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 290"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 104",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 290[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 290[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 105",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 322 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 322"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 106 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 326 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 106 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 326 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 106 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 326 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 106 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 326"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 107",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 327 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 327"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 327[1]",
+     "ref": "Art. 1 pkt 108",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 327 dodaje się art. 327[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 109",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 328 i art. 329 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 328"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 109",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 328 i art. 329 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 329"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 110",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 330 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 330 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 111",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 331 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 331"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 331[1]",
+     "ref": "Art. 1 pkt 112",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 331 dodaje się art. 331[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 113",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 332 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 332 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 114",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 339 i art. 340 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 339"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 114",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 339 i art. 340 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 340"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 115",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 342 i art. 343 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 342"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 115",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 342 i art. 343 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 343"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 116",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 344 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 344 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 116",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 344 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 344 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 117",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 345 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 345"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 118",
+     "rule": "uchylenie",
+     "source_text": "w art. 346 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 346 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 119",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 350 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 350 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 350[1]",
+     "ref": "Art. 1 pkt 120",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 350 dodaje się art. 350[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 121",
+     "rule": "uchylenie",
+     "source_text": "w art. 351 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 351 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 122",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 352 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 352"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 123",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 355 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 355"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 124 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 357 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2[1]",
+     "ref": "Art. 1 pkt 124 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 357"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 124 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 357 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 5, § 6",
+     "ref": "Art. 1 pkt 124 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 i 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 357"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 125",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 364 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 364 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 126 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 367 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 3[1]",
+     "ref": "Art. 1 pkt 126 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 367"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 126 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 367 § 4"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 127 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 368 § 1 pkt 4"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "polecenie: ['§ 1[1] - 1[3]'], treść: ['§ 1[1]', '§ 1[2]', '§ 1[3]']",
+     "ref": "Art. 1 pkt 127 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] - 1[3] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 368"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 128 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 369"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 128 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "ok",
+     "target": "art. 369 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 128 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 369 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 129",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 370;",
+     "status": "ok",
+     "target": "art. 370"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 130",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 371 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 371"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 131",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 372;",
+     "status": "ok",
+     "target": "art. 372"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 132",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 373 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 373"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 373[1]",
+     "ref": "Art. 1 pkt 133",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 373 dodaje się art. 373[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 134",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 374 i art. 375 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 374"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 134",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 374 i art. 375 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 375"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 135",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 386 § 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 386 § 5"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 135",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 386 § 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 386 § 6"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 136",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 387 § 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 387 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 136",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 387 § 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 387 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 136",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 387 § 2-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 387 § 4"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 137 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 388 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 137 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 388"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 391[1]",
+     "ref": "Art. 1 pkt 138",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 391 dodaje się art. 391[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 139",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 394 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 394 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 139",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 394 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 394 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 140 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "ok",
+     "target": "art. 394[1] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 140 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 394[1] § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 394[1a], art. 394[1b]",
+     "ref": "Art. 1 pkt 141",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 394[1] dodaje się art. 394[1a] i art. 394[1b] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 142 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 394[2] § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 142 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 394[2]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 142 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 394[2] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 394[3]",
+     "ref": "Art. 1 pkt 143",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 394[2] dodaje się art. 394[3] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 144",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 395 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 395 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 145",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 396 i art. 397 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 396"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 145",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 396 i art. 397 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 397"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5",
+     "ref": "Art. 1 pkt 146",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 398[2] dodaje się § 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 398[2]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 147",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 398[6] § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 398[6] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 148",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 398[22] i art. 398[23] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 398[22]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 148",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 398[22] i art. 398[23] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 398[23]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 398[24]",
+     "ref": "Art. 1 pkt 149",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 398[23] dodaje się art. 398[24] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 150",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 403 w § 2 wyrazy „okoliczności faktycznych” zastępuje się wyrazem „faktów”;",
+     "status": "ok",
+     "target": "art. 403 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 151",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 410 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 410 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 152",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 414 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 414"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 153",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 424[6] § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 424[6] § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 155",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 450 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 450 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 157 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 461 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 157 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 2[1] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 461 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 157 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 2[1] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 461 § 2[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 157 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2[2],",
+     "status": "ok",
+     "target": "art. 461 § 2[2]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 157 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 461 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 158",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 464 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 464 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 159 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1-3,",
+     "status": "ok",
+     "target": "art. 467 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 159 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1-3,",
+     "status": "ok",
+     "target": "art. 467 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 159 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1-3,",
+     "status": "ok",
+     "target": "art. 467 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 3[1], § 3[2]",
+     "ref": "Art. 1 pkt 159 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3[1] i 3[2] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 467"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 159 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 467 § 4"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 160",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 468;",
+     "status": "ok",
+     "target": "art. 468"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 161",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 470 i art. 471 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 470"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 161",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 470 i art. 471 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 471"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 162",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 475[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 475[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 163",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 476 w § 1 w pkt 3 i w § 5 w pkt 1 w lit. b oraz w art. 477[6] § 1 wyrazy „zakładu pracy” zastępuje się wyrazem „pracodawcy”;",
+     "status": "ok",
+     "target": "art. 476 § 1 pkt 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 163",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 476 w § 1 w pkt 3 i w § 5 w pkt 1 w lit. b oraz w art. 477[6] § 1 wyrazy „zakładu pracy” zastępuje się wyrazem „pracodawcy”;",
+     "status": "ok",
+     "target": "art. 476 § 5 pkt 1 lit. b"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 163",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 476 w § 1 w pkt 3 i w § 5 w pkt 1 w lit. b oraz w art. 477[6] § 1 wyrazy „zakładu pracy” zastępuje się wyrazem „pracodawcy”;",
+     "status": "ok",
+     "target": "art. 477[6] § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 164",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 477[2] § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 477[2] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 165",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 477[7] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 477[7]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 166",
+     "rule": "uchylenie",
+     "source_text": "w art. 477[9] uchyla się § 3[2];",
+     "status": "ok",
+     "target": "art. 477[9] § 3[2]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 167",
+     "rule": "uchylenie",
+     "source_text": "w art. 477[11] uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 477[11] § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 168",
+     "rule": "uchylenie",
+     "source_text": "w art. 477[13] uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 477[13] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2[1]",
+     "ref": "Art. 1 pkt 169",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 477[14] po § 2 dodaje się § 2[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 477[14]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 170",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[30] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 479[30]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 171",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[52] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 479[52]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 172",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[63] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 479[63]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 173",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 479[74] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 479[74]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 175",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 484[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 484[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 176 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 485 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 176 lit. a tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 4,",
+     "status": "ok",
+     "target": "art. 485 § 1 pkt 4"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 176 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 485 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 176 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 485 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 176 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 485 § 4"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 177 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1,",
+     "status": "ok",
+     "target": "art. 486 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 177 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 486 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 178",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 491;",
+     "status": "ok",
+     "target": "art. 491"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 179",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 492 w § 3 w zdaniu pierwszym skreśla się wyrazy „, warrantu, rewersu”;",
+     "status": "ok",
+     "target": "art. 492 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 180",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 492[1];",
+     "status": "ok",
+     "target": "art. 492[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 181",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 493 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 493"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 182",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 494-496;",
+     "status": "ok",
+     "target": "art. 494"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 182",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 494-496;",
+     "status": "ok",
+     "target": "art. 495"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 182",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 494-496;",
+     "status": "ok",
+     "target": "art. 496"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 183",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 497 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 497"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 184",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 497[1] i art. 498;",
+     "status": "ok",
+     "target": "art. 497[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 184",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 497[1] i art. 498;",
+     "status": "ok",
+     "target": "art. 498"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 1 (szukano: art. 499 § 1)",
+     "ref": "Art. 1 pkt 185 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 499 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 1 (szukano: art. 499 § 1 pkt 2)",
+     "ref": "Art. 1 pkt 185 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 499 § 1 pkt 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "brak jednostki § 1 (szukano: art. 499 § 1 pkt 4)",
+     "ref": "Art. 1 pkt 185 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 4;",
+     "status": "conflict",
+     "target": "art. 499 § 1 pkt 4"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 186",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 502-504;",
+     "status": "ok",
+     "target": "art. 502"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 186",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 502-504;",
+     "status": "ok",
+     "target": "art. 503"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 186",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 502-504;",
+     "status": "ok",
+     "target": "art. 504"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 187 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 505 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 187 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 505 § 3"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 188",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 505[1] i art. 505[2] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 505[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 188",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 505[1] i art. 505[2] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 505[2]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 189",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 505[3] § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 505[3] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 190",
+     "rule": "uchylenie",
+     "source_text": "w art. 505[6] uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 505[6] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 191",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 505[7] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 505[7]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 192 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1 i 2,",
+     "status": "ok",
+     "target": "art. 505[8] § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 192 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1 i 2,",
+     "status": "ok",
+     "target": "art. 505[8] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 192 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 505[8]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 193",
+     "rule": "uchylenie",
+     "source_text": "w art. 505[10] uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 505[10] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 194",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 505[11];",
+     "status": "ok",
+     "target": "art. 505[11]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 195",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 505[12] po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 505[12]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 196",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 505[14] § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 505[14] § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 197",
+     "rule": "uchylenie",
+     "source_text": "w art. 505[25] uchyla się § 1;",
+     "status": "ok",
+     "target": "art. 505[25] § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 203",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 508 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 508"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 204",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 509[1] § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 509[1] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 511[2]",
+     "ref": "Art. 1 pkt 205",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 511[1] dodaje się art. 511[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 206",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 517;",
+     "status": "ok",
+     "target": "art. 517"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 207",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 518[1] dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 518[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 208",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 519;",
+     "status": "ok",
+     "target": "art. 519"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 209",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 544 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 544 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 211 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1,",
+     "status": "ok",
+     "target": "art. 735 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 211 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyraz „trzyosobowym” zastępuje się wyrazami „trzech sędziów”;",
+     "status": "ok",
+     "target": "art. 735 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 212 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 740 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 212 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 740"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 213",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 741 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 741"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2, § 3",
+     "ref": "Art. 1 pkt 213",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 741 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 741"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 214",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 742 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 742 § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 215",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 748;",
+     "status": "ok",
+     "target": "art. 748"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 216",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 759[2] dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 759[2]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 216",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 759[2] dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 759[2]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 217",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 763[1] zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 763[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 766[1]",
+     "ref": "Art. 1 pkt 219",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 766 dodaje się art. 766[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 220",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 767[3a] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 767[3a]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 221",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 767[4] po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 767[4]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 222",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 770 w § 1 dodaje się zdanie trzecie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 770 § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 782[1]",
+     "ref": "Art. 1 pkt 223",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 782 dodaje się art. 782[1] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 224",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 788 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 788"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 225",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 794[2] § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 794[2] § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 226",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 797 po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 797"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 227",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 804 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 804"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 227",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 804 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 804"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 804[2]",
+     "ref": "Art. 1 pkt 228",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 804[1] dodaje się art. 804[2] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 229",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 805 § 1[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 805 § 1[1]"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 230",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 820[3] § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 820[3] § 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1[1]",
+     "ref": "Art. 1 pkt 231",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 825 po pkt 1 dodaje się pkt 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 825"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 232",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 840 w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 840 § 1 pkt 2"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 233",
+     "rule": "uchylenie",
+     "source_text": "w art. 1064[3] uchyla się § 1;",
+     "status": "ok",
+     "target": "art. 1064[3] § 1"
+    },
+    {
+     "effective": "2019-08-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 234",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1214 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1214 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 133",
+     "reason": "brak formuły dla: 'oznaczenie § 2c zastępuje się oznaczeniem § 2[3]'",
+     "ref": "Art. 1 pkt 43 lit. c",
+     "text": "oznaczenie § 2c zastępuje się oznaczeniem § 2[3],"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej w tytule VI w dziale II w rozdziale 2 po art. 186 dodaje się art. 186[1] w brzmieniu:'",
+     "ref": "Art. 1 pkt 62",
+     "text": "w części pierwszej w księdze pierwszej w tytule VI w dziale II w rozdziale 2 po art. 186 dodaje się art. 186[1] w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej w tytule VI w dziale II po rozdziale 2 dodaje się rozdział 2a w brzmieniu:'",
+     "ref": "Art. 1 pkt 71",
+     "text": "w części pierwszej w księdze pierwszej w tytule VI w dziale II po rozdziale 2 dodaje się rozdział 2a w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w 424[8] § 1 otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 154",
+     "text": "w 424[8] § 1 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej w tytule VII po dziale II dodaje się dział IIa w brzmieniu:'",
+     "ref": "Art. 1 pkt 156",
+     "text": "w części pierwszej w księdze pierwszej w tytule VII po dziale II dodaje się dział IIa w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej w tytule VII w dziale V w rozdziale 1 po art. 480 dodaje się art. 480[1] - 480[4] w brzmieniu:'",
+     "ref": "Art. 1 pkt 174",
+     "text": "w części pierwszej w księdze pierwszej w tytule VII w dziale V w rozdziale 1 po art. 480 dodaje się art. 480[1] - 480[4] w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wzdaniu drugim wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 210",
+     "text": "w art. 567[1] wzdaniu drugim wyrazy „art. 508” zastępuje się wyrazami „art. 508 § 1-3”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w§ 3 w zdaniu pierwszym wyraz \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 218",
+     "text": "w art. 763[2] w§ 3 w zdaniu pierwszym wyraz „jednoosobowym” zastępuje się wyrazami „jednego sędziego”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2019/1469",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

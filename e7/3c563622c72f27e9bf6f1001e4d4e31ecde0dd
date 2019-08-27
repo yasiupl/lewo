@@ -1,0 +1,151 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 12,
+   "ops": 12,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-08-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 119zma",
+     "ref": "Art. 3 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 119zm dodaje się art. 119zma w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-08-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 6 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 wyrazy „Biura Ochrony Rządu” zastępuje się wyrazami „Służby Ochrony Państwa”,",
+     "status": "ok",
+     "target": "art. 119zt pkt 3"
+    },
+    {
+     "effective": "2019-08-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119zt pkt 5"
+    },
+    {
+     "effective": "2019-08-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 119zt pkt 6"
+    },
+    {
+     "effective": "2019-08-28",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7, pkt 8",
+     "ref": "Art. 3 pkt 6 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119zt"
+    },
+    {
+     "effective": "2019-08-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 7 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "ok",
+     "target": "art. 119zu § 2"
+    },
+    {
+     "effective": "2019-08-28",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 3 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119zu"
+    },
+    {
+     "effective": "2019-08-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 8",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 119zv w § 9 wyrazy „art. 119zze” zastępuje się wyrazami „art. 119zma”;",
+     "status": "ok",
+     "target": "art. 119zv § 9"
+    },
+    {
+     "effective": "2019-08-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 9",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 119zze;",
+     "status": "ok",
+     "target": "art. 119zze"
+    },
+    {
+     "effective": "2019-08-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 8"
+    },
+    {
+     "effective": "2019-08-28",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8a",
+     "ref": "Art. 3 pkt 10 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 8 dodaje się pkt 8a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 297 § 1"
+    },
+    {
+     "effective": "2019-08-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 297e",
+     "ref": "Art. 3 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 297d dodaje się art. 297e w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1520",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,265 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1520",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/1751",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2b pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 ust. 2b pkt 2"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 4 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 ust. 3"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 ust. 4"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5a w ust. 2 skreśla się wyraz „bankowych”;",
+     "status": "ok",
+     "target": "art. 5a ust. 2"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 1b"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 3 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w zdaniu pierwszym wyrazy „wykazów, o których mowa” zastępuje się wyrazami „wykazu, o którym mowa”,",
+     "status": "ok",
+     "target": "art. 15 ust. 5"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 3 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w zdaniu drugim wyrazy „adres głównego miejsca wykonywania działalności, adresy dodatkowych miejsc wykonywania działalności” zastępuje się wyrazami „adres stałego miejsca wykonywania działalności, adresy dodatkowych miejsc wykonywania działalności, a w przypadku nieposiadania stałego miejsca wykonywania działalności - adres miejsca zamieszkania”.",
+     "status": "ok",
+     "target": "art. 15 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 14,
+   "ops": 14,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1520",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/1751",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 96b ust. 1"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 96b ust. 2"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 96b ust. 3"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 96b ust. 3"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 96b ust. 3 pkt 7"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 96b ust. 3 pkt 12"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13",
+     "ref": "Art. 1 pkt 2 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 96b ust. 3"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3a;",
+     "status": "ok",
+     "target": "art. 96b ust. 3a"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 96b ust. 4"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 96b ust. 5"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 6 i 6a;",
+     "status": "ok",
+     "target": "art. 96b ust. 6"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 6 i 6a;",
+     "status": "ok",
+     "target": "art. 96b ust. 6a"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 96b ust. 7"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8, ust. 9, ust. 10, ust. 11, ust. 12",
+     "ref": "Art. 1 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 8-12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 96b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1018",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

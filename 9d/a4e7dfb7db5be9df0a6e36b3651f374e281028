@@ -1,0 +1,56 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/2432",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/1287",
+     "failed": [],
+     "ok": 22,
+     "ops": 22
+    },
+    {
+     "eli": "DU/2019/2248",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/1116",
+     "failed": [
+      "Art. 8 pkt 3: renumber art. 127",
+      "Art. 8 pkt 3: insert_unit art. 127"
+     ],
+     "ok": 4,
+     "ops": 6
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 40",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 151 w ust. 1 w pkt 4 wyrazy „średnie wykształcenie” zastępuje się wyrazami „wykształcenie średnie lub średnie branżowe”.",
+     "status": "skip",
+     "target": "art. 151 ust. 1 pkt 4"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/2245",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

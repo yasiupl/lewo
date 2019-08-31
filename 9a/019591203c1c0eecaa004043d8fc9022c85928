@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/865 (chpt_3-arti_16-pass_1-pint_57)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 57"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2019/865",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,759 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 12",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 299 w § 3 w pkt 15 kropkę zastępuje się średnikiem i dodaje się pkt 16 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 15"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16",
+     "ref": "Art. 3 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 299 w § 3 w pkt 15 kropkę zastępuje się średnikiem i dodaje się pkt 16 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 55,
+   "ops": 55,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w pkt 14 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 14"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 5"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 9b"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 9c w pkt 1 wyrazy „z załączonej” zastępuje się wyrazami „ze złożonej”,",
+     "status": "ok",
+     "target": "art. 14 ust. 9c pkt 1"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9ca otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 9ca"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 9cb w pkt 1 wyrazy „z załączonych” zastępuje się wyrazami „ze złożonych”;",
+     "status": "ok",
+     "target": "art. 14 ust. 9cb pkt 1"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30a ust. 2a i 2b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 2a"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30a ust. 2a i 2b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 2b"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 1"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 2"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 3"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7a pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 7a pkt 2"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33b w ust. 5 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33b ust. 5 pkt 2"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 1 lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 1aa pkt 1 lit. a"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 1 lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 1aa pkt 1 lit. b"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 po wyrazach „zgłoszenia celnego” dodaje się wyrazy „lub rozliczenia zamknięcia”;",
+     "status": "ok",
+     "target": "art. 37 ust. 1aa pkt 2"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 15 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 ust. 1 pkt 15"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7a,",
+     "status": "ok",
+     "target": "art. 43 ust. 7a"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 21",
+     "ref": "Art. 1 pkt 10 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 21 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 43"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 82a",
+     "ref": "Art. 1 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 82 dodaje się art. 82a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 6 pkt 3"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7e",
+     "ref": "Art. 1 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 91 po ust. 7d dodaje się ust. 7e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 91"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 9a pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 96 ust. 9a pkt 2"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 9a pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 96 ust. 9a pkt 3"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 96 ust. 9e"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9h otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 96 ust. 9h"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9ha",
+     "ref": "Art. 1 pkt 15 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 9h dodaje się ust. 9ha w brzmieniu:",
+     "status": "ok",
+     "target": "art. 96"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 97 ust. 15 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 15"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 20 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5a wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 103 ust. 5a"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5aa, ust. 5ab",
+     "ref": "Art. 1 pkt 20 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5a dodaje się ust. 5aa i 5ab w brzmieniu:",
+     "status": "ok",
+     "target": "art. 103"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106h ust. 1"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 22 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyraz „zarejestrowane” zastępuje się wyrazem „zaewidencjonowane”,",
+     "status": "ok",
+     "target": "art. 106h ust. 2"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 22 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyraz „zarejestrowanej” zastępuje się wyrazem „zaewidencjonowanej”;",
+     "status": "ok",
+     "target": "art. 106h ust. 3"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 25 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 112b ust. 2"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 112b ust. 2 pkt 1"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 112b ust. 2 pkt 2"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 25 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 112b"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 25 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 112b ust. 3"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 26",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 112c we wprowadzeniu do wyliczenia wyrazy „w art. 112b ust. 1 pkt 1 oraz ust. 2 pkt 1” zastępuje się wyrazami „w art. 112b ust. 1 pkt 1, ust. 2 pkt 1 oraz ust. 2a”;",
+     "status": "ok",
+     "target": "art. 112c"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10a",
+     "ref": "Art. 1 pkt 27 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 10 dodaje się ust. 10a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 113"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 1 pkt 27 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 w lit. e średnik zastępuje się przecinkiem i dodaje się lit. f i g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 113 ust. 13 pkt 1 lit. e"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. f, lit. g",
+     "ref": "Art. 1 pkt 27 lit. b tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 1 w lit. e średnik zastępuje się przecinkiem i dodaje się lit. f i g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 113 ust. 13 pkt 1"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 1 pkt 27 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 w lit. c średnik zastępuje się przecinkiem i dodaje się lit. d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 113 ust. 13 pkt 2 lit. c"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. d",
+     "ref": "Art. 1 pkt 27 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 2 w lit. c średnik zastępuje się przecinkiem i dodaje się lit. d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 113 ust. 13 pkt 2"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 28 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w ust. 2 uchyla się pkt 3,",
+     "status": "ok",
+     "target": "art. 116 ust. 2 pkt 3"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 28 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 116"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie trzecie",
+     "ref": "Art. 1 pkt 28 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 zdanie trzecie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 4"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "Art. 1 pkt 28 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 116"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 6 pkt 2"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 7"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 28 lit. g",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 9 w pkt 1 po wyrazach „rachunek bankowy rolnika ryczałtowego” dodaje się wyrazy „lub na jego rachunek w spółdzielczej kasie oszczędnościowo-kredytowej, której jest członkiem”,",
+     "status": "ok",
+     "target": "art. 116 ust. 9 pkt 1"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 28 lit. h",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 9b po wyrazach „rachunek bankowy rolnika ryczałtowego” dodaje się wyrazy „lub na jego rachunek w spółdzielczej kasie oszczędnościowo-kredytowej, której jest członkiem”,",
+     "status": "ok",
+     "target": "art. 116 ust. 9b"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 10"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 29",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 118 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 118"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 11,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 3 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9-11 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 48 ust. 9"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 3 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9-11 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 48 ust. 10"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 3 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9-11 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 48 ust. 11"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 59 ust. 8-10 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 59 ust. 8"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 59 ust. 8-10 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 59 ust. 9"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 59 ust. 8-10 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 59 ust. 10"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 6 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78 ust. 7a"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78 ust. 7a pkt 1"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 78a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78a"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 86 w ust. 1 pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86 ust. 1 pkt 8"
+    },
+    {
+     "effective": "2019-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 89 w ust. 1 pkt 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 1 pkt 11"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1520",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

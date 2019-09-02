@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 5,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2019/2070",
+     "failed": [
+      "Art. 12 pkt 1 lit. b tiret drugie: replace_punct art. 1 pkt 7 lit. b"
+     ],
+     "ok": 19,
+     "ops": 20
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-09-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 6 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1d,",
+     "status": "ok",
+     "target": "art. 26 § 1d"
+    },
+    {
+     "effective": "2019-09-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 6 lit. f",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 5b;",
+     "status": "ok",
+     "target": "art. 26 § 5b"
+    },
+    {
+     "effective": "2019-09-03",
+     "kind": "insert_unit",
+     "message": "dodano art. 26e; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 26d dodaje się art. 26e w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-09-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 9",
+     "rule": "uchylenie",
+     "source_text": "w art. 27 uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 27 § 4"
+    },
+    {
+     "effective": "2019-09-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 29 lit. b",
+     "rule": "uchylenie",
+     "source_text": "w § 2a uchyla się pkt 3,",
+     "status": "ok",
+     "target": "art. 67 § 2a pkt 3"
+    },
+    {
+     "effective": "2019-09-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 29 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2b;",
+     "status": "ok",
+     "target": "art. 67 § 2b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1553",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2019-09-05",
+     "kind": "insert_unit",
+     "message": "dodano § 1b",
+     "ref": "Art. 1 pkt 68 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1a dodaje się § 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 418"
+    },
+    {
+     "effective": "2019-09-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 68 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 418 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1694",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

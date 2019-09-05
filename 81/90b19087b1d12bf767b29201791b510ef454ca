@@ -1,0 +1,109 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/695",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2020/2361",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-09-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3a § 1 pkt 6"
+    },
+    {
+     "effective": "2019-09-06",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 1 po wyrazach „odpadami komunalnymi” dodaje się wyrazy „w zawiadomieniu o wysokości opłaty za gospodarowanie odpadami komunalnymi”.",
+     "status": "ok",
+     "target": "art. 3a § 2 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/695",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2020/2361",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-09-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 183 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 183 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1579",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

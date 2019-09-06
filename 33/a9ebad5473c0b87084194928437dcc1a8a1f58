@@ -1,0 +1,637 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 3,
+   "fuzzy": 2,
+   "ok": 49,
+   "ops": 54,
+   "results": [
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3 w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3 w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_text",
+     "message": "brak jednostki pkt 3a (szukano: art. 3 ust. 1 pkt 3a)",
+     "ref": "Art. 5 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 3 ust. 1 pkt 3 i 4, ust. 2 pkt 1, 2, 4 i 5, art. 5 pkt 23, art. 42d ust. 1 pkt 1, art. 42f ust. 1 pkt 1, art. 42i ust. 1, ust. 2 pkt 1, ust. 3 pkt 1, ust. 5 pkt 1 lit. f, ust. 8 pkt 1 i ust. 9, art. 51 ust. 1 i 2, art. 87 ust. 8 pkt 2 i art. 97 ust. 3a-3c w różnej liczbie i różnym przypadku wyrazy „państwo członkowskie Unii Europejskiej lub państwo członkowskie Europejskiego Porozumie",
+     "status": "conflict",
+     "target": "art. 3 ust. 1 pkt 3a"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_text",
+     "message": "brak jednostki pkt 3b (szukano: art. 3 ust. 1 pkt 3b)",
+     "ref": "Art. 5 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 3 ust. 1 pkt 3 i 4, ust. 2 pkt 1, 2, 4 i 5, art. 5 pkt 23, art. 42d ust. 1 pkt 1, art. 42f ust. 1 pkt 1, art. 42i ust. 1, ust. 2 pkt 1, ust. 3 pkt 1, ust. 5 pkt 1 lit. f, ust. 8 pkt 1 i ust. 9, art. 51 ust. 1 i 2, art. 87 ust. 8 pkt 2 i art. 97 ust. 3a-3c w różnej liczbie i różnym przypadku wyrazy „państwo członkowskie Unii Europejskiej lub państwo członkowskie Europejskiego Porozumie",
+     "status": "conflict",
+     "target": "art. 3 ust. 1 pkt 3b"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_text",
+     "message": "brak jednostki pkt 3c (szukano: art. 3 ust. 1 pkt 3c)",
+     "ref": "Art. 5 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 3 ust. 1 pkt 3 i 4, ust. 2 pkt 1, 2, 4 i 5, art. 5 pkt 23, art. 42d ust. 1 pkt 1, art. 42f ust. 1 pkt 1, art. 42i ust. 1, ust. 2 pkt 1, ust. 3 pkt 1, ust. 5 pkt 1 lit. f, ust. 8 pkt 1 i ust. 9, art. 51 ust. 1 i 2, art. 87 ust. 8 pkt 2 i art. 97 ust. 3a-3c w różnej liczbie i różnym przypadku wyrazy „państwo członkowskie Unii Europejskiej lub państwo członkowskie Europejskiego Porozumie",
+     "status": "conflict",
+     "target": "art. 3 ust. 1 pkt 3c"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 w pkt 2 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19a ust. 4 pkt 2 lit. b"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10",
+     "ref": "Art. 5 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19a"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 2)",
+     "ref": "Art. 5 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 w pkt 3 w lit. i tiret drugie otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 20 ust. 2 pkt 3 lit. i tiret 2"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8b",
+     "ref": "Art. 5 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8a dodaje się ust. 8b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 4 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 9a"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9b",
+     "ref": "Art. 5 pkt 4 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 9a dodaje się ust. 9b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 4"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31lc ust. 3"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8",
+     "ref": "Art. 5 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31lc"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 7 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 i 9 wyrazy „Unii Europejskiej” zastępuje się wyrazami „UE lub EOG”,",
+     "status": "ok",
+     "target": "art. 42b ust. 4"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 7 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 i 9 wyrazy „Unii Europejskiej” zastępuje się wyrazami „UE lub EOG”,",
+     "status": "ok",
+     "target": "art. 42b ust. 9"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42c ust. 2"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42c ust. 11"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42d ust. 3"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 9 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42d ust. 5 pkt 1"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 9 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 15 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42d ust. 15"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42f ust. 2 pkt 5"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 10 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 1 lit. f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42f ust. 4 pkt 1 lit. f"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 10 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 2 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42f ust. 4 pkt 2 lit. b"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 42f w ust. 4 w pkt 2 w lit. c, w art. 42i w ust. 5 w pkt 2 w lit. c oraz w art. 42j w ust. 4 w pkt 2 w lit. c wyrazy „pieczęć świadczeniodawcy” zastępuje się wyrazami „pieczątkę, nadruk albo naklejkę zawierające nazwę i adres świadczeniodawcy”;",
+     "status": "ok",
+     "target": "art. 42f ust. 4 pkt 2 lit. c"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 42f w ust. 4 w pkt 2 w lit. c, w art. 42i w ust. 5 w pkt 2 w lit. c oraz w art. 42j w ust. 4 w pkt 2 w lit. c wyrazy „pieczęć świadczeniodawcy” zastępuje się wyrazami „pieczątkę, nadruk albo naklejkę zawierające nazwę i adres świadczeniodawcy”;",
+     "status": "ok",
+     "target": "art. 42i ust. 5 pkt 2 lit. c"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 42f w ust. 4 w pkt 2 w lit. c, w art. 42i w ust. 5 w pkt 2 w lit. c oraz w art. 42j w ust. 4 w pkt 2 w lit. c wyrazy „pieczęć świadczeniodawcy” zastępuje się wyrazami „pieczątkę, nadruk albo naklejkę zawierające nazwę i adres świadczeniodawcy”;",
+     "status": "ok",
+     "target": "art. 42j ust. 4 pkt 2 lit. c"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 42g otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42g"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42i w ust. 5 w pkt 2 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42i ust. 5 pkt 2 lit. b"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42j w ust. 4 w pkt 2 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42j ust. 4 pkt 2 lit. b"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 15 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43a ust. 1"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 16",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 47e w ust. 1 w pkt 14 wyrazy „i pieczęć” zastępuje się wyrazami „osoby uprawnionej do reprezentowania”;",
+     "status": "ok",
+     "target": "art. 47e ust. 1 pkt 14"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 17 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 50 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "delete_text",
+     "message": "zastąpiono 2× (po normalizacji spacji/znaków) – wiele wystąpień, sprawdź zakres",
+     "ref": "Art. 5 pkt 17 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 skreśla się wyrazy „(Dz. U. z 2017 r. poz. 570 oraz z 2018 r. poz. 1000)”;",
+     "status": "fuzzy",
+     "target": "art. 50 ust. 3"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 18",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 57 w ust. 2 w pkt 14 kropkę zastępuje się średnikiem i dodaje się pkt 15 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 57 ust. 2 pkt 14"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 15",
+     "ref": "Art. 5 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 57 w ust. 2 w pkt 14 kropkę zastępuje się średnikiem i dodaje się pkt 15 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 57 ust. 2"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 59b ust. 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 59b ust. 2a"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 20 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 9 wyraz „ewidencją” zastępuje się wyrazem „rejestrem”,",
+     "status": "ok",
+     "target": "art. 87 ust. 9"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 20 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10a i 10b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 10a"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 20 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10a i 10b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 87 ust. 10b"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 22 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 7"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8b",
+     "ref": "Art. 5 pkt 22 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8a dodaje się ust. 8b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 5 pkt 23 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97a ust. 2"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 23 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 97a ust. 4"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 23 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 97a ust. 5"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 23 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4-6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 97a ust. 6"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 23 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97a ust. 8"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 23 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 10 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97a ust. 10 pkt 1"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 23 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97a ust. 12"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 24 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 25 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 102 ust. 5 pkt 25"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 25",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 w ust. 1 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 26",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 146 w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 146 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 27 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 12 kropkę zastępuje się średnikiem i dodaje się pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 ust. 1 pkt 12"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13",
+     "ref": "Art. 5 pkt 27 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 12 kropkę zastępuje się średnikiem i dodaje się pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 18 ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18 ust. 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 8"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 10 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 10 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 10 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 6 w lit. d średnik zastępuje się przecinkiem i dodaje się lit. e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45a pkt 6 lit. d"
+    },
+    {
+     "effective": "2019-09-07",
+     "kind": "insert_unit",
+     "message": "dodano lit. e",
+     "ref": "Art. 10 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 6 w lit. d średnik zastępuje się przecinkiem i dodaje się lit. e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45a pkt 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1590",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

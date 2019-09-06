@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 3,
+   "ok": 0,
+   "ops": 3,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 477'], treść: ['art. 477[1a]']",
+     "ref": "jednostka dodana w t.j. DU/2019/1460 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_III-chpt_2-arti_477_1_a)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 477'], treść: ['art. 477[1b]']",
+     "ref": "jednostka dodana w t.j. DU/2019/1460 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_III-chpt_2-arti_477_1_b)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['§ 1'], treść: ['§ 1[1]']",
+     "ref": "jednostka dodana w t.j. DU/2019/1460 (part_TRZECIA-titl_I-titl_III-bran_I-arti_1050-para_1_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 1050"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2019/1460",
+ "kind": "future",
+ "parser": "0.2.0"
+}

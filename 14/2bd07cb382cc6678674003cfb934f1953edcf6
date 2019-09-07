@@ -1,0 +1,93 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2255",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/255",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 477[12] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 477[12]"
+    },
+    {
+     "effective": "2019-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1157 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1157"
+    },
+    {
+     "effective": "2019-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1161 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1161 § 3"
+    },
+    {
+     "effective": "2019-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 1163 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1163"
+    },
+    {
+     "effective": "2019-09-08",
+     "kind": "insert_unit",
+     "message": "dodano § 2[1]",
+     "ref": "Art. 2 pkt 21",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1169 dodaje się § 2[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1169"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1495",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

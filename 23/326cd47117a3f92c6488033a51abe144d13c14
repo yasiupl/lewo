@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/1373 (bran_II-chpt_1-arti_27-pass_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 27 ust. 3"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 47ca",
+     "ref": "jednostka dodana w t.j. DU/2019/1373 (bran_II-chpt_3-arti_47ca)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 1b",
+     "ref": "jednostka dodana w t.j. DU/2019/1373 (bran_VI-arti_136-pass_2-pint_1b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 136 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2019/1373",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2019-09-12",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 29 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 27 uchyla się ust. 3;",
+     "status": "skip",
+     "target": "art. 27 ust. 3"
+    },
+    {
+     "effective": "2019-09-12",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 29 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 47c dodaje się art. 47ca w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-09-12",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 29 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 136 w ust. 2 po pkt 1a dodaje się pkt 1b w brzmieniu:",
+     "status": "skip",
+     "target": "art. 136 ust. 2"
+    }
+   ],
+   "skip": 3,
+   "source": "html"
+  },
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2019-09-12",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8",
+     "ref": "Art. 30 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 69 dodaje się ust. 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 69"
+    },
+    {
+     "effective": "2019-09-12",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 30 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 83 po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 83"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Rozdział 9 | Przepisy przejściowe, dostosowujące i końcowe'",
+     "ref": "Art. 30 pkt 4",
+     "text": "w art. 150 w ust. 2 w pkt 4 lit. h otrzymuje brzmienie: Rozdział 9 | Przepisy przejściowe, dostosowujące i końcowe"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2019/1078",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

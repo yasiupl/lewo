@@ -1,0 +1,81 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2019/2200",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-09-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 22",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "wart. 6 w ust. 1 w pkt 21 kropkę zastępuje się średnikiem i dodaje się pkt 22 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wart. 6 w ust. 1 w pkt 21 kropkę zastępuje się średnikiem'",
+     "ref": "Art. 3",
+     "text": "wart. 6 w ust. 1 w pkt 21 kropkę zastępuje się średnikiem i dodaje się pkt 22 w brzmieniu:"
+    }
+   ]
+  },
+  "DU/2016/2259": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2019/2200",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-09-12",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w ust. 1 w pkt 32 kropkę zastępuje się średnikiem i dodaje się pkt 33 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 32"
+    },
+    {
+     "effective": "2019-09-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 33",
+     "ref": "Art. 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 w ust. 1 w pkt 32 kropkę zastępuje się średnikiem i dodaje się pkt 33 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1571",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

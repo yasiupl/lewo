@@ -1,0 +1,51 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-09-13",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 5 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 2,",
+     "status": "ok",
+     "target": "art. 119zq pkt 2"
+    },
+    {
+     "effective": "2019-09-13",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 5 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 skreśla się wyrazy „w zakresie transakcji innych niż wskazane w pkt 2”;",
+     "status": "ok",
+     "target": "art. 119zq pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1520",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

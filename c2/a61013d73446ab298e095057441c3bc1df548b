@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/679": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2019-09-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 pkt 1"
+    },
+    {
+     "effective": "2019-09-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 7 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/492",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

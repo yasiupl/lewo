@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-09-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 15a",
+     "ref": "Art. 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1 po pkt 15 dodaje się pkt 15a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1680",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,131 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 3,
+   "fuzzy": 1,
+   "ok": 6,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "2019-09-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 61[10] (szukano: art. 61[10] § 2)",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 61[10]§ 2 i 3 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 61[10] § 2"
+    },
+    {
+     "effective": "2019-09-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 61[10] (szukano: art. 61[10] § 3)",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 61[10]§ 2 i 3 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 61[10] § 3"
+    },
+    {
+     "effective": "2019-09-20",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 61[11] (szukano: art. 61[11])",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 61[11]otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 61[11]"
+    },
+    {
+     "effective": "2019-09-20",
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 70[1]'], treść: ['§ 1', '§ 2']",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 70 dodaje się art. 70[1] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-09-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 83 § 1"
+    },
+    {
+     "effective": "2019-09-20",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 83"
+    },
+    {
+     "effective": "2019-09-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 83 § 2"
+    },
+    {
+     "effective": "2019-09-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 84 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 84"
+    },
+    {
+     "effective": "2019-09-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 86 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86"
+    },
+    {
+     "effective": "2019-09-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 99 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 99"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'i art. 61[16]otrzymują brzmienie:'",
+     "ref": "Art. 1 pkt 3",
+     "text": "art. 61[15] i art. 61[16]otrzymują brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się art. 99[1]-99[3]wbrzmieniu: \\x000\\x00'",
+     "ref": "Art. 1 pkt 9",
+     "text": "po art. 99 dodaje się art. 99[1]-99[3]wbrzmieniu: „Art. 99 [1]. § 1. Kuratorem reprezentującym dziecko może być ustanowiony adwokat lub radca prawny, który wykazuje szczególną znajomość spraw dotyczących dziecka, tego samego rodzaju lub rodzajowo odpowiadających sprawie, w której wymagana jest reprezentacja dziecka lub ukończył szkolenie dotyczące zasad reprezentacji dziecka, praw lub potrzeb dziecka. § 2. W przypadku gdy stopień skomplikowania sprawy tego nie wymaga, w szczególności gdy sąd opiekuńczy określi szczegółowo treść czynności, kuratorem reprezentującym dziecko może zostać ustanowiona również inna osoba posiadająca wyższe wykształcenie prawnicze i wykazująca znajomość potrzeb dziecka. Jeżeli szczególne okoliczności za tym przemawiają kuratorem może zostać ustanowiona także osoba nieposiadająca wyższego wykształcenia prawniczego. § 3. Przepisu § 2 nie stosuje się do kuratora reprezentującego dziecko w postępowaniu karnym. Art. 99 [2]. § 1. Kurator reprezentujący dziecko w postępowaniu przed sądem lub innym organem państwowym udziela na piśmie lub przy wykorzystaniu środków komunikacji elektronicznej temu z rodziców dziecka, które nie uczestniczy w postępowaniu, na jego wniosek, informacji niezbędnych do prawidłowego wykonywania władzy rodzicielskiej dotyczących przebiegu tego postępowania i podjętych w jego toku czynnościach, jeżeli nie stoi temu na przeszkodzie dobro dziecka. Kurator uzyskuje od tego rodzica, informacje o dziecku, jego stanie zdrowia, sytuacji rodzinnej i środowisku, w zakresie niezbędnym do prawidłowej reprezentacji dziecka. § 2. O informacje o dziecku, o których mowa w § 1, kurator reprezentujący dziecko może zwrócić się również do organów lub instytucji oraz stowarzyszeń i organizacji społecznych, do których należy dziecko lub które świadczą dziecku pomoc. § 3. Jeżeli rozwój umysłowy, stan zdrowia i stopień dojrzałości dziecka na to pozwalają kurator reprezentujący dziecko nawiązuje z dzieckiem kontakt i informuje je o podejmowanych czynnościach, przebiegu postępowania i sposobie jego zakończenia oraz konsekwencjach podjętych działań dla jego sytuacji prawnej, w sposób zrozumiały i dostosowany do stopnia jego rozwoju. § 4. Kurator reprezentujący dziecko jest obowiązany zachować w tajemnicy okoliczności sprawy, o których powziął wiadomość ze względu na wykonywane czynności, z wyjątkiem wiarygodnych informacji o przestępstwach popełnionych na szkodę dziecka. W przypadku, gdy kuratorem reprezentującym dziecko został ustanowiony adwokat lub radca prawny, tajemnica ta stanowi tajemnicę zawodową w rozumieniu ustawy z dnia 26 maja 1982 r. - Prawo o adwokaturze (Dz. U. z 2018 r. poz. 1184, 1467, 1669 i 2193 oraz z 2019 r. poz. 730) lub ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2018 r. poz. 2115 i 2193 oraz z 2019 r. poz. 730). Art. 99 [3]. O wynagrodzeniu kuratora reprezentującego dziecko i zwrocie poniesionych przez niego wydatków orzeka ten sąd lub organ państwowy, przed którym dziecko jest reprezentowane, stosując przepisy właściwe dla danego postępowania. Wysokość wynagrodzenia kuratora ustanowionego do reprezentowania dziecka w postępowaniu innym niż postępowanie cywilne i zwrot poniesionych przez niego wydatków ustala się na podstawie przepisów określających wysokość wynagrodzenia i zwrot wydatków kuratora ustanowionego dla strony w sprawie cywilnej.”."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2019/1146",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 2"
+     ],
+     "target": "ustawie z dnia 4 października 2018 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz niektórych innych ustaw (Dz. U. poz. 2126)"
+    }
+   ],
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-10-01",
+     "kind": "replace_text",
+     "message": "brak jednostki pkt 5a (szukano: art. 30 ust. 1 pkt 5a)",
+     "ref": "Art. 1 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 30 w ust. 1 w pkt 5a wyrazy „18%” zastępuje się wyrazami „17%”;",
+     "status": "conflict",
+     "target": "art. 30 ust. 1 pkt 5a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1835",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

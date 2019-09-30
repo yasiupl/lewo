@@ -1,0 +1,51 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2019/2473",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2020/252",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-10-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 100a",
+     "ref": "Art. 12 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 100 dodaje się pkt 100a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2019-10-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 12 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 w ust. 7e zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 7e"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1622",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

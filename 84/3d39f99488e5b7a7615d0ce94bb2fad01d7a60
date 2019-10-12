@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/2018/729": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/1940 (chpt_3-arti_12-pass_8)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 12 ust. 8"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2019/1940",
+ "kind": "future",
+ "parser": "0.2.0"
+}

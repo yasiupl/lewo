@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 20,
+     "refs": [
+      "Art. 12"
+     ],
+     "target": "ustawie z dnia 4 lipca 2019 r. o zmianie ustawy o postępowaniu egzekucyjnym w administracji oraz niektórych innych ustaw (Dz. U. poz. 1553)"
+    }
+   ],
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/288",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-10-30",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 88",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 164 w § 2b skreśla się wyrazy „sporządzony zgodnie z art. 26 § 1d”;",
+     "status": "ok",
+     "target": "art. 164 § 2b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2070",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

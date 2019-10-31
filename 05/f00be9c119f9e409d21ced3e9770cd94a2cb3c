@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 23 w ust. 1 uchyla się pkt 63.",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 63"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 16 w ust. 1 uchyla się pkt 67a;",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 67a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 53a § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53a § 2"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 73 w § 2 uchyla się pkt 1a.",
+     "status": "ok",
+     "target": "art. 73 § 2 pkt 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1978",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

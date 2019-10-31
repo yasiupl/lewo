@@ -1,0 +1,1052 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 10,
+     "ops": 10
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13 § 2 pkt 8"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 2 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13 § 2"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 § 2a"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14b"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 5e"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 10,
+     "ops": 10
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 53 § 30c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 30c"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 57c",
+     "ref": "Art. 4 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 57b dodaje się art. 57c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 3,
+     "refs": [
+      "Art. 6"
+     ],
+     "target": "ustawie z dnia 12 kwietnia 2019 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw (Dz. U. poz. 1018 i 1520)"
+    }
+   ],
+   "ok": 73,
+   "ops": 74,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 10,
+     "ops": 10
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 15 wyrazy „drewna okrągłego z drzew tropikalnych (PKWiU 02.20.13.0) oraz bambusa (PKWiU ex 01.29.30.0)” zastępuje się wyrazami „drewna okrągłego z drzew tropikalnych (CN 4403 41 00 i 4403 49) oraz bambusa (CN 1401 10 00)”,",
+     "status": "ok",
+     "target": "art. 2 pkt 15"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 20 i 21 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 20"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 20 i 21 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 21"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 27f,",
+     "status": "ok",
+     "target": "art. 2 pkt 27f"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 27g",
+     "ref": "Art. 1 pkt 1 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 27f dodaje się pkt 27g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 30 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 30"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 5a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w ust. 1 uchyla się pkt 7 i 8,",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 7"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w ust. 1 uchyla się pkt 7 i 8,",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 8"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1c-1h,",
+     "status": "ok",
+     "target": "art. 17 ust. 1c"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1c-1h,",
+     "status": "ok",
+     "target": "art. 17 ust. 1d"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1c-1h,",
+     "status": "ok",
+     "target": "art. 17 ust. 1e"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1c-1h,",
+     "status": "ok",
+     "target": "art. 17 ust. 1f"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1c-1h,",
+     "status": "ok",
+     "target": "art. 17 ust. 1g"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1c-1h,",
+     "status": "ok",
+     "target": "art. 17 ust. 1h"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „ust. 1 pkt 4, 5, 7 i 8” zastępuje się wyrazami „ust. 1 pkt 4 i 5”,",
+     "status": "ok",
+     "target": "art. 17 ust. 2"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2a i 2b;",
+     "status": "ok",
+     "target": "art. 17 ust. 2a"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2a i 2b;",
+     "status": "ok",
+     "target": "art. 17 ust. 2b"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 18c w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18c ust. 1 pkt 1"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19a ust. 5 pkt 3 lit. b"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. c wyrazy „książek (PKWiU ex 58.11.1) - z wyłączeniem map i ulotek - oraz gazet, czasopism i magazynów (PKWiU ex 58.13.1 i PKWiU ex 58.14.1)” zastępuje się wyrazami „książek (CN ex 4901 10 00, 4901 91 00, ex 4901 99 00 i 4903 00 00) - z wyłączeniem map i ulotek - oraz gazet, czasopism i magazynów (CN 4902)”,",
+     "status": "ok",
+     "target": "art. 19a ust. 5 pkt 3 lit. c"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 2)",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 4 w lit. b tiret drugie otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 19a ust. 5 pkt 4 lit. b tiret 2"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 29a w ust. 15 w pkt 3 wyrazy „poz. 140-153, 174 i 175” zastępuje się wyrazami „poz. 24-37, 50 i 51”;",
+     "status": "ok",
+     "target": "art. 29a ust. 15 pkt 3"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 2a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 2"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 2a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 2a"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 12"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 12c"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 12d, ust. 12e, ust. 12f",
+     "ref": "Art. 1 pkt 7 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 12c dodaje się ust. 12d-12f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 13"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 7 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 14e w pkt 3 wyrazy „poz. 140-153, 174 i 175” zastępuje się wyrazami „poz. 24-37, 50 i 51”,",
+     "status": "ok",
+     "target": "art. 41 ust. 14e pkt 3"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 42a, art. 42b, art. 42c, art. 42d, art. 42e, art. 42f, art. 42g, art. 42h, art. 42i",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale VIII po rozdziale 1 dodaje się rozdział 1a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 43 w ust. 20 wyrazy „poz. 163” zastępuje się wyrazami „poz. 47”;",
+     "status": "ok",
+     "target": "art. 43 ust. 20"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyrazy „Nomenklatury Scalonej (CN)” zastępuje się wyrazami „Nomenklatury scalonej (CN)”,",
+     "status": "ok",
+     "target": "art. 46 pkt 1"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 wyrazy „Nomenklatury Scalonej (CN)” zastępuje się wyrazami „Nomenklatury scalonej (CN)”;",
+     "status": "ok",
+     "target": "art. 46 pkt 2"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 83 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 11 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 2,",
+     "status": "ok",
+     "target": "art. 83 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 14 i 15 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 83 ust. 1 pkt 14"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 14 i 15 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 83 ust. 1 pkt 15"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. a skreśla się wyrazy „lub 8”,",
+     "status": "ok",
+     "target": "art. 86 ust. 2 pkt 4 lit. a"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. b skreśla się wyrazy „lub 7”;",
+     "status": "ok",
+     "target": "art. 86 ust. 2 pkt 4 lit. b"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3a pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 99 ust. 3a pkt 2"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 13 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3b we wprowadzeniu do wyliczenia wyrazy „w załączniku nr 13 do ustawy, nie uznaje się dostawy towarów, o których mowa w poz. 10” zastępuje się wyrazami „w załączniku nr 15 do ustawy, nie uznaje się dostawy towarów, o których mowa w poz. 92”,",
+     "status": "ok",
+     "target": "art. 99 ust. 3b"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 13 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3c we wprowadzeniu do wyliczenia wyrazy „w załączniku nr 13” zastępuje się wyrazami „w załączniku nr 15”,",
+     "status": "ok",
+     "target": "art. 99 ust. 3c"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 13 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 9 wyrazy „w art. 17 ust. 1 pkt 4, 5 i 8” zastępuje się wyrazami „w art. 17 ust. 1 pkt 4 i 5”;",
+     "status": "ok",
+     "target": "art. 99 ust. 9"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 14",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 101a;",
+     "status": "ok",
+     "target": "art. 101a"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 15",
+     "rule": "uchylenie",
+     "source_text": "w art. 102 uchyla się ust. 3;",
+     "status": "ok",
+     "target": "art. 102 ust. 3"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105a ust. 1"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 105a ust. 3 pkt 1"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 105a ust. 3 pkt 2"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 16 lit. b tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 3 i 4,",
+     "status": "ok",
+     "target": "art. 105a ust. 3 pkt 3"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 16 lit. b tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 3 i 4,",
+     "status": "ok",
+     "target": "art. 105a ust. 3 pkt 4"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5, pkt 6",
+     "ref": "Art. 1 pkt 16 lit. b tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 5 i 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 105a ust. 3"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 17",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 105b-105d;",
+     "status": "ok",
+     "target": "art. 105b"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 17",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 105b-105d;",
+     "status": "ok",
+     "target": "art. 105c"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 17",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 105b-105d;",
+     "status": "ok",
+     "target": "art. 105d"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 18 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106e ust. 1 pkt 18"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 18a",
+     "ref": "Art. 1 pkt 18 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 18 dodaje się pkt 18a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 106e ust. 1"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 18 lit. b",
+     "rule": "uchylenie",
+     "source_text": "w ust. 4 uchyla się pkt 1,",
+     "status": "ok",
+     "target": "art. 106e ust. 4 pkt 1"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 12, ust. 13",
+     "ref": "Art. 1 pkt 18 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 12 i 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 106e"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 19",
+     "rule": "uchylenie",
+     "source_text": "w art. 108 uchyla się ust. 4;",
+     "status": "ok",
+     "target": "art. 108 ust. 4"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b, ust. 1c, ust. 1d, ust. 1e",
+     "ref": "Art. 1 pkt 20 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a-1e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 108a"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b, ust. 3c",
+     "ref": "Art. 1 pkt 20 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a-3c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 108a"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7, ust. 8",
+     "ref": "Art. 1 pkt 20 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 108a"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 21 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 108b"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 108b ust. 5"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "Art. 1 pkt 21 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 108b"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 22",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 108c w ust. 1 skreśla się wyrazy „art. 105a ust. 1,”;",
+     "status": "ok",
+     "target": "art. 108c ust. 1"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 108e, art. 108f",
+     "ref": "Art. 1 pkt 23",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 108d dodaje się art. 108e i art. 108f w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 24",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 113 w ust. 13 w pkt 1 w lit. b w tiret pierwszym wyrazy „(PKWiU 35.11.10.0)” zastępuje się wyrazami „(CN 2716 00 00)”;",
+     "status": "ok",
+     "target": "art. 113 ust. 13 pkt 1 lit. b tiret 1"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 25 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. a skreśla się wyrazy „, (PKWiU ex 90.03.13.0)”,",
+     "status": "ok",
+     "target": "art. 120 ust. 1 pkt 1 lit. a"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 25 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. b skreśla się wyrazy „, (PKWiU ex 90.03.13.0)”,",
+     "status": "ok",
+     "target": "art. 120 ust. 1 pkt 1 lit. b"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 25 lit. a tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. c skreśla się wyrazy „, (PKWiU ex 90.03.13.0)”,",
+     "status": "ok",
+     "target": "art. 120 ust. 1 pkt 1 lit. c"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25 lit. a tiret czwarte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 1 pkt 1 lit. d"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 25 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 skreśla się wyrazy „, (PKWiU 24.41.10.0, 24.41.20.0, ex 24.41.30.0, ex 32.12.11.0, ex 32.12.12.0 i 38.11.58.0)”;",
+     "status": "ok",
+     "target": "art. 120 ust. 1 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'uchyla się załącznik nr 2 do ustawy'",
+     "ref": "Art. 1 pkt 26",
+     "text": "uchyla się załącznik nr 2 do ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'załącznik nr 3 do ustawy otrzymuje brzmienie określone w załączniku nr 1 do niniejszej ustawy'",
+     "ref": "Art. 1 pkt 27",
+     "text": "załącznik nr 3 do ustawy otrzymuje brzmienie określone w załączniku nr 1 do niniejszej ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'załącznik nr 10 do ustawy otrzymuje brzmienie określone w załączniku nr 2 do niniejszej ustawy'",
+     "ref": "Art. 1 pkt 28",
+     "text": "załącznik nr 10 do ustawy otrzymuje brzmienie określone w załączniku nr 2 do niniejszej ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'uchyla się załącznik nr 11 do ustawy'",
+     "ref": "Art. 1 pkt 29",
+     "text": "uchyla się załącznik nr 11 do ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'załącznik nr 12 do ustawy otrzymuje brzmienie określone w załączniku nr 3 do niniejszej ustawy'",
+     "ref": "Art. 1 pkt 30",
+     "text": "załącznik nr 12 do ustawy otrzymuje brzmienie określone w załączniku nr 3 do niniejszej ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'uchyla się załączniki nr 13 i 14 do ustawy'",
+     "ref": "Art. 1 pkt 31",
+     "text": "uchyla się załączniki nr 13 i 14 do ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się załącznik nr 15 do ustawy w brzmieniu określonym w załączniku nr 4 do niniejszej ustawy'",
+     "ref": "Art. 1 pkt 32",
+     "text": "dodaje się załącznik nr 15 do ustawy w brzmieniu określonym w załączniku nr 4 do niniejszej ustawy."
+    }
+   ]
+  },
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'uchyla się załącznik nr 2 do ustawy'",
+     "ref": "Art. 1 pkt 26",
+     "text": "uchyla się załącznik nr 2 do ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'załącznik nr 3 do ustawy otrzymuje brzmienie określone w załączniku nr 1 do niniejszej ustawy'",
+     "ref": "Art. 1 pkt 27",
+     "text": "załącznik nr 3 do ustawy otrzymuje brzmienie określone w załączniku nr 1 do niniejszej ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'załącznik nr 10 do ustawy otrzymuje brzmienie określone w załączniku nr 2 do niniejszej ustawy'",
+     "ref": "Art. 1 pkt 28",
+     "text": "załącznik nr 10 do ustawy otrzymuje brzmienie określone w załączniku nr 2 do niniejszej ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'uchyla się załącznik nr 11 do ustawy'",
+     "ref": "Art. 1 pkt 29",
+     "text": "uchyla się załącznik nr 11 do ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'załącznik nr 12 do ustawy otrzymuje brzmienie określone w załączniku nr 3 do niniejszej ustawy'",
+     "ref": "Art. 1 pkt 30",
+     "text": "załącznik nr 12 do ustawy otrzymuje brzmienie określone w załączniku nr 3 do niniejszej ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'uchyla się załączniki nr 13 i 14 do ustawy'",
+     "ref": "Art. 1 pkt 31",
+     "text": "uchyla się załączniki nr 13 i 14 do ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się załącznik nr 15 do ustawy w brzmieniu określonym w załączniku nr 4 do niniejszej ustawy'",
+     "ref": "Art. 1 pkt 32",
+     "text": "dodaje się załącznik nr 15 do ustawy w brzmieniu określonym w załączniku nr 4 do niniejszej ustawy."
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części I ust. 17 otrzymuje brzmienie:'",
+     "ref": "Art. 5",
+     "text": "w załączniku do ustawy w części I ust. 17 otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 2 pkt 2 lit. a",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się przecinkiem, dodaje się wyraz \\x000\\x00'",
+     "ref": "Art. 6 pkt 1 lit. a",
+     "text": "w ust. 1 w pkt 2 na końcu kropkę zastępuje się przecinkiem, dodaje się wyraz „lub” i dodaje się pkt 3 w brzmieniu:"
+    },
+    {
+     "context": "art. 3 pkt 2 lit. a",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się przecinkiem, dodaje się wyraz \\x000\\x00'",
+     "ref": "Art. 6 pkt 2 lit. a",
+     "text": "w ust. 1 w pkt 2 na końcu kropkę zastępuje się przecinkiem, dodaje się wyraz „lub” i dodaje się pkt 3 w brzmieniu:"
+    },
+    {
+     "context": "art. 3 pkt 2 lit. a",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 7. 1. Przepisy art. 2 pkt 15, 20, 21 i 30, art. 5a, art. 19a ust. 5 pkt 3 lit. b i c i pkt 4 lit. b tiret drugie, art. 29a ust. 15 pkt 3, art. 41 ust. 2, 2a, 12, 12c-12f, 13 i ust. 14e pkt 3, art. 43 ust. 20, art. 83 ust. 1 pkt 1, 14 i 15, art. 113 ust. 13 pkt 1 lit. b tiret pierwsze i art. 120 ust. 1 pkt 1 lit. a-d i pkt 4 ustawy zmienianej w art. 1 oraz załączników nr 3, 10 i 12 do ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą, stosuje się od dnia 1 lipca 2020 r., z zastrzeżeniem ust. 3. 2. W okresie od dnia 1 listopada 2019 r. do dnia 30 czerwca 2020 r. przepisy art. 2 pkt 15, 20, 21 i 30, art. 5a, art. 19a ust. 5 pkt 3 lit. b i c i pkt 4 lit. b tiret drugie, art. 29a ust. 15 pkt 3, art. 41 ust. 2, 2a, 12, 12c, 13 i ust. 14e pkt 3, art. 43 ust. 20, art. 83 ust. 1 pkt 1, 2, 14 i 15, art. 113 ust. 13 pkt 1 lit. b tiret pierwsze i art. 120 ust. 1 pkt 1 lit. a-d i pkt 4 ustawy zmienianej w art. 1 oraz załącznika nr 2, załącznika nr 3, z wyłączeniem poz. 72-75, załącznika nr 10, z wyłączeniem poz. 32-35, oraz załącznika nr 12 do ustawy zmienianej w art. 1 stosuje się w brzmieniu dotychczasowym. 3. Do wiążących informacji stawkowych, zwanych dalej \\x000\\x00, wydawanych przed dniem 1 lipca 2020 r.:'",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "text": "w ust. 2 część wspólna otrzymuje brzmienie: Art. 7. 1. Przepisy art. 2 pkt 15, 20, 21 i 30, art. 5a, art. 19a ust. 5 pkt 3 lit. b i c i pkt 4 lit. b tiret drugie, art. 29a ust. 15 pkt 3, art. 41 ust. 2, 2a, 12, 12c-12f, 13 i ust. 14e pkt 3, art. 43 ust. 20, art. 83 ust. 1 pkt 1, 14 i 15, art. 113 ust. 13 pkt 1 lit. b tiret pierwsze i art. 120 ust. 1 pkt 1 lit. a-d i pkt 4 ustawy zmienianej w art. 1 oraz załączników nr 3, 10 i 12 do ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą, stosuje się od dnia 1 lipca 2020 r., z zastrzeżeniem ust. 3. 2. W okresie od dnia 1 listopada 2019 r. do dnia 30 czerwca 2020 r. przepisy art. 2 pkt 15, 20, 21 i 30, art. 5a, art. 19a ust. 5 pkt 3 lit. b i c i pkt 4 lit. b tiret drugie, art. 29a ust. 15 pkt 3, art. 41 ust. 2, 2a, 12, 12c, 13 i ust. 14e pkt 3, art. 43 ust. 20, art. 83 ust. 1 pkt 1, 2, 14 i 15, art. 113 ust. 13 pkt 1 lit. b tiret pierwsze i art. 120 ust. 1 pkt 1 lit. a-d i pkt 4 ustawy zmienianej w art. 1 oraz załącznika nr 2, załącznika nr 3, z wyłączeniem poz. 72-75, załącznika nr 10, z wyłączeniem poz. 32-35, oraz załącznika nr 12 do ustawy zmienianej w art. 1 stosuje się w brzmieniu dotychczasowym. 3. Do wiążących informacji stawkowych, zwanych dalej „WIS”, wydawanych przed dniem 1 lipca 2020 r.:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'nie stosuje się przepisów art. 83 ust. 1 pkt 2 oraz załącznika nr 2 do ustawy zmienianej w art. 1, w brzmieniu dotychczasowym, a także przepisów wykonawczych wydanych na podstawie art. 41 ust. 15 ustawy zmienianej w art. 1, w brzmieniu dotychczasowym'",
+     "ref": "Art. 6 pkt 1",
+     "text": "nie stosuje się przepisów art. 83 ust. 1 pkt 2 oraz załącznika nr 2 do ustawy zmienianej w art. 1, w brzmieniu dotychczasowym, a także przepisów wykonawczych wydanych na podstawie art. 41 ust. 15 ustawy zmienianej w art. 1, w brzmieniu dotychczasowym,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'stosuje się przepisy art. 2 pkt 15, 20, 21 i 30, art. 5a, art. 19a ust. 5 pkt 3 lit. b i c i pkt 4 lit. b tiret drugie, art. 29a ust. 15 pkt 3, art. 41 ust. 2, 2a, 12, 12c-12f, 13 i ust. 14e pkt 3, art. 43 ust. 20, art. 83 ust. 1 pkt 1, 14 i 15, art. 113 ust. 13 pkt 1 lit. b tiret pierwsze i art. 120 ust. 1 pkt 1 lit. a-d i pkt 4 ustawy zmienianej w art. 1 oraz załączników nr 3, 10 i 12 do ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą @cw[ust] z zastrzeżeniem art. 8 ust. 3 i 4. 4. WIS wydana przed dniem 1 lipca 2020 r. wiąże organy podatkowe wobec podatnika, dla którego została wydana w odniesieniu do towaru będącego przedmiotem dostawy, importu lub wewnątrzwspólnotowego nabycia dokonanych po dniu 30 czerwca 2020 r. oraz usługi, która została wykonana po tym dniu, z zastrzeżeniem art. 8 ust. 3. 5. W przypadku gdy WIS została zamieszczona w Biuletynie Informacji Publicznej organu wydającego WIS przed dniem 1 lipca 2020 r., do podmiotu innego niż podatnik, o którym mowa w art. 42b ust. 1 ustawy zmienianej w art. 1, przepisy art. 14k-14m ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2019 r. poz. 900, z późn. zm.) stosuje się odpowiednio w odniesieniu do czynności, o której mowa w art. 42a ustawy zmienianej w art. 1, dokonanej po dniu 30 czerwca 2020 r., z zastrzeżeniem art. 8 ust. 4. Art. 8. 1. W okresie od dnia 1 listopada 2019 r. do dnia 30 czerwca 2020 r. stosuje się stawkę podatku w wysokości 5% w odniesieniu do następujących towarów i usług:'",
+     "ref": "Art. 6 pkt 2",
+     "text": "stosuje się przepisy art. 2 pkt 15, 20, 21 i 30, art. 5a, art. 19a ust. 5 pkt 3 lit. b i c i pkt 4 lit. b tiret drugie, art. 29a ust. 15 pkt 3, art. 41 ust. 2, 2a, 12, 12c-12f, 13 i ust. 14e pkt 3, art. 43 ust. 20, art. 83 ust. 1 pkt 1, 14 i 15, art. 113 ust. 13 pkt 1 lit. b tiret pierwsze i art. 120 ust. 1 pkt 1 lit. a-d i pkt 4 ustawy zmienianej w art. 1 oraz załączników nr 3, 10 i 12 do ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą @cw[ust] z zastrzeżeniem art. 8 ust. 3 i 4. 4. WIS wydana przed dniem 1 lipca 2020 r. wiąże organy podatkowe wobec podatnika, dla którego została wydana w odniesieniu do towaru będącego przedmiotem dostawy, importu lub wewnątrzwspólnotowego nabycia dokonanych po dniu 30 czerwca 2020 r. oraz usługi, która została wykonana po tym dniu, z zastrzeżeniem art. 8 ust. 3. 5. W przypadku gdy WIS została zamieszczona w Biuletynie Informacji Publicznej organu wydającego WIS przed dniem 1 lipca 2020 r., do podmiotu innego niż podatnik, o którym mowa w art. 42b ust. 1 ustawy zmienianej w art. 1, przepisy art. 14k-14m ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz. U. z 2019 r. poz. 900, z późn. zm.) stosuje się odpowiednio w odniesieniu do czynności, o której mowa w art. 42a ustawy zmienianej w art. 1, dokonanej po dniu 30 czerwca 2020 r., z zastrzeżeniem art. 8 ust. 4. Art. 8. 1. W okresie od dnia 1 listopada 2019 r. do dnia 30 czerwca 2020 r. stosuje się stawkę podatku w wysokości 5% w odniesieniu do następujących towarów i usług:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'książki, gazety, obrazki i pozostałe wyroby przemysłu poligraficznego, drukowane; manuskrypty, maszynopisy i plany (CN ex 49) - wyłącznie towary objęte następującymi CN:'",
+     "ref": "Art. 6 pkt 1",
+     "text": "książki, gazety, obrazki i pozostałe wyroby przemysłu poligraficznego, drukowane; manuskrypty, maszynopisy i plany (CN ex 49) - wyłącznie towary objęte następującymi CN:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'książki, broszury, ulotki i podobne materiały, drukowane, nawet w pojedynczych arkuszach, z wyłączeniem ulotek (CN ex 4901)'",
+     "ref": "Art. 6 pkt 1 lit. a",
+     "text": "książki, broszury, ulotki i podobne materiały, drukowane, nawet w pojedynczych arkuszach, z wyłączeniem ulotek (CN ex 4901),"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'gazety, dzienniki i czasopisma, nawet ilustrowane lub zawierające materiały reklamowe - wyłącznie czasopisma regionalne lub lokalne (CN ex 4902)'",
+     "ref": "Art. 6 pkt 1 lit. b",
+     "text": "gazety, dzienniki i czasopisma, nawet ilustrowane lub zawierające materiały reklamowe - wyłącznie czasopisma regionalne lub lokalne (CN ex 4902),"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'książki dla dzieci, obrazkowe, do rysowania lub kolorowania (CN 4903 00 00)'",
+     "ref": "Art. 6 pkt 1 lit. c",
+     "text": "książki dla dzieci, obrazkowe, do rysowania lub kolorowania (CN 4903 00 00),"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'nuty drukowane lub w rękopisie, nawet ilustrowane lub oprawione (CN 4904 00)'",
+     "ref": "Art. 6 pkt 1 lit. d",
+     "text": "nuty drukowane lub w rękopisie, nawet ilustrowane lub oprawione (CN 4904 00),"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'mapy i mapy hydrograficzne lub podobne mapy wszelkich rodzajów, włączając atlasy, mapy ścienne, plany topograficzne i globusy, drukowane (CN 4905)'",
+     "ref": "Art. 6 pkt 1 lit. e",
+     "text": "mapy i mapy hydrograficzne lub podobne mapy wszelkich rodzajów, włączając atlasy, mapy ścienne, plany topograficzne i globusy, drukowane (CN 4905),"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'pozostałe artykuły drukowane, włącznie z drukowanymi obrazkami i fotografiami - wyłącznie czasopisma regionalne lub lokalne (CN ex 4911)'",
+     "ref": "Art. 6 pkt 1 lit. f",
+     "text": "pozostałe artykuły drukowane, włącznie z drukowanymi obrazkami i fotografiami - wyłącznie czasopisma regionalne lub lokalne (CN ex 4911);"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2019/1751",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

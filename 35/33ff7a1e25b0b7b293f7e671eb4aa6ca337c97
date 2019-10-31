@@ -1,0 +1,91 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 32 w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 4"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 16",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 16 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 48 ust. 3 pkt 4"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4a pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 48 ust. 4a pkt 3"
+    },
+    {
+     "effective": "2019-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 52 w ust. 2 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 ust. 2 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1520",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

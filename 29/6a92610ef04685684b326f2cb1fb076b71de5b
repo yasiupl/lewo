@@ -1,0 +1,95 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2019-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 68 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 54 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 54 ust. 3"
+    },
+    {
+     "effective": "2019-11-15",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 68 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 134 w ust. 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 134 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2019-11-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 68 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 134 w ust. 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 134 ust. 1"
+    },
+    {
+     "effective": "2019-11-15",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 68 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 135 w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 135 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2019-11-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 68 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 135 w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 135 ust. 1"
+    },
+    {
+     "effective": "2019-11-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2d",
+     "ref": "Art. 68 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 136 w ust. 1 po pkt 2c dodaje się pkt 2d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 136 ust. 1"
+    },
+    {
+     "effective": "2019-11-15",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 150 ust. 2 pkt 4 lit. fc",
+     "ref": "Art. 68 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 150 w ust. 2 w pkt 4 po lit. fc dodaje się lit. fd w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 150 ust. 2 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00. Rozdział 13 | Przepisy przejściowe i przepis końcowy Art. 69. 1. Z dniem wejścia w życie niniejszej ustawy marynarze, w rozumieniu przepisów ustawy zmienianej w art. 67, pracujący na statkach rybackich stają się rybakami w rozumieniu niniejszej ustawy. 2. Z dniem wejścia w życie niniejszej ustawy praktykanci, w rozumieniu przepisów ustawy zmienianej w art. 67, w brzmieniu dotychczasowym, odbywający praktykę na statkach rybackich stają się praktykantami w rozumieniu niniejszej ustawy. 3. Świadectwa zdrowia wydane zgodnie z przepisami ustawy zmienianej w art. 67 przed dniem wejścia w życie niniejszej ustawy marynarzom i praktykantom, w rozumieniu przepisów ustawy zmienianej w art. 67, w brzmieniu dotychczasowym, pracującym na statkach rybackich oraz kandydatom do szkół ponadpodstawowych i uczniom dotychczasowych szkół ponadgimnazjalnych, o których mowa w art. 76 ust. 1, zachowują ważność przez okres, na który zostały wydane. 4. Do postępowań o wydanie świadectwa zdrowia marynarzom i praktykantom, w rozumieniu przepisów ustawy zmienianej w art. 67, w brzmieniu dotychczasowym, pracującym na statkach rybackich oraz kandydatom do szkół ponadpodstawowych i uczniom dotychczasowych szkół ponadgimnazjalnych, o których mowa w art. 76 ust. 1, wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy niniejszej ustawy. Art. 70. 1. Marynarskie umowy o pracę zawarte do dnia wejścia w życie niniejszej ustawy z marynarzami, w rozumieniu ustawy zmienianej w art. 67, pracującymi na statkach rybackich z dniem wejścia w życie niniejszej ustawy przekształcają się w rybackie umowy o pracę w rozumieniu niniejszej ustawy. 2. Do rybackich umów o pracę, których termin rozwiązania przypada po dniu wejścia w życie niniejszej ustawy, zawartych na czas określony przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy dotychczasowe'",
+     "ref": "Art. 68 pkt 6",
+     "text": "w art. 172 w ust. 2 w pkt 7 w lit. a wyrazy „art. 150 ust. 2 pkt 4 lit. e-fc” zastępuje się wyrazami „art. 150 ust. 2 pkt 4 lit. e-fd”. Rozdział 13 | Przepisy przejściowe i przepis końcowy Art. 69. 1. Z dniem wejścia w życie niniejszej ustawy marynarze, w rozumieniu przepisów ustawy zmienianej w art. 67, pracujący na statkach rybackich stają się rybakami w rozumieniu niniejszej ustawy. 2. Z dniem wejścia w życie niniejszej ustawy praktykanci, w rozumieniu przepisów ustawy zmienianej w art. 67, w brzmieniu dotychczasowym, odbywający praktykę na statkach rybackich stają się praktykantami w rozumieniu niniejszej ustawy. 3. Świadectwa zdrowia wydane zgodnie z przepisami ustawy zmienianej w art. 67 przed dniem wejścia w życie niniejszej ustawy marynarzom i praktykantom, w rozumieniu przepisów ustawy zmienianej w art. 67, w brzmieniu dotychczasowym, pracującym na statkach rybackich oraz kandydatom do szkół ponadpodstawowych i uczniom dotychczasowych szkół ponadgimnazjalnych, o których mowa w art. 76 ust. 1, zachowują ważność przez okres, na który zostały wydane. 4. Do postępowań o wydanie świadectwa zdrowia marynarzom i praktykantom, w rozumieniu przepisów ustawy zmienianej w art. 67, w brzmieniu dotychczasowym, pracującym na statkach rybackich oraz kandydatom do szkół ponadpodstawowych i uczniom dotychczasowych szkół ponadgimnazjalnych, o których mowa w art. 76 ust. 1, wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy niniejszej ustawy. Art. 70. 1. Marynarskie umowy o pracę zawarte do dnia wejścia w życie niniejszej ustawy z marynarzami, w rozumieniu ustawy zmienianej w art. 67, pracującymi na statkach rybackich z dniem wejścia w życie niniejszej ustawy przekształcają się w rybackie umowy o pracę w rozumieniu niniejszej ustawy. 2. Do rybackich umów o pracę, których termin rozwiązania przypada po dniu wejścia w życie niniejszej ustawy, zawartych na czas określony przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy dotychczasowe."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2019/2197",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

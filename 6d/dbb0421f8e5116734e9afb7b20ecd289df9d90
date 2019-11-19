@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2019-11-20",
+     "kind": "insert_unit",
+     "message": "dodano § 22a",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 115 po § 22 dodaje się § 22a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 115"
+    },
+    {
+     "effective": "2019-11-20",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 2",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 211a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 211a"
+    },
+    {
+     "effective": "2019-11-20",
+     "kind": "insert_unit",
+     "message": "dodano § 2, § 3",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 211a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 211a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2128",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

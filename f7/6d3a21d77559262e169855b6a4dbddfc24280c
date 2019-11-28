@@ -1,0 +1,525 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 108 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 23m w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23m ust. 1 pkt 6"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 108 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 23m w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23m ust. 1"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 108 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23o ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23o ust. 6"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 108 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 23t;",
+     "status": "ok",
+     "target": "art. 23t"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_punct",
+     "message": "„,” → „”",
+     "ref": "Art. 108 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 23v w ust. 1 w pkt 2 na końcu skreśla się przecinek i uchyla się pkt 3;",
+     "status": "ok",
+     "target": "art. 23v ust. 1 pkt 2"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "repeal_unit",
+     "message": "brak jednostki pkt 3 (szukano: pkt 3)",
+     "ref": "Art. 108 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "w art. 23v w ust. 1 w pkt 2 na końcu skreśla się przecinek i uchyla się pkt 3;",
+     "status": "conflict",
+     "target": "pkt 3"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 108 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23z pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23z pkt 2"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 108 pkt 9",
+     "rule": "uchylenie",
+     "source_text": "w art. 45 uchyla się ust. 5a i 5b.",
+     "status": "ok",
+     "target": "art. 45 ust. 5a"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 108 pkt 9",
+     "rule": "uchylenie",
+     "source_text": "w art. 45 uchyla się ust. 5a i 5b.",
+     "status": "ok",
+     "target": "art. 45 ust. 5b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 109 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 11a w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11a ust. 1 pkt 6"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 109 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 11a w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11a ust. 1"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 109 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11c ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11c ust. 6"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 109 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 11h;",
+     "status": "ok",
+     "target": "art. 11h"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_punct",
+     "message": "„,” → „”",
+     "ref": "Art. 109 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 11j w ust. 1 w pkt 2 na końcu skreśla się przecinek i uchyla się pkt 3;",
+     "status": "ok",
+     "target": "art. 11j ust. 1 pkt 2"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "repeal_unit",
+     "message": "brak jednostki pkt 3 (szukano: pkt 3)",
+     "ref": "Art. 109 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "w art. 11j w ust. 1 w pkt 2 na końcu skreśla się przecinek i uchyla się pkt 3;",
+     "status": "conflict",
+     "target": "pkt 3"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 109 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11n pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11n pkt 2"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 109 pkt 10 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 15 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15e ust. 15"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 109 pkt 12",
+     "rule": "uchylenie",
+     "source_text": "w art. 27 uchyla się ust. 3 i 4.",
+     "status": "ok",
+     "target": "art. 27 ust. 3"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 109 pkt 12",
+     "rule": "uchylenie",
+     "source_text": "w art. 27 uchyla się ust. 3 i 4.",
+     "status": "ok",
+     "target": "art. 27 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 20,
+   "ops": 21,
+   "results": [
+    {
+     "effective": "2019-11-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 3 uchyla się pkt 11 i 12;",
+     "status": "ok",
+     "target": "art. 3 pkt 11"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 3 uchyla się pkt 11 i 12;",
+     "status": "ok",
+     "target": "art. 3 pkt 12"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 § 2 pkt 3"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "repeal_unit",
+     "message": "nie znaleziono jednostki: DZIAŁ IIA",
+     "ref": "Art. 111 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "uchyla się dział IIA;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 70d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 70d"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 79 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 79 § 4"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 86e § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86e § 3"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 111 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 119x dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119x"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 111 pkt 13",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 119zf skreśla się wyrazy „art. 20g § 3,”;",
+     "status": "ok",
+     "target": "art. 119zf"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 119zfn otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119zfn"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 201 w § 1b pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 201 § 1b pkt 2"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 240 w § 1 pkt 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 240 § 1 pkt 10"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 111 pkt 17",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 245 w § 1 w pkt 3 w lit. b po wyrazach „art. 118” dodaje się wyrazy „, z zastrzeżeniem art. 70d”;",
+     "status": "ok",
+     "target": "art. 245 § 1 pkt 3 lit. b"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 18 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 281 § 1"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 111 pkt 18 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 281 § 3"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 19 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 293 § 2 pkt 6"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 111 pkt 20",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 294 w § 1 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 294 § 1 pkt 7"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8",
+     "ref": "Art. 111 pkt 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 294 w § 1 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 294 § 1"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 295a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 295a"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 23 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 296 § 1 pkt 3"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 297b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-11-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 112",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 21a.",
+     "status": "ok",
+     "target": "art. 21a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 118"
+     ],
+     "target": "ustawie z dnia 22 listopada 2018 r. o zmianie ustawy o podatku od towarów i usług (Dz. U. poz. 2392)"
+    },
+    {
+     "applied": true,
+     "ops": 0,
+     "refs": [
+      "Art. 120"
+     ],
+     "target": "ustawie z dnia 9 sierpnia 2019 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw (Dz. U. poz. 1751)"
+    }
+   ],
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 114",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 32 ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2019-11-29",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 115 pkt 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 83 w ust. 1d w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 83 ust. 1d pkt 2"
+    },
+    {
+     "effective": "2019-11-29",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 115 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 83 w ust. 1d w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 83 ust. 1d"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2200",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

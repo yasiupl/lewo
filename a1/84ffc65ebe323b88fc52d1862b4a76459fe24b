@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/2018/723": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "2019-11-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 54 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2019-11-30",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 po wyrazach „pkt 13-15” dodaje się wyrazy „i 17”,",
+     "status": "ok",
+     "target": "art. 54 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2019-11-30",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 po wyrazach „pkt 13-15” dodaje się wyrazy „i 17”,",
+     "status": "ok",
+     "target": "art. 54 ust. 2 pkt 3"
+    },
+    {
+     "effective": "2019-11-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 wyrazy „w art. 2 ust. 1 pkt 1-5, 7-11, 13-15, 24 i 25” zastępuje się wyrazami „w art. 2 ust. 1 pkt 1-5, 7-11, 13-15, 17, 24 i 25”;",
+     "status": "ok",
+     "target": "art. 54 ust. 2 pkt 4"
+    },
+    {
+     "effective": "2019-11-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 129 ust. 1"
+    },
+    {
+     "effective": "2019-11-30",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 129"
+    },
+    {
+     "effective": "2019-11-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 129 ust. 2"
+    },
+    {
+     "effective": "2019-11-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 151 w ust. 1 w pkt 1 wyrazy „o której mowa w art. 130 ust. 1” zastępuje się wyrazami „o której mowa w art. 130 ust. 1 i ust. 2 pkt 1 lit. c-e oraz pkt 2 i 3”;",
+     "status": "ok",
+     "target": "art. 151 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2019-11-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 153 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 153 ust. 2"
+    },
+    {
+     "effective": "2019-11-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 154 w ust. 1 wyrazy „o której mowa w art. 7” zastępuje się wyrazami „o której mowa w art. 6-8”.",
+     "status": "ok",
+     "target": "art. 154 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2088",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

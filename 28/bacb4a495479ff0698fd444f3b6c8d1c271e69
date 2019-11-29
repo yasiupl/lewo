@@ -1,0 +1,50 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/288",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/695",
+     "failed": [
+      "Art. 69: replace_text art. 29 ust. 1",
+      "Art. 69: replace_text art. 29 ust. 3",
+      "Art. 69: replace_text art. 30 ust. 1",
+      "Art. 69: replace_text art. 30 ust. 3",
+      "Art. 69: replace_text art. 31 ust. 1",
+      "Art. 69: replace_text art. 31 ust. 3",
+      "Art. 69: replace_text art. 32 ust. 1",
+      "Art. 69: replace_text art. 32 ust. 3"
+     ],
+     "ok": 0,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-11-30",
+     "kind": "insert_unit",
+     "message": "dodano ust. 14a, ust. 14b",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 po ust. 14 dodaje się ust. 14a i 14b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2217",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

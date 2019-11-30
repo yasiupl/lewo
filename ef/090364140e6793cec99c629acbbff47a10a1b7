@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1590",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

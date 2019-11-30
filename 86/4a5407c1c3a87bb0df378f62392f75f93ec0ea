@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2019-12-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a, pkt 1b",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 105 po pkt 1 dodaje się pkt 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 105"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2116",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

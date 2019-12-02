@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 2,
+     "refs": [
+      "Art. 3"
+     ],
+     "target": "ustawie z dnia 22 listopada 2018 r. o zmianie ustawy - Prawo oświatowe, ustawy o systemie oświaty oraz niektórych innych ustaw (Dz. U. poz. 2245 i 2432 oraz z 2019 r. poz. 534 i 1287)"
+    },
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 4"
+     ],
+     "target": "ustawie z dnia 19 lipca 2019 r. o zmianie ustawy - Prawo oświatowe oraz ustawy o finansowaniu zadań oświatowych (Dz. U. poz. 1681)"
+    }
+   ],
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2019-12-03",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 32 w ust. 6 skreśla się wyrazy „albo zwrot kosztów przejazdu dziecka i opiekuna na zasadach określonych w umowie zawartej między wójtem (burmistrzem, prezydentem miasta) a rodzicami, jeżeli dowożenie zapewniają rodzice”;",
+     "status": "ok",
+     "target": "art. 32 ust. 6"
+    },
+    {
+     "effective": "2019-12-03",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 39 w ust. 4 uchyla się pkt 3;",
+     "status": "ok",
+     "target": "art. 39 ust. 4 pkt 3"
+    },
+    {
+     "effective": "2019-12-03",
+     "kind": "insert_unit",
+     "message": "dodano art. 39a",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 39 dodaje się art. 39a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2248",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

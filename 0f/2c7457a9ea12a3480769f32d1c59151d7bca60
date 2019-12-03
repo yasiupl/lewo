@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/2010/857": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2019-12-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 2 pkt 4"
+    },
+    {
+     "effective": "2019-12-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2019-12-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12a ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12a ust. 1"
+    },
+    {
+     "effective": "2019-12-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12b ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12b ust. 1"
+    },
+    {
+     "effective": "2019-12-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12b ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12b ust. 2"
+    },
+    {
+     "effective": "2019-12-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 32a ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32a ust. 2"
+    },
+    {
+     "effective": "2019-12-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3n, ust. 3o",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 34 po ust. 3m dodaje się ust. 3n i 3o w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2251",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

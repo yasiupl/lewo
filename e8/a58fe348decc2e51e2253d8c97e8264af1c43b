@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1495",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2019-12-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 143 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10a ust. 5 pkt 2"
+    },
+    {
+     "effective": "2019-12-14",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 143 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "w ust. 8 uchyla się pkt 1;",
+     "status": "ok",
+     "target": "art. 10a ust. 8 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1214",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

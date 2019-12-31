@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 118a",
+     "ref": "Art. 53",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 118 dodaje się pkt 118a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 57",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 299 w § 3 pkt 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 63",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43 w ust. 1 w pkt 22 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 ust. 1 pkt 22 lit. a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1818",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

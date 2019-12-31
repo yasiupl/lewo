@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 108 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23p ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23p ust. 4"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 108 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23s w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23s ust. 1 pkt 1"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 108 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23za ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23za ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 109 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11d ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11d ust. 4"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 109 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11g w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11g ust. 1 pkt 1"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 109 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11o ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11o ust. 2"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 109 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 ust. 6b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 6b"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 109 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15e ust. 9"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 109 pkt 10 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 16;",
+     "status": "ok",
+     "target": "art. 15e ust. 16"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2200",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

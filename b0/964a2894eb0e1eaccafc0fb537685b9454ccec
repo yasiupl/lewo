@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_punct",
+     "message": "jednostka już kończy się znakiem „;”",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5a w pkt 46 kropkę zastępuje się średnikiem i dodaje się pkt 47 i 48 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 5a pkt 46"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "pkt 47 już istnieje w art. 5a",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5a w pkt 46 kropkę zastępuje się średnikiem i dodaje się pkt 47 i 48 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 w pkt 23c wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 23c"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 35 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 35"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 35b, ust. 35c, ust. 35d",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 35a dodaje się ust. 35b-35d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1834",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

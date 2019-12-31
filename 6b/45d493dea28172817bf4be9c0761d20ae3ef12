@@ -1,0 +1,227 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5a w pkt 46 kropkę zastępuje się średnikiem i dodaje się pkt 47 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a pkt 46"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 47",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5a w pkt 46 kropkę zastępuje się średnikiem i dodaje się pkt 47 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 26i",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 26h dodaje się art. 26i w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 17, ust. 18, ust. 19, ust. 20, ust. 21, ust. 22, ust. 23, ust. 24",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 44 dodaje się ust. 17-24 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 44"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 4a w pkt 33 kropkę zastępuje się średnikiem i dodaje się pkt 34 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4a pkt 33"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 34",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 4a w pkt 33 kropkę zastępuje się średnikiem i dodaje się pkt 34 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4a"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 18f",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 18e dodaje się art. 18f w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 19, ust. 20, ust. 21, ust. 22, ust. 23, ust. 24, ust. 25, ust. 26",
+     "ref": "Art. 3 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 25 dodaje się ust. 19-26 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 3,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 293 w § 2 w pkt 10 kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu: „11) informacjach o ustaleniu prawdopodobieństwa wystąpienia opóźnień, o których mowa w art. 299f.”;",
+     "status": "ok",
+     "target": "art. 293 § 2 pkt 10"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 11",
+     "ref": "Art. 5 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 293 w § 2 w pkt 10 kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu: „11) informacjach o ustaleniu prawdopodobieństwa wystąpienia opóźnień, o których mowa w art. 299f.”;",
+     "status": "ok",
+     "target": "art. 293 § 2"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "pkt 6f już istniały – nadpisano",
+     "ref": "Art. 5 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 298 po pkt 6e dodaje się pkt 6f w brzmieniu: „6f) Prezesowi Urzędu Ochrony Konkurencji i Konsumentów w związku z toczącym się postępowaniem prowadzonym na podstawie przepisów ustawy z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych (Dz. U. z 2019 r. poz. 118 i 1649);”;",
+     "status": "fuzzy",
+     "target": "art. 298"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 299f",
+     "ref": "Art. 5 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 299e dodaje się art. 299f w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 7 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 4 w ust. 1 w pkt 17 kropkę zastępuje się średnikiem i dodaje się pkt 18 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4 ust. 1 pkt 17"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 18",
+     "ref": "Art. 7 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 4 w ust. 1 w pkt 17 kropkę zastępuje się średnikiem i dodaje się pkt 18 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4 ust. 1"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8",
+     "ref": "Art. 7 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 dodaje się ust. 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4, ust. 5, ust. 6, ust. 7, ust. 8, ust. 9, ust. 10, ust. 11, ust. 12, ust. 13, ust. 14, ust. 15, ust. 16, ust. 17, ust. 18, ust. 19",
+     "ref": "Art. 7 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 11 dodaje się ust. 4-19 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 7 pkt 4 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 1b dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1b"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3f",
+     "ref": "Art. 7 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3e dodaje się ust. 3f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1649",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

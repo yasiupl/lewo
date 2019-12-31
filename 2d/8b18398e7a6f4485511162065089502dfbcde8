@@ -1,0 +1,139 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2255",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/255",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 3 w pkt 16 i 17 i w art. 7a w § 2 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw”;",
+     "status": "ok",
+     "target": "art. 3 pkt 16"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 3 w pkt 16 i 17 i w art. 7a w § 2 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw”;",
+     "status": "ok",
+     "target": "art. 3 pkt 17"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 19 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 3 w pkt 16 i 17 i w art. 7a w § 2 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw”;",
+     "status": "ok",
+     "target": "art. 7a § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2255",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/255",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 21 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 14 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw”,",
+     "status": "ok",
+     "target": "art. 4 ust. 1 pkt 14"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 21 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 15 wyrazy „art. 1” zastępuje się wyrazami „art. 1 pkt 1”;",
+     "status": "ok",
+     "target": "art. 4 ust. 1 pkt 15"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 21 pkt 2",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 36 w ust. 7 dodaje się zdanie trzecie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 36 ust. 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1495",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/1373 (bran_II-chpt_1-arti_20-pass_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 20 ust. 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/1373 (bran_II-chpt_1-arti_23a-pass_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 23a ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2019/1373",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,83 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1835",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 6 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 3 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 32 ust. 1"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 6 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „ust. 1 pkt 1” zastępuje się wyrazami „ust. 1 pkt 1 i 2”,",
+     "status": "ok",
+     "target": "art. 32 ust. 3"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1835",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 ust. 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 4"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 ust. 4 i 5 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/2126",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

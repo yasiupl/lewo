@@ -1,0 +1,527 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 3,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2255",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/255",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 1a w pkt 10a i w pkt 19a w lit. b, w art. 28d w § 1 i w art. 56 w § 1b w pkt 1 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw”.",
+     "status": "ok",
+     "target": "art. 1a pkt 10a"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 2× – wiele wystąpień, sprawdź zakres",
+     "ref": "Art. 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 1a w pkt 10a i w pkt 19a w lit. b, w art. 28d w § 1 i w art. 56 w § 1b w pkt 1 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw”.",
+     "status": "fuzzy",
+     "target": "art. 1a pkt 19a"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 1a w pkt 10a i w pkt 19a w lit. b, w art. 28d w § 1 i w art. 56 w § 1b w pkt 1 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw”.",
+     "status": "ok",
+     "target": "art. 28d § 1"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 1a w pkt 10a i w pkt 19a w lit. b, w art. 28d w § 1 i w art. 56 w § 1b w pkt 1 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw”.",
+     "status": "ok",
+     "target": "art. 56 § 1b pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2255",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/255",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 9 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 8 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw”;",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 8"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 9 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5a w pkt 45 wyrazy „art. 1” zastępuje się wyrazami „art. 1 pkt 1”;",
+     "status": "ok",
+     "target": "art. 5a pkt 45"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9, ust. 10",
+     "ref": "Art. 9 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 8 dodaje się ust. 9 i 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2255",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/255",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 6 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw”.",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2255",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/255",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 13",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 9 w ust. 1 i w art. 12 w ust. 1c wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw”.",
+     "status": "ok",
+     "target": "art. 9 ust. 1"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 13",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 9 w ust. 1 i w art. 12 w ust. 1c wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw”.",
+     "status": "ok",
+     "target": "art. 12 ust. 1c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2255",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/255",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 33 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w pkt 38 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw”;",
+     "status": "ok",
+     "target": "art. 2 pkt 38"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 33 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7a,",
+     "status": "skip",
+     "target": "art. 96 ust. 7a"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 33 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 96 ust. 8a"
+    }
+   ],
+   "skip": 1,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 99",
+     "reason": "brak formuły dla: 'kropkę na końcu zastępuje się przecinkiem, dodaje się wyraz \\x000\\x00'",
+     "ref": "Art. 33 pkt 4 lit. a",
+     "text": "w ust. 3a w pkt 2 kropkę na końcu zastępuje się przecinkiem, dodaje się wyraz „lub” i dodaje się pkt 3 w brzmieniu:"
+    }
+   ]
+  },
+  "DU/2006/1635": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2255",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/255",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki ust. 36 (szukano: ust. 36 pkt 9)",
+     "ref": "Art. 39 pkt 1 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 9,",
+     "status": "conflict",
+     "target": "ust. 36 pkt 9"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części I:'",
+     "ref": "Art. 39",
+     "text": "w załączniku do ustawy w części I:"
+    },
+    {
+     "context": "ust. 36",
+     "reason": "brak formuły dla: 'w kolumnie 4 dodaje się pkt 3 w brzmieniu:'",
+     "ref": "Art. 39 pkt 1 lit. b",
+     "text": "w kolumnie 4 dodaje się pkt 3 w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w kolumnie 4 dodaje się pkt 8 w brzmieniu:'",
+     "ref": "Art. 39 pkt 2",
+     "text": "w ust. 53 w kolumnie 4 dodaje się pkt 8 w brzmieniu:"
+    }
+   ]
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 67"
+     ],
+     "target": "ustawie z dnia 28 grudnia 2018 r. o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw (Dz. U. poz. 2538 oraz z 2019 r. poz. 412 i 1210)"
+    }
+   ],
+   "ok": 7,
+   "ops": 9,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2255",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/255",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 44",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 13 w ust. 1 w pkt 14, w art. 16 w ust. 4 w pkt 2 i w ust. 4c we wprowadzeniu do wyliczenia i w pkt 2, w art. 19 w ust. 2a we wprowadzeniu do wyliczenia i w pkt 2 i w art. 130 w ust. 4b w pkt 2, w ust. 5 w pkt 3 i w ust. 6 w pkt 3 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych",
+     "status": "ok",
+     "target": "art. 13 ust. 1 pkt 14"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 44",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 13 w ust. 1 w pkt 14, w art. 16 w ust. 4 w pkt 2 i w ust. 4c we wprowadzeniu do wyliczenia i w pkt 2, w art. 19 w ust. 2a we wprowadzeniu do wyliczenia i w pkt 2 i w art. 130 w ust. 4b w pkt 2, w ust. 5 w pkt 3 i w ust. 6 w pkt 3 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych",
+     "status": "ok",
+     "target": "art. 16 ust. 4 pkt 2"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 2× – wiele wystąpień, sprawdź zakres",
+     "ref": "Art. 44",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 13 w ust. 1 w pkt 14, w art. 16 w ust. 4 w pkt 2 i w ust. 4c we wprowadzeniu do wyliczenia i w pkt 2, w art. 19 w ust. 2a we wprowadzeniu do wyliczenia i w pkt 2 i w art. 130 w ust. 4b w pkt 2, w ust. 5 w pkt 3 i w ust. 6 w pkt 3 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych",
+     "status": "fuzzy",
+     "target": "art. 16 ust. 4c"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 44",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 13 w ust. 1 w pkt 14, w art. 16 w ust. 4 w pkt 2 i w ust. 4c we wprowadzeniu do wyliczenia i w pkt 2, w art. 19 w ust. 2a we wprowadzeniu do wyliczenia i w pkt 2 i w art. 130 w ust. 4b w pkt 2, w ust. 5 w pkt 3 i w ust. 6 w pkt 3 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych",
+     "status": "ok",
+     "target": "art. 16 ust. 4c pkt 2"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 2× – wiele wystąpień, sprawdź zakres",
+     "ref": "Art. 44",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 13 w ust. 1 w pkt 14, w art. 16 w ust. 4 w pkt 2 i w ust. 4c we wprowadzeniu do wyliczenia i w pkt 2, w art. 19 w ust. 2a we wprowadzeniu do wyliczenia i w pkt 2 i w art. 130 w ust. 4b w pkt 2, w ust. 5 w pkt 3 i w ust. 6 w pkt 3 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych",
+     "status": "fuzzy",
+     "target": "art. 19 ust. 2a"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 44",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 13 w ust. 1 w pkt 14, w art. 16 w ust. 4 w pkt 2 i w ust. 4c we wprowadzeniu do wyliczenia i w pkt 2, w art. 19 w ust. 2a we wprowadzeniu do wyliczenia i w pkt 2 i w art. 130 w ust. 4b w pkt 2, w ust. 5 w pkt 3 i w ust. 6 w pkt 3 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych",
+     "status": "ok",
+     "target": "art. 19 ust. 2a pkt 2"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 44",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 13 w ust. 1 w pkt 14, w art. 16 w ust. 4 w pkt 2 i w ust. 4c we wprowadzeniu do wyliczenia i w pkt 2, w art. 19 w ust. 2a we wprowadzeniu do wyliczenia i w pkt 2 i w art. 130 w ust. 4b w pkt 2, w ust. 5 w pkt 3 i w ust. 6 w pkt 3 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych",
+     "status": "ok",
+     "target": "art. 130 ust. 4b pkt 2"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 44",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 13 w ust. 1 w pkt 14, w art. 16 w ust. 4 w pkt 2 i w ust. 4c we wprowadzeniu do wyliczenia i w pkt 2, w art. 19 w ust. 2a we wprowadzeniu do wyliczenia i w pkt 2 i w art. 130 w ust. 4b w pkt 2, w ust. 5 w pkt 3 i w ust. 6 w pkt 3 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych",
+     "status": "ok",
+     "target": "art. 130 ust. 5 pkt 3"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 44",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 13 w ust. 1 w pkt 14, w art. 16 w ust. 4 w pkt 2 i w ust. 4c we wprowadzeniu do wyliczenia i w pkt 2, w art. 19 w ust. 2a we wprowadzeniu do wyliczenia i w pkt 2 i w art. 130 w ust. 4b w pkt 2, w ust. 5 w pkt 3 i w ust. 6 w pkt 3 wyrazy „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej” zastępuje się wyrazami „o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych",
+     "status": "ok",
+     "target": "art. 130 ust. 6 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1495",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

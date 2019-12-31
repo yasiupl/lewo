@@ -1,0 +1,195 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1520",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/1751",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14 po ust. 2g dodaje się ust. 2h i 2i w brzmieniu:",
+     "status": "skip",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 22p ust. 1"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 22p ust. 2"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 2 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 1,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'pomimo zawarcia na fakturze wyrazów \\x000\\x00 zgodnie z art. 106e ust. 1 pkt 18a ustawy o podatku od towarów i usług, została dokonana z pominięciem mechanizmu podzielonej płatności określonego w art. 108a ust. 1a tej ustawy'",
+     "ref": "Art. 2 pkt 3",
+     "text": "pomimo zawarcia na fakturze wyrazów „mechanizm podzielonej płatności” zgodnie z art. 106e ust. 1 pkt 18a ustawy o podatku od towarów i usług, została dokonana z pominięciem mechanizmu podzielonej płatności określonego w art. 108a ust. 1a tej ustawy."
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1520",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/1751",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4i, ust. 4j",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 po ust. 4h dodaje się ust. 4i i 4j w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 15d ust. 1"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 15d ust. 2"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 3 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'pomimo zawarcia na fakturze wyrazów \\x000\\x00 zgodnie z art. 106e ust. 1 pkt 18a ustawy o podatku od towarów i usług, została dokonana z pominięciem mechanizmu podzielonej płatności określonego w art. 108a ust. 1a tej ustawy'",
+     "ref": "Art. 3 pkt 3",
+     "text": "pomimo zawarcia na fakturze wyrazów „mechanizm podzielonej płatności” zgodnie z art. 106e ust. 1 pkt 18a ustawy o podatku od towarów i usług, została dokonana z pominięciem mechanizmu podzielonej płatności określonego w art. 108a ust. 1a tej ustawy."
+    }
+   ]
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2019/1520",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/1751",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33b pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33b pkt 3"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 117ba, art. 117bb",
+     "ref": "Art. 5 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 117b dodaje się art. 117ba i art. 117bb w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1018",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

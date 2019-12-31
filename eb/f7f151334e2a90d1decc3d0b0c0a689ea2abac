@@ -1,0 +1,135 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 11,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2019/2248",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w pkt 2 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 2 lit. b"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 4 po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 18 dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 28a",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 28 dodaje się art. 28a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 29 w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 51 w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 51 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 53 po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 98 w ust. 1 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 98 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 143 ust. 1"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 143 ust. 2"
+    },
+    {
+     "effective": "2020-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 172 w ust. 2 w pkt 7 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 172 ust. 2 pkt 7 lit. a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1681",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

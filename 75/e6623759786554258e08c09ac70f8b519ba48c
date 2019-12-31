@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/768 (bran_VI-chpt_1-arti_148-pass_1-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 148 ust. 1 pkt 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/768 (bran_VI-chpt_1-arti_148-pass_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 148 ust. 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/768 (bran_VI-chpt_1-arti_148-pass_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 148 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2019/768",
+ "kind": "future",
+ "parser": "0.2.0"
+}

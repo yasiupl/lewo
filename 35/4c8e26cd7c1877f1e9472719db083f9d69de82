@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/63 (chpt_4-arti_14-pass_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 14 ust. 4"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2019/63 (chpt_4-arti_14-pass_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 14 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2019/63",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2020-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 5 pkt 3"
+    },
+    {
+     "effective": "2020-01-31",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a",
+     "ref": "Art. 4 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 10"
+    },
+    {
+     "effective": "2020-01-31",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 4 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 29 ust. 1 pkt 7"
+    },
+    {
+     "effective": "2020-01-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8",
+     "ref": "Art. 4 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 29 ust. 1"
+    },
+    {
+     "effective": "2020-01-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 2"
+    },
+    {
+     "effective": "2020-01-31",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1c",
+     "ref": "Art. 4 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 30 po ust. 1b dodaje się ust. 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/148",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

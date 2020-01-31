@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2020-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 52 w pkt 1 lit. h otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52 pkt 1 lit. h"
+    },
+    {
+     "effective": "2020-02-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 52aa",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52a dodaje się art. 52aa w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2550",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

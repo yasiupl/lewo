@@ -1,0 +1,101 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2019/2089",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-02-07",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 198",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 505[28] dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 505[28]"
+    },
+    {
+     "effective": "2020-02-07",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 198",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 505[28] dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 505[28]"
+    },
+    {
+     "effective": "2020-02-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 199",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 505[29] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 505[29]"
+    },
+    {
+     "effective": "2020-02-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 200",
+     "rule": "uchylenie",
+     "source_text": "w art. 505[32] uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 505[32] § 4"
+    },
+    {
+     "effective": "2020-02-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 201",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 505[33] i art. 505[34] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 505[33]"
+    },
+    {
+     "effective": "2020-02-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 201",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 505[33] i art. 505[34] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 505[34]"
+    },
+    {
+     "effective": "2020-02-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 202",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 505[36] - 505[38] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 505[36]"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1469",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

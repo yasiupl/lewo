@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-02-20",
+     "kind": "insert_unit",
+     "message": "dodano pkt 129b",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 129a dodaje się pkt 129b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodany przez art. 1 pkt 1 ustawy z dnia 9 sierpnia 2019 r. o zmianie ustawy o podatku dochodowym od osób fizycznych (Dz. U. poz. 1834) oznacza się jako pkt 47a'",
+     "ref": "Art. 1 pkt 1",
+     "text": "w art. 5a pkt 47 dodany przez art. 1 pkt 1 ustawy z dnia 9 sierpnia 2019 r. o zmianie ustawy o podatku dochodowym od osób fizycznych (Dz. U. poz. 1834) oznacza się jako pkt 47a;"
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2020-02-20",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 17 w ust. 1 w pkt 59 kropkę zastępuje się średnikiem i dodaje się pkt 60 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 59"
+    },
+    {
+     "effective": "2020-02-20",
+     "kind": "insert_unit",
+     "message": "dodano pkt 60",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 w pkt 59 kropkę zastępuje się średnikiem i dodaje się pkt 60 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/183",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

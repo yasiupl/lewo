@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2020-02-21",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1ab",
+     "ref": "Art. 51 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1aa dodaje się ust. 1ab w brzmieniu:",
+     "status": "ok",
+     "target": "art. 89"
+    },
+    {
+     "effective": "2020-02-21",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 51 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1b wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 1b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/278",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

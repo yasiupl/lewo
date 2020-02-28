@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26h w ust. 10 wyrazy „ministrem właściwym do spraw środowiska” zastępuje się wyrazami „ministrem właściwym do spraw klimatu”.",
+     "status": "ok",
+     "target": "art. 26h ust. 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/284",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

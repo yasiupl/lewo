@@ -1,0 +1,411 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26h w ust. 10 wyrazy „ministrem właściwym do spraw środowiska” zastępuje się wyrazami „ministrem właściwym do spraw klimatu”.",
+     "status": "ok",
+     "target": "art. 26h ust. 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 18",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 48 wyrazy „Minister właściwy do spraw ochrony środowiska” zastępuje się wyrazami „Minister właściwy do spraw klimatu w porozumieniu z ministrem właściwym do spraw środowiska”.",
+     "status": "ok",
+     "target": "art. 48"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2003/592": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_text",
+     "message": "brak jednostki lit. cb (szukano: art. 2a ust. 3 pkt 1 lit. cb)",
+     "ref": "Art. 36",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2a w ust. 3 w pkt 1 w lit. cb wyrazy „ministra właściwego do spraw energii” zastępuje się wyrazami „ministra właściwego do spraw aktywów państwowych”.",
+     "status": "conflict",
+     "target": "art. 2a ust. 3 pkt 1 lit. cb"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2013/455": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 76 pkt 2 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 4"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 76 pkt 2 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13 ust. 4"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 76 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'oraz w art. 47 w ust. 3 po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 76 pkt 1",
+     "text": "w art. 7 w ust. 1 oraz w art. 47 w ust. 3 po wyrazach „ministra właściwego do spraw zdrowia” dodaje się wyrazy „, ministra właściwego do spraw klimatu”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'i w ust. 2 we wprowadzeniu do wyliczenia po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 76 pkt 3",
+     "text": "w art. 40 w ust. 1 we wprowadzeniu do wyliczenia i w ust. 2 we wprowadzeniu do wyliczenia po wyrazach „w porozumieniu z” dodaje się wyrazy „ministrem właściwym do spraw klimatu oraz”."
+    }
+   ]
+  },
+  "DU/2016/2259": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 26,
+   "ops": 26,
+   "results": [
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 88 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 7-8a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 7"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 88 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9b w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9b ust. 1 pkt 2"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 88 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 17 w ust. 6 wyrazy „art. 7 ust. 3” zastępuje się wyrazami „art. 7 ust. 3 pkt 2”;",
+     "status": "ok",
+     "target": "art. 17 ust. 6"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 88 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 19 w ust. 1 w pkt 1 w lit. j średnik zastępuje się przecinkiem i dodaje się lit. k w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19 ust. 1 pkt 1 lit. j"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "insert_unit",
+     "message": "dodano lit. k",
+     "ref": "Art. 88 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 19 w ust. 1 w pkt 1 w lit. j średnik zastępuje się przecinkiem i dodaje się lit. k w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 88 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 88 pkt 5 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 1 wyrazy „ministra właściwego do spraw energii” zastępuje się wyrazami „ministra właściwego do spraw aktywów państwowych”,",
+     "status": "ok",
+     "target": "art. 21 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 88 pkt 5 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 3"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 88 pkt 5 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3b zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 3b"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 88 pkt 5 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 5"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 88 pkt 5 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 8"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 88 pkt 5 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 9 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 9"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 88 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "w art. 24 uchyla się pkt 2 i 3;",
+     "status": "ok",
+     "target": "art. 24 pkt 2"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 88 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "w art. 24 uchyla się pkt 2 i 3;",
+     "status": "ok",
+     "target": "art. 24 pkt 3"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 88 pkt 7 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 88 pkt 7 lit. b",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 4 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25 ust. 4"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "Art. 88 pkt 7 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 88 pkt 7 lit. d",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 5 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25 ust. 5"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 88 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 1"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 88 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 2 pkt 5"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 88 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 1"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 88 pkt 9 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 88 pkt 9 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 3"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 88 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 29 ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 5"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 88 pkt 11",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 32;",
+     "status": "ok",
+     "target": "art. 32"
+    },
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 88 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 35 w ust. 1 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 1 pkt 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2017/623": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-02-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 89",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 17 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/284",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

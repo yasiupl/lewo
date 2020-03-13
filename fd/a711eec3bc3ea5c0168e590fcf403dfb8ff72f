@@ -1,0 +1,136 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy wprowadza się następujące zmiany:'",
+     "ref": "Art. 60",
+     "text": "w załączniku do ustawy wprowadza się następujące zmiany:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części II w kolumnie 2 ust. 10 otrzymuje brzmienie:'",
+     "ref": "Art. 60 pkt 1",
+     "text": "w części II w kolumnie 2 ust. 10 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części III w kolumnie 4 w ust. 44 pkt 11 otrzymuje brzmienie:'",
+     "ref": "Art. 60 pkt 2",
+     "text": "w części III w kolumnie 4 w ust. 44 pkt 11 otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 62 ust. 1 pkt 2",
+     "reason": "brak formuły dla: 'dodaje się lit. g w brzmieniu: Rozdział 13 | Przepisy epizodyczne, przejściowe, dostosowujące i końcowe'",
+     "ref": "Art. 61 pkt 3 lit. c tiret drugie",
+     "text": "w lit. f średnik zastępuje się przecinkiem i dodaje się lit. g w brzmieniu: Rozdział 13 | Przepisy epizodyczne, przejściowe, dostosowujące i końcowe"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/2018/646": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 61 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 48 w ust. 11 pkt 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 48 ust. 11 pkt 12"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 61 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 54 ust. 1 pkt 12"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 61 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 54 ust. 1 pkt 13"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14",
+     "ref": "Art. 61 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 54 ust. 1"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 61 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 61 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62 ust. 1"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 61 pkt 3 lit. c tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62 ust. 1 pkt 2 lit. e"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 61 pkt 3 lit. c tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. f średnik zastępuje się przecinkiem i dodaje się lit. g w brzmieniu: Rozdział 13 | Przepisy epizodyczne, przejściowe, dostosowujące i końcowe",
+     "status": "ok",
+     "target": "art. 62 ust. 1 pkt 2 lit. f"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 62 ust. 1 pkt 2",
+     "reason": "brak formuły dla: 'dodaje się lit. g w brzmieniu: Rozdział 13 | Przepisy epizodyczne, przejściowe, dostosowujące i końcowe'",
+     "ref": "Art. 61 pkt 3 lit. c tiret drugie",
+     "text": "w lit. f średnik zastępuje się przecinkiem i dodaje się lit. g w brzmieniu: Rozdział 13 | Przepisy epizodyczne, przejściowe, dostosowujące i końcowe"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2020/424",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

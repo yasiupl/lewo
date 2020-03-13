@@ -1,0 +1,441 @@
+{
+ "acts": {
+  "DU/2013/455": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 39,
+   "ops": 39,
+   "patched_by": [
+    {
+     "eli": "DU/2020/695",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2020/1069",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1 pkt 1"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5a",
+     "ref": "Art. 47 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 5 dodaje się pkt 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 47 pkt 3 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 25 kropkę zastępuje się średnikiem i dodaje się pkt 26 i 27 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 pkt 25"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 26, pkt 27",
+     "ref": "Art. 47 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 25 kropkę zastępuje się średnikiem i dodaje się pkt 26 i 27 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 47 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 47 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 1"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 3"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4, ust. 5, ust. 6, ust. 7, ust. 8",
+     "ref": "Art. 47 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4-8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w pkt 2 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 pkt 2 lit. a"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 29 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 1"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 47 pkt 7 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 i 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30 ust. 2 pkt 4"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5, pkt 6",
+     "ref": "Art. 47 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 2 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 i 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30 ust. 2"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 7 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 3"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b",
+     "ref": "Art. 47 pkt 7 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a i 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 7 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 4"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "Art. 47 pkt 7 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 47 pkt 7 lit. g",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 11,",
+     "status": "ok",
+     "target": "art. 30 ust. 11"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 7 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 ust. 12"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 47 pkt 7 lit. i",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 13 i 14;",
+     "status": "ok",
+     "target": "art. 30 ust. 13"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 47 pkt 7 lit. i",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 13 i 14;",
+     "status": "ok",
+     "target": "art. 30 ust. 14"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano art. 30a",
+     "ref": "Art. 47 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 30 dodaje się art. 30a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33 w ust. 3 w pkt 2 w lit. a tiret pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 3 pkt 2 lit. a tiret 1"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano art. 33a, art. 33b",
+     "ref": "Art. 47 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 33 dodaje się art. 33a i art. 33b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 47 pkt 11",
+     "rule": "uchylenie",
+     "source_text": "w art. 40 uchyla się ust. 2;",
+     "status": "ok",
+     "target": "art. 40 ust. 2"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 74 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 74"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano art. 74a, art. 74b, art. 74c, art. 74d",
+     "ref": "Art. 47 pkt 13",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 8 dodaje się rozdział 8a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 47 pkt 14 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 75 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3, pkt 4, pkt 5",
+     "ref": "Art. 47 pkt 14 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 75 ust. 1"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 47 pkt 14 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 ust. 2"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 47 pkt 14 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 75"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 47 pkt 14 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5-10;",
+     "status": "ok",
+     "target": "art. 75 ust. 5"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 47 pkt 14 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5-10;",
+     "status": "ok",
+     "target": "art. 75 ust. 6"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 47 pkt 14 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5-10;",
+     "status": "ok",
+     "target": "art. 75 ust. 7"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 47 pkt 14 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5-10;",
+     "status": "ok",
+     "target": "art. 75 ust. 8"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 47 pkt 14 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5-10;",
+     "status": "ok",
+     "target": "art. 75 ust. 9"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 47 pkt 14 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5-10;",
+     "status": "ok",
+     "target": "art. 75 ust. 10"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano art. 75a, art. 75b, art. 75c",
+     "ref": "Art. 47 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 75 dodaje się art. 75a-75c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-03-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9a",
+     "ref": "Art. 47 pkt 16 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 9 dodaje się pkt 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 76 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 76 ust. 1",
+     "reason": "brak formuły dla: 'uchyla się pkt 10. Art. 48. 1. Z dniem wejścia w życie niniejszej ustawy powołania na stanowisko Głównego Inspektora Ochrony Roślin i Nasiennictwa, zwanego dalej \\x000\\x00, zastępcy Głównego Inspektora, wojewódzkiego inspektora ochrony roślin i nasiennictwa, zwanego dalej \\x001\\x00, oraz zastępcy wojewódzkiego inspektora na podstawie przepisów ustawy z dnia 18 grudnia 2003 r. o ochronie roślin (Dz. U. z 2019 r. poz. 972 i 2020) stają się powołaniami na te stanowiska na podstawie niniejszej ustawy. 2. Osób zajmujących w dniu wejścia w życie ustawy stanowiska wojewódzkiego inspektora oraz zastępcy wojewódzkiego inspektora nie dotyczą wymagania określone w art. 11 ust. 3:'",
+     "ref": "Art. 47 pkt 16 lit. b",
+     "text": "uchyla się pkt 10. Art. 48. 1. Z dniem wejścia w życie niniejszej ustawy powołania na stanowisko Głównego Inspektora Ochrony Roślin i Nasiennictwa, zwanego dalej „Głównym Inspektorem”, zastępcy Głównego Inspektora, wojewódzkiego inspektora ochrony roślin i nasiennictwa, zwanego dalej „wojewódzkim inspektorem”, oraz zastępcy wojewódzkiego inspektora na podstawie przepisów ustawy z dnia 18 grudnia 2003 r. o ochronie roślin (Dz. U. z 2019 r. poz. 972 i 2020) stają się powołaniami na te stanowiska na podstawie niniejszej ustawy. 2. Osób zajmujących w dniu wejścia w życie ustawy stanowiska wojewódzkiego inspektora oraz zastępcy wojewódzkiego inspektora nie dotyczą wymagania określone w art. 11 ust. 3:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'tym że osoby te powinny posiadać wykształcenie wyższe'",
+     "ref": "Art. 47 pkt 1",
+     "text": "pkt 1, z tym że osoby te powinny posiadać wykształcenie wyższe;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'tym że osoby te powinny posiadać co najmniej 2-letni staż pracy'",
+     "ref": "Art. 47 pkt 3",
+     "text": "pkt 6, z tym że osoby te powinny posiadać co najmniej 2-letni staż pracy."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2020/425",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

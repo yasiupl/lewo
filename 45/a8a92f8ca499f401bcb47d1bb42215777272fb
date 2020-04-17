@@ -1,0 +1,317 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-04-18",
+     "kind": "insert_unit",
+     "message": "dodano art. 52v",
+     "ref": "Art. 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52u dodaje się art. 52v w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-04-18",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 38m",
+     "ref": "Art. 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38m dodaje się art. 38n w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-04-18",
+     "kind": "insert_unit",
+     "message": "dodano art. 119zhb",
+     "ref": "Art. 25 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 119zha dodaje się art. 119zhb w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 25 pkt 2",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 297c dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 297c"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 25 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 297c dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 297c"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6aa",
+     "ref": "Art. 25 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 298 po pkt 6a dodaje się pkt 6aa w brzmieniu:",
+     "status": "ok",
+     "target": "art. 298"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-04-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 27 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 53 § 41 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 41"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 27 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 122 w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 122 § 1 pkt 1"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 27 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 § 1"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b",
+     "ref": "Art. 27 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 127"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 27 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 142 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 142 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "patched_by": [
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 7,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-04-18",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a",
+     "ref": "Art. 56 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 11 po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 11a",
+     "ref": "Art. 56 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 54 w ust. 2 po pkt 11 dodaje się pkt 11a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 54 ust. 2"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "replace_punct",
+     "message": "dodano „,” na końcu",
+     "ref": "Art. 56 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 62 w ust. 5 w pkt 10 dodaje się przecinek i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62 ust. 5 pkt 10"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 11",
+     "ref": "Art. 56 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 62 w ust. 5 w pkt 10 dodaje się przecinek i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62 ust. 5"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "insert_unit",
+     "message": "dodano art. 64a",
+     "ref": "Art. 56 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 64 dodaje się art. 64a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 56 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 84 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 56 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 84 ust. 3"
+    },
+    {
+     "effective": "2020-04-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 56 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 86 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/695",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

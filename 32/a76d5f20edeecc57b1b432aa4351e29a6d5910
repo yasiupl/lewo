@@ -1,0 +1,48 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2255",
+     "failed": [
+      "Art. 8 pkt 2: renumber art. 58",
+      "Art. 8 pkt 2: insert_unit art. 58"
+     ],
+     "ok": 1,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-05-16",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 52m w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52m pkt 2"
+    },
+    {
+     "effective": "2020-05-16",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 52m w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52m"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/875",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

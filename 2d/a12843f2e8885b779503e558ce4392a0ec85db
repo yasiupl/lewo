@@ -1,0 +1,48 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2255",
+     "failed": [
+      "Art. 8 pkt 2: renumber art. 58",
+      "Art. 8 pkt 2: insert_unit art. 58"
+     ],
+     "ok": 1,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-05-30",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 8",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 304 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 304"
+    },
+    {
+     "effective": "2020-05-30",
+     "kind": "insert_unit",
+     "message": "dodano § 2, § 3",
+     "ref": "Art. 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 304 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 304"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/875",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

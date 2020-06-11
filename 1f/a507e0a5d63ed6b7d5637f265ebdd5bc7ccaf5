@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2003/592": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-06-12",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 5 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a-4h w brzmieniu:",
+     "status": "skip",
+     "target": "art. 2a"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1080",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,287 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6b",
+     "ref": "Art. 109 pkt 11 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6a dodaje się ust. 6b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 109 pkt 11 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 7"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 109 pkt 11 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 7a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 13,
+   "ops": 14,
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 111 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13 § 2 pkt 9"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10",
+     "ref": "Art. 111 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13 § 2"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 5"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5f",
+     "ref": "Art. 111 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5e dodaje się § 5f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14b"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 20s, art. 20t, art. 20u, art. 20v, art. 20w, art. 20x, art. 20y, art. 20z, art. 20za, art. 20zb, art. 20zc, art. 20zd, art. 20ze, art. 20zf, art. 20zg, art. 20zh, art. 20zi, art. 20zj, art. 20zk, art. 20zl, art. 20zm, art. 20zn, art. 20zo, art. 20zp, art. 20zq, art. 20zr",
+     "ref": "Art. 111 pkt 5",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po dziale IIA dodaje się dział IIB w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 111 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 58a dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 58a"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 111 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 86a § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86a § 5"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 111 pkt 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 119b w § 1 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119b § 1 pkt 4"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6; numeracja poza porządkiem",
+     "ref": "Art. 111 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 119b w § 1 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 119b § 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 111 pkt 19 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 293 § 2 pkt 11"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12",
+     "ref": "Art. 111 pkt 19 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 293 § 2"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 295d",
+     "ref": "Art. 111 pkt 22",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 295c dodaje się art. 295d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 111 pkt 23 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 296 § 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 297f",
+     "ref": "Art. 111 pkt 25",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 297e dodaje się art. 297f w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 115 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 po pkt 20 dodaje się pkt 20a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 115 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14 w ust. 1 po pkt 20 dodaje się pkt 20a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 14 ust. 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 115 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 25 w ust. 1 po pkt 10 dodaje się pkt 10a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 25 ust. 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 115 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 1 pkt 7"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 115 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 12 dodaje się pkt 12a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 28 ust. 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 115 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 115 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 15 dodaje się pkt 15a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 33 ust. 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 115 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 45 w ust. 1 wyrazy „art. 2 ust. 1 pkt 1, 2, 6, 8, 10 i 13-15” zastępuje się wyrazami „art. 2 ust. 1 pkt 1, 2, 6, 8, 10, 13-15 i 20a”;",
+     "status": "skip",
+     "target": "art. 45 ust. 1"
+    }
+   ],
+   "skip": 6,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2200",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

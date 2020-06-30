@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16d, pkt 16e, pkt 16f",
+     "ref": "Art. 7 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 po pkt 16c dodaje się pkt 16d-16f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 20b, pkt 20c, pkt 20d",
+     "ref": "Art. 7 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14 w ust. 1 po pkt 20a dodaje się pkt 20b-20d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14 ust. 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_punct",
+     "message": "dodano „,” na końcu",
+     "ref": "Art. 7 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 47 w ust. 1 w pkt 4 dodaje się przecinek i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 7 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 47 w ust. 1 w pkt 4 dodaje się przecinek i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 51a",
+     "ref": "Art. 7 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 51 dodaje się art. 51a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7a",
+     "ref": "Art. 7 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 54 w ust. 2 po pkt 7 dodaje się pkt 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 54 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/1087",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,177 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 43b",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 43a dodaje się art. 43b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2e",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3 po pkt 2d dodaje się pkt 2e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 8"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 26b",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 102 w ust. 5 po pkt 26a dodaje się pkt 26b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 w ust. 1 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 15b",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 188 w ust. 4 po pkt 15a dodaje się pkt 15b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/696": {
+   "conflict": 4,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2b",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 37 po ust. 2a dodaje się ust. 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 37"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 44b",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 44a dodaje się art. 44b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 2 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 w lit. f średnik zastępuje się przecinkiem i dodaje się lit. g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45a pkt 4 lit. f"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. g",
+     "ref": "Art. 2 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 4 w lit. f średnik zastępuje się przecinkiem i dodaje się lit. g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45a pkt 4"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tiret pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45a pkt 8 lit. i tiret 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki tiret 3 (szukano: art. 45a pkt 8 lit. i tiret 3)",
+     "ref": "Art. 2 pkt 3 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tiret trzecie otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 45a pkt 8 lit. i tiret 3"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki tiret 5 (szukano: art. 45a pkt 8 lit. i tiret 5)",
+     "ref": "Art. 2 pkt 3 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tiret piąte otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 45a pkt 8 lit. i tiret 5"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki tiret 7 (szukano: art. 45a pkt 8 lit. i tiret 7)",
+     "ref": "Art. 2 pkt 3 lit. b tiret czwarte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tiret siódme otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 45a pkt 8 lit. i tiret 7"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki tiret 9 (szukano: art. 45a pkt 8 lit. i tiret 9)",
+     "ref": "Art. 2 pkt 3 lit. b tiret piąte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tiret dziewiąte otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 45a pkt 8 lit. i tiret 9"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/945",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

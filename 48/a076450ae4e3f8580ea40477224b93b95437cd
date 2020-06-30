@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 299 w § 3 w pkt 16 kropkę zastępuje się średnikiem i dodaje się pkt 17 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 16"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 17",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 299 w § 3 w pkt 16 kropkę zastępuje się średnikiem i dodaje się pkt 17 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/285",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

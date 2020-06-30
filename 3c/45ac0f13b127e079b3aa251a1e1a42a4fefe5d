@@ -1,0 +1,81 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 20a",
+     "ref": "jednostka dodana w t.j. DU/2020/505 (bran_I-arti_2-pass_1-pint_20a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 20a",
+     "ref": "jednostka dodana w t.j. DU/2020/505 (bran_II-arti_14-pass_1-pint_20a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 14 ust. 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 10a",
+     "ref": "jednostka dodana w t.j. DU/2020/505 (bran_II-arti_25-pass_1-pint_10a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25 ust. 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/505 (bran_II-arti_28-pass_1-pint_7)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 28 ust. 1 pkt 7"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 12a",
+     "ref": "jednostka dodana w t.j. DU/2020/505 (bran_II-arti_28-pass_1-pint_12a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 28 ust. 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/505 (bran_II-arti_33-pass_1-pint_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 33 ust. 1 pkt 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 15a",
+     "ref": "jednostka dodana w t.j. DU/2020/505 (bran_II-arti_33-pass_1-pint_15a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 33 ust. 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/505 (bran_IV-arti_45-pass_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 45 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2020/505",
+ "kind": "future",
+ "parser": "0.2.0"
+}

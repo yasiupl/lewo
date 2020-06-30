@@ -1,0 +1,163 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 12,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/2255",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/255",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 33 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33a ust. 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 33 pkt 2 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33a ust. 2 pkt 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 33 pkt 2 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 3 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 33a ust. 2"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 33 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2b dodaje się ust. 2c i 2d w brzmieniu:",
+     "status": "skip",
+     "target": "art. 33a"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 33 pkt 2 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4,",
+     "status": "skip",
+     "target": "art. 33a ust. 4"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 33 pkt 2 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33a ust. 5"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 33 pkt 2 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33a ust. 8"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 33 pkt 2 lit. g",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8 dodaje się ust. 8a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 33a"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 33 pkt 2 lit. h",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 12;",
+     "status": "skip",
+     "target": "art. 33a ust. 12"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 33 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3a w pkt 2 kropkę na końcu zastępuje się przecinkiem, dodaje się wyraz „lub” i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 99"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 33 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3c dodaje się ust. 3d w brzmieniu:",
+     "status": "skip",
+     "target": "art. 99"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 33 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 99"
+    }
+   ],
+   "skip": 7,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1495",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

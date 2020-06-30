@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/568",
+     "failed": [],
+     "ok": 10,
+     "ops": 10
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 7 lit. g",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 15;",
+     "status": "skip",
+     "target": "art. 41 ust. 15"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1751",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

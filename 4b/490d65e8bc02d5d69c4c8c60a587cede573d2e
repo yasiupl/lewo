@@ -1,0 +1,115 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/187",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 2,",
+     "status": "ok",
+     "target": "art. 17 pkt 2"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 4[3];",
+     "status": "ok",
+     "target": "art. 17 pkt 4[3]"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87 § 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 6;",
+     "status": "ok",
+     "target": "art. 87 § 6"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87[1] § 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87[1] § 2"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 910[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 910[1]"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: '¹ dodaje się art. 87˛ w brzmieniu:'",
+     "ref": "Art. 1 pkt 4",
+     "text": "po art. 87¹ dodaje się art. 87˛ w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części pierwszej w księdze pierwszej w tytule VII po dziale IVf dodaje się dział IVg w brzmieniu:'",
+     "ref": "Art. 1 pkt 5",
+     "text": "w części pierwszej w księdze pierwszej w tytule VII po dziale IVf dodaje się dział IVg w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2020/288",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

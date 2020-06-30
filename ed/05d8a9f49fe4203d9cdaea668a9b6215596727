@@ -1,0 +1,451 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 0,
+     "refs": [
+      "Art. 7"
+     ],
+     "target": "ustawie z dnia 23 października 2018 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych, ustawy - Ordynacja podatkowa oraz niektórych innych ustaw (Dz. U. poz. 2193 i 2500)"
+    }
+   ],
+   "ok": 10,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2123",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 ust. 2h i 2i otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 2h"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 ust. 2h i 2i otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 2i"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 4 (szukano: art. 22p ust. 4)",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22p ust. 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 22p ust. 4"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 2a dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34 ust. 2a"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2b",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2a dodaje się ust. 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 6 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34 ust. 7 pkt 5"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 1 pkt 6 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 7 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34 ust. 7"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie czwarte",
+     "ref": "Art. 1 pkt 6 lit. d",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 12 skreśla się zdania trzecie i czwarte;",
+     "status": "ok",
+     "target": "art. 34 ust. 12"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie trzecie",
+     "ref": "Art. 1 pkt 6 lit. d",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 12 skreśla się zdania trzecie i czwarte;",
+     "status": "ok",
+     "target": "art. 34 ust. 12"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45cd"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45cd ust. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 0,
+     "refs": [
+      "Art. 7"
+     ],
+     "target": "ustawie z dnia 23 października 2018 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych, ustawy - Ordynacja podatkowa oraz niektórych innych ustaw (Dz. U. poz. 2193 i 2500)"
+    }
+   ],
+   "ok": 2,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2123",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 ust. 4i i 4j otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 4i"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 ust. 4i i 4j otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 4j"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 4 (szukano: art. 15d ust. 4)",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15d ust. 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 15d ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 0,
+     "refs": [
+      "Art. 7"
+     ],
+     "target": "ustawie z dnia 23 października 2018 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych, ustawy - Ordynacja podatkowa oraz niektórych innych ustaw (Dz. U. poz. 2193 i 2500)"
+    }
+   ],
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2123",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 4 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w pkt 5 po wyrazie „zestawienia” dodaje się wyrazy „, sprawozdania”;",
+     "status": "ok",
+     "target": "art. 3 pkt 5"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 61b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61b"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 117ba otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 117ba"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 117bb;",
+     "status": "ok",
+     "target": "art. 117bb"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 294 w § 1 w pkt 4 wyrazy „Ministerstwa Finansów” zastępuje się wyrazami „urzędu obsługującego tego ministra”.",
+     "status": "ok",
+     "target": "art. 294 § 1 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2123",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 3 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21c"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21c ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 1 do ustawy:'",
+     "ref": "Art. 3 pkt 4",
+     "text": "w załączniku nr 1 do ustawy:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części I \\x000\\x00:'",
+     "ref": "Art. 3 pkt 4 lit. a",
+     "text": "w części I „Wyroby rękodzieła ludowego i artystycznego z metalu”:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'lp. 5 otrzymuje brzmienie:'",
+     "ref": "Art. 3 pkt 4 lit. a tiret pierwsze",
+     "text": "lp. 5 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'lp. 7 i 8 otrzymują brzmienie:'",
+     "ref": "Art. 3 pkt 4 lit. a tiret drugie",
+     "text": "lp. 7 i 8 otrzymują brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części II \\x000\\x00:'",
+     "ref": "Art. 3 pkt 4 lit. b",
+     "text": "w części II „Wyroby rękodzieła ludowego i artystycznego z ceramiki”:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'lp. 1 i 2 otrzymują brzmienie:'",
+     "ref": "Art. 3 pkt 4 lit. b tiret pierwsze",
+     "text": "lp. 1 i 2 otrzymują brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'lp. 5 otrzymuje brzmienie:'",
+     "ref": "Art. 3 pkt 4 lit. b tiret drugie",
+     "text": "lp. 5 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części III \\x000\\x00 lp. 1 i 2 otrzymują brzmienie:'",
+     "ref": "Art. 3 pkt 4 lit. c",
+     "text": "w części III „Wyroby rękodzieła ludowego i artystycznego ze szkła” lp. 1 i 2 otrzymują brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części V \\x000\\x00:'",
+     "ref": "Art. 3 pkt 4 lit. d",
+     "text": "w części V „Wyroby rękodzieła ludowego i artystycznego włókiennicze”:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'lp. 3 otrzymuje brzmienie:'",
+     "ref": "Art. 3 pkt 4 lit. d tiret pierwsze",
+     "text": "lp. 3 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'lp. 9 i 10 otrzymują brzmienie:'",
+     "ref": "Art. 3 pkt 4 lit. d tiret drugie",
+     "text": "lp. 9 i 10 otrzymują brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'lp. 15-17 otrzymują brzmienie:'",
+     "ref": "Art. 3 pkt 4 lit. d tiret trzecie",
+     "text": "lp. 15-17 otrzymują brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części VI \\x000\\x00 lp. 3-5 otrzymują brzmienie:'",
+     "ref": "Art. 3 pkt 4 lit. e",
+     "text": "w części VI „Wyroby rękodzieła ludowego i artystycznego odzieżowe” lp. 3-5 otrzymują brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części VII \\x000\\x00:'",
+     "ref": "Art. 3 pkt 4 lit. f",
+     "text": "w części VII „Wyroby rękodzieła ludowego i artystycznego skórzane”:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'lp. 1 otrzymuje brzmienie:'",
+     "ref": "Art. 3 pkt 4 lit. f tiret pierwsze",
+     "text": "lp. 1 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'lp. 3 otrzymuje brzmienie:'",
+     "ref": "Art. 3 pkt 4 lit. f tiret drugie",
+     "text": "lp. 3 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 3 do ustawy w części I w objaśnieniach do tabeli \\x000\\x00 w ust. 5:'",
+     "ref": "Art. 3 pkt 6",
+     "text": "w załączniku nr 3 do ustawy w części I w objaśnieniach do tabeli „Usługi inne, gdzie indziej w załączniku niewymienione” w ust. 5:"
+    }
+   ]
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2123",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 42i wyrazy „Szefa Krajowej Informacji Skarbowej” zastępuje się wyrazami „Szefa Krajowej Administracji Skarbowej”.",
+     "status": "ok",
+     "target": "art. 42i"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/1065",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b",
+     "ref": "Art. 5 pkt 15 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 43a"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 24 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 26a wyrazy „art. 43a ust. 1” zastępuje się wyrazami „art. 43a ust. 1 i 1a”;",
+     "status": "ok",
+     "target": "art. 102 ust. 5 pkt 26a"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 27 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 15a wyrazy „art. 43a ust. 1” zastępuje się wyrazami „art. 43a ust. 1 i 1a”;",
+     "status": "ok",
+     "target": "art. 188 ust. 4 pkt 15a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 4,
+   "ok": 2,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 44a ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44a ust. 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 4 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tiret pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45a pkt 8 lit. i tiret 1"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 3)",
+     "ref": "Art. 10 pkt 4 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tiret trzecie otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 45a pkt 8 lit. i tiret 3"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 5)",
+     "ref": "Art. 10 pkt 4 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tiret piąte otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 45a pkt 8 lit. i tiret 5"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 7)",
+     "ref": "Art. 10 pkt 4 lit. b tiret czwarte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tiret siódme otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 45a pkt 8 lit. i tiret 7"
+    },
+    {
+     "effective": "2020-07-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 9)",
+     "ref": "Art. 10 pkt 4 lit. b tiret piąte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tiret dziewiąte otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 45a pkt 8 lit. i tiret 9"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1590",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

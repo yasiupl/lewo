@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-07-18",
+     "kind": "insert_unit",
+     "message": "dodano art. 52zc",
+     "ref": "Art. 40",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52zb dodaje się art. 52zc w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-07-18",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 38u",
+     "ref": "Art. 41",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38u dodaje się art. 38v w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/1262",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

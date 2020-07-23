@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-07-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 50 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części I:'",
+     "ref": "Art. 50 pkt 2",
+     "text": "w załączniku do ustawy w części I:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w kolumnie 3 ust. 8 otrzymuje brzmienie:'",
+     "ref": "Art. 50 pkt 2 lit. a",
+     "text": "w kolumnie 3 ust. 8 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w kolumnie 4 ust. 8 otrzymuje brzmienie:'",
+     "ref": "Art. 50 pkt 2 lit. b",
+     "text": "w kolumnie 4 ust. 8 otrzymuje brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2020/1086",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

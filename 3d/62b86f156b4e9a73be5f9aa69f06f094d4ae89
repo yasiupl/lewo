@@ -1,0 +1,1685 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 2,
+   "fuzzy": 17,
+   "ok": 147,
+   "ops": 166,
+   "patched_by": [
+    {
+     "eli": "DU/2020/288",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4d",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4c dodaje się pkt 4d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1a"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1a pkt 11"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „(Dz. Urz. UE L 269 z 10.10.2013, str. 1, z późn. zm.)” w art. 3a § 1 (wprowadzenie do wyliczenia)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3a w § 1 we wprowadzeniu do wyliczenia skreśla się wyrazy „(Dz. Urz. UE L 269 z 10.10.2013, str. 1, z późn. zm.)”;",
+     "status": "conflict",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 § 1d"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1e, § 1f",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1d dodaje się § 1e i 1f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. c",
+     "rule": "uchylenie",
+     "source_text": "w § 2 uchyla się pkt 2;",
+     "status": "ok",
+     "target": "art. 6 § 2 pkt 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1c",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 po § 1b dodaje się § 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18c"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18c § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 18i § 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18i § 8"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 19 § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 9",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 po wyrazach „właściwość miejscową organu egzekucyjnego” dodaje się wyrazy „niebędącego naczelnikiem urzędu skarbowego lub dyrektorem oddziału Zakładu Ubezpieczeń Społecznych”,",
+     "status": "ok",
+     "target": "art. 22 § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 3b",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3a dodaje się § 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1b i 1c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 26 § 1b"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1b i 1c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 26 § 1c"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1e, § 1f, § 1g, § 1h",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1d dodaje się § 1e-1h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 § 5"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 26aa; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 26a dodaje się art. 26aa w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26c § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 26c § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 12 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26c"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 26ca; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 26c dodaje się art. 26ca w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 § 1 pkt 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 14 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 po wyrazach „określenie jej wysokości” dodaje się wyrazy „i rodzaju”,",
+     "status": "ok",
+     "target": "art. 27 § 1 pkt 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 27 § 1 pkt 8"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 27 § 1 pkt 9"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9a",
+     "ref": "Art. 1 pkt 14 lit. a tiret czwarte",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 9 dodaje się pkt 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b",
+     "ref": "Art. 1 pkt 14 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b",
+     "ref": "Art. 1 pkt 14 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 15",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 27c;",
+     "status": "ok",
+     "target": "art. 27c"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 27e, art. 27f, art. 27g, art. 27h, art. 27i, art. 27j; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 27d dodaje się art. 27e-27j w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 28b dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 28b"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 32a § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32a § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 32aa; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 32a dodaje się art. 32aa w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 33 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 34 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 34a; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 22",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 34 dodaje się art. 34a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 23 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 36 § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 24 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 36"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 37b, art. 37c; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 25",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 37a dodaje się art. 37b i art. 37c w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 26",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 38 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 38"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 27",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 41 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 54 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 54"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 54a, art. 54b; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 29",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 54 dodaje się art. 54a i art. 54b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 56 § 1 pkt 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1c",
+     "ref": "Art. 1 pkt 30 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1b dodaje się § 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 56"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 30 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 56"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 59 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 59 § 2a"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 31 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 59 § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 59 § 4"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 1 pkt 31 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 59"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 32 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 60 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 32 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2 i 3;",
+     "status": "ok",
+     "target": "art. 60 § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 32 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2 i 3;",
+     "status": "ok",
+     "target": "art. 60 § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4, § 5",
+     "ref": "Art. 1 pkt 33",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 62 dodaje się § 3-5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 34 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62b § 1 pkt 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 34 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62b § 1 pkt 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b",
+     "ref": "Art. 1 pkt 34 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62b"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 34 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 62b § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b, § 2c, § 2d",
+     "ref": "Art. 1 pkt 35",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 62d po § 2 dodaje się § 2a-2d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62d"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 36",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 62e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62e"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 62g; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 37",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 62f dodaje się art. 62g w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 38",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 63 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 39",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 63a § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63a § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 40",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 66 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67 § 2 pkt 4"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2a pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67 § 2a pkt 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 2d",
+     "ref": "Art. 1 pkt 41 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2c dodaje się § 2d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 67"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 41 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 w pkt 3 skreśla się wyrazy „i przysługującym mu prawie zaskarżenia w postaci zgłoszenia zarzutów”;",
+     "status": "ok",
+     "target": "art. 67 § 4 pkt 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 42",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 67d § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67d § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 67e, art. 67f, art. 67g, art. 67h; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 43",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 67d dodaje się art. 67e-67h w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 44",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 68;",
+     "status": "ok",
+     "target": "art. 68"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 45 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia po wyrazach „zajęte kwoty” dodaje się wyrazy „w dniu realizacji zajęcia”,",
+     "status": "ok",
+     "target": "art. 69a § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 45 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 69a § 1 pkt 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b",
+     "ref": "Art. 1 pkt 46",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 70 po § 2 dodaje się § 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 47",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 71a w § 2 skreśla się wyrazy „3,”;",
+     "status": "ok",
+     "target": "art. 71a § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 71d, art. 71e, art. 71f; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 48",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale II po rozdziale 1 dodaje się rozdział 1a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 53 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 1 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 89a § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 53 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89a § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b, § 2c",
+     "ref": "Art. 1 pkt 53 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a-2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 89a"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 54",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 90 w § 1 w zdaniu drugim wyrazy „odpis tytułu wykonawczego” zastępuje się wyrazami „odpowiednio dalszy tytuł wykonawczy albo kolejny tytuł wykonawczy”;",
+     "status": "ok",
+     "target": "art. 90 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 56 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „poborca skarbowy” zastępuje się wyrazami „organ egzekucyjny”,",
+     "status": "ok",
+     "target": "art. 97 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 56 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 4a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 97 § 4"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 56 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 i 4a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 97 § 4a"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 57 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 98 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b",
+     "ref": "Art. 1 pkt 57 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 98"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 57 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 98 § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 98a; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 58",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 98 dodaje się art. 98a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 59 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 99 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b",
+     "ref": "Art. 1 pkt 59 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 99"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 59 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 99 § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 59 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 99 § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 1 pkt 59 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 99"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 60 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 100 § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 3a, § 3b, § 3c",
+     "ref": "Art. 1 pkt 60 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a-3c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 100"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 61 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 102 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 61 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 102 § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 61 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 62",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 103 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 103 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 104a, art. 104b, art. 104c, art. 104d, art. 104e; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 63",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 104 dodaje się art. 104a-104e w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 64 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 105"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 64 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 105 § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 64 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 105 § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 5, § 6",
+     "ref": "Art. 1 pkt 64 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 i 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 105"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 65 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105a § 2 pkt 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 1 pkt 65 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 105a § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 1 pkt 65 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 105a"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 65 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105a § 5"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 66",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 105b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105b"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie trzecie",
+     "ref": "Art. 1 pkt 67 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 zdanie trzecie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105c § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 67 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105c § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 67 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 wyrazy „poborca skarbowy” zastępuje się wyrazami „pracownik obsługujący organ egzekucyjny”;",
+     "status": "ok",
+     "target": "art. 105c § 4"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 68",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 105d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105d"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 69 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "ok",
+     "target": "art. 107 § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 69 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 § 4 pkt 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 69 lit. b tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 3,",
+     "status": "ok",
+     "target": "art. 107 § 4 pkt 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a",
+     "ref": "Art. 1 pkt 69 lit. b tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 107 § 4"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 70",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 107a § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107a § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 71 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107b § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 71 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107b § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 71 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 107b"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 72",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 107d § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107d § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 73",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 107e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107e"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 74",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 108 w § 1 wyrazy „1/3” zastępuje się wyrazami „1/10”;",
+     "status": "ok",
+     "target": "art. 108 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 75",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 108a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 108a"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 108b; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 76",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 108a dodaje się art. 108b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 77",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 109 w § 1 w pkt 2 wyrazy „ruchomości ze szlachetnych metali, kamieni szlachetnych i półszlachetnych, pereł naturalnych i hodowlanych, korali i bursztynów” zastępuje się wyrazem „kosztowności”;",
+     "status": "ok",
+     "target": "art. 109 § 1 pkt 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b",
+     "ref": "Art. 1 pkt 78 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 110c"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 78 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 110c § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 78 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 110c § 4"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 79 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1,",
+     "status": "ok",
+     "target": "art. 110f § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 79 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 110f § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 4 (szukano: art. 111 § 4)",
+     "ref": "Art. 1 pkt 80",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 111 § 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 111 § 4"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 81",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 111a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111a"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 7, § 8",
+     "ref": "Art. 1 pkt 82 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 115"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 115aa; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 83",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 115a dodaje się art. 115aa w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 84",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 155a w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 155a § 1 pkt 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 85 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 1 pkt 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 85 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 po wyrazach „określenie jej wysokości” dodaje się wyrazy „i rodzaju”,",
+     "status": "ok",
+     "target": "art. 156 § 1 pkt 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 85 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 1 pkt 8"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8a, pkt 8b",
+     "ref": "Art. 1 pkt 85 lit. a tiret czwarte",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 8 dodaje się pkt 8a i 8b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 156 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 85 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 156"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 85 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 156a'], treść: ['§ 2', '§ 3']",
+     "ref": "Art. 1 pkt 86",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 156 dodaje się art. 156a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 87 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „art. 62” zastępuje się wyrazami „art. 62-62g”,",
+     "status": "ok",
+     "target": "art. 162 § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 87 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „ma odpowiednie zastosowanie art. 63” zastępuje się wyrazami „mają odpowiednie zastosowanie przepisy art. 63 i art. 63a”;",
+     "status": "ok",
+     "target": "art. 162 § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 90",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 166c w § 1 wyrazy „art. 156, art. 157” zastępuje się wyrazami „art. 156-157”;",
+     "status": "ok",
+     "target": "art. 166c § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 166d, art. 166e, art. 166f, art. 166g, art. 166h, art. 166i, art. 166j, art. 166k, art. 166l, art. 166m, art. 166n; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 91",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale IV po rozdziale 2 dodaje się rozdział 2a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 92 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 po wyrazach „odmawia udzielenia” dodaje się wyrazy „wierzycielowi lub”,",
+     "status": "ok",
+     "target": "art. 168d § 1"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 92 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 168d"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 92 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "ok",
+     "target": "art. 168d § 2"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 92 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 168d § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 93",
+     "rule": "uchylenie",
+     "source_text": "w art. 168e uchyla się § 3-7;",
+     "status": "ok",
+     "target": "art. 168e § 3"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 93",
+     "rule": "uchylenie",
+     "source_text": "w art. 168e uchyla się § 3-7;",
+     "status": "ok",
+     "target": "art. 168e § 4"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 93",
+     "rule": "uchylenie",
+     "source_text": "w art. 168e uchyla się § 3-7;",
+     "status": "ok",
+     "target": "art. 168e § 5"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 93",
+     "rule": "uchylenie",
+     "source_text": "w art. 168e uchyla się § 3-7;",
+     "status": "ok",
+     "target": "art. 168e § 6"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 93",
+     "rule": "uchylenie",
+     "source_text": "w art. 168e uchyla się § 3-7;",
+     "status": "ok",
+     "target": "art. 168e § 7"
+    },
+    {
+     "effective": "2020-07-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 168ea, art. 168eb; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 94",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 168e dodaje się art. 168ea i art. 168eb w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2070",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2020-08-08",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 1 w pkt 148 kropkę zastępuje się średnikiem i dodaje się pkt 149 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 148"
+    },
+    {
+     "effective": "2020-08-08",
+     "kind": "insert_unit",
+     "message": "dodano pkt 149",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 w pkt 148 kropkę zastępuje się średnikiem i dodaje się pkt 149 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/1291",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

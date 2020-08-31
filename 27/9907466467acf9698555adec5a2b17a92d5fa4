@@ -1,0 +1,1905 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 1,
+   "fuzzy": 2,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 18"
+     ],
+     "target": "ustawie z dnia 21 lutego 2019 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (Dz. U. poz. 399, 999, 1096 i 1905)"
+    }
+   ],
+   "ok": 179,
+   "ops": 182,
+   "results": [
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5 pkt 14a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 pkt 14a"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9b ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9b ust. 7"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11a ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11a ust. 7"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 4"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a, ust. 5b",
+     "ref": "Art. 4 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 5a i 5b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 19a w ust. 5 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19a ust. 5 pkt 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20 ust. 10d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 10d"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 8",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 21;",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 9 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „oddziałowi wojewódzkiemu Funduszu właściwemu ze względu na miejsce udzielania świadczenia” zastępuje się wyrazem „Funduszowi”,",
+     "status": "ok",
+     "target": "art. 23 ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 9 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „Oddział wojewódzki Funduszu właściwy ze względu na miejsce udzielania świadczenia” zastępuje się wyrazem „Fundusz”,",
+     "status": "ok",
+     "target": "art. 23 ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 9 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3-4a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 9 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 wyrazy „oddział wojewódzki Funduszu właściwy ze względu na miejsce udzielania świadczenia” zastępuje się wyrazem „Fundusz”,",
+     "status": "ok",
+     "target": "art. 23 ust. 5"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 9 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 6 wyrazy „dyrektora oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezesa Funduszu”,",
+     "status": "ok",
+     "target": "art. 23 ust. 6"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 9 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 i 8 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 7"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 9 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 i 8 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 8"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 31x otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31x"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 12",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 32a w ust. 16 wyrazy „Oddział wojewódzki Funduszu” zastępuje się wyrazem „Fundusz”;",
+     "status": "ok",
+     "target": "art. 32a ust. 16"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 13 lit. a tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "uchyla się lit. b i c,",
+     "status": "ok",
+     "target": "art. 32b ust. 4 pkt 1 lit. b"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 13 lit. a tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "uchyla się lit. b i c,",
+     "status": "ok",
+     "target": "art. 32b ust. 4 pkt 1 lit. c"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 13 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32b ust. 4 pkt 1 lit. e"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 13 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32b ust. 4 pkt 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 14",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 32c w ust. 1 wyrazy „oddziału wojewódzkiego Funduszu” zastępuje się wyrazem „Funduszu”;",
+     "status": "ok",
+     "target": "art. 32c ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 15 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 15 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „oddziału wojewódzkiego Funduszu” zastępuje się wyrazem „Funduszu”;",
+     "status": "ok",
+     "target": "art. 33 ust. 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 4 pkt 16",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 33b w ust. 2 skreśla się zdanie drugie;",
+     "status": "ok",
+     "target": "art. 33b ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42a pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42a pkt 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 18",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 42b w ust. 9 wyrazy „dyrektora oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezesa Funduszu”;",
+     "status": "ok",
+     "target": "art. 42b ust. 9"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 19 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42d ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 4 pkt 19 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42d"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 19 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 we wprowadzeniu do wyliczenia wyrazy „Dyrektor oddziału wojewódzkiego Funduszu określonego zgodnie z ust. 1” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 42d ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 19 lit. d tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42d ust. 4 pkt 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 19 lit. d tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42d ust. 4 pkt 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 19 lit. d tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42d ust. 4 pkt 8"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 4 pkt 19 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 5 po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42d ust. 5"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 19 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 14 w pkt 1 i 2 wyrazy „oddział wojewódzki Funduszu” zastępuje się wyrazem „Fundusz”,",
+     "status": "ok",
+     "target": "art. 42d ust. 14 pkt 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 19 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 14 w pkt 1 i 2 wyrazy „oddział wojewódzki Funduszu” zastępuje się wyrazem „Fundusz”,",
+     "status": "ok",
+     "target": "art. 42d ust. 14 pkt 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 19 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 16 i 17 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42d ust. 16"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 19 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 16 i 17 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42d ust. 17"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 19 lit. h",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 19 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42d ust. 19"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 19 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 21 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42d ust. 21"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 20 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42f ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 4 pkt 20 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42f"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 20 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 we wprowadzeniu do wyliczenia wyrazy „Dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 42f ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 20 lit. d tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42f ust. 4 pkt 1 lit. a"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 20 lit. d tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42f ust. 4 pkt 1 lit. c"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 20 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42f ust. 5 pkt 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 20 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42f ust. 7"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 20 lit. g",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 8 wyrazy „dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”;",
+     "status": "ok",
+     "target": "art. 42f ust. 8"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42h ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42h ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42h ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42h ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 22 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 i 2 we wprowadzeniu do wyliczenia wyrazy „Dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 42i ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 22 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 i 2 we wprowadzeniu do wyliczenia wyrazy „Dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 42i ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 4 pkt 22 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42i"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 22 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3,",
+     "status": "ok",
+     "target": "art. 42i ust. 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 22 lit. d tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42i ust. 5 pkt 1 lit. a"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 22 lit. d tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42i ust. 5 pkt 1 lit. c"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 22 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 9 wyrazy „dyrektor właściwego oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 42i ust. 9"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9a",
+     "ref": "Art. 4 pkt 22 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 9 dodaje się ust. 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42i"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 22 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42i ust. 12"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 4 pkt 23 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42j"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 23 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42j ust. 4 pkt 1 lit. a"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 23 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42j ust. 4 pkt 1 lit. c"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 24",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 47d w ust. 6 wyrazy „właściwemu oddziałowi wojewódzkiemu Funduszu” zastępuje się wyrazami „do Funduszu”;",
+     "status": "ok",
+     "target": "art. 47d ust. 6"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 25",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 47i w ust. 1 wyrazy „dyrektorowi właściwego oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezesowi Funduszu”;",
+     "status": "ok",
+     "target": "art. 47i ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 26 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „dyrektora oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezesa Funduszu”,",
+     "status": "ok",
+     "target": "art. 48d ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 27",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 49 w ust. 7 wyrazy „Dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”;",
+     "status": "ok",
+     "target": "art. 49 ust. 7"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b",
+     "ref": "Art. 4 pkt 28 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 50"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 28 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 15 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 50 ust. 15"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 28 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 16 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 50 ust. 16 pkt 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 28 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 17 i 18 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 50 ust. 17"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 28 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 17 i 18 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 50 ust. 18"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 28 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 22 wyrazy „Dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 50 ust. 22"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 23",
+     "ref": "Art. 4 pkt 28 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 23 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 50"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 29 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 51 ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 29 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2;",
+     "status": "ok",
+     "target": "art. 51 ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 30",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 52 w ust. 1 wyrazy „oddział wojewódzki Funduszu” zastępuje się wyrazem „Fundusz”;",
+     "status": "ok",
+     "target": "art. 52 ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 31 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 wyrazy „właściwego oddziału wojewódzkiego Funduszu” zastępuje się wyrazem „Funduszu”,",
+     "status": "ok",
+     "target": "art. 54 ust. 5"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 31 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 6 wyrazy „właściwemu oddziałowi wojewódzkiemu Funduszu” zastępuje się wyrazem „Funduszowi”;",
+     "status": "ok",
+     "target": "art. 54 ust. 6"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 32 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 59b ust. 2 pkt 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 32 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 59b ust. 2 pkt 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 61s w ust. 2 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61s ust. 2 pkt 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 61v w ust. 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61v ust. 1 pkt 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b",
+     "ref": "Art. 4 pkt 35 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a i 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 61y"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_punct",
+     "message": "„;” → „.”",
+     "ref": "Art. 4 pkt 35 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 w pkt 2 średnik zastępuje się kropką i uchyla się pkt 3,",
+     "status": "ok",
+     "target": "art. 61y ust. 5 pkt 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "brak jednostki pkt 3 (szukano: art. 61y pkt 3)",
+     "ref": "Art. 4 pkt 35 lit. b",
+     "rule": "uchylenie",
+     "source_text": "w ust. 5 w pkt 2 średnik zastępuje się kropką i uchyla się pkt 3,",
+     "status": "conflict",
+     "target": "art. 61y pkt 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 35 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61y ust. 11"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 36 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66 ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 4 pkt 36 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 66"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 75 ust. 1a i 1b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 75 ust. 1a"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 75 ust. 1a i 1b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 75 ust. 1b"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 38",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 84 w ust. 2 wyrazy „właściwy oddział wojewódzki Funduszu” zastępuje się wyrazem „Fundusz”;",
+     "status": "ok",
+     "target": "art. 84 ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 2)",
+     "ref": "Art. 4 pkt 39 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 1 w lit. d tiret drugie otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 95m ust. 3 pkt 1 lit. d tiret 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 2)",
+     "ref": "Art. 4 pkt 39 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 2 w lit. c tiret drugie otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 95m ust. 3 pkt 2 lit. c tiret 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 40 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 95n ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 40 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 i 4 wyrazy „dyrektora oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezesa Funduszu”,",
+     "status": "ok",
+     "target": "art. 95n ust. 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 40 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 i 4 wyrazy „dyrektora oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezesa Funduszu”,",
+     "status": "ok",
+     "target": "art. 95n ust. 4"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 40 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 wyrazy „Dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 95n ust. 7"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 40 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 8 wyrazy „Prezesa Funduszu” zastępuje się wyrazami „ministra właściwego do spraw zdrowia”,",
+     "status": "ok",
+     "target": "art. 95n ust. 8"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 40 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 95n ust. 10"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 40 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 95n ust. 11"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 40 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 95n ust. 12"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 40 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10-13 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 95n ust. 13"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 40 lit. h",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 14 w części wspólnej wyrazy „dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”;",
+     "status": "ok",
+     "target": "art. 95n ust. 14"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 41 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 4c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 3 pkt 4c"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10, ust. 11, ust. 12, ust. 13, ust. 14",
+     "ref": "Art. 4 pkt 41 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 10-14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 4 pkt 42 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 31a",
+     "ref": "Art. 4 pkt 42 lit. a tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 31 dodaje się pkt 31a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 4 pkt 42 lit. a tiret czwarte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 34 kropkę zastępuje się średnikiem i dodaje się pkt 35-39 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5 pkt 34"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 35, pkt 36, pkt 37, pkt 38, pkt 39",
+     "ref": "Art. 4 pkt 42 lit. a tiret czwarte",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 34 kropkę zastępuje się średnikiem i dodaje się pkt 35-39 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 42 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 102 ust. 7"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a",
+     "ref": "Art. 4 pkt 43 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102a ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 43 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 102a ust. 9"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 43 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 10;",
+     "status": "ok",
+     "target": "art. 102a ust. 10"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "Art. 4 pkt 44",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 103 po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 103"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 103a ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 103a ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 46 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 104 ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 46 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2;",
+     "status": "ok",
+     "target": "art. 104 ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 47",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 105;",
+     "status": "ok",
+     "target": "art. 105"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 48 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 4 pkt 48 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 107 ust. 3 pkt 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 4 pkt 48 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 107 ust. 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 48 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4,",
+     "status": "ok",
+     "target": "art. 107 ust. 4"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 48 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 ust. 5"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 49",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 107g otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107g"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 107h",
+     "ref": "Art. 4 pkt 50",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 107g dodaje się art. 107h w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "Art. 4 pkt 51 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1a dodaje się ust. 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 108"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 51 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2;",
+     "status": "ok",
+     "target": "art. 108 ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 52 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 i 4 wyrazy „Dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 109 ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 52 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 i 4 wyrazy „Dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 109 ust. 4"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 52 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109 ust. 5"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 53",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 109a ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109a ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 54",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 110;",
+     "status": "ok",
+     "target": "art. 110"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4b",
+     "ref": "Art. 4 pkt 55",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 117 w ust. 1 po pkt 4a dodaje się pkt 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 117 ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 4 pkt 56 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 1 w lit. d średnik zastępuje się przecinkiem i dodaje się lit. e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 118 ust. 2 pkt 1 lit. d"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. e",
+     "ref": "Art. 4 pkt 56 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 2 w pkt 1 w lit. d średnik zastępuje się przecinkiem i dodaje się lit. e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 118 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "Art. 4 pkt 56 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 118"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 57",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 131c w ust. 3 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131c ust. 3 pkt 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 58 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 132 ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 4 pkt 58 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 132"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 59 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1a wyrazy „dyrektora właściwego oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezesa Funduszu”,",
+     "status": "ok",
+     "target": "art. 132b ust. 1a"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 4 pkt 59 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 132b"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 132c",
+     "ref": "Art. 4 pkt 60",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 132b dodaje się art. 132c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 61",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 136c ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 136c ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 62 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 5 wyrazy „z planem finansowym oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „z planem finansowym Funduszu”,",
+     "status": "ok",
+     "target": "art. 139 ust. 3 pkt 5"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 62 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 wyrazy „Dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 139 ust. 4"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 62 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 wyrazy „dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”;",
+     "status": "ok",
+     "target": "art. 139 ust. 7"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 63",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 149 w ust. 1 w pkt 8 wyrazy „oddział wojewódzki Funduszu” zastępuje się wyrazem „Fundusz”;",
+     "status": "ok",
+     "target": "art. 149 ust. 1 pkt 8"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 64 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia wyrazy „Dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 150 ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 64 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 150 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 64 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 150 ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 65 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „właściwego oddziału wojewódzkiego Funduszu” zastępuje się wyrazem „Funduszu”,",
+     "status": "ok",
+     "target": "art. 151 ust. 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 65 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 6 wyrazy „dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”;",
+     "status": "ok",
+     "target": "art. 151 ust. 6"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 66",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 153 w ust. 5 wyrazy „właściwego oddziału wojewódzkiego Funduszu” zastępuje się wyrazem „Funduszu”;",
+     "status": "ok",
+     "target": "art. 153 ust. 5"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 67 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „dyrektora oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezesa Funduszu”,",
+     "status": "ok",
+     "target": "art. 154 ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 67 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 154 ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 67 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 154 ust. 4"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 67 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5 i 6,",
+     "status": "ok",
+     "target": "art. 154 ust. 5"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 67 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5 i 6,",
+     "status": "ok",
+     "target": "art. 154 ust. 6"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 67 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 154 ust. 6a"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 67 lit. g",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 wyrazy „dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 154 ust. 7"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 67 lit. h",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 8;",
+     "status": "ok",
+     "target": "art. 154 ust. 8"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 68",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 155 w ust. 5 wyrazy „dyrektora oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezesa Funduszu”;",
+     "status": "ok",
+     "target": "art. 155 ust. 5"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 69 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1b i 1c wyrazy „dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 156 ust. 1b"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 69 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1b i 1c wyrazy „dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”,",
+     "status": "ok",
+     "target": "art. 156 ust. 1c"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 69 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1d,",
+     "status": "ok",
+     "target": "art. 156 ust. 1d"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 69 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1e wyrazy „Dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”;",
+     "status": "ok",
+     "target": "art. 156 ust. 1e"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 70 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 159 ust. 3"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 70 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 wyrazy „właściwego oddziału wojewódzkiego Funduszu” zastępuje się wyrazem „Funduszu”;",
+     "status": "ok",
+     "target": "art. 159 ust. 4"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 71 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „dyrektora oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezesa Funduszu”,",
+     "status": "ok",
+     "target": "art. 159a ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 71 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu”;",
+     "status": "ok",
+     "target": "art. 159a ust. 2"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 72",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 160 i art. 161 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 160"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 72",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 160 i art. 161 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 161"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 73 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 161b ust. 1"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 73 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 wyrazy „dyrektora oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezesa Funduszu”;",
+     "status": "ok",
+     "target": "art. 161b ust. 5"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 74",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 172 wyrazy „dyrektora oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezesa Funduszu”;",
+     "status": "ok",
+     "target": "art. 172"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 75 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 2a"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16a",
+     "ref": "Art. 4 pkt 75 lit. b tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 16 dodaje się pkt 16a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 ust. 4"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 4 pkt 75 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 33 kropkę zastępuje się średnikiem i dodaje się pkt 34 i 35 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 ust. 4 pkt 33"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 34, pkt 35",
+     "ref": "Art. 4 pkt 75 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 33 kropkę zastępuje się średnikiem i dodaje się pkt 34 i 35 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 ust. 4"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "Art. 4 pkt 75 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 76",
+     "rule": "uchylenie",
+     "source_text": "w art. 188a uchyla się pkt 6;",
+     "status": "ok",
+     "target": "art. 188a pkt 6"
+    },
+    {
+     "effective": "2020-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 77",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 189 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 189 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 48d",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00 oraz wyrazy \\x002\\x00 zastępuje się wyrazem \\x003\\x00'",
+     "ref": "Art. 4 pkt 26 lit. b",
+     "text": "w ust. 3 wyrazy „Dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu” oraz wyrazy „oddziału wojewódzkiego Funduszu” zastępuje się wyrazem „Funduszu”,"
+    },
+    {
+     "context": "art. 48d",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00 oraz wyrazy \\x002\\x00 zastępuje się wyrazem \\x003\\x00'",
+     "ref": "Art. 4 pkt 26 lit. c",
+     "text": "w ust. 4 wyrazy „dyrektora oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezesa Funduszu” oraz wyrazy „oddziałowi wojewódzkiemu Funduszu” zastępuje się wyrazem „Funduszowi”;"
+    },
+    {
+     "context": "art. 95n",
+     "reason": "brak formuły dla: 'i część wspólna otrzymują brzmienie:'",
+     "ref": "Art. 4 pkt 40 lit. c",
+     "text": "w ust. 5 pkt 2 i część wspólna otrzymują brzmienie:"
+    },
+    {
+     "context": "art. 95n",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00 oraz w pkt 2 wyrazy \\x002\\x00 zastępuje się wyrazami \\x003\\x00'",
+     "ref": "Art. 4 pkt 40 lit. f",
+     "text": "w ust. 9 we wprowadzeniu do wyliczenia wyrazy „Prezes Funduszu” zastępuje się wyrazami „minister właściwy do spraw zdrowia” oraz w pkt 2 wyrazy „dyrektora oddziału Funduszu” zastępuje się wyrazami „Prezesa Funduszu”,"
+    },
+    {
+     "context": "art. 102 ust. 5",
+     "reason": "brak formuły dla: 'uchyla się pkt 15, 24a i 28, - pkt 31 otrzymuje brzmienie:'",
+     "ref": "Art. 4 pkt 42 lit. a tiret drugie",
+     "text": "uchyla się pkt 15, 24a i 28, - pkt 31 otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 154",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00 oraz wyrazy \\x002\\x00 zastępuje się wyrazem \\x003\\x00'",
+     "ref": "Art. 4 pkt 67 lit. c",
+     "text": "w ust. 3 wyrazy „dyrektor oddziału wojewódzkiego Funduszu” zastępuje się wyrazami „Prezes Funduszu” oraz wyrazy „właściwego oddziału wojewódzkiego Funduszu” zastępuje się wyrazem „Funduszu”,"
+    }
+   ]
+  },
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 11",
+     "rule": "uchylenie",
+     "source_text": "w art. 45a w pkt 9 uchyla się lit. a.",
+     "status": "ok",
+     "target": "art. 45a pkt 9 lit. a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/1493",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

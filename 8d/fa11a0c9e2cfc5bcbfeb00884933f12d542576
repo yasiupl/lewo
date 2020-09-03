@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-09-04",
+     "kind": "insert_unit",
+     "message": "dodano pkt 15a",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 299 w § 3 po pkt 15 dodaje się pkt 15a w brzmieniu: „15a) organom Państwowej Inspekcji Pracy - w zakresie niezbędnym do realizacji jej zadań ustawowych, o których mowa w art. 10 ust. 1 pkt 1, 3, 4, 9a, 14, 14b, 15, 15b-15d ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2019 r. poz. 1251);”.",
+     "status": "ok",
+     "target": "art. 299 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/1423",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

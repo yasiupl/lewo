@@ -1,0 +1,83 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 5,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2020/695",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-09-19",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 9a (szukano: ust. 9a)",
+     "ref": "Art. 14 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9a-9c otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "ust. 9a"
+    },
+    {
+     "effective": "2020-09-19",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 9b (szukano: ust. 9b)",
+     "ref": "Art. 14 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9a-9c otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "ust. 9b"
+    },
+    {
+     "effective": "2020-09-19",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 9c (szukano: ust. 9c)",
+     "ref": "Art. 14 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9a-9c otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "ust. 9c"
+    },
+    {
+     "effective": "2020-09-19",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 10 (szukano: ust. 10)",
+     "ref": "Art. 14 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "ust. 10"
+    },
+    {
+     "effective": "2020-09-19",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 11a (szukano: ust. 11a)",
+     "ref": "Art. 14 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11a otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "ust. 11a"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku w części I w kolumnie 2:'",
+     "ref": "Art. 14",
+     "text": "w załączniku w części I w kolumnie 2:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2020/471",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

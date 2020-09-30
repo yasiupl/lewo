@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1325 (bran_III-chpt_11-arti_82-para_1b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 82 § 1b"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1325 (bran_III-chpt_11-arti_82-para_2d)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 82 § 2d"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2020/1325",
+ "kind": "future",
+ "parser": "0.2.0"
+}

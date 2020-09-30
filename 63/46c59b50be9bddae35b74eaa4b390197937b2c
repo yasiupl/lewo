@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/505 (bran_II-arti_35-pass_3-pint_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 35 ust. 3 pkt 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "jednostka dodana w t.j. DU/2020/505 (bran_II-arti_35-pass_3-pint_1-lett_e)",
+     "rule": "brzmienie_odroczone",
+     "status": "skip",
+     "target": "art. 35 ust. 3 pkt 1"
+    }
+   ],
+   "skip": 1,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2020/505",
+ "kind": "future",
+ "parser": "0.2.0"
+}

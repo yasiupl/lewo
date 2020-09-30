@@ -1,0 +1,75 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 21 w ust. 1 uchyla się pkt 129b.",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 129b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 w ust. 1 pkt 60 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 60"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-10-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "Art. 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 w pkt 8 na końcu kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się średnikiem'",
+     "ref": "Art. 6",
+     "text": "w art. 2 w ust. 1 w pkt 8 na końcu kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2020/1565",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2020-10-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 31b",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 66 w ust. 1 po pkt 31a dodaje się pkt 31b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 66 ust. 1"
+    },
+    {
+     "effective": "2020-10-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 73 pkt 14 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 73 pkt 14"
+    },
+    {
+     "effective": "2020-10-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 75 ust. 14 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 ust. 14"
+    },
+    {
+     "effective": "2020-10-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 81 w ust. 8 pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81 ust. 8 pkt 9"
+    },
+    {
+     "effective": "2020-10-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 86 w ust. 1 pkt 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86 ust. 1 pkt 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/1578",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

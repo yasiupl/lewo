@@ -1,0 +1,105 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 8,
+   "patched_by": [
+    {
+     "eli": "DU/2020/288",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-10-30",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 1 pkt 49 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80 § 1"
+    },
+    {
+     "effective": "2020-10-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 49 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80 § 2"
+    },
+    {
+     "effective": "2020-10-30",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 49 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 80"
+    },
+    {
+     "effective": "2020-10-30",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 50 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 81"
+    },
+    {
+     "effective": "2020-10-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 50 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81 § 8"
+    },
+    {
+     "effective": "2020-10-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 51",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 86b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86b"
+    },
+    {
+     "effective": "2020-10-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 52",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 87 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87"
+    },
+    {
+     "effective": "2020-10-30",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 89",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 165 dodaje się § 5 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 165"
+    }
+   ],
+   "skip": 3,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2070",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

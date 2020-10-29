@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 1,
+   "ops": 3,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1575 (part_TRZECIA-titl_I-titl_II-bran_III-arti_890-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 890 § 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (§ 1[1]) ≠ cel (§ 1)",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1575 (part_TRZECIA-titl_I-titl_II-bran_III-arti_890-para_1_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 890 § 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (art. 893[4]) ≠ cel (art. 893)",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1575 (part_TRZECIA-titl_I-titl_II-bran_III-arti_893_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 893"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2020/1575",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,81 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1427 (bran_II-chpt_4-arti_80-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 80 § 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1427 (bran_II-chpt_4-arti_80-para_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 80 § 2"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "jednostka dodana w t.j. DU/2020/1427 (bran_II-chpt_4-arti_80-para_2a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 80"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "jednostka dodana w t.j. DU/2020/1427 (bran_II-chpt_4-arti_81-para_3a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 81"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1427 (bran_II-chpt_4-arti_81-para_8)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 81 § 8"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1427 (bran_II-chpt_4-arti_86b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 86b"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1427 (bran_II-chpt_4-arti_87)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 87"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "jednostka dodana w t.j. DU/2020/1427 (bran_IV-chpt_2-arti_165-para_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 165"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2020/1427",
+ "kind": "future",
+ "parser": "0.2.0"
+}

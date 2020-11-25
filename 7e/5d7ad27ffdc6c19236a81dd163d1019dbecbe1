@@ -1,0 +1,435 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 24,
+   "ops": 25,
+   "results": [
+    {
+     "effective": "2020-11-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a",
+     "ref": "Art. 34 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 31lc ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31lc ust. 3"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 34 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 3a,",
+     "status": "ok",
+     "target": "art. 31n pkt 3a"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3c, pkt 3d",
+     "ref": "Art. 34 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3b dodaje się pkt 3c i 3d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31n"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1c, pkt 1d",
+     "ref": "Art. 34 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1b dodaje się pkt 1c i 1d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31o ust. 2"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34 pkt 4 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31o ust. 2 pkt 5 lit. a"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 34 pkt 4 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. h kropkę zastępuje się przecinkiem i dodaje się lit. i oraz j w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31o ust. 2 pkt 5 lit. h"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "insert_unit",
+     "message": "polecenie: ['lit. i oraz j'], treść: ['lit. i', 'lit. j']",
+     "ref": "Art. 34 pkt 4 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w lit. h kropkę zastępuje się przecinkiem i dodaje się lit. i oraz j w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 31o ust. 2 pkt 5"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 31s w ust. 6 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31s ust. 6 pkt 5"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 47d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47d"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 34 pkt 7",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 47e;",
+     "status": "ok",
+     "target": "art. 47e"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 47f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47f"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 34 pkt 9",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 47g i art. 47h;",
+     "status": "ok",
+     "target": "art. 47g"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 34 pkt 9",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 47g i art. 47h;",
+     "status": "ok",
+     "target": "art. 47h"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 47i otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47i"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 34 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 95e w ust. 7 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 95e ust. 7"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2f, pkt 2g",
+     "ref": "Art. 34 pkt 12 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2e dodaje się pkt 2f i 2g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 34 pkt 12 lit. a tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 3b,",
+     "status": "ok",
+     "target": "art. 97 ust. 3 pkt 3b"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34 pkt 12 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 8a"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8c",
+     "ref": "Art. 34 pkt 12 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8b dodaje się ust. 8c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 w ust. 1 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 34 pkt 14",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 117 w ust. 1 w pkt 4 wyrazy „art. 97 ust. 3 pkt 2a, 3 i 3b” zastępuje się wyrazami „art. 97 ust. 3 pkt 2a i 3”;",
+     "status": "ok",
+     "target": "art. 117 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 124 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 124 ust. 4"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 131c w ust. 3 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131c ust. 3 pkt 3"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1c",
+     "ref": "Art. 34 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 136 w ust. 2 po pkt 1b dodaje się pkt 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 136 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 15,
+   "ops": 15,
+   "results": [
+    {
+     "effective": "2020-11-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 24a, pkt 24b",
+     "ref": "Art. 36 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 po pkt 24 dodaje się pkt 24a i 24b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 36 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 ust. 6a"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6b",
+     "ref": "Art. 36 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6a dodaje się ust. 6b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 36 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 2"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a, pkt 1b",
+     "ref": "Art. 36 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 1 dodaje się pkt 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24 ust. 1"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 36 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24 ust. 7 pkt 2"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "insert_unit",
+     "message": "dodano art. 25a, art. 25b, art. 25c",
+     "ref": "Art. 36 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 25 dodaje się art. 25a-25c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 36 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31 ust. 4"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "Art. 36 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 36 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 32 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 1"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 36 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 1"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 36 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 4"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 36 pkt 8 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 5 pkt 1"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 36 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 36 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 36"
+    },
+    {
+     "effective": "2020-11-26",
+     "kind": "insert_unit",
+     "message": "dodano art. 37a",
+     "ref": "Art. 36 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 37 dodaje się art. 37a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się art. 40a w brzmieniu: Rozdział 8 | Przepisy dostosowujące i przejściowe oraz przepis końcowy'",
+     "ref": "Art. 36 pkt 11",
+     "text": "po art. 40 dodaje się art. 40a w brzmieniu: Rozdział 8 | Przepisy dostosowujące i przejściowe oraz przepis końcowy"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2020/1875",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

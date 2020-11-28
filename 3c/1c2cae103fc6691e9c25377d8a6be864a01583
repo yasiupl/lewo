@@ -1,0 +1,133 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2113",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 § 1"
+    },
+    {
+     "effective": "2020-11-29",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 116"
+    },
+    {
+     "effective": "2020-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2113",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2020-11-29",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 12 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 61a"
+    },
+    {
+     "effective": "2020-11-29",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 12 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 61a"
+    },
+    {
+     "effective": "2020-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61s ust. 2 pkt 3"
+    },
+    {
+     "effective": "2020-11-29",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5, ust. 6, ust. 7",
+     "ref": "Art. 12 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 5-7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 61s"
+    },
+    {
+     "effective": "2020-11-29",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 12 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 61w w ust. 1 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61w ust. 1"
+    },
+    {
+     "effective": "2020-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 61x otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61x"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/2112",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

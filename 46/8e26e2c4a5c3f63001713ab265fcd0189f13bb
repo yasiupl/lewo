@@ -1,0 +1,49 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 4,
+   "ok": 0,
+   "ops": 4,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['§ 1'], treść: ['§ 1[1]']",
+     "ref": "jednostka dodana w t.j. DU/2020/1575 (part_PIERWSZA-book_PIERWSZA-titl_VI-bran_I-chpt_2-arti_131-para_1_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 131"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 755'], treść: ['art. 755[2]']; numeracja poza porządkiem",
+     "ref": "jednostka dodana w t.j. DU/2020/1575 (part_DRUGA-titl_III-arti_755_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 755'], treść: ['art. 755[3]']; numeracja poza porządkiem",
+     "ref": "jednostka dodana w t.j. DU/2020/1575 (part_DRUGA-titl_III-arti_755_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 755'], treść: ['art. 755[4]']; numeracja poza porządkiem",
+     "ref": "jednostka dodana w t.j. DU/2020/1575 (part_DRUGA-titl_III-arti_755_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2020/1575",
+ "kind": "future",
+ "parser": "0.2.0"
+}

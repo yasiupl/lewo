@@ -1,0 +1,59 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-12-01",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 5 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a i 6b w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części III wprowadza się następujące zmiany:'",
+     "ref": "Art. 5",
+     "text": "w załączniku do ustawy w części III wprowadza się następujące zmiany:"
+    },
+    {
+     "context": "ust. 6",
+     "reason": "brak formuły dla: 'w kolumnie \\x000\\x00 wyrazy \\x001\\x00 zastępuje się wyrazami \\x002\\x00'",
+     "ref": "Art. 5 pkt 1 lit. a",
+     "text": "w pkt 1 w kolumnie „Stawka” wyrazy „35 euro” zastępuje się wyrazami „40 euro”,"
+    },
+    {
+     "context": "ust. 6",
+     "reason": "brak formuły dla: 'w kolumnie \\x000\\x00 wyrazy \\x001\\x00 zastępuje się wyrazami \\x002\\x00'",
+     "ref": "Art. 5 pkt 1 lit. b",
+     "text": "w pkt 2 w kolumnie „Stawka” wyrazy „60 euro” zastępuje się wyrazami „80 euro”,"
+    },
+    {
+     "context": "ust. 6",
+     "reason": "brak formuły dla: 'w kolumnie \\x000\\x00 pkt 4 i 5 otrzymują brzmienie:'",
+     "ref": "Art. 5 pkt 1 lit. c",
+     "text": "w kolumnie „Zwolnienia” pkt 4 i 5 otrzymują brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w kolumnie \\x000\\x00 skreśla się wyrazy \\x001\\x00'",
+     "ref": "Art. 5 pkt 3",
+     "text": "w ust. 7 w kolumnie „Zwolnienia” skreśla się wyrazy „(Dz. Urz. UE L 243 z 15.09.2009, str. 1, z późn. zm.)”."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2020/2023",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

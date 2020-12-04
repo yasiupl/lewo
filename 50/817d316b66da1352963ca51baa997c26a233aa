@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2020-12-05",
+     "kind": "delete_text",
+     "message": "skreślono zdanie trzecie",
+     "ref": "Art. 2",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 29 w § 3 skreśla się zdanie drugie i trzecie.",
+     "status": "ok",
+     "target": "art. 29 § 3"
+    },
+    {
+     "effective": "2020-12-05",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 2",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 29 w § 3 skreśla się zdanie drugie i trzecie.",
+     "status": "ok",
+     "target": "art. 29 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2020-12-05",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 43 uchyla się § 3.",
+     "status": "ok",
+     "target": "art. 43 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/1517",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

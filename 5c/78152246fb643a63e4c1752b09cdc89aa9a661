@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2020-12-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42i ust. 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42i ust. 2a"
+    },
+    {
+     "effective": "2020-12-24",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 42j w ust. 3 wyrazy „stopień naukowy doktora habilitowanego nauk medycznych” zastępuje się wyrazami „stopień naukowy doktora habilitowanego nauk medycznych albo doktora nauk medycznych”;",
+     "status": "ok",
+     "target": "art. 42j ust. 3"
+    },
+    {
+     "effective": "2020-12-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 61y ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61y ust. 6"
+    },
+    {
+     "effective": "2020-12-24",
+     "kind": "insert_unit",
+     "message": "dodano pkt 27a",
+     "ref": "Art. 1 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 102 w ust. 5 po pkt 27 dodaje się pkt 27a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/2345",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

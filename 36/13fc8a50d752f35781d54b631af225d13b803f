@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 2× – wiele wystąpień, sprawdź zakres",
+     "ref": "Art. 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 5a pkt 18a i 18c oraz w art. 21 w ust. 1 w pkt 133 wyrazy „o wspieraniu termomodernizacji i remontów” zastępuje się wyrazami „o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków”.",
+     "status": "fuzzy",
+     "target": "art. 5a pkt 18a"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 5a pkt 18a i 18c oraz w art. 21 w ust. 1 w pkt 133 wyrazy „o wspieraniu termomodernizacji i remontów” zastępuje się wyrazami „o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków”.",
+     "status": "ok",
+     "target": "art. 5a pkt 18c"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 5a pkt 18a i 18c oraz w art. 21 w ust. 1 w pkt 133 wyrazy „o wspieraniu termomodernizacji i remontów” zastępuje się wyrazami „o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków”.",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 133"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/2127",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

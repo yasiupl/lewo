@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2123",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 4 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. a po wyrazie „posiada” dodaje się wyrazy „, bezpośrednio lub pośrednio,”,",
+     "status": "ok",
+     "target": "art. 30f ust. 2 pkt 4 lit. a"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 4 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. c po wyrazie „posiada” dodaje się wyrazy „, bezpośrednio lub pośrednio,”;",
+     "status": "ok",
+     "target": "art. 30f ust. 2 pkt 4 lit. c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/1106",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

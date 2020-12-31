@@ -1,0 +1,241 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2123",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5a pkt 24 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5a pkt 24"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22a w ust. 2 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22a ust. 2 pkt 4"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 30ca w ust. 8 po wyrazach „Do ustalenia dochodów” dodaje się wyrazy „(strat)”;",
+     "status": "ok",
+     "target": "art. 30ca ust. 8"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 44 w ust. 17 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 17"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 2,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2123",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15cb dodaje się ust. 10 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 15cb"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16a w ust. 2 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16a ust. 2 pkt 4"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 2×",
+     "ref": "Art. 2 pkt 5 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 we wprowadzeniu do wyliczenia po wyrazach „dochód (strata)” dodaje się wyrazy „ustalony zgodnie z art. 7 ust. 2”,",
+     "status": "fuzzy",
+     "target": "art. 24d ust. 7"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 2 pkt 5 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 8 po wyrazach „Do ustalenia dochodów” dodaje się wyrazy „(strat)”.",
+     "status": "ok",
+     "target": "art. 24d ust. 8"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 9,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 10,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2123",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 4 w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 12 (szukano: pkt 12 lit. a)",
+     "ref": "Art. 3 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 12 lit. a i b otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "pkt 12 lit. a"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 12 (szukano: pkt 12 lit. b)",
+     "ref": "Art. 3 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 12 lit. a i b otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "pkt 12 lit. b"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 15 (szukano: pkt 15 lit. c)",
+     "ref": "Art. 3 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 15 lit. c otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "pkt 15 lit. c"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 16 (szukano: pkt 16)",
+     "ref": "Art. 3 pkt 6 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 16 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "pkt 16"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 28 (szukano: pkt 28)",
+     "ref": "Art. 3 pkt 6 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 28 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "pkt 28"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 29 (szukano: pkt 29 lit. a)",
+     "ref": "Art. 3 pkt 6 lit. e tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "pkt 29 lit. a"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 29 (szukano: pkt 29 lit. g)",
+     "ref": "Art. 3 pkt 6 lit. e tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. g i h otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "pkt 29 lit. g"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 29 (szukano: pkt 29 lit. h)",
+     "ref": "Art. 3 pkt 6 lit. e tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. g i h otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "pkt 29 lit. h"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 38 (szukano: pkt 38)",
+     "ref": "Art. 3 pkt 6 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 38 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "pkt 38"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/1065",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2020/2123",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 16n, art. 16o, art. 16p, art. 16q, art. 16r, art. 16s, art. 16t",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 3 dodaje się rozdział 3a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. a po wyrazie „posiada” dodaje się wyrazy „, bezpośrednio lub pośrednio,”,",
+     "status": "ok",
+     "target": "art. 24a ust. 2 pkt 4 lit. a"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. b po wyrazach „posiadającą w podatniku” dodaje się wyrazy „, bezpośrednio lub pośrednio,”,",
+     "status": "ok",
+     "target": "art. 24a ust. 2 pkt 4 lit. b"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. c po wyrazie „posiada” dodaje się wyrazy „, bezpośrednio lub pośrednio,”.",
+     "status": "ok",
+     "target": "art. 24a ust. 2 pkt 4 lit. c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/1106",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

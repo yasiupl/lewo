@@ -1,0 +1,406 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 19",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 30a dodaje się ust. 19 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30a"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4ab",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 41 po ust. 4aa dodaje się ust. 4ab w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 23,
+   "ops": 23,
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7, ust. 8",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 7 dodaje się ust. 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 7aa",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 7a dodaje się art. 7aa w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 4e"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 5a"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6b, pkt 6c, pkt 6d",
+     "ref": "Art. 1 pkt 4 lit. a tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 6a dodaje się pkt 6b-6d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 1"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 4 lit. a tiret czwarte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 11"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12",
+     "ref": "Art. 1 pkt 4 lit. a tiret czwarte",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 11 kropkę zastępuje się średnikiem i dodaje się pkt 12 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 1"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1aa, ust. 1ab",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1a dodaje się ust. 1aa i 1ab w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3aa w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 3aa pkt 2"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3aa w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 3aa"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 4 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 w pkt 27 kropkę zastępuje się średnikiem i dodaje się pkt 28 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 27"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 28",
+     "ref": "Art. 1 pkt 4 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 4 w pkt 27 kropkę zastępuje się średnikiem i dodaje się pkt 28 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1ab w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15 ust. 1ab pkt 2"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1ab w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15 ust. 1ab"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1hb, ust. 1hc, ust. 1hd, ust. 1he",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1ha dodaje się ust. 1hb-1he w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1ze",
+     "ref": "Art. 1 pkt 5 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1zd dodaje się ust. 1ze w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 48a, pkt 48b, pkt 48c",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16 w ust. 1 po pkt 48 dodaje się pkt 48a-48c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 22",
+     "ref": "Art. 1 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16g dodaje się ust. 22 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16g"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3e",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16h po ust. 3d dodaje się ust. 3e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16h"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 18aa",
+     "ref": "Art. 1 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 18a dodaje się art. 18aa w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 28c, art. 28d, art. 28e, art. 28f, art. 28g, art. 28h, art. 28i, art. 28j, art. 28k, art. 28l, art. 28m, art. 28n, art. 28o, art. 28p, art. 28q, art. 28r, art. 28s, art. 28t",
+     "ref": "Art. 1 pkt 10",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 6a dodaje się rozdział 6b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 70 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 70a w § 1 i 1a, w art. 70c oraz w art. 70e w § 1 wyrazy „art. 70 § 1” zastępuje się wyrazami „art. 70 § 1 i 1a”;",
+     "status": "ok",
+     "target": "art. 70a § 1"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 70a w § 1 i 1a, w art. 70c oraz w art. 70e w § 1 wyrazy „art. 70 § 1” zastępuje się wyrazami „art. 70 § 1 i 1a”;",
+     "status": "ok",
+     "target": "art. 70a § 1a"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 70a w § 1 i 1a, w art. 70c oraz w art. 70e w § 1 wyrazy „art. 70 § 1” zastępuje się wyrazami „art. 70 § 1 i 1a”;",
+     "status": "ok",
+     "target": "art. 70c"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 70a w § 1 i 1a, w art. 70c oraz w art. 70e w § 1 wyrazy „art. 70 § 1” zastępuje się wyrazami „art. 70 § 1 i 1a”;",
+     "status": "ok",
+     "target": "art. 70e"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5a",
+     "ref": "Art. 4 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 86a po § 5 dodaje się § 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 86a"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 4 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 119zr w § 2 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119zr § 2 pkt 5"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 4 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 119zr w § 2 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 119zr § 2"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 4 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 272 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 272 pkt 6"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 4 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 272 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 272"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku nr 1 do ustawy w części \\x000\\x00 w ust. 1 po pkt 17 dodaje się pkt 17a w brzmieniu:'",
+     "ref": "Art. 3",
+     "text": "w załączniku nr 1 do ustawy w części „Dodatkowe informacje i objaśnienia” w ust. 1 po pkt 17 dodaje się pkt 17a w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się art. 56e w brzmieniu: Art. 6. 1. Podatnicy podatku dochodowego od osób prawnych, których rok podatkowy jest inny niż rok kalendarzowy i rozpoczął się przed dniem 1 stycznia 2021 r., a zakończy się po dniu 31 grudnia 2020 r., stosują do końca przyjętego przez siebie roku podatkowego przepisy ustawy zmienianej w art. 1, w brzmieniu dotychczasowym. 2. Wybór opodatkowania ryczałtem od dochodów spółek kapitałowych zgodnie z przepisami rozdziału 6b ustawy zmienianej w art. 1 może zostać dokonany począwszy od roku podatkowego rozpoczynającego się po dniu 31 grudnia 2020 r'",
+     "ref": "Art. 5",
+     "text": "po art. 56d dodaje się art. 56e w brzmieniu: Art. 6. 1. Podatnicy podatku dochodowego od osób prawnych, których rok podatkowy jest inny niż rok kalendarzowy i rozpoczął się przed dniem 1 stycznia 2021 r., a zakończy się po dniu 31 grudnia 2020 r., stosują do końca przyjętego przez siebie roku podatkowego przepisy ustawy zmienianej w art. 1, w brzmieniu dotychczasowym. 2. Wybór opodatkowania ryczałtem od dochodów spółek kapitałowych zgodnie z przepisami rozdziału 6b ustawy zmienianej w art. 1 może zostać dokonany począwszy od roku podatkowego rozpoczynającego się po dniu 31 grudnia 2020 r."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2020/2122",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1398 (bran_I-chpt_2-arti_9b-pass_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 9b ust. 4"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "jednostka dodana w t.j. DU/2020/1398 (bran_II-chpt_2a-arti_42d-pass_4a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 42d"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1398 (bran_II-chpt_4-arti_48b-pass_6)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 48b ust. 6"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1398 (bran_V-chpt_1-arti_97-pass_3-pint_2d)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 97 ust. 3 pkt 2d"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1398 (bran_V-chpt_1-arti_102-pass_5a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 102 ust. 5a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1398 (bran_VI-arti_138)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 138"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2020/1398",
+ "kind": "future",
+ "parser": "0.2.0"
+}

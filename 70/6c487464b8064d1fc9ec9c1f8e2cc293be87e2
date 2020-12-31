@@ -1,0 +1,141 @@
+{
+ "acts": {
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 11,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2021/1104",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2021/2459",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 20a",
+     "ref": "Art. 10 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 po pkt 20 dodaje się pkt 20a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38 ust. 4a"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4c, ust. 4d",
+     "ref": "Art. 10 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4b dodaje się ust. 4c i 4d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 38"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6c i 6d otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 38 ust. 6c"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6c i 6d otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 38 ust. 6d"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 2 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38 ust. 7"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a, ust. 6b",
+     "ref": "Art. 10 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a i 6b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 38c"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38c ust. 7"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38d ust. 12"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 12a",
+     "ref": "Art. 10 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 12 dodaje się ust. 12a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 38d"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 10 pkt 4 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 14.",
+     "status": "ok",
+     "target": "art. 38d ust. 14"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/2401",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2b, ust. 2c, ust. 2d, ust. 2e, ust. 2f, ust. 2g",
+     "ref": "Art. 4 pkt 32 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2a dodaje się ust. 2b-2g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 59b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/1493",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

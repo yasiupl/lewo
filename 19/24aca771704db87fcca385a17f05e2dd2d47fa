@@ -1,0 +1,155 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/2275",
+     "failed": [
+      "Art. 4 pkt 3 lit. c: replace_unit art. 76 pkt 3 lit. a tiret 5"
+     ],
+     "ok": 6,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „ustawy z dnia 29 stycznia 2004 r. - Prawo zamówień publicznych (Dz. U. z 2018 r. poz. 1986 i 2215 oraz z 2019 r. poz. 53 i 730)” w art. 23z pkt 5",
+     "ref": "Art. 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 23z w pkt 5 wyrazy „ustawy z dnia 29 stycznia 2004 r. - Prawo zamówień publicznych (Dz. U. z 2018 r. poz. 1986 i 2215 oraz z 2019 r. poz. 53 i 730)” zastępuje się wyrazami „ustawy z dnia 11 września 2019 r. - Prawo zamówień publicznych (Dz. U. poz. 2019)”.",
+     "status": "conflict",
+     "target": "art. 23z pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/2275",
+     "failed": [
+      "Art. 4 pkt 3 lit. c: replace_unit art. 76 pkt 3 lit. a tiret 5"
+     ],
+     "ok": 6,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „ustawy z dnia 29 stycznia 2004 r. - Prawo zamówień publicznych (Dz. U. z 2018 r. poz. 1986 i 2215 oraz z 2019 r. poz. 53)” w art. 11n pkt 6",
+     "ref": "Art. 15",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 11n w pkt 6 wyrazy „ustawy z dnia 29 stycznia 2004 r. - Prawo zamówień publicznych (Dz. U. z 2018 r. poz. 1986 i 2215 oraz z 2019 r. poz. 53)” zastępuje się wyrazami „ustawy z dnia 11 września 2019 r. - Prawo zamówień publicznych (Dz. U. poz. 2019)”.",
+     "status": "conflict",
+     "target": "art. 11n pkt 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/2275",
+     "failed": [
+      "Art. 4 pkt 3 lit. c: replace_unit art. 76 pkt 3 lit. a tiret 5"
+     ],
+     "ok": 6,
+     "ops": 7
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „o zamówieniach publicznych” w art. 9b ust. 4 (zdanie drugim)",
+     "ref": "Art. 37 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 9b w ust. 4 w zdaniu drugim wyrazy „o zamówieniach publicznych” zastępuje się wyrazami „ustawy z dnia 11 września 2019 r. - Prawo zamówień publicznych (Dz. U. poz. 2019)”;",
+     "status": "conflict",
+     "target": "art. 9b ust. 4"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 37 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 48b w ust. 6, w art. 97 w ust. 3 w pkt 2d oraz w art. 138 wyrazy „o zamówieniach publicznych” zastępuje się wyrazami „ustawy z dnia 11 września 2019 r. - Prawo zamówień publicznych”;",
+     "status": "skip",
+     "target": "art. 48b ust. 6"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 37 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 48b w ust. 6, w art. 97 w ust. 3 w pkt 2d oraz w art. 138 wyrazy „o zamówieniach publicznych” zastępuje się wyrazami „ustawy z dnia 11 września 2019 r. - Prawo zamówień publicznych”;",
+     "status": "skip",
+     "target": "art. 97 ust. 3 pkt 2d"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 37 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 48b w ust. 6, w art. 97 w ust. 3 w pkt 2d oraz w art. 138 wyrazy „o zamówieniach publicznych” zastępuje się wyrazami „ustawy z dnia 11 września 2019 r. - Prawo zamówień publicznych”;",
+     "status": "skip",
+     "target": "art. 138"
+    },
+    {
+     "effective": "2021-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 37 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 102 w ust. 5a wyrazy „art. 180-198g ustawy z dnia 29 stycznia 2004 r. - Prawo zamówień publicznych (Dz. U. z 2018 r. poz. 1986 i 2215 oraz z 2019 r. poz. 53 i 730)” zastępuje się wyrazami „art. 506-590 ustawy z dnia 11 września 2019 r. - Prawo zamówień publicznych”.",
+     "status": "skip",
+     "target": "art. 102 ust. 5a"
+    }
+   ],
+   "skip": 4,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/2020",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-01-19",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 10 dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-01-19",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 17 w ust. 1 w pkt 44 po wyrazach „wspólnot mieszkaniowych,” dodaje się wyrazy „społecznych inicjatyw mieszkaniowych,”.",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 44"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/11",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

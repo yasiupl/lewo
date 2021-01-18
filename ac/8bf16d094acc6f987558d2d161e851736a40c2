@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 0,
+     "refs": [
+      "Art. 6"
+     ],
+     "target": "ustawie z dnia 22 listopada 2018 r. o zmianie ustawy - Prawo oświatowe, ustawy o systemie oświaty oraz niektórych innych ustaw (Dz. U. poz. 2245 i 2432 oraz z 2019 r. poz. 534, 1287 i 2248)"
+    }
+   ],
+   "ok": 8,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2021-01-19",
+     "kind": "insert_unit",
+     "message": "dodano art. 28b",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 28a dodaje się art. 28b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-01-19",
+     "kind": "insert_unit",
+     "message": "dodano art. 44a",
+     "ref": "Art. 4 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 44 dodaje się art. 44a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-01-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1b-1e otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53 ust. 1b"
+    },
+    {
+     "effective": "2021-01-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1b-1e otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53 ust. 1c"
+    },
+    {
+     "effective": "2021-01-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1b-1e otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53 ust. 1d"
+    },
+    {
+     "effective": "2021-01-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1b-1e otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 53 ust. 1e"
+    },
+    {
+     "effective": "2021-01-19",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1f;",
+     "status": "ok",
+     "target": "art. 53 ust. 1f"
+    },
+    {
+     "effective": "2021-01-19",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 4 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 173 dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 173"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/4",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

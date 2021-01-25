@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-01-26",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 38c w ust. 7 w zdaniu drugim skreśla się wyrazy „, a kończy z dniem wydania wyrobu medycznego”.",
+     "status": "ok",
+     "target": "art. 38c ust. 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/159",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

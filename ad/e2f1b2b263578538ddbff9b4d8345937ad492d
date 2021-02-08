@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2021-02-09",
+     "kind": "insert_unit",
+     "message": "dodano art. 49b",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 49a dodaje się art. 49b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-02-09",
+     "kind": "insert_unit",
+     "message": "dodano art. 52a",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52 dodaje się art. 52a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/155",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

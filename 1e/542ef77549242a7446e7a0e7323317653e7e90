@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2019/2070",
+     "failed": [
+      "Art. 12 pkt 1 lit. b tiret drugie: replace_punct art. 1 pkt 7 lit. b"
+     ],
+     "ok": 19,
+     "ops": 20
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-02-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 108 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 108 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1553",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

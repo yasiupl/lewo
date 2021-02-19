@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['§ 3'], treść: ['§ 3[1]']",
+     "ref": "jednostka dodana w t.j. DU/2020/1575 (part_TRZECIA-titl_I-titl_II-bran_VIII-chpt_1-arti_1025-para_3_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 1025"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2020/1575",
+ "kind": "future",
+ "parser": "0.2.0"
+}

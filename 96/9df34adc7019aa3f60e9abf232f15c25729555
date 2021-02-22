@@ -1,0 +1,237 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2021/694",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2022/275",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2022/202",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-02-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 51",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 52n w ust. 1 w pkt 2 wyrazy „Agencji Rezerw Materiałowych” zastępuje się wyrazami „Rządowej Agencji Rezerw Strategicznych”.",
+     "status": "ok",
+     "target": "art. 52n ust. 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2021/694",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2022/275",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2022/202",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-02-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 52 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 6 w ust. 1 pkt 15 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 15"
+    },
+    {
+     "effective": "2021-02-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 52 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 38g w ust. 1 w pkt 2 wyrazy „Agencji Rezerw Materiałowych” zastępuje się wyrazami „Rządowej Agencji Rezerw Strategicznych”.",
+     "status": "ok",
+     "target": "art. 38g ust. 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2021/694",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2022/275",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2022/202",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-02-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 55",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 57b w ust. 1 w pkt 2 wyrazy „Agencji Rezerw Materiałowych” zastępuje się wyrazami „Rządowej Agencji Rezerw Strategicznych”.",
+     "status": "ok",
+     "target": "art. 57b ust. 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/11": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2021/694",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2022/275",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2022/202",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-02-23",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „Agencja Rezerw Materiałowych” w art. 19 ust. 5 pkt 2",
+     "ref": "Art. 61",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 19 w ust. 5 w pkt 2, w art. 48 w ust. 10 i w art. 59 w ust. 9 w różnych przypadkach wyrazy „Agencja Rezerw Materiałowych” zastępuje się użytymi w odpowiednich przypadkach wyrazami „Rządowa Agencja Rezerw Strategicznych”.",
+     "status": "conflict",
+     "target": "art. 19 ust. 5 pkt 2"
+    },
+    {
+     "effective": "2021-02-23",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „Agencja Rezerw Materiałowych” w art. 48 ust. 10",
+     "ref": "Art. 61",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 19 w ust. 5 w pkt 2, w art. 48 w ust. 10 i w art. 59 w ust. 9 w różnych przypadkach wyrazy „Agencja Rezerw Materiałowych” zastępuje się użytymi w odpowiednich przypadkach wyrazami „Rządowa Agencja Rezerw Strategicznych”.",
+     "status": "conflict",
+     "target": "art. 48 ust. 10"
+    },
+    {
+     "effective": "2021-02-23",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „Agencja Rezerw Materiałowych” w art. 59 ust. 9",
+     "ref": "Art. 61",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 19 w ust. 5 w pkt 2, w art. 48 w ust. 10 i w art. 59 w ust. 9 w różnych przypadkach wyrazy „Agencja Rezerw Materiałowych” zastępuje się użytymi w odpowiednich przypadkach wyrazami „Rządowa Agencja Rezerw Strategicznych”.",
+     "status": "conflict",
+     "target": "art. 59 ust. 9"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/2259": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2021/694",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2022/275",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2022/202",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-02-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 64",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w ust. 1 w pkt 2 w lit. d wyrazy „Agencja Rezerw Materiałowych” zastępuje się wyrazami „Rządowa Agencja Rezerw Strategicznych”.",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 2 lit. d"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/255",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

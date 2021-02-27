@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 911'], treść: ['§ 2']",
+     "ref": "jednostka dodana w t.j. DU/2020/1575 (part_TRZECIA-titl_I-titl_II-bran_IVa-arti_911_3-para_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2020/1575",
+ "kind": "future",
+ "parser": "0.2.0"
+}

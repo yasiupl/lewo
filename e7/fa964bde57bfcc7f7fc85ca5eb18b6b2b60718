@@ -1,0 +1,144 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 3,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2020/288",
+     "failed": [],
+     "ok": 11,
+     "ops": 11
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/187",
+     "failed": [
+      "Art. 8 pkt 2: repeal_unit art. 23 pkt 4"
+     ],
+     "ok": 1,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/355",
+     "failed": [],
+     "ok": 10,
+     "ops": 10
+    },
+    {
+     "eli": "DU/2021/1090",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 67 § 1"
+    },
+    {
+     "effective": "2021-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 69a § 2"
+    },
+    {
+     "effective": "2021-03-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 69a"
+    },
+    {
+     "effective": "2021-03-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 95a, art. 95b, art. 95c, art. 95d, art. 95e, art. 95f, art. 95g; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 4",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale II w rozdziale 5 po oddziale 3 dodaje się oddział 3a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 164 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 164 § 4"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/2018/723": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w§ 1 pkt 7 otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 2",
+     "text": "w art. 300[33]w§ 1 pkt 7 otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w§ 1 wprowadzenie do wyliczenia otrzymuje brzmienie:'",
+     "ref": "Art. 1 pkt 25",
+     "text": "w art. 402[3]w§ 1 wprowadzenie do wyliczenia otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się tiret ósme w brzmieniu:'",
+     "ref": "Art. 3 pkt 1",
+     "text": "w art. 1a w pkt 12 w lit. a po tiret siódmym dodaje się tiret ósme w brzmieniu:"
+    },
+    {
+     "context": "art. 150 ust. 1 pkt 21",
+     "reason": "brak formuły dla: 'wprowadzanie do wyliczenia otrzymuje brzmienie:'",
+     "ref": "Art. 8 pkt 6 lit. b tiret pierwsze",
+     "text": "wprowadzanie do wyliczenia otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 177",
+     "reason": "brak formuły dla: 'dodaje się ust. 5a-5c w brzmieniu: Art. 15. 1. Moc obowiązująca dokumentów akcji wydanych przez spółkę wygasa z mocy prawa z dniem 1 marca 2021 r. Z tym samym dniem uzyskują moc prawną wpisy w rejestrze akcjonariuszy, a w przypadku spółki niebędącej spółką publiczną w rozumieniu ustawy zmienianej w art. 9 w brzmieniu dotychczasowym, której walne zgromadzenie podjęło uchwałę o zarejestrowaniu jej akcji w depozycie papierów wartościowych w rozumieniu przepisów ustawy zmienianej w art. 9, zapisy jej akcji na rachunkach papierów wartościowych. 2. Dokument akcji zachowuje moc dowodową wyłącznie w zakresie wykazywania przez akcjonariusza wobec spółki, że przysługują mu prawa udziałowe, przez okres pięciu lat od dnia wejścia w życie niniejszej ustawy. 3. Przepisy ust. 1 i 2 stosuje się odpowiednio do warrantów subskrypcyjnych, świadectw użytkowych, świadectw założycielskich i innych tytułów uczestnictwa w dochodach lub podziale majątku spółki. Art. 16. 1. Spółka wzywa akcjonariuszy pięciokrotnie do złożenia dokumentów akcji w spółce oraz udostępnia informację o wezwaniu na stronie internetowej spółki w miejscu wydzielonym na komunikację z akcjonariuszami przez okres nie krótszy niż trzy lata od dnia pierwszego wezwania. Wezwanie następuje w sposób właściwy dla zwoływania walnego zgromadzenia spółki. 2. Wezwania, o których mowa w ust. 1, nie mogą być dokonywane w odstępie dłuższym niż miesiąc ani krótszym niż dwa tygodnie. Pierwszego wezwania dokonuje się do dnia 30 września 2020 r. 3. Złożenie dokumentów akcji w spółce odbywa się za pisemnym pokwitowaniem wydanym akcjonariuszowi'",
+     "ref": "Art. 13 pkt 2 lit. b",
+     "text": "dodaje się ust. 5a-5c w brzmieniu: Art. 15. 1. Moc obowiązująca dokumentów akcji wydanych przez spółkę wygasa z mocy prawa z dniem 1 marca 2021 r. Z tym samym dniem uzyskują moc prawną wpisy w rejestrze akcjonariuszy, a w przypadku spółki niebędącej spółką publiczną w rozumieniu ustawy zmienianej w art. 9 w brzmieniu dotychczasowym, której walne zgromadzenie podjęło uchwałę o zarejestrowaniu jej akcji w depozycie papierów wartościowych w rozumieniu przepisów ustawy zmienianej w art. 9, zapisy jej akcji na rachunkach papierów wartościowych. 2. Dokument akcji zachowuje moc dowodową wyłącznie w zakresie wykazywania przez akcjonariusza wobec spółki, że przysługują mu prawa udziałowe, przez okres pięciu lat od dnia wejścia w życie niniejszej ustawy. 3. Przepisy ust. 1 i 2 stosuje się odpowiednio do warrantów subskrypcyjnych, świadectw użytkowych, świadectw założycielskich i innych tytułów uczestnictwa w dochodach lub podziale majątku spółki. Art. 16. 1. Spółka wzywa akcjonariuszy pięciokrotnie do złożenia dokumentów akcji w spółce oraz udostępnia informację o wezwaniu na stronie internetowej spółki w miejscu wydzielonym na komunikację z akcjonariuszami przez okres nie krótszy niż trzy lata od dnia pierwszego wezwania. Wezwanie następuje w sposób właściwy dla zwoływania walnego zgromadzenia spółki. 2. Wezwania, o których mowa w ust. 1, nie mogą być dokonywane w odstępie dłuższym niż miesiąc ani krótszym niż dwa tygodnie. Pierwszego wezwania dokonuje się do dnia 30 września 2020 r. 3. Złożenie dokumentów akcji w spółce odbywa się za pisemnym pokwitowaniem wydanym akcjonariuszowi."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2019/1798",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

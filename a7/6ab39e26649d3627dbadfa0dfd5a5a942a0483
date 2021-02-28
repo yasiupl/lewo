@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (§ 1) ≠ cel (art. 911)",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1575 (part_TRZECIA-titl_I-titl_II-bran_IVa-arti_911_3-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 911"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 911 (szukano: art. 911)",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1575 (part_TRZECIA-titl_I-titl_II-bran_IVa-arti_911_3-para_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 911"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2020/1575",
+ "kind": "future",
+ "parser": "0.2.0"
+}

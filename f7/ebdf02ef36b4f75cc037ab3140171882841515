@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1427 (bran_I-chpt_1-arti_1a-pint_12-lett_a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 1a pkt 12 lit. a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1427 (bran_II-chpt_1-arti_67-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 67 § 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1427 (bran_II-chpt_1-arti_69a-para_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 69a § 2"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "jednostka dodana w t.j. DU/2020/1427 (bran_II-chpt_1-arti_69a-para_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 69a"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1427 (bran_IV-chpt_2-arti_164-para_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 164 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2020/1427",
+ "kind": "future",
+ "parser": "0.2.0"
+}

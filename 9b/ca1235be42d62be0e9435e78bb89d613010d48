@@ -1,0 +1,127 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/288",
+     "failed": [],
+     "ok": 11,
+     "ops": 11
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/187",
+     "failed": [
+      "Art. 8 pkt 2: repeal_unit art. 23 pkt 4"
+     ],
+     "ok": 1,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/355",
+     "failed": [],
+     "ok": 10,
+     "ops": 10
+    },
+    {
+     "eli": "DU/2021/1090",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 w ust. 1a pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1a pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2020/288",
+     "failed": [],
+     "ok": 11,
+     "ops": 11
+    },
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2020/1086",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/187",
+     "failed": [
+      "Art. 8 pkt 2: repeal_unit art. 23 pkt 4"
+     ],
+     "ok": 1,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/355",
+     "failed": [],
+     "ok": 10,
+     "ops": 10
+    },
+    {
+     "eli": "DU/2021/1090",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-03-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 w ust. 1b pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1b pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1798",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

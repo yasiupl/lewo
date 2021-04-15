@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2021/1559",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-04-16",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 84",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5 w pkt 41 w lit. d średnik zastępuje się przecinkiem i dodaje się lit. e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5 pkt 41 lit. d"
+    },
+    {
+     "effective": "2021-04-16",
+     "kind": "insert_unit",
+     "message": "dodano lit. e",
+     "ref": "Art. 84",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 w pkt 41 w lit. d średnik zastępuje się przecinkiem i dodaje się lit. e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5 pkt 41"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/97",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

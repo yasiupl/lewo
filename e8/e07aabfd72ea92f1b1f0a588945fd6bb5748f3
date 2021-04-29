@@ -1,0 +1,69 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2021/1642",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/2313",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2021/2427",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2023/1598",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-04-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1c, § 1d",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 201 po § 1b dodaje się § 1c i 1d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 201"
+    },
+    {
+     "effective": "2021-04-30",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 4 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 205 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 205"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/694",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

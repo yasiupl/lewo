@@ -1,0 +1,167 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2021/1003",
+     "failed": [
+      "Art. 1 pkt 16: repeal_unit (akt)"
+     ],
+     "ok": 22,
+     "ops": 23
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-06-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 62",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 110 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 110"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 1,
+   "fuzzy": 1,
+   "ok": 9,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2021/1003",
+     "failed": [
+      "Art. 1 pkt 16: repeal_unit (akt)"
+     ],
+     "ok": 22,
+     "ops": 23
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-06-16",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 72",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 165 w ust. 2 wyrazy „na podstawie umowy o pracę z Ministerstwem Spraw Zagranicznych, na zasadach określonych w ustawie z dnia 27 lipca 2001 r. o służbie zagranicznej (Dz. U. z 2020 r. poz. 1854)” zastępuje się wyrazami „na zasadach określonych w ustawie z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. poz. 464 i 1003).”;",
+     "status": "fuzzy",
+     "target": "art. 165 ust. 2"
+    },
+    {
+     "effective": "2021-06-16",
+     "kind": "replace_text",
+     "message": "nie znaleziono nagłówka: Rozdział 9",
+     "ref": "Art. 72 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "tytuł rozdziału 9 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-06-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 72 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 75 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75"
+    },
+    {
+     "effective": "2021-06-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 72 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 77 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 77"
+    },
+    {
+     "effective": "2021-06-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 72 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 85 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 85"
+    },
+    {
+     "effective": "2021-06-16",
+     "kind": "insert_unit",
+     "message": "dodano art. 85a, art. 85b, art. 85c",
+     "ref": "Art. 72 pkt 23",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 85 dodaje się art. 85a-85c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-06-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 72 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 87 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 87"
+    },
+    {
+     "effective": "2021-06-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 72 pkt 25 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 88 ust. 2"
+    },
+    {
+     "effective": "2021-06-16",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4, ust. 5",
+     "ref": "Art. 72 pkt 25 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 88"
+    },
+    {
+     "effective": "2021-06-16",
+     "kind": "insert_unit",
+     "message": "dodano art. 88a",
+     "ref": "Art. 72 pkt 26",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 88 dodaje się art. 88a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-06-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 72 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 90 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 90 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/464",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,122 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2021-06-17",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia po wyrazach „opłat paliwowych” dodaje się wyrazy „oraz opłat dodatkowych”,",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2021-06-17",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2021-06-17",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 1 po wyrazach „opłacie paliwowej” dodaje się wyrazy „, w wezwaniu do wniesienia opłaty dodatkowej”.",
+     "status": "ok",
+     "target": "art. 3a § 2 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-06-17",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 138d po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138d"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 37a",
+     "reason": "brak formuły dla: 'użyte dwukrotnie wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "text": "w ust. 4a użyte dwukrotnie wyrazy „o których mowa w ust. 1a” zastępuje się wyrazami „o których mowa w ust. 1a pkt 2 i 3”,"
+    },
+    {
+     "context": "art. 68 ust. 1 pkt 1",
+     "reason": "brak formuły dla: 'dodaje się tiret czwarte w brzmieniu:'",
+     "ref": "Art. 7 pkt 5 lit. a tiret drugie",
+     "text": "w lit. a dodaje się tiret czwarte w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się ust. 5a w brzmieniu: Art. 11. 1. Od dnia uruchomienia systemu, o którym mowa w art. 13hb ust. 1bb ustawy zmienianej w art. 3, zwanego dalej \\x000\\x00, wskazanego w obwieszczeniu ministra właściwego do spraw finansów publicznych, o którym mowa w art. 9 ust. 4 ustawy zmienianej w art. 10, do dnia 30 listopada 2021 r. Szef Krajowej Administracji Skarbowej umożliwia pojazdom przejazd wyznaczonym pasem ruchu autostrady lub jej odcinka, na której Szef Krajowej Administracji Skarbowej pobiera opłatę za przejazd, w przypadku gdy:'",
+     "ref": "Art. 10 pkt 2",
+     "text": "w art. 12 po ust. 5 dodaje się ust. 5a w brzmieniu: Art. 11. 1. Od dnia uruchomienia systemu, o którym mowa w art. 13hb ust. 1bb ustawy zmienianej w art. 3, zwanego dalej „Systemem Poboru Opłaty Elektronicznej KAS”, wskazanego w obwieszczeniu ministra właściwego do spraw finansów publicznych, o którym mowa w art. 9 ust. 4 ustawy zmienianej w art. 10, do dnia 30 listopada 2021 r. Szef Krajowej Administracji Skarbowej umożliwia pojazdom przejazd wyznaczonym pasem ruchu autostrady lub jej odcinka, na której Szef Krajowej Administracji Skarbowej pobiera opłatę za przejazd, w przypadku gdy:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'opłata za przejazd autostradą, o której mowa w art. 37a ust. 7 ustawy zmienianej w art. 1, zwana dalej \\x000\\x00, jest wnoszona w Systemie Poboru Opłaty Elektronicznej KAS albo'",
+     "ref": "Art. 10 pkt 1",
+     "text": "opłata za przejazd autostradą, o której mowa w art. 37a ust. 7 ustawy zmienianej w art. 1, zwana dalej „opłatą za przejazd autostradą”, jest wnoszona w Systemie Poboru Opłaty Elektronicznej KAS albo"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'pojazd podlega opłacie, o której mowa w art. 13ha ust. 1 ustawy zmienianej w art. 3, zwanej dalej \\x000\\x00, albo'",
+     "ref": "Art. 10 pkt 2",
+     "text": "pojazd podlega opłacie, o której mowa w art. 13ha ust. 1 ustawy zmienianej w art. 3, zwanej dalej „opłatą elektroniczną”, albo"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'pojazd jest zwolniony z opłaty elektronicznej albo opłaty za przejazd autostradą, albo'",
+     "ref": "Art. 10 pkt 3",
+     "text": "pojazd jest zwolniony z opłaty elektronicznej albo opłaty za przejazd autostradą, albo"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'pojazd nie podlega opłacie za przejazd autostradą albo opłacie elektronicznej. 2. Od dnia uruchomienia Systemu Poboru Opłaty Elektronicznej KAS, wskazanego w obwieszczeniu ministra właściwego do spraw finansów publicznych, o którym mowa w art. 9 ust. 4 ustawy zmienianej w art. 10, do dnia wskazanego w obwieszczeniu ministra właściwego do spraw finansów publicznych, o którym mowa w art. 9 ust. 2 ustawy zmienianej w art. 10, Szef Krajowej Administracji Skarbowej umożliwia pojazdom przejazd pasem ruchu, o którym mowa w ust. 1, w przypadku gdy opłata za przejazd autostradą jest wnoszona za pomocą urządzenia, o którym mowa w art. 13i ust. 3 ustawy zmienianej w art. 3, oraz gdy wnoszący opłatę, o którym mowa w art. 37a ust. 7 ustawy zmienianej w art. 1, podał dane pozwalające na jego identyfikację oraz identyfikację pojazdu. 3. Od dnia uruchomienia Systemu Poboru Opłaty Elektronicznej KAS, wskazanego w obwieszczeniu ministra właściwego do spraw finansów publicznych, o którym mowa w art. 9 ust. 4 ustawy zmienianej w art. 10, do dnia 30 listopada 2021 r. kierujący pojazdem podlegającym opłacie za przejazd autostradą nie wjeżdża na autostradę płatną lub jej odcinek pasem ruchu, o którym mowa w ust. 1, o ile nie posiada prawidłowo funkcjonującego urządzenia lub systemu, o których mowa w art. 13i ust. 3a ustawy zmienianej w art. 3, zapewniających przekazywanie danych geolokalizacyjnych do Systemu Poboru Opłaty Elektronicznej KAS. 4. Od dnia uruchomienia Systemu Poboru Opłaty Elektronicznej KAS, wskazanego w obwieszczeniu ministra właściwego do spraw finansów publicznych, o którym mowa w art. 9 ust. 4 ustawy zmienianej w art. 10, do dnia wskazanego w obwieszczeniu ministra właściwego do spraw finansów publicznych, o którym mowa w art. 9 ust. 2 ustawy zmienianej w art. 10, zakazu określonego w ust. 3 nie stosuje się, jeżeli opłata za przejazd autostradą jest wnoszona zgodnie z ust. 2, a kierujący pojazdem posiada urządzenie, o którym mowa w art. 13i ust. 3 ustawy zmienianej w art. 3. Art. 12. 1. W przypadku stwierdzenia w trakcie kontroli, o której mowa w art. 37gd ust. 1 lub 2 ustawy zmienianej w art. 1, naruszenia zakazu, o którym mowa w art. 11 ust. 3'",
+     "ref": "Art. 10 pkt 4",
+     "text": "pojazd nie podlega opłacie za przejazd autostradą albo opłacie elektronicznej. 2. Od dnia uruchomienia Systemu Poboru Opłaty Elektronicznej KAS, wskazanego w obwieszczeniu ministra właściwego do spraw finansów publicznych, o którym mowa w art. 9 ust. 4 ustawy zmienianej w art. 10, do dnia wskazanego w obwieszczeniu ministra właściwego do spraw finansów publicznych, o którym mowa w art. 9 ust. 2 ustawy zmienianej w art. 10, Szef Krajowej Administracji Skarbowej umożliwia pojazdom przejazd pasem ruchu, o którym mowa w ust. 1, w przypadku gdy opłata za przejazd autostradą jest wnoszona za pomocą urządzenia, o którym mowa w art. 13i ust. 3 ustawy zmienianej w art. 3, oraz gdy wnoszący opłatę, o którym mowa w art. 37a ust. 7 ustawy zmienianej w art. 1, podał dane pozwalające na jego identyfikację oraz identyfikację pojazdu. 3. Od dnia uruchomienia Systemu Poboru Opłaty Elektronicznej KAS, wskazanego w obwieszczeniu ministra właściwego do spraw finansów publicznych, o którym mowa w art. 9 ust. 4 ustawy zmienianej w art. 10, do dnia 30 listopada 2021 r. kierujący pojazdem podlegającym opłacie za przejazd autostradą nie wjeżdża na autostradę płatną lub jej odcinek pasem ruchu, o którym mowa w ust. 1, o ile nie posiada prawidłowo funkcjonującego urządzenia lub systemu, o których mowa w art. 13i ust. 3a ustawy zmienianej w art. 3, zapewniających przekazywanie danych geolokalizacyjnych do Systemu Poboru Opłaty Elektronicznej KAS. 4. Od dnia uruchomienia Systemu Poboru Opłaty Elektronicznej KAS, wskazanego w obwieszczeniu ministra właściwego do spraw finansów publicznych, o którym mowa w art. 9 ust. 4 ustawy zmienianej w art. 10, do dnia wskazanego w obwieszczeniu ministra właściwego do spraw finansów publicznych, o którym mowa w art. 9 ust. 2 ustawy zmienianej w art. 10, zakazu określonego w ust. 3 nie stosuje się, jeżeli opłata za przejazd autostradą jest wnoszona zgodnie z ust. 2, a kierujący pojazdem posiada urządzenie, o którym mowa w art. 13i ust. 3 ustawy zmienianej w art. 3. Art. 12. 1. W przypadku stwierdzenia w trakcie kontroli, o której mowa w art. 37gd ust. 1 lub 2 ustawy zmienianej w art. 1, naruszenia zakazu, o którym mowa w art. 11 ust. 3"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'kierujący pojazdem podlega karze grzywny w wysokości 500 zł. 2. W przypadku, o którym mowa w ust. 1, przepisy art. 37gg, art. 37gk i art. 39b ust. 1 pkt 11f ustawy zmienianej w art. 1 stosuje się odpowiednio'",
+     "ref": "Art. 10 pkt 4 tiret pierwsze",
+     "text": "kierujący pojazdem podlega karze grzywny w wysokości 500 zł. 2. W przypadku, o którym mowa w ust. 1, przepisy art. 37gg, art. 37gk i art. 39b ust. 1 pkt 11f ustawy zmienianej w art. 1 stosuje się odpowiednio."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2021/1005",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

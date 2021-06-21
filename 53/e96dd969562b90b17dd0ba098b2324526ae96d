@@ -1,0 +1,257 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2021-06-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57 § 1"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 3 (szukano: art. 57 § 3)",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 57 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2021-06-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 255a § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 255a § 2"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 259a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 259a"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 259b pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 259b pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 17,
+   "ops": 17,
+   "results": [
+    {
+     "effective": "2021-06-22",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 3 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 5 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156 § 5"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "insert_unit",
+     "message": "dodano § 5b",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5a dodaje się § 5b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 156"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 218a § 1"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 218a"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 218b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 218b"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 3 pkt 4",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 248 w § 2 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 248 § 2"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 3 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 266 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 266"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 3 pkt 6",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 281 dotychczasową treść oznacza się jako § 1 i dodaje się § 2-4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 281"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "insert_unit",
+     "message": "dodano § 2, § 3, § 4",
+     "ref": "Art. 3 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 281 dotychczasową treść oznacza się jako § 1 i dodaje się § 2-4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 281"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 3 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 282 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 282"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 284 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 284 § 2"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "insert_unit",
+     "message": "dodano art. 284a",
+     "ref": "Art. 3 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 284 dodaje się art. 284a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 3 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 334 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 334"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 338 § 1a"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5",
+     "ref": "Art. 3 pkt 11 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 338"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 349 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 349"
+    },
+    {
+     "effective": "2021-06-22",
+     "kind": "insert_unit",
+     "message": "dodano art. 610a",
+     "ref": "Art. 3 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 610 dodaje się art. 610a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/1023",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

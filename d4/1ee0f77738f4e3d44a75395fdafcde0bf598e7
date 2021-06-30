@@ -1,0 +1,399 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 34,
+   "ops": 35,
+   "patched_by": [
+    {
+     "eli": "DU/2021/1642",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/2313",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2021/2427",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2023/1598",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5 wyrazy „art. 100 ust. 1 i 2” zastępuje się wyrazami „art. 100 ust. 1-2”;",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a, ust. 6b",
+     "ref": "Art. 1 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14 po ust. 6 dodaje się ust. 6a i 6b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 1 pkt 15 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 3 pkt 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 16",
+     "rule": "uchylenie",
+     "source_text": "w art. 21a uchyla się ust. 3;",
+     "status": "ok",
+     "target": "art. 21a ust. 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 17",
+     "rule": "uchylenie",
+     "source_text": "w art. 24 uchyla się ust. 2;",
+     "status": "ok",
+     "target": "art. 24 ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 18",
+     "rule": "uchylenie",
+     "source_text": "w art. 24b uchyla się ust. 2;",
+     "status": "ok",
+     "target": "art. 24b ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 24d, art. 24e",
+     "ref": "Art. 1 pkt 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 24c dodaje się art. 24d i art. 24e w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3b",
+     "ref": "Art. 1 pkt 31 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 3a dodaje się pkt 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 78 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 31 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 78"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4b",
+     "ref": "Art. 1 pkt 31 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4a dodaje się ust. 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 78"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78 ust. 10"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 35",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 100 po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 100"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "Art. 1 pkt 36 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 101"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 36 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 101 ust. 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 102 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 102 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 38",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 103 po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 103"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6b",
+     "ref": "Art. 1 pkt 39 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6a dodaje się ust. 6b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 104"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 39 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 104 ust. 8"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 39 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 104 ust. 11"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 4 (szukano: ust. 4 pkt 2)",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 pkt 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "ust. 4 pkt 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 41 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „art. 110 ust. 6 i art. 111 ust. 4” zastępuje się wyrazami „art. 109a ust. 2, art. 110 ust. 6, art. 110a ust. 2a, art. 111 ust. 4 i art. 112 ust. 3a”,",
+     "status": "ok",
+     "target": "art. 109 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 41 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 109"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 41 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „art. 110 ust. 6 i art. 111 ust. 4” zastępuje się wyrazami „art. 109a ust. 2, art. 110 ust. 6, art. 110a ust. 2a, art. 111 ust. 4 i art. 112 ust. 3a”,",
+     "status": "ok",
+     "target": "art. 109 ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b, ust. 2c",
+     "ref": "Art. 1 pkt 41 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a-2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 109"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3f",
+     "ref": "Art. 1 pkt 41 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3e dodaje się ust. 3f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 109"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 41 lit. f",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4 i 5;",
+     "status": "ok",
+     "target": "art. 109 ust. 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 41 lit. f",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4 i 5;",
+     "status": "ok",
+     "target": "art. 109 ust. 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 42",
+     "rule": "uchylenie",
+     "source_text": "w art. 109a uchyla się ust. 9;",
+     "status": "ok",
+     "target": "art. 109a ust. 9"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2aa",
+     "ref": "Art. 1 pkt 43",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 110a po ust. 2a dodaje się ust. 2aa w brzmieniu:",
+     "status": "ok",
+     "target": "art. 110a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 44",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 112 po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 112"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 113 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 113 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 113a",
+     "ref": "Art. 1 pkt 46",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 113 dodaje się art. 113a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 56 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 163a ust. 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 1 pkt 56 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 163a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/694",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,73 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1406 (chpt_1-arti_1a-pass_2-pint_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 1a ust. 2 pkt 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1406 (chpt_1-arti_4a-pint_18)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 4a pkt 18"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 19a",
+     "ref": "jednostka dodana w t.j. DU/2020/1406 (chpt_1-arti_4a-pint_19a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 4a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 19b",
+     "ref": "jednostka dodana w t.j. DU/2020/1406 (chpt_1-arti_4a-pint_19b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 4a"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano lit. n",
+     "ref": "jednostka dodana w t.j. DU/2020/1406 (chpt_1-arti_7b-pass_1-pint_1-lett_n)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 7b ust. 1 pkt 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2020/1406 (chpt_2-arti_12-pass_1b-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 12 ust. 1b pkt 2"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1ba",
+     "ref": "jednostka dodana w t.j. DU/2020/1406 (chpt_2-arti_12-pass_1ba)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 12"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2020/1406",
+ "kind": "future",
+ "parser": "0.2.0"
+}

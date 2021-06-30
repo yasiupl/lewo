@@ -1,0 +1,305 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2019/2217",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/288",
+     "failed": [
+      "Art. 15 pkt 6: replace_unit art. 9 pkt 2"
+     ],
+     "ok": 16,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2020/2123",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/159",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2021/187",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 30 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5a pkt 30"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 31a, pkt 31b",
+     "ref": "Art. 5 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 31 dodaje się pkt 31a i 31b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1a pkt 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1d"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1c",
+     "ref": "Art. 5 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 24 w ust. 5 po pkt 1b dodaje się pkt 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 17 ust. 1a",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: \\x000\\x00,”'",
+     "ref": "Art. 5 pkt 2 lit. a tiret drugie",
+     "text": "pkt 3 otrzymuje brzmienie: „3) wpisu do rejestru akcjonariuszy, o którym mowa w art. 300[30] § 1 albo art. 328[1] § 1 ustawy z dnia 15 września 2000 r. - Kodeks spółek handlowych (Dz. U. z 2019 r. poz. 505, 1543, 1655, 1798 i 2217 oraz z 2020 r. poz. 288), jeżeli objęcie akcji jest związane odpowiednio z warunkową emisją akcji albo z warunkowym podwyższeniem kapitału zakładowego, albo”,”;"
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2019/2217",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/288",
+     "failed": [
+      "Art. 15 pkt 6: replace_unit art. 9 pkt 2"
+     ],
+     "ok": 16,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2020/2123",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/159",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2021/187",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 6 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1a w ust. 2 w pkt 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1a ust. 2 pkt 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 18 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4a pkt 18"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 19 dodaje się pkt 19a i 19b w brzmieniu:",
+     "status": "skip",
+     "target": "art. 4a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 6 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 7b w ust. 1 w pkt 1 w lit. m średnik zastępuje się przecinkiem i dodaje się lit. n w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7b ust. 1 pkt 1 lit. m"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 6 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 7b w ust. 1 w pkt 1 w lit. m średnik zastępuje się przecinkiem i dodaje się lit. n w brzmieniu:",
+     "status": "skip",
+     "target": "art. 7b ust. 1 pkt 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 4 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 1b pkt 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 6 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1b dodaje się ust. 1ba w brzmieniu:",
+     "status": "skip",
+     "target": "art. 12"
+    }
+   ],
+   "skip": 3,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 12 ust. 1b",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: \\x000\\x00,”'",
+     "ref": "Art. 6 pkt 4 lit. a tiret drugie",
+     "text": "pkt 3 otrzymuje brzmienie: „3) wpisu do rejestru akcjonariuszy, o którym mowa w art. 300[30] § 1 albo art. 328[1] § 1 ustawy z dnia 15 września 2000 r. - Kodeks spółek handlowych (Dz. U. z 2019 r. poz. 505, 1543, 1655, 1798 i 2217 oraz z 2020 r. poz. 288), jeżeli objęcie akcji jest związane odpowiednio z warunkową emisją akcji albo z warunkowym podwyższeniem kapitału zakładowego, albo”,”;"
+    }
+   ]
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2019/2217",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/288",
+     "failed": [
+      "Art. 15 pkt 6: replace_unit art. 9 pkt 2"
+     ],
+     "ok": 16,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2020/2123",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/159",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2021/187",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 10 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 10 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 116"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1655",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

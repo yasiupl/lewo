@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 1,",
+     "status": "skip",
+     "target": "art. 37 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "w pkt 2 uchyla się lit. a;",
+     "status": "ok",
+     "target": "art. 37 ust. 2 pkt 2 lit. a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „Przepisów ust. 2 pkt 1 i pkt 2 lit. a i c” zastępuje się wyrazami „Przepisu ust. 2 pkt 2 lit. c”.",
+     "status": "skip",
+     "target": "art. 37 ust. 3"
+    }
+   ],
+   "skip": 2,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/762",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

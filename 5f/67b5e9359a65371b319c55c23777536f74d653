@@ -1,0 +1,103 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 3,
+   "ok": 1,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2018/650",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/55",
+     "failed": [],
+     "ok": 18,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2019/1214",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/288",
+     "failed": [
+      "Art. 12 pkt 4: replace_text art. 55 pkt 4"
+     ],
+     "ok": 3,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2020/1747",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/187",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2021/1080",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 694[2a]; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 694[2]dodaje się art. 694[2a] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 3 pkt 13 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 694[3]"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 694[3a], art. 694[3b]; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 694[3]dodaje się art. 694[3a] i art. 694[3b] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 694[6a]; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 694[6]dodaje się art. 694[6a] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/398",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

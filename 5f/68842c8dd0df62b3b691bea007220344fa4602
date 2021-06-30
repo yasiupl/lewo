@@ -1,0 +1,2942 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 1,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2021/72",
+     "failed": [
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 1",
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 2",
+      "Art. 5 pkt 2: replace_text art. 113 pkt 3",
+      "Art. 5 pkt 3: repeal_unit art. 113 pkt 5"
+     ],
+     "ok": 0,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2021/1163",
+     "failed": [
+      "Art. 10: replace_unit art. 101 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/1135",
+     "failed": [
+      "Art. 1 pkt 1: replace_text art. 151 ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 3",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 4",
+      "Art. 1 pkt 4 lit. a: replace_text (akt)",
+      "Art. 1 pkt 4 lit. b: replace_text pkt 5"
+     ],
+     "ok": 0,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2021/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 17c; numeracja poza porządkiem",
+     "ref": "Art. 64 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 17b dodaje się art. 17c w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5c, § 5d",
+     "ref": "Art. 64 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 26 dodaje się § 5c i 5d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 26"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 6,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 23,
+   "patched_by": [
+    {
+     "eli": "DU/2021/72",
+     "failed": [
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 1",
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 2",
+      "Art. 5 pkt 2: replace_text art. 113 pkt 3",
+      "Art. 5 pkt 3: repeal_unit art. 113 pkt 5"
+     ],
+     "ok": 0,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2021/1163",
+     "failed": [
+      "Art. 10: replace_unit art. 101 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/1135",
+     "failed": [
+      "Art. 1 pkt 1: replace_text art. 151 ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 3",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 4",
+      "Art. 1 pkt 4 lit. a: replace_text (akt)",
+      "Art. 1 pkt 4 lit. b: replace_text pkt 5"
+     ],
+     "ok": 0,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2021/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemny” w art. 8 ust. 3",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "conflict",
+     "target": "art. 8 ust. 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "ok",
+     "target": "art. 9a ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemny” w art. 9a ust. 2",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "conflict",
+     "target": "art. 9a ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "skip",
+     "target": "art. 9a ust. 2a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "skip",
+     "target": "art. 9a ust. 2b"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemny” w art. 9a ust. 7",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "conflict",
+     "target": "art. 9a ust. 7"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "ok",
+     "target": "art. 32 ust. 1f"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemny” w art. 32 ust. 7",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "conflict",
+     "target": "art. 32 ust. 7"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "ok",
+     "target": "art. 34 ust. 2a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "skip",
+     "target": "art. 39 ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "skip",
+     "target": "art. 39 ust. 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemny” w art. 41 ust. 2a",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "conflict",
+     "target": "art. 41 ust. 2a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemny” w art. 41 ust. 11",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "conflict",
+     "target": "art. 41 ust. 11"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 71 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 8 w ust. 3, w art. 9a w ust. 1 w zdaniu pierwszym, w ust. 2 w zdaniu drugim, w ust. 2a i 2b i w ust. 7 w zdaniu drugim, w art. 32 w ust. 1f w zdaniu pierwszym i w ust. 7 w zdaniu pierwszym, w art. 34 w ust. 2a w zdaniu pierwszym, w art. 39 w ust. 2 i 4, w art. 41 w ust. 2a i w ust. 11 w zdaniu pierwszym oraz w art. 42 w ust. 4, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zast",
+     "status": "skip",
+     "target": "art. 42 ust. 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 71 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 8 w ust. 6, w art. 9a w ust. 2a, 2b, w ust. 7 w zdaniu trzecim i w ust. 8 oraz w art. 44 w ust. 7c w pkt 4 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "skip",
+     "target": "art. 8 ust. 6"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 71 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 8 w ust. 6, w art. 9a w ust. 2a, 2b, w ust. 7 w zdaniu trzecim i w ust. 8 oraz w art. 44 w ust. 7c w pkt 4 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "skip",
+     "target": "art. 9a ust. 2a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 71 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 8 w ust. 6, w art. 9a w ust. 2a, 2b, w ust. 7 w zdaniu trzecim i w ust. 8 oraz w art. 44 w ust. 7c w pkt 4 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "skip",
+     "target": "art. 9a ust. 2b"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 71 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 8 w ust. 6, w art. 9a w ust. 2a, 2b, w ust. 7 w zdaniu trzecim i w ust. 8 oraz w art. 44 w ust. 7c w pkt 4 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 9a ust. 7"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 71 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 8 w ust. 6, w art. 9a w ust. 2a, 2b, w ust. 7 w zdaniu trzecim i w ust. 8 oraz w art. 44 w ust. 7c w pkt 4 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "skip",
+     "target": "art. 9a ust. 8"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 71 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 8 w ust. 6, w art. 9a w ust. 2a, 2b, w ust. 7 w zdaniu trzecim i w ust. 8 oraz w art. 44 w ust. 7c w pkt 4 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "skip",
+     "target": "art. 44 ust. 7c pkt 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 71 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 ust. 34 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 34"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 71 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 30h w ust. 6 wyrazy „w formie dokumentu elektronicznego” zastępuje się wyrazami „na piśmie utrwalonym w postaci elektronicznej”;",
+     "status": "skip",
+     "target": "art. 30h ust. 6"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 71 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 45a w pkt 3 wyraz „pisemnej” zastępuje się wyrazami „sporządzonej na piśmie”.",
+     "status": "skip",
+     "target": "art. 45a pkt 3"
+    }
+   ],
+   "skip": 12,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2021/72",
+     "failed": [
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 1",
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 2",
+      "Art. 5 pkt 2: replace_text art. 113 pkt 3",
+      "Art. 5 pkt 3: repeal_unit art. 113 pkt 5"
+     ],
+     "ok": 0,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2021/1163",
+     "failed": [
+      "Art. 10: replace_unit art. 101 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/1135",
+     "failed": [
+      "Art. 1 pkt 1: replace_text art. 151 ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 3",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 4",
+      "Art. 1 pkt 4 lit. a: replace_text (akt)",
+      "Art. 1 pkt 4 lit. b: replace_text pkt 5"
+     ],
+     "ok": 0,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2021/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 72 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 18 w ust. 1f w pkt 2 oraz w art. 25 w ust. 5 we wprowadzeniu do wyliczenia i w ust. 11 w części wspólnej wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 18 ust. 1f pkt 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 72 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 18 w ust. 1f w pkt 2 oraz w art. 25 w ust. 5 we wprowadzeniu do wyliczenia i w ust. 11 w części wspólnej wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 25 ust. 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 72 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 18 w ust. 1f w pkt 2 oraz w art. 25 w ust. 5 we wprowadzeniu do wyliczenia i w ust. 11 w części wspólnej wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 25 ust. 11"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemny” w art. 26 ust. 1d",
+     "ref": "Art. 72 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 26 w ust. 1d, w ust. 1f w zdaniu pierwszym i drugim, w ust. 1g w pkt 2 i w ust. 3b, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zastępuje się użytymi w odpowiednim rodzaju i odpowiednim przypadku wyrazami „sporządzony na piśmie”.",
+     "status": "conflict",
+     "target": "art. 26 ust. 1d"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemny” w art. 26 ust. 1f",
+     "ref": "Art. 72 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 26 w ust. 1d, w ust. 1f w zdaniu pierwszym i drugim, w ust. 1g w pkt 2 i w ust. 3b, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zastępuje się użytymi w odpowiednim rodzaju i odpowiednim przypadku wyrazami „sporządzony na piśmie”.",
+     "status": "conflict",
+     "target": "art. 26 ust. 1f"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemny” w art. 26 ust. 1g pkt 2",
+     "ref": "Art. 72 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 26 w ust. 1d, w ust. 1f w zdaniu pierwszym i drugim, w ust. 1g w pkt 2 i w ust. 3b, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zastępuje się użytymi w odpowiednim rodzaju i odpowiednim przypadku wyrazami „sporządzony na piśmie”.",
+     "status": "conflict",
+     "target": "art. 26 ust. 1g pkt 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 72 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 26 w ust. 1d, w ust. 1f w zdaniu pierwszym i drugim, w ust. 1g w pkt 2 i w ust. 3b, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zastępuje się użytymi w odpowiednim rodzaju i odpowiednim przypadku wyrazami „sporządzony na piśmie”.",
+     "status": "ok",
+     "target": "art. 26 ust. 3b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 110,
+   "ops": 111,
+   "patched_by": [
+    {
+     "eli": "DU/2021/72",
+     "failed": [
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 1",
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 2",
+      "Art. 5 pkt 2: replace_text art. 113 pkt 3",
+      "Art. 5 pkt 3: repeal_unit art. 113 pkt 5"
+     ],
+     "ok": 0,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2021/1163",
+     "failed": [
+      "Art. 10: replace_unit art. 101 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/1135",
+     "failed": [
+      "Art. 1 pkt 1: replace_text art. 151 ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 3",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 4",
+      "Art. 1 pkt 4 lit. a: replace_text (akt)",
+      "Art. 1 pkt 4 lit. b: replace_text pkt 5"
+     ],
+     "ok": 0,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2021/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3a § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3a § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 3e;",
+     "status": "ok",
+     "target": "art. 3e"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 w § 6 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 § 6 pkt 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14a w § 7, w art. 82 w § 1 w pkt 1 i w § 2a, w art. 119zt w pkt 3, w art. 297 w § 1 w pkt 7 oraz w art. 298 w pkt 5a i 5b wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”;",
+     "status": "ok",
+     "target": "art. 14a § 7"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14a w § 7, w art. 82 w § 1 w pkt 1 i w § 2a, w art. 119zt w pkt 3, w art. 297 w § 1 w pkt 7 oraz w art. 298 w pkt 5a i 5b wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”;",
+     "status": "ok",
+     "target": "art. 82 § 1 pkt 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 2a (szukano: art. 82 § 2a)",
+     "ref": "Art. 84 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14a w § 7, w art. 82 w § 1 w pkt 1 i w § 2a, w art. 119zt w pkt 3, w art. 297 w § 1 w pkt 7 oraz w art. 298 w pkt 5a i 5b wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”;",
+     "status": "conflict",
+     "target": "art. 82 § 2a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14a w § 7, w art. 82 w § 1 w pkt 1 i w § 2a, w art. 119zt w pkt 3, w art. 297 w § 1 w pkt 7 oraz w art. 298 w pkt 5a i 5b wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”;",
+     "status": "ok",
+     "target": "art. 119zt pkt 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14a w § 7, w art. 82 w § 1 w pkt 1 i w § 2a, w art. 119zt w pkt 3, w art. 297 w § 1 w pkt 7 oraz w art. 298 w pkt 5a i 5b wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”;",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 7"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14a w § 7, w art. 82 w § 1 w pkt 1 i w § 2a, w art. 119zt w pkt 3, w art. 297 w § 1 w pkt 7 oraz w art. 298 w pkt 5a i 5b wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”;",
+     "status": "ok",
+     "target": "art. 298 pkt 5a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14a w § 7, w art. 82 w § 1 w pkt 1 i w § 2a, w art. 119zt w pkt 3, w art. 297 w § 1 w pkt 7 oraz w art. 298 w pkt 5a i 5b wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”;",
+     "status": "ok",
+     "target": "art. 298 pkt 5b"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "w art. 14c uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 14c § 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 14d w § 2 wyrazy „zawiadomienie, o którym mowa w art. 152a § 1, zostało przesłane przed upływem tego terminu” zastępuje się wyrazami „dowód wysłania, o którym mowa w art. 40 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych, został wystawiony przed upływem tego terminu”;",
+     "status": "ok",
+     "target": "art. 14d § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14m w § 4, w art. 20t w § 1, w art. 20x w § 3, w art. 20zb we wprowadzeniu do wyliczenia, w art. 20ze w § 3, w art. 143 w § 3, w art. 181a w § 1 i w art. 299b w § 3 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 14m § 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14m w § 4, w art. 20t w § 1, w art. 20x w § 3, w art. 20zb we wprowadzeniu do wyliczenia, w art. 20ze w § 3, w art. 143 w § 3, w art. 181a w § 1 i w art. 299b w § 3 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 20t § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14m w § 4, w art. 20t w § 1, w art. 20x w § 3, w art. 20zb we wprowadzeniu do wyliczenia, w art. 20ze w § 3, w art. 143 w § 3, w art. 181a w § 1 i w art. 299b w § 3 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 20x § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14m w § 4, w art. 20t w § 1, w art. 20x w § 3, w art. 20zb we wprowadzeniu do wyliczenia, w art. 20ze w § 3, w art. 143 w § 3, w art. 181a w § 1 i w art. 299b w § 3 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 20zb"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14m w § 4, w art. 20t w § 1, w art. 20x w § 3, w art. 20zb we wprowadzeniu do wyliczenia, w art. 20ze w § 3, w art. 143 w § 3, w art. 181a w § 1 i w art. 299b w § 3 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 20ze § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14m w § 4, w art. 20t w § 1, w art. 20x w § 3, w art. 20zb we wprowadzeniu do wyliczenia, w art. 20ze w § 3, w art. 143 w § 3, w art. 181a w § 1 i w art. 299b w § 3 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 143 § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14m w § 4, w art. 20t w § 1, w art. 20x w § 3, w art. 20zb we wprowadzeniu do wyliczenia, w art. 20ze w § 3, w art. 143 w § 3, w art. 181a w § 1 i w art. 299b w § 3 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 181a § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 14m w § 4, w art. 20t w § 1, w art. 20x w § 3, w art. 20zb we wprowadzeniu do wyliczenia, w art. 20ze w § 3, w art. 143 w § 3, w art. 181a w § 1 i w art. 299b w § 3 wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 299b § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 32 w § 1a, w art. 81b w § 2 w zdaniu drugim, w art. 86 w § 2, w art. 86b w § 2 i 3, w § 4 w pkt 1 i w § 5, w art. 86d w § 1 i 5, w art. 168 w § 3 w zdaniu pierwszym oraz w art. 298 w pkt 5 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 32 § 1a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 32 w § 1a, w art. 81b w § 2 w zdaniu drugim, w art. 86 w § 2, w art. 86b w § 2 i 3, w § 4 w pkt 1 i w § 5, w art. 86d w § 1 i 5, w art. 168 w § 3 w zdaniu pierwszym oraz w art. 298 w pkt 5 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 81b § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 32 w § 1a, w art. 81b w § 2 w zdaniu drugim, w art. 86 w § 2, w art. 86b w § 2 i 3, w § 4 w pkt 1 i w § 5, w art. 86d w § 1 i 5, w art. 168 w § 3 w zdaniu pierwszym oraz w art. 298 w pkt 5 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 86 § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 32 w § 1a, w art. 81b w § 2 w zdaniu drugim, w art. 86 w § 2, w art. 86b w § 2 i 3, w § 4 w pkt 1 i w § 5, w art. 86d w § 1 i 5, w art. 168 w § 3 w zdaniu pierwszym oraz w art. 298 w pkt 5 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 86b § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 32 w § 1a, w art. 81b w § 2 w zdaniu drugim, w art. 86 w § 2, w art. 86b w § 2 i 3, w § 4 w pkt 1 i w § 5, w art. 86d w § 1 i 5, w art. 168 w § 3 w zdaniu pierwszym oraz w art. 298 w pkt 5 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 86b § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 32 w § 1a, w art. 81b w § 2 w zdaniu drugim, w art. 86 w § 2, w art. 86b w § 2 i 3, w § 4 w pkt 1 i w § 5, w art. 86d w § 1 i 5, w art. 168 w § 3 w zdaniu pierwszym oraz w art. 298 w pkt 5 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 86b § 4 pkt 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 32 w § 1a, w art. 81b w § 2 w zdaniu drugim, w art. 86 w § 2, w art. 86b w § 2 i 3, w § 4 w pkt 1 i w § 5, w art. 86d w § 1 i 5, w art. 168 w § 3 w zdaniu pierwszym oraz w art. 298 w pkt 5 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 86b § 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 32 w § 1a, w art. 81b w § 2 w zdaniu drugim, w art. 86 w § 2, w art. 86b w § 2 i 3, w § 4 w pkt 1 i w § 5, w art. 86d w § 1 i 5, w art. 168 w § 3 w zdaniu pierwszym oraz w art. 298 w pkt 5 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 86d § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 32 w § 1a, w art. 81b w § 2 w zdaniu drugim, w art. 86 w § 2, w art. 86b w § 2 i 3, w § 4 w pkt 1 i w § 5, w art. 86d w § 1 i 5, w art. 168 w § 3 w zdaniu pierwszym oraz w art. 298 w pkt 5 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 86d § 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 32 w § 1a, w art. 81b w § 2 w zdaniu drugim, w art. 86 w § 2, w art. 86b w § 2 i 3, w § 4 w pkt 1 i w § 5, w art. 86d w § 1 i 5, w art. 168 w § 3 w zdaniu pierwszym oraz w art. 298 w pkt 5 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 168 § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 32 w § 1a, w art. 81b w § 2 w zdaniu drugim, w art. 86 w § 2, w art. 86b w § 2 i 3, w § 4 w pkt 1 i w § 5, w art. 86d w § 1 i 5, w art. 168 w § 3 w zdaniu pierwszym oraz w art. 298 w pkt 5 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 298 pkt 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 33d w § 2 w pkt 7 oraz w art. 86d w § 2 w części wspólnej i w § 3 w zdaniu pierwszym wyraz „pisemnego” zastępuje się wyrazami „sporządzonego na piśmie”;",
+     "status": "ok",
+     "target": "art. 33d § 2 pkt 7"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 33d w § 2 w pkt 7 oraz w art. 86d w § 2 w części wspólnej i w § 3 w zdaniu pierwszym wyraz „pisemnego” zastępuje się wyrazami „sporządzonego na piśmie”;",
+     "status": "ok",
+     "target": "art. 86d § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 33d w § 2 w pkt 7 oraz w art. 86d w § 2 w części wspólnej i w § 3 w zdaniu pierwszym wyraz „pisemnego” zastępuje się wyrazami „sporządzonego na piśmie”;",
+     "status": "ok",
+     "target": "art. 86d § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 10",
+     "rule": "uchylenie",
+     "source_text": "w art. 46c uchyla się § 7;",
+     "status": "ok",
+     "target": "art. 46c § 7"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 60 w § 4 wyrazy „również w formie dokumentu elektronicznego” zastępuje się wyrazami „za pomocą środków komunikacji elektronicznej”;",
+     "status": "ok",
+     "target": "art. 60 § 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 84 pkt 12 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 1 i 2 po wyrazach „umowy zawartej” dodaje się wyrazy „na piśmie”,",
+     "status": "ok",
+     "target": "art. 66 § 2 pkt 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 84 pkt 12 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 1 i 2 po wyrazach „umowy zawartej” dodaje się wyrazy „na piśmie”,",
+     "status": "ok",
+     "target": "art. 66 § 2 pkt 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 12 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 66 § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 13 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2b,",
+     "status": "ok",
+     "target": "art. 80a § 2b"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 13 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2c wyrazy „w formie dokumentu elektronicznego” zastępuje się wyrazami „na piśmie utrwalonym w postaci elektronicznej”;",
+     "status": "ok",
+     "target": "art. 80a § 2c"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 14",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 86e w § 1 w zdaniu pierwszym wyrazy „pisemnie poinformowani” zastępuje się wyrazami „poinformowani na piśmie”;",
+     "status": "ok",
+     "target": "art. 86e § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 15",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 86f w § 1 w pkt 13 i w art. 86ia wyrazy „adres elektroniczny” zastępuje się wyrazami „adres do doręczeń elektronicznych”;",
+     "status": "ok",
+     "target": "art. 86f § 1 pkt 13"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 15",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 86f w § 1 w pkt 13 i w art. 86ia wyrazy „adres elektroniczny” zastępuje się wyrazami „adres do doręczeń elektronicznych”;",
+     "status": "ok",
+     "target": "art. 86ia"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 16 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 wyraz „pisemną” zastępuje się wyrazami „na piśmie”,",
+     "status": "ok",
+     "target": "art. 119i § 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 16 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 7 wyrazy „sporządzając jego pisemne uzasadnienie” zastępuje się wyrazami „sporządzając na piśmie jego uzasadnienie”;",
+     "status": "ok",
+     "target": "art. 119i § 7"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 17",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 119o w § 3 w zdaniu drugim wyraz „pisemnej” zastępuje się wyrazami „przedstawionej na piśmie”;",
+     "status": "ok",
+     "target": "art. 119o § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 18",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 119zf po wyrazach „art. 14b § 4 i 5” skreśla się przecinek oraz wyrazy „art. 14c § 4”;",
+     "status": "ok",
+     "target": "art. 119zf"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 84 pkt 19 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119zi § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 19 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 7 wyrazy „pisemnie nakazuje” zastępuje się wyrazami „nakazuje na piśmie”;",
+     "status": "ok",
+     "target": "art. 119zi § 7"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 126 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 126"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 21 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 138a § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 21 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 5;",
+     "status": "ok",
+     "target": "art. 138a § 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 138c § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 138c § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 138c § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 138c § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 138d § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138d § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 24 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 po wyrazach „na piśmie” skreśla się przecinek oraz wyrazy „w formie dokumentu elektronicznego”,",
+     "status": "ok",
+     "target": "art. 138e § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 84 pkt 24 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 po wyrazach „lub wypowiedzeniu” dodaje się wyrazy „w przypadku, gdy zostały utrwalone w postaci papierowej,”;",
+     "status": "ok",
+     "target": "art. 138e § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 25",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 138h w zdaniu pierwszym wyrazy „w formie dokumentu elektronicznego” zastępuje się wyrazami „na piśmie utrwalonym w postaci elektronicznej”;",
+     "status": "ok",
+     "target": "art. 138h"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 26",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 138j § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138j § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 27 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1a,",
+     "status": "ok",
+     "target": "art. 143 § 1a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 27 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 we wprowadzeniu do wyliczenia skreśla się wyrazy „i 1a”;",
+     "status": "ok",
+     "target": "art. 143 § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 28 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1,",
+     "status": "ok",
+     "target": "art. 144 § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b, § 1c, § 1d",
+     "ref": "Art. 84 pkt 28 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a-1d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 144"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 28 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 144 § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b, § 2c, § 2d",
+     "ref": "Art. 84 pkt 28 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a-2d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 144"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 28 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 144 § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 84 pkt 28 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 po wyrazie „przypadku” dodaje się wyrazy „braku możliwości doręczenia w sposób, o którym mowa w § 1a,”;",
+     "status": "ok",
+     "target": "art. 144 § 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 29",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 144a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 144a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 30 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 144b § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 84 pkt 30 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 144b"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 30 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 1 wyrazy „wydane w formie dokumentu elektronicznego” zastępuje się wyrazami „utrwalone w postaci elektronicznej”,",
+     "status": "ok",
+     "target": "art. 144b § 2 pkt 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 30 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 wyrazy „wydanym w formie dokumentu elektronicznego” zastępuje się wyrazami „utrwalonym w postaci elektronicznej”;",
+     "status": "ok",
+     "target": "art. 144b § 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 31",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 146 w § 1 po wyrazie „doręczeń” skreśla się przecinek oraz wyrazy „lub adresu elektronicznego”;",
+     "status": "ok",
+     "target": "art. 146 § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 32 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 w zdaniu pierwszym po wyrazie „doręczeń” skreśla się przecinek oraz wyrazy „lub adresu elektronicznego”,",
+     "status": "ok",
+     "target": "art. 146a § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 84 pkt 32 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 146a § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 33",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 152 i art. 152a;",
+     "status": "ok",
+     "target": "art. 152"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 33",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 152 i art. 152a;",
+     "status": "ok",
+     "target": "art. 152a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 34",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 153 w § 1 wyrazy „w art. 144 § 1 pkt 1” zastępuje się wyrazami „w art. 144 § 1b lub 1c”;",
+     "status": "ok",
+     "target": "art. 153 § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 35",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 155 w § 1 po wyrazach „na piśmie” skreśla się przecinek oraz wyrazy „w tym także w formie dokumentu elektronicznego”;",
+     "status": "ok",
+     "target": "art. 155 § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 36 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 skreśla się wyrazy „lub w formie dokumentu elektronicznego”,",
+     "status": "ok",
+     "target": "art. 159 § 1 pkt 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 36 lit. a tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 4a,",
+     "status": "ok",
+     "target": "art. 159 § 1 pkt 4a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 36 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 po wyrazach „stanowiska służbowego” skreśla się przecinek oraz wyrazy „a jeżeli jest sporządzone w formie dokumentu elektronicznego, powinno być opatrzone kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym”;",
+     "status": "ok",
+     "target": "art. 159 § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 37",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 165 § 3b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 165 § 3b"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 38 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 168 § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 38 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1a,",
+     "status": "ok",
+     "target": "art. 168 § 1a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 38 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 168 § 3a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 38 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3b,",
+     "status": "ok",
+     "target": "art. 168 § 3b"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 84 pkt 38 lit. e",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 4 skreśla się zdanie drugie,",
+     "status": "ok",
+     "target": "art. 168 § 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 38 lit. f",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4a;",
+     "status": "ok",
+     "target": "art. 168 § 4a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1b",
+     "ref": "Art. 84 pkt 39",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 169 po § 1a dodaje się § 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 169"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 40 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 skreśla się wyrazy „w formie pisemnej lub elektronicznej”,",
+     "status": "ok",
+     "target": "art. 171a § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 40 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 skreśla się wyrazy „zachowanych w formie pisemnej lub elektronicznej”;",
+     "status": "ok",
+     "target": "art. 171a § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 41",
+     "rule": "uchylenie",
+     "source_text": "w art. 177 uchyla się § 2;",
+     "status": "ok",
+     "target": "art. 177 § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 42 lit. a",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w § 1 we wprowadzeniu do wyliczenia oraz w § 3 i 3a wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”,",
+     "status": "ok",
+     "target": "art. 182 § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 42 lit. a",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w § 1 we wprowadzeniu do wyliczenia oraz w § 3 i 3a wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”,",
+     "status": "ok",
+     "target": "art. 182 § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 42 lit. a",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w § 1 we wprowadzeniu do wyliczenia oraz w § 3 i 3a wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”,",
+     "status": "ok",
+     "target": "art. 182 § 3a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 84 pkt 42 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 6;",
+     "status": "ok",
+     "target": "art. 182 § 6"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 43",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 194a § 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 194a § 2a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 44",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 210 w § 1 w pkt 8 po wyrazach „stanowiska służbowego” skreśla się przecinek oraz wyrazy „a jeżeli decyzja została wydana w formie dokumentu elektronicznego - kwalifikowany podpis elektroniczny, podpis zaufany albo podpis osobisty”;",
+     "status": "ok",
+     "target": "art. 210 § 1 pkt 8"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 45",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 211 skreśla się wyrazy „lub za pomocą środków komunikacji elektronicznej”;",
+     "status": "ok",
+     "target": "art. 211"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 46",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 217 w § 1 w pkt 7 po wyrazach „stanowiska służbowego” skreśla się przecinek oraz wyrazy „a jeżeli postanowienie zostało wydane w formie dokumentu elektronicznego - kwalifikowany podpis elektroniczny, podpis zaufany albo podpis osobisty”;",
+     "status": "ok",
+     "target": "art. 217 § 1 pkt 7"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 47",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 218 skreśla się wyrazy „lub za pomocą środków komunikacji elektronicznej”;",
+     "status": "ok",
+     "target": "art. 218"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 48",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 274c w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 274c § 1 pkt 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 49",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 282b w § 4 w pkt 6 po wyrazach „do zawiadomienia” skreśla się przecinek oraz wyrazy „a jeżeli zawiadomienie zostało wydane w formie dokumentu elektronicznego - kwalifikowany podpis elektroniczny, podpis zaufany albo podpis osobisty”;",
+     "status": "ok",
+     "target": "art. 282b § 4 pkt 6"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 50",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 286 w § 1 w pkt 4 wyraz „formie” zastępuje się wyrazem „postaci”;",
+     "status": "ok",
+     "target": "art. 286 § 1 pkt 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 84 pkt 51",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 287 w § 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 287 § 1 pkt 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 52",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 306d w § 3 oraz w art. 306j w pkt 1 wyrazy „w formie dokumentu elektronicznego” zastępuje się wyrazami „w postaci elektronicznej”;",
+     "status": "ok",
+     "target": "art. 306d § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 52",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 306d w § 3 oraz w art. 306j w pkt 1 wyrazy „w formie dokumentu elektronicznego” zastępuje się wyrazami „w postaci elektronicznej”;",
+     "status": "ok",
+     "target": "art. 306j pkt 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 53",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 306ha w § 1 i 2 wyraz „pisemną” zastępuje się wyrazami „wyrażoną na piśmie”.",
+     "status": "ok",
+     "target": "art. 306ha § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 84 pkt 53",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 306ha w § 1 i 2 wyraz „pisemną” zastępuje się wyrazami „wyrażoną na piśmie”.",
+     "status": "ok",
+     "target": "art. 306ha § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2021/72",
+     "failed": [
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 1",
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 2",
+      "Art. 5 pkt 2: replace_text art. 113 pkt 3",
+      "Art. 5 pkt 3: repeal_unit art. 113 pkt 5"
+     ],
+     "ok": 0,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2021/1163",
+     "failed": [
+      "Art. 10: replace_unit art. 101 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/1135",
+     "failed": [
+      "Art. 1 pkt 1: replace_text art. 151 ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 3",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 4",
+      "Art. 1 pkt 4 lit. a: replace_text (akt)",
+      "Art. 1 pkt 4 lit. b: replace_text pkt 5"
+     ],
+     "ok": 0,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2021/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemny” w art. 9 ust. 1",
+     "ref": "Art. 87 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 9 w ust. 1-1b i 6, w art. 12 w ust. 6 oraz w art. 51 w ust. 2, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zastępuje się użytymi w odpowiednim rodzaju i odpowiednim przypadku wyrazami „sporządzony na piśmie”;",
+     "status": "conflict",
+     "target": "art. 9 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemny” w art. 12 ust. 6",
+     "ref": "Art. 87 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 9 w ust. 1-1b i 6, w art. 12 w ust. 6 oraz w art. 51 w ust. 2, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zastępuje się użytymi w odpowiednim rodzaju i odpowiednim przypadku wyrazami „sporządzony na piśmie”;",
+     "status": "conflict",
+     "target": "art. 12 ust. 6"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemny” w art. 51 ust. 2",
+     "ref": "Art. 87 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyty w art. 9 w ust. 1-1b i 6, w art. 12 w ust. 6 oraz w art. 51 w ust. 2, w różnym rodzaju i różnym przypadku, wyraz „pisemny” zastępuje się użytymi w odpowiednim rodzaju i odpowiednim przypadku wyrazami „sporządzony na piśmie”;",
+     "status": "conflict",
+     "target": "art. 51 ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 9 w ust. 1a i 1b, w art. 12 w ust. 8a, w art. 21 w ust. 8 w pkt 4, w art. 25 w ust. 8, w art. 29 w ust. 1 w zdaniu trzecim i w ust. 2 w zdaniu pierwszym oraz w art. 39 w ust. 1 we wprowadzeniu do wyliczenia wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”.",
+     "status": "ok",
+     "target": "art. 9 ust. 1a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 9 w ust. 1a i 1b, w art. 12 w ust. 8a, w art. 21 w ust. 8 w pkt 4, w art. 25 w ust. 8, w art. 29 w ust. 1 w zdaniu trzecim i w ust. 2 w zdaniu pierwszym oraz w art. 39 w ust. 1 we wprowadzeniu do wyliczenia wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”.",
+     "status": "ok",
+     "target": "art. 9 ust. 1b"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 9 w ust. 1a i 1b, w art. 12 w ust. 8a, w art. 21 w ust. 8 w pkt 4, w art. 25 w ust. 8, w art. 29 w ust. 1 w zdaniu trzecim i w ust. 2 w zdaniu pierwszym oraz w art. 39 w ust. 1 we wprowadzeniu do wyliczenia wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”.",
+     "status": "ok",
+     "target": "art. 12 ust. 8a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 9 w ust. 1a i 1b, w art. 12 w ust. 8a, w art. 21 w ust. 8 w pkt 4, w art. 25 w ust. 8, w art. 29 w ust. 1 w zdaniu trzecim i w ust. 2 w zdaniu pierwszym oraz w art. 39 w ust. 1 we wprowadzeniu do wyliczenia wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”.",
+     "status": "ok",
+     "target": "art. 21 ust. 8 pkt 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 9 w ust. 1a i 1b, w art. 12 w ust. 8a, w art. 21 w ust. 8 w pkt 4, w art. 25 w ust. 8, w art. 29 w ust. 1 w zdaniu trzecim i w ust. 2 w zdaniu pierwszym oraz w art. 39 w ust. 1 we wprowadzeniu do wyliczenia wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”.",
+     "status": "ok",
+     "target": "art. 25 ust. 8"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 9 w ust. 1a i 1b, w art. 12 w ust. 8a, w art. 21 w ust. 8 w pkt 4, w art. 25 w ust. 8, w art. 29 w ust. 1 w zdaniu trzecim i w ust. 2 w zdaniu pierwszym oraz w art. 39 w ust. 1 we wprowadzeniu do wyliczenia wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”.",
+     "status": "ok",
+     "target": "art. 29 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 9 w ust. 1a i 1b, w art. 12 w ust. 8a, w art. 21 w ust. 8 w pkt 4, w art. 25 w ust. 8, w art. 29 w ust. 1 w zdaniu trzecim i w ust. 2 w zdaniu pierwszym oraz w art. 39 w ust. 1 we wprowadzeniu do wyliczenia wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”.",
+     "status": "ok",
+     "target": "art. 29 ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 87 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 9 w ust. 1a i 1b, w art. 12 w ust. 8a, w art. 21 w ust. 8 w pkt 4, w art. 25 w ust. 8, w art. 29 w ust. 1 w zdaniu trzecim i w ust. 2 w zdaniu pierwszym oraz w art. 39 w ust. 1 we wprowadzeniu do wyliczenia wyrazy „w formie pisemnej” zastępuje się wyrazami „na piśmie”.",
+     "status": "ok",
+     "target": "art. 39 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 8,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 15,
+   "patched_by": [
+    {
+     "eli": "DU/2021/72",
+     "failed": [
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 1",
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 2",
+      "Art. 5 pkt 2: replace_text art. 113 pkt 3",
+      "Art. 5 pkt 3: repeal_unit art. 113 pkt 5"
+     ],
+     "ok": 0,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2021/1163",
+     "failed": [
+      "Art. 10: replace_unit art. 101 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/1135",
+     "failed": [
+      "Art. 1 pkt 1: replace_text art. 151 ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 3",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 4",
+      "Art. 1 pkt 4 lit. a: replace_text (akt)",
+      "Art. 1 pkt 4 lit. b: replace_text pkt 5"
+     ],
+     "ok": 0,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2021/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 89 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 § 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 89 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 64 w § 1-6 wyrazy „bez pisemnego powiadomienia” zastępuje się wyrazami „bez powiadomienia na piśmie”;",
+     "status": "skip",
+     "target": "art. 64 § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 2 (szukano: art. 64 § 2)",
+     "ref": "Art. 89 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 64 w § 1-6 wyrazy „bez pisemnego powiadomienia” zastępuje się wyrazami „bez powiadomienia na piśmie”;",
+     "status": "conflict",
+     "target": "art. 64 § 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 3 (szukano: art. 64 § 3)",
+     "ref": "Art. 89 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 64 w § 1-6 wyrazy „bez pisemnego powiadomienia” zastępuje się wyrazami „bez powiadomienia na piśmie”;",
+     "status": "conflict",
+     "target": "art. 64 § 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 4 (szukano: art. 64 § 4)",
+     "ref": "Art. 89 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 64 w § 1-6 wyrazy „bez pisemnego powiadomienia” zastępuje się wyrazami „bez powiadomienia na piśmie”;",
+     "status": "conflict",
+     "target": "art. 64 § 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 5 (szukano: art. 64 § 5)",
+     "ref": "Art. 89 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 64 w § 1-6 wyrazy „bez pisemnego powiadomienia” zastępuje się wyrazami „bez powiadomienia na piśmie”;",
+     "status": "conflict",
+     "target": "art. 64 § 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 6 (szukano: art. 64 § 6)",
+     "ref": "Art. 89 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 64 w § 1-6 wyrazy „bez pisemnego powiadomienia” zastępuje się wyrazami „bez powiadomienia na piśmie”;",
+     "status": "conflict",
+     "target": "art. 64 § 6"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 3 (szukano: art. 80f § 3 pkt 1)",
+     "ref": "Art. 89 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 i 3 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”,",
+     "status": "conflict",
+     "target": "art. 80f § 3 pkt 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 3 (szukano: art. 80f § 3 pkt 3)",
+     "ref": "Art. 89 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 i 3 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”,",
+     "status": "conflict",
+     "target": "art. 80f § 3 pkt 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 3 (szukano: art. 80f § 3 pkt 4)",
+     "ref": "Art. 89 pkt 3 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 wyrazy „pisemnego oświadczenia” zastępuje się wyrazami „oświadczenia na piśmie”;",
+     "status": "conflict",
+     "target": "art. 80f § 3 pkt 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 89 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 94 w § 1 i w art. 106e wyrazy „ustnych lub pisemnych wyjaśnień” zastępuje się wyrazami „wyjaśnień ustnych lub na piśmie”;",
+     "status": "skip",
+     "target": "art. 94 § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 89 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 94 w § 1 i w art. 106e wyrazy „ustnych lub pisemnych wyjaśnień” zastępuje się wyrazami „wyjaśnień ustnych lub na piśmie”;",
+     "status": "skip",
+     "target": "art. 106e"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 89 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 127 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 § 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 89 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 134 w § 4 wyrazy „pisemnego pouczenia” zastępuje się wyrazami „pouczenia na piśmie”;",
+     "status": "skip",
+     "target": "art. 134 § 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 89 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 142 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 142 § 4"
+    }
+   ],
+   "skip": 4,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 21,
+   "patched_by": [
+    {
+     "eli": "DU/2021/72",
+     "failed": [
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 1",
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 2",
+      "Art. 5 pkt 2: replace_text art. 113 pkt 3",
+      "Art. 5 pkt 3: repeal_unit art. 113 pkt 5"
+     ],
+     "ok": 0,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2021/1163",
+     "failed": [
+      "Art. 10: replace_unit art. 101 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/1135",
+     "failed": [
+      "Art. 1 pkt 1: replace_text art. 151 ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 3",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 4",
+      "Art. 1 pkt 4 lit. a: replace_text (akt)",
+      "Art. 1 pkt 4 lit. b: replace_text pkt 5"
+     ],
+     "ok": 0,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2021/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 101 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 6"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 101 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 8 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 10 ust. 8"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 101 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 18b w ust. 4 we wprowadzeniu do wyliczenia wyraz „pisemnej” zastępuje się wyrazami „sporządzonej na piśmie”;",
+     "status": "ok",
+     "target": "art. 18b ust. 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 101 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 21 w ust. 1 w części wspólnej i w ust. 3, w art. 28k w ust. 6, w art. 99 w ust. 3 i 4 oraz w art. 114 w ust. 1 i 4 wyrazy „pisemnym zawiadomieniu” zastępuje się wyrazami „zawiadomieniu na piśmie”;",
+     "status": "skip",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 101 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 21 w ust. 1 w części wspólnej i w ust. 3, w art. 28k w ust. 6, w art. 99 w ust. 3 i 4 oraz w art. 114 w ust. 1 i 4 wyrazy „pisemnym zawiadomieniu” zastępuje się wyrazami „zawiadomieniu na piśmie”;",
+     "status": "skip",
+     "target": "art. 21 ust. 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 101 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 21 w ust. 1 w części wspólnej i w ust. 3, w art. 28k w ust. 6, w art. 99 w ust. 3 i 4 oraz w art. 114 w ust. 1 i 4 wyrazy „pisemnym zawiadomieniu” zastępuje się wyrazami „zawiadomieniu na piśmie”;",
+     "status": "skip",
+     "target": "art. 28k ust. 6"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 101 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 21 w ust. 1 w części wspólnej i w ust. 3, w art. 28k w ust. 6, w art. 99 w ust. 3 i 4 oraz w art. 114 w ust. 1 i 4 wyrazy „pisemnym zawiadomieniu” zastępuje się wyrazami „zawiadomieniu na piśmie”;",
+     "status": "skip",
+     "target": "art. 99 ust. 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 101 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 21 w ust. 1 w części wspólnej i w ust. 3, w art. 28k w ust. 6, w art. 99 w ust. 3 i 4 oraz w art. 114 w ust. 1 i 4 wyrazy „pisemnym zawiadomieniu” zastępuje się wyrazami „zawiadomieniu na piśmie”;",
+     "status": "skip",
+     "target": "art. 99 ust. 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 101 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 21 w ust. 1 w części wspólnej i w ust. 3, w art. 28k w ust. 6, w art. 99 w ust. 3 i 4 oraz w art. 114 w ust. 1 i 4 wyrazy „pisemnym zawiadomieniu” zastępuje się wyrazami „zawiadomieniu na piśmie”;",
+     "status": "skip",
+     "target": "art. 114 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 101 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 21 w ust. 1 w części wspólnej i w ust. 3, w art. 28k w ust. 6, w art. 99 w ust. 3 i 4 oraz w art. 114 w ust. 1 i 4 wyrazy „pisemnym zawiadomieniu” zastępuje się wyrazami „zawiadomieniu na piśmie”;",
+     "status": "skip",
+     "target": "art. 114 ust. 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 101 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 23 w ust. 5, w art. 24 w ust. 4, w art. 28k w ust. 4 w zdaniu drugim, w art. 43 w ust. 5 w zdaniu drugim oraz w art. 113 w ust. 4 wyrazy „pisemnego zawiadomienia” zastępuje się wyrazami „zawiadomienia na piśmie”;",
+     "status": "skip",
+     "target": "art. 23 ust. 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 101 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 23 w ust. 5, w art. 24 w ust. 4, w art. 28k w ust. 4 w zdaniu drugim, w art. 43 w ust. 5 w zdaniu drugim oraz w art. 113 w ust. 4 wyrazy „pisemnego zawiadomienia” zastępuje się wyrazami „zawiadomienia na piśmie”;",
+     "status": "skip",
+     "target": "art. 24 ust. 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 101 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 23 w ust. 5, w art. 24 w ust. 4, w art. 28k w ust. 4 w zdaniu drugim, w art. 43 w ust. 5 w zdaniu drugim oraz w art. 113 w ust. 4 wyrazy „pisemnego zawiadomienia” zastępuje się wyrazami „zawiadomienia na piśmie”;",
+     "status": "ok",
+     "target": "art. 28k ust. 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 101 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 23 w ust. 5, w art. 24 w ust. 4, w art. 28k w ust. 4 w zdaniu drugim, w art. 43 w ust. 5 w zdaniu drugim oraz w art. 113 w ust. 4 wyrazy „pisemnego zawiadomienia” zastępuje się wyrazami „zawiadomienia na piśmie”;",
+     "status": "ok",
+     "target": "art. 43 ust. 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 101 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 23 w ust. 5, w art. 24 w ust. 4, w art. 28k w ust. 4 w zdaniu drugim, w art. 43 w ust. 5 w zdaniu drugim oraz w art. 113 w ust. 4 wyrazy „pisemnego zawiadomienia” zastępuje się wyrazami „zawiadomienia na piśmie”;",
+     "status": "skip",
+     "target": "art. 113 ust. 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 101 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 41 w ust. 6a pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 6a pkt 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 101 pkt 6 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w zdaniu pierwszym wyraz „pisemnego” zastępuje się wyrazami „sporządzonego na piśmie”,",
+     "status": "ok",
+     "target": "art. 87 ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 101 pkt 6 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5a w zdaniu drugim wyraz „pisemny” zastępuje się wyrazami „sporządzony na piśmie”;",
+     "status": "ok",
+     "target": "art. 87 ust. 5a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 101 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 109 ust. 8a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 109 ust. 8a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 101 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 w ust. 9 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 9 pkt 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 101 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 127 w ust. 4 w pkt 2 wyraz „pisemną” zastępuje się wyrazami „sporządzoną na piśmie”.",
+     "status": "skip",
+     "target": "art. 127 ust. 4 pkt 2"
+    }
+   ],
+   "skip": 11,
+   "source": "html"
+  },
+  "DU/2009/11": {
+   "conflict": 6,
+   "fuzzy": 5,
+   "ok": 21,
+   "ops": 32,
+   "patched_by": [
+    {
+     "eli": "DU/2021/72",
+     "failed": [
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 1",
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 2",
+      "Art. 5 pkt 2: replace_text art. 113 pkt 3",
+      "Art. 5 pkt 3: repeal_unit art. 113 pkt 5"
+     ],
+     "ok": 0,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2021/1163",
+     "failed": [
+      "Art. 10: replace_unit art. 101 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/1135",
+     "failed": [
+      "Art. 1 pkt 1: replace_text art. 151 ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 3",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 4",
+      "Art. 1 pkt 4 lit. a: replace_text (akt)",
+      "Art. 1 pkt 4 lit. b: replace_text pkt 5"
+     ],
+     "ok": 0,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2021/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemnie powiadomił” w art. 2 ust. 1 pkt 23a",
+     "ref": "Art. 113 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 2 w ust. 1 w pkt 23a w części wspólnej i w pkt 23d w części wspólnej wyrazy „pisemnie powiadomił” zastępuje się wyrazami „powiadomił na piśmie”;",
+     "status": "conflict",
+     "target": "art. 2 ust. 1 pkt 23a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemnie powiadomił” w art. 2 ust. 1 pkt 23d",
+     "ref": "Art. 113 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 2 w ust. 1 w pkt 23a w części wspólnej i w pkt 23d w części wspólnej wyrazy „pisemnie powiadomił” zastępuje się wyrazami „powiadomił na piśmie”;",
+     "status": "conflict",
+     "target": "art. 2 ust. 1 pkt 23d"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemnie potwierdza” w art. 16 ust. 3",
+     "ref": "Art. 113 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 i 3b wyrazy „pisemnie potwierdza” zastępuje się wyrazami „potwierdza na piśmie”,",
+     "status": "conflict",
+     "target": "art. 16 ust. 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 i 3b wyrazy „pisemnie potwierdza” zastępuje się wyrazami „potwierdza na piśmie”,",
+     "status": "ok",
+     "target": "art. 16 ust. 3b"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3a w zdaniu pierwszym wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 16 ust. 3a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „w formie” w art. 18 ust. 3",
+     "ref": "Art. 113 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 18 w ust. 3 we wprowadzeniu do wyliczenia, w art. 138m w ust. 2 i w art. 138p w ust. 1 wyrazy „w formie” zastępuje się wyrazami „w postaci”;",
+     "status": "conflict",
+     "target": "art. 18 ust. 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 18 w ust. 3 we wprowadzeniu do wyliczenia, w art. 138m w ust. 2 i w art. 138p w ust. 1 wyrazy „w formie” zastępuje się wyrazami „w postaci”;",
+     "status": "ok",
+     "target": "art. 138m ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 18 w ust. 3 we wprowadzeniu do wyliczenia, w art. 138m w ust. 2 i w art. 138p w ust. 1 wyrazy „w formie” zastępuje się wyrazami „w postaci”;",
+     "status": "ok",
+     "target": "art. 138p ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 31b w ust. 5a w zdaniu drugim wyrazy „pisemnego oświadczenia” zastępuje się wyrazami „oświadczenia na piśmie”;",
+     "status": "ok",
+     "target": "art. 31b ust. 5a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemnego potwierdzenia” w art. 32 ust. 6a",
+     "ref": "Art. 113 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 32 w ust. 6a i 6b wyrazy „pisemnego potwierdzenia” zastępuje się wyrazami „potwierdzenia na piśmie”;",
+     "status": "conflict",
+     "target": "art. 32 ust. 6a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „pisemnego potwierdzenia” w art. 32 ust. 6b",
+     "ref": "Art. 113 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 32 w ust. 6a i 6b wyrazy „pisemnego potwierdzenia” zastępuje się wyrazami „potwierdzenia na piśmie”;",
+     "status": "conflict",
+     "target": "art. 32 ust. 6b"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 42 w ust. 4 w części wspólnej i w ust. 9, w art. 49 w ust. 1, w art. 57 w ust. 1 we wprowadzeniu do wyliczenia, w art. 62a w ust. 1, w art. 64 w ust. 3 w zdaniu pierwszym i drugim, w art. 65 w ust. 1a we wprowadzeniu do wyliczenia oraz w art. 82 w ust. 1 w części wspólnej, w ust. 2 w części wspólnej i w ust. 2f wyraz „pisemny” zastępuje się wyrazami „sporządzony na piśmie”;",
+     "status": "ok",
+     "target": "art. 42 ust. 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 42 w ust. 4 w części wspólnej i w ust. 9, w art. 49 w ust. 1, w art. 57 w ust. 1 we wprowadzeniu do wyliczenia, w art. 62a w ust. 1, w art. 64 w ust. 3 w zdaniu pierwszym i drugim, w art. 65 w ust. 1a we wprowadzeniu do wyliczenia oraz w art. 82 w ust. 1 w części wspólnej, w ust. 2 w części wspólnej i w ust. 2f wyraz „pisemny” zastępuje się wyrazami „sporządzony na piśmie”;",
+     "status": "ok",
+     "target": "art. 42 ust. 9"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 42 w ust. 4 w części wspólnej i w ust. 9, w art. 49 w ust. 1, w art. 57 w ust. 1 we wprowadzeniu do wyliczenia, w art. 62a w ust. 1, w art. 64 w ust. 3 w zdaniu pierwszym i drugim, w art. 65 w ust. 1a we wprowadzeniu do wyliczenia oraz w art. 82 w ust. 1 w części wspólnej, w ust. 2 w części wspólnej i w ust. 2f wyraz „pisemny” zastępuje się wyrazami „sporządzony na piśmie”;",
+     "status": "ok",
+     "target": "art. 49 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 42 w ust. 4 w części wspólnej i w ust. 9, w art. 49 w ust. 1, w art. 57 w ust. 1 we wprowadzeniu do wyliczenia, w art. 62a w ust. 1, w art. 64 w ust. 3 w zdaniu pierwszym i drugim, w art. 65 w ust. 1a we wprowadzeniu do wyliczenia oraz w art. 82 w ust. 1 w części wspólnej, w ust. 2 w części wspólnej i w ust. 2f wyraz „pisemny” zastępuje się wyrazami „sporządzony na piśmie”;",
+     "status": "ok",
+     "target": "art. 57 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 42 w ust. 4 w części wspólnej i w ust. 9, w art. 49 w ust. 1, w art. 57 w ust. 1 we wprowadzeniu do wyliczenia, w art. 62a w ust. 1, w art. 64 w ust. 3 w zdaniu pierwszym i drugim, w art. 65 w ust. 1a we wprowadzeniu do wyliczenia oraz w art. 82 w ust. 1 w części wspólnej, w ust. 2 w części wspólnej i w ust. 2f wyraz „pisemny” zastępuje się wyrazami „sporządzony na piśmie”;",
+     "status": "ok",
+     "target": "art. 62a ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 2× – wiele wystąpień, sprawdź zakres",
+     "ref": "Art. 113 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 42 w ust. 4 w części wspólnej i w ust. 9, w art. 49 w ust. 1, w art. 57 w ust. 1 we wprowadzeniu do wyliczenia, w art. 62a w ust. 1, w art. 64 w ust. 3 w zdaniu pierwszym i drugim, w art. 65 w ust. 1a we wprowadzeniu do wyliczenia oraz w art. 82 w ust. 1 w części wspólnej, w ust. 2 w części wspólnej i w ust. 2f wyraz „pisemny” zastępuje się wyrazami „sporządzony na piśmie”;",
+     "status": "fuzzy",
+     "target": "art. 64 ust. 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 42 w ust. 4 w części wspólnej i w ust. 9, w art. 49 w ust. 1, w art. 57 w ust. 1 we wprowadzeniu do wyliczenia, w art. 62a w ust. 1, w art. 64 w ust. 3 w zdaniu pierwszym i drugim, w art. 65 w ust. 1a we wprowadzeniu do wyliczenia oraz w art. 82 w ust. 1 w części wspólnej, w ust. 2 w części wspólnej i w ust. 2f wyraz „pisemny” zastępuje się wyrazami „sporządzony na piśmie”;",
+     "status": "ok",
+     "target": "art. 65 ust. 1a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 42 w ust. 4 w części wspólnej i w ust. 9, w art. 49 w ust. 1, w art. 57 w ust. 1 we wprowadzeniu do wyliczenia, w art. 62a w ust. 1, w art. 64 w ust. 3 w zdaniu pierwszym i drugim, w art. 65 w ust. 1a we wprowadzeniu do wyliczenia oraz w art. 82 w ust. 1 w części wspólnej, w ust. 2 w części wspólnej i w ust. 2f wyraz „pisemny” zastępuje się wyrazami „sporządzony na piśmie”;",
+     "status": "ok",
+     "target": "art. 82 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 42 w ust. 4 w części wspólnej i w ust. 9, w art. 49 w ust. 1, w art. 57 w ust. 1 we wprowadzeniu do wyliczenia, w art. 62a w ust. 1, w art. 64 w ust. 3 w zdaniu pierwszym i drugim, w art. 65 w ust. 1a we wprowadzeniu do wyliczenia oraz w art. 82 w ust. 1 w części wspólnej, w ust. 2 w części wspólnej i w ust. 2f wyraz „pisemny” zastępuje się wyrazami „sporządzony na piśmie”;",
+     "status": "ok",
+     "target": "art. 82 ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 6",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 42 w ust. 4 w części wspólnej i w ust. 9, w art. 49 w ust. 1, w art. 57 w ust. 1 we wprowadzeniu do wyliczenia, w art. 62a w ust. 1, w art. 64 w ust. 3 w zdaniu pierwszym i drugim, w art. 65 w ust. 1a we wprowadzeniu do wyliczenia oraz w art. 82 w ust. 1 w części wspólnej, w ust. 2 w części wspólnej i w ust. 2f wyraz „pisemny” zastępuje się wyrazami „sporządzony na piśmie”;",
+     "status": "ok",
+     "target": "art. 82 ust. 2f"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 113 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 54 w ust. 3 i w art. 84e w ust. 1 w różnym przypadku wyrazy „pisemna zgoda” zastępuje się użytymi w odpowiednim przypadku wyrazami „sporządzona na piśmie zgoda”;",
+     "status": "fuzzy",
+     "target": "art. 54 ust. 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 113 pkt 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 54 w ust. 3 i w art. 84e w ust. 1 w różnym przypadku wyrazy „pisemna zgoda” zastępuje się użytymi w odpowiednim przypadku wyrazami „sporządzona na piśmie zgoda”;",
+     "status": "fuzzy",
+     "target": "art. 84e ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 113 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 54 w ust. 15 i w art. 87 w ust. 3 w pkt 2 w różnym przypadku wyrazy „pisemna informacja” zastępuje się użytymi w odpowiednim przypadku wyrazami „informacja na piśmie”;",
+     "status": "fuzzy",
+     "target": "art. 54 ust. 15"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 113 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 54 w ust. 15 i w art. 87 w ust. 3 w pkt 2 w różnym przypadku wyrazy „pisemna informacja” zastępuje się użytymi w odpowiednim przypadku wyrazami „informacja na piśmie”;",
+     "status": "fuzzy",
+     "target": "art. 87 ust. 3 pkt 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 64 w ust. 1 w pkt 5 i w art. 84d w ust. 1 w pkt 1 w lit. c wyrazy „pisemne żądanie” zastępuje się wyrazami „żądanie na piśmie”;",
+     "status": "ok",
+     "target": "art. 64 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 9",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 64 w ust. 1 w pkt 5 i w art. 84d w ust. 1 w pkt 1 w lit. c wyrazy „pisemne żądanie” zastępuje się wyrazami „żądanie na piśmie”;",
+     "status": "ok",
+     "target": "art. 84d ust. 1 pkt 1 lit. c"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 69 w ust. 3 w pkt 2 wyrazy „, w formie pisemnej,” zastępuje się wyrazami „na piśmie”;",
+     "status": "ok",
+     "target": "art. 69 ust. 3 pkt 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 87 w ust. 3 w pkt 1 i w art. 118 w ust. 5 w zdaniu pierwszym wyrazy „pisemnego powiadomienia” zastępuje się wyrazami „powiadomienia na piśmie”;",
+     "status": "ok",
+     "target": "art. 87 ust. 3 pkt 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 87 w ust. 3 w pkt 1 i w art. 118 w ust. 5 w zdaniu pierwszym wyrazy „pisemnego powiadomienia” zastępuje się wyrazami „powiadomienia na piśmie”;",
+     "status": "ok",
+     "target": "art. 118 ust. 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 12",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 121 w ust. 1 i w art. 123 w ust. 2 wyrazy „pisemny wniosek” zastępuje się wyrazami „sporządzony na piśmie wniosek”.",
+     "status": "ok",
+     "target": "art. 121 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 113 pkt 12",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 121 w ust. 1 i w art. 123 w ust. 2 wyrazy „pisemny wniosek” zastępuje się wyrazami „sporządzony na piśmie wniosek”.",
+     "status": "ok",
+     "target": "art. 123 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 8,
+   "ops": 23,
+   "patched_by": [
+    {
+     "eli": "DU/2021/72",
+     "failed": [
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 1",
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 2",
+      "Art. 5 pkt 2: replace_text art. 113 pkt 3",
+      "Art. 5 pkt 3: repeal_unit art. 113 pkt 5"
+     ],
+     "ok": 0,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2021/1163",
+     "failed": [
+      "Art. 10: replace_unit art. 101 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/1135",
+     "failed": [
+      "Art. 1 pkt 1: replace_text art. 151 ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 3",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 4",
+      "Art. 1 pkt 4 lit. a: replace_text (akt)",
+      "Art. 1 pkt 4 lit. b: replace_text pkt 5"
+     ],
+     "ok": 0,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2021/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-01",
+     "kind": "insert_unit",
+     "message": "art. 10a już istniały – nadpisano",
+     "ref": "Art. 135 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 10 dodaje się art. 10a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 16 w ust. 2 wyraz „Pisemne” zastępuje się wyrazami „Sporządzone na piśmie”;",
+     "status": "skip",
+     "target": "art. 16 ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 46a w zdaniu drugim wyraz „formie” zastępuje się wyrazem „postaci”;",
+     "status": "skip",
+     "target": "art. 46a"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyraz „pisemnego” zastępuje się wyrazami „sporządzonego na piśmie”,",
+     "status": "skip",
+     "target": "art. 47 ust. 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 135 pkt 4 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 6 we wprowadzeniu do wyliczenia wyraz „pisemnych” zastępuje się wyrazami „sporządzonych na piśmie”;",
+     "status": "ok",
+     "target": "art. 47 ust. 6"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 135 pkt 5 lit. a",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w ust. 1 we wprowadzeniu do wyliczenia, w ust. 4 w zdaniu pierwszym i w ust. 5 w zdaniu pierwszym wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”,",
+     "status": "ok",
+     "target": "art. 48 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 135 pkt 5 lit. a",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w ust. 1 we wprowadzeniu do wyliczenia, w ust. 4 w zdaniu pierwszym i w ust. 5 w zdaniu pierwszym wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”,",
+     "status": "ok",
+     "target": "art. 48 ust. 4"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 135 pkt 5 lit. a",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w ust. 1 we wprowadzeniu do wyliczenia, w ust. 4 w zdaniu pierwszym i w ust. 5 w zdaniu pierwszym wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”,",
+     "status": "ok",
+     "target": "art. 48 ust. 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 5 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 10 wyraz „formie” zastępuje się wyrazem „postaci”;",
+     "status": "skip",
+     "target": "art. 48 ust. 10"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 135 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 49 we wprowadzeniu do wyliczenia wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”;",
+     "status": "ok",
+     "target": "art. 49"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 63 w ust. 2 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "skip",
+     "target": "art. 63 ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 8",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 71 w ust. 1 wyraz „formie” zastępuje się wyrazem „postaci”;",
+     "status": "skip",
+     "target": "art. 71 ust. 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 83 w ust. 1c w zdaniu drugim wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "skip",
+     "target": "art. 83 ust. 1c"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 94g wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "skip",
+     "target": "art. 94g"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 135 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 94i ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 94i ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 12",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 98f wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "skip",
+     "target": "art. 98f"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 13 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”,",
+     "status": "skip",
+     "target": "art. 98h ust. 2"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 135 pkt 13 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w zdaniu pierwszym wyraz „pisemne” zastępuje się wyrazami „na piśmie”,",
+     "status": "ok",
+     "target": "art. 98h ust. 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 135 pkt 13 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w zdaniu drugim wyrazy „pisemnie uzasadniając” zastępuje się wyrazami „uzasadniając na piśmie”;",
+     "status": "ok",
+     "target": "art. 98h ust. 5"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 14",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 98i w ust. 3 wyraz „pisemnie” zastępuje się wyrazami „na piśmie”;",
+     "status": "skip",
+     "target": "art. 98i ust. 3"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 15",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 104 wyraz „pisemne” zastępuje się wyrazami „sporządzone na piśmie”;",
+     "status": "skip",
+     "target": "art. 104"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 16 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyraz „pisemny” zastępuje się wyrazami „sporządzony na piśmie”,",
+     "status": "skip",
+     "target": "art. 137 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2021-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 135 pkt 16 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 wyrazy „pisemne upoważnienie osób” zastępuje się wyrazami „upoważnienie udzielone na piśmie przez organy”.",
+     "status": "skip",
+     "target": "art. 137 ust. 2 pkt 2"
+    }
+   ],
+   "skip": 14,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 47",
+     "reason": "brak formuły dla: 'i drugim wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 135 pkt 4 lit. b",
+     "text": "w ust. 5 w zdaniu pierwszym i drugim wyrazy „w formie dokumentu elektronicznego” zastępuje się wyrazami „na piśmie utrwalonym w postaci elektronicznej”,"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2020/2320",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

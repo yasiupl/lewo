@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/2018/723": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 13a",
+     "ref": "jednostka dodana w t.j. DU/2021/1132 (chpt_1-arti_2-pass_1-pint_13a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1132 (chpt_1-arti_2-pass_2-pint_10)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 2 ust. 2 pkt 10"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a",
+     "ref": "jednostka dodana w t.j. DU/2021/1132 (chpt_6-arti_58-pint_4a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 58"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1132 (chpt_12-arti_141-pass_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 141 ust. 3"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1132 (chpt_12-arti_141-pass_8)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 141 ust. 8"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1132 (chpt_12-arti_142-pass_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 142 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2021/1132",
+ "kind": "future",
+ "parser": "0.2.0"
+}

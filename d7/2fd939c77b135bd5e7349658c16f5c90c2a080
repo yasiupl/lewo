@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2021-07-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 879[6] § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 879[6] § 1"
+    },
+    {
+     "effective": "2021-07-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 879[6] § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 879[6] § 2"
+    },
+    {
+     "effective": "2021-07-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 953 w § 1 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 953 § 1 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w części trzeciej w tytule II w dziale VI po rozdziale 6 dodaje się rozdział 6a w brzmieniu:'",
+     "ref": "Art. 1 pkt 3",
+     "text": "w części trzeciej w tytule II w dziale VI po rozdziale 6 dodaje się rozdział 6a w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2021/1090",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

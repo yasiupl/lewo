@@ -1,0 +1,152 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 11"
+     ],
+     "target": "ustawie z dnia 28 grudnia 2018 r. o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw (Dz. U. poz. 2538 oraz z 2019 r. poz. 412, 1210, 1495 i 1532)"
+    }
+   ],
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2021/1642",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2021/2376",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/2269",
+     "failed": [
+      "Art. 13 pkt 1 lit. a: replace_text art. 11z ust. 1",
+      "Art. 13 pkt 1 lit. b tiret pierwsze: delete_text art. 11zb ust. 4",
+      "Art. 13 pkt 1 lit. b tiret drugie: delete_text art. 11zb ust. 5",
+      "Art. 13 pkt 1 lit. c tiret pierwsze podwójne tiret pierwsze: repeal_unit art. 11zc ust. 1 pkt 6",
+      "Art. 13 pkt 1 lit. c tiret pierwsze podwójne tiret drugie: replace_text art. 11zc ust. 1",
+      "Art. 13 pkt 1 lit. c tiret pierwsze podwójne tiret trzecie: replace_text art. 11zc ust. 2",
+      "Art. 13 pkt 1 lit. c tiret pierwsze podwójne tiret piąte: replace_text art. 11zc ust. 1",
+      "Art. 13 pkt 1 lit. c tiret pierwsze podwójne tiret szóste: repeal_unit art. 11zc ust. 1 pkt 7",
+      "Art. 13 pkt 1 lit. d: replace_text art. 11zd ust. 1",
+      "Art. 13 pkt 1 lit. e: repeal_unit art. 11zg ust. 1 pkt 5"
+     ],
+     "ok": 4,
+     "ops": 14
+    },
+    {
+     "eli": "DU/2022/1",
+     "failed": [
+      "Art. 13: insert_text (akt)"
+     ],
+     "ok": 1,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/1967",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/2243",
+     "failed": [
+      "Art. 35: replace_text art. 8 pkt 6 →  art. 58 ust. 5"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1113",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2023/1506",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1681",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2023/1762",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/759",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2026/1347",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2026/1348",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-07-03",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 5 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w ust. 1 w pkt 19 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 19"
+    },
+    {
+     "effective": "2021-07-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2021-07-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/1093",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

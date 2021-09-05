@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2019/2473",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-09-06",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1",
+     "ref": "Art. 51",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 12 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2021-09-06",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2",
+     "ref": "Art. 51",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1696",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

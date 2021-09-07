@@ -1,0 +1,56 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się przecinek i lit. e w brzmieniu:'",
+     "ref": "Art. 52",
+     "text": "w art. 26 w ust. 1 w pkt 9 w lit. d dodaje się przecinek i lit. e w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się tiret czternaste w brzmieniu:'",
+     "ref": "Art. 57",
+     "text": "w art. 10 w ust. 2 w pkt 5 w lit. e dodaje się tiret czternaste w brzmieniu:"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/2016/2259": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2021-09-08",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 29 (szukano: art. 13 pkt 29)",
+     "ref": "Art. 56",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 13 w pkt 29 kropkę zastępuje się średnikiem i dodaje się pkt 30 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 13 pkt 29"
+    },
+    {
+     "effective": "2021-09-08",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 13 pkt 29",
+     "ref": "Art. 56",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 13 w pkt 29 kropkę zastępuje się średnikiem i dodaje się pkt 30 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 13"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/1551",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

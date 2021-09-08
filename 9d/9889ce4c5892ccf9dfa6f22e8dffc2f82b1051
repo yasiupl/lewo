@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 9"
+     ],
+     "target": "ustawie z dnia 21 lutego 2019 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (Dz. U. poz. 399, z późn. zm.)"
+    }
+   ],
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2021-09-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 97 w ust. 3 pkt 14 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 3 pkt 14"
+    },
+    {
+     "effective": "2021-09-09",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/1559",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

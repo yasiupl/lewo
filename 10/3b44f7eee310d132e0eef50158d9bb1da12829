@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2021-09-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 39e",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 39d dodaje się pkt 39e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2021-09-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 147a",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 147 dodaje się pkt 147a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/1574",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

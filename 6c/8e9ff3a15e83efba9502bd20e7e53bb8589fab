@@ -1,0 +1,81 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 3,
+   "ok": 4,
+   "ops": 8,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1805 (part_PIERWSZA-book_PIERWSZA-titl_VI-bran_I-chpt_4-arti_165-para_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 165 § 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (§ 1) ≠ cel (art. 480)",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1805 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_V-chpt_1-arti_480_2-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 480"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 480 (szukano: art. 480)",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1805 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_V-chpt_1-arti_480_2-para_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 480"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 480'], treść: ['§ 2[1]']",
+     "ref": "jednostka dodana w t.j. DU/2021/1805 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_V-chpt_1-arti_480_2-para_2_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 480'], treść: ['§ 2[2]']",
+     "ref": "jednostka dodana w t.j. DU/2021/1805 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_V-chpt_1-arti_480_2-para_2_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1805 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_V-chpt_2-arti_485-para_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 485 § 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1805 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_V-chpt_2-arti_485-para_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 485 § 4"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "jednostka dodana w t.j. DU/2021/1805 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_V-chpt_2-arti_485-para_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 485"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2021/1805",
+ "kind": "future",
+ "parser": "0.2.0"
+}

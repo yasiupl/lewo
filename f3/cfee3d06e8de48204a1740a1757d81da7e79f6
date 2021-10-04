@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 4,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 5,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1800 (chpt_5-arti_18-pass_1f-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 18 ust. 1f pkt 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 1d (szukano: art. 25a ust. 1d)",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1800 (chpt_6-arti_25a-pass_1d)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 25a ust. 1d"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 1f (szukano: art. 25a ust. 1f)",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1800 (chpt_6-arti_25a-pass_1f)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 25a ust. 1f"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 1g (szukano: art. 25a ust. 1g pkt 2)",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1800 (chpt_6-arti_25a-pass_1g-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 25a ust. 1g pkt 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 3b (szukano: art. 25a ust. 3b)",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1800 (chpt_6-arti_25a-pass_3b)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 25a ust. 3b"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2021/1800",
+ "kind": "future",
+ "parser": "0.2.0"
+}

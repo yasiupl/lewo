@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-10-11",
+     "kind": "insert_unit",
+     "message": "dodano § 7",
+     "ref": "Art. 55",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 10 dodaje się § 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2021-10-11",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 57",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 6 w ust. 1 w pkt 22 kropkę zastępuje się średnikiem i dodaje się pkt 23 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 22"
+    },
+    {
+     "effective": "2021-10-11",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 57",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 w pkt 22 kropkę zastępuje się średnikiem i dodaje się pkt 23 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 6 ust. 1"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/1666",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

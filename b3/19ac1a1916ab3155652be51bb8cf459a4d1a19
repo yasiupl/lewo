@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 23",
+     "ref": "jednostka dodana w t.j. DU/2021/1800 (chpt_1-arti_6-pass_1-pint_23)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2021/1800",
+ "kind": "future",
+ "parser": "0.2.0"
+}

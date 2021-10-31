@@ -1,0 +1,149 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-11-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 150",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 dodaje się pkt 150 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2021-11-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 10 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 66 w ust. 1 w pkt 37 kropkę zastępuje się średnikiem i dodaje się pkt 38 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 66 ust. 1 pkt 37"
+    },
+    {
+     "effective": "2021-11-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 38",
+     "ref": "Art. 10 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 66 w ust. 1 w pkt 37 kropkę zastępuje się średnikiem i dodaje się pkt 38 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 66 ust. 1"
+    },
+    {
+     "effective": "2021-11-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 73a",
+     "ref": "Art. 10 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 73 dodaje się art. 73a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-11-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 19",
+     "ref": "Art. 10 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 75 dodaje się ust. 19 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 75"
+    },
+    {
+     "effective": "2021-11-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14",
+     "ref": "Art. 10 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 81 w ust. 8 w pkt 13 kropkę na końcu zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2021-11-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 17",
+     "ref": "Art. 10 pkt 5 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 16 kropkę na końcu zastępuje się średnikiem i dodaje się pkt 17 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 86"
+    },
+    {
+     "effective": "2021-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 5 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'kropkę na końcu zastępuje się średnikiem'",
+     "ref": "Art. 10 pkt 4",
+     "text": "w art. 81 w ust. 8 w pkt 13 kropkę na końcu zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:"
+    },
+    {
+     "context": "art. 86",
+     "reason": "brak formuły dla: 'kropkę na końcu zastępuje się średnikiem'",
+     "ref": "Art. 10 pkt 5 lit. a",
+     "text": "w ust. 1 w pkt 16 kropkę na końcu zastępuje się średnikiem i dodaje się pkt 17 w brzmieniu:"
+    }
+   ]
+  },
+  "DU/2011/112": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 12 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 159 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 159 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 13. 1. W roku 2021 w jednostkach, o których mowa w art. 139 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2021 r. poz. 305, 1236, 1535 i 1773), mogą być dokonywane przeniesienia wydatków, zwiększające planowane wydatki na wynagrodzenia, w ramach środków zaplanowanych w ustawie budżetowej na rok 2021 z dnia 20 stycznia 2021 r. (Dz. U. poz. 190), w celu sfinansowania kosztów związanych ze zmianą mnożników kwoty bazowej dla osób zajmujących kierownicze stanowiska państwowe, o których mowa w art. 2 ustawy z dnia 31 lipca 1981 r. o wynagrodzeniu osób zajmujących kierownicze stanowiska państwowe (Dz. U. z 2020 r. poz. 1637). 2. Do zwiększenia wielkości wynagrodzeń, o którym mowa w ust. 1, nie stosuje się art. 7 ustawy z dnia 19 listopada 2020 r. o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2021 (Dz. U. poz. 2400 oraz z 2021 r. poz. 1104)'",
+     "ref": "Art. 12 pkt 2",
+     "text": "w art. 166 w § 6 zdanie pierwsze otrzymuje brzmienie: Art. 13. 1. W roku 2021 w jednostkach, o których mowa w art. 139 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2021 r. poz. 305, 1236, 1535 i 1773), mogą być dokonywane przeniesienia wydatków, zwiększające planowane wydatki na wynagrodzenia, w ramach środków zaplanowanych w ustawie budżetowej na rok 2021 z dnia 20 stycznia 2021 r. (Dz. U. poz. 190), w celu sfinansowania kosztów związanych ze zmianą mnożników kwoty bazowej dla osób zajmujących kierownicze stanowiska państwowe, o których mowa w art. 2 ustawy z dnia 31 lipca 1981 r. o wynagrodzeniu osób zajmujących kierownicze stanowiska państwowe (Dz. U. z 2020 r. poz. 1637). 2. Do zwiększenia wielkości wynagrodzeń, o którym mowa w ust. 1, nie stosuje się art. 7 ustawy z dnia 19 listopada 2020 r. o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2021 (Dz. U. poz. 2400 oraz z 2021 r. poz. 1104)."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2021/1834",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-11-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 150",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 dodaje się pkt 150 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/1834",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

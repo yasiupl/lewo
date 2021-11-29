@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-11-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 19 w § 2 wyrazy „gminy wchodzącej w skład powiatu warszawskiego” zastępuje się wyrazami „miasta stołecznego Warszawy”.",
+     "status": "ok",
+     "target": "art. 19 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-11-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 31 w § 2 wyrazy „Kara określona w § 1” zastępuje się wyrazami „Środek karny określony w § 1”.",
+     "status": "ok",
+     "target": "art. 31 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2012/161": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-11-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 6 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/177": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2021-11-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 132 § 3"
+    },
+    {
+     "effective": "2021-11-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 132 § 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2052",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

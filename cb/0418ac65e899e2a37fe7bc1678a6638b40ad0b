@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-11-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 19 w § 2 wyrazy „gminy wchodzącej w skład powiatu warszawskiego” zastępuje się wyrazami „miasta stołecznego Warszawy”.",
+     "status": "ok",
+     "target": "art. 19 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2052",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,80 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2019/912",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2019/1214",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/1802",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2020/1747",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/1080",
+     "failed": [
+      "Art. 1 pkt 4: replace_unit art. 53d",
+      "Art. 1 pkt 5 lit. b: replace_unit art. 19 ust. 1",
+      "Art. 1 pkt 5 lit. c: replace_unit art. 160a",
+      "Art. 1 pkt 5 lit. d tiret pierwsze: replace_unit art. 19 ust. 1",
+      "Art. 1 pkt 5 lit. d tiret drugie: replace_unit art. 19 ust. 4",
+      "Art. 1 pkt 5 lit. e: replace_unit art. 19 ust. 7",
+      "Art. 1 pkt 5 lit. f: replace_unit art. 19 ust. 1",
+      "Art. 1 pkt 5 lit. g tiret pierwsze: replace_unit art. 216aa ust. 3",
+      "Art. 1 pkt 5 lit. g tiret drugie: replace_unit art. 216ab",
+      "Art. 1 pkt 5 lit. h: replace_unit art. 19 ust. 1",
+      "Art. 1 pkt 5 lit. i: replace_unit art. 19 ust. 5",
+      "Art. 1 pkt 5 lit. k: replace_unit art. 19 ust. 1",
+      "Art. 1 pkt 5 lit. m: replace_unit art. 19 ust. 10",
+      "Art. 1 pkt 5 lit. n: replace_unit art. 19 ust. 7",
+      "Art. 1 pkt 6 lit. a: replace_unit art. 30a",
+      "Art. 1 pkt 6 lit. b tiret pierwsze: replace_unit art. 24 ust. 2",
+      "Art. 1 pkt 6 lit. b tiret drugie: replace_unit art. 24 ust. 4",
+      "Art. 1 pkt 6 lit. c tiret pierwsze: replace_unit art. 196a ust. 1",
+      "Art. 1 pkt 6 lit. c tiret drugie: replace_unit art. 196b ust. 3",
+      "Art. 1 pkt 6 lit. c tiret trzecie: replace_unit art. 196c"
+     ],
+     "ok": 20,
+     "ops": 47
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-12-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 14",
+     "rule": "uchylenie",
+     "source_text": "w art. 126 uchyla się § 6.",
+     "status": "ok",
+     "target": "art. 126 § 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/55",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,73 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2018/650",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2019/55",
+     "failed": [],
+     "ok": 18,
+     "ops": 18
+    },
+    {
+     "eli": "DU/2019/1214",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2020/288",
+     "failed": [
+      "Art. 12 pkt 4: replace_text art. 55 pkt 4"
+     ],
+     "ok": 3,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2020/1747",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/187",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2021/1080",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-12-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 19",
+     "rule": "uchylenie",
+     "source_text": "w art. 1086 uchyla się § 4.",
+     "status": "ok",
+     "target": "art. 1086 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2018/398",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

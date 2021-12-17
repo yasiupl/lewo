@@ -1,0 +1,135 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-12-18",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 45 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 37 dodaje się ust. 37a w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części III wprowadza się następujące zmiany:'",
+     "ref": "Art. 45",
+     "text": "w załączniku do ustawy w części III wprowadza się następujące zmiany:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w kolumnie drugiej ust. 38 otrzymuje brzmienie:'",
+     "ref": "Art. 45 pkt 2",
+     "text": "w kolumnie drugiej ust. 38 otrzymuje brzmienie:"
+    }
+   ]
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-12-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 48 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. i otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 1 pkt 10 lit. i"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 33 ust. 1 pkt 10",
+     "reason": "brak formuły dla: 'w lit. I dodaje się przecinek'",
+     "ref": "Art. 48 pkt 2",
+     "text": "w lit. I dodaje się przecinek i dodaje się lit. m w brzmieniu: Rozdział 12 | Przepisy przejściowe, dostosowujące i końcowe Art. 49. 1. Zwierzę, o którym mowa w art. 73 ust. 3 ustawy zmienianej w art. 44, które w dniu wejścia w życie niniejszej ustawy jest przetrzymywane w cyrku, podmiot prowadzący cyrk:"
+    },
+    {
+     "context": "art. 33 ust. 1 pkt 10",
+     "reason": "brak formuły dla: 'dodaje się lit. m w brzmieniu: Rozdział 12 | Przepisy przejściowe, dostosowujące i końcowe Art. 49. 1. Zwierzę, o którym mowa w art. 73 ust. 3 ustawy zmienianej w art. 44, które w dniu wejścia w życie niniejszej ustawy jest przetrzymywane w cyrku, podmiot prowadzący cyrk:'",
+     "ref": "Art. 48 pkt 2",
+     "text": "w lit. I dodaje się przecinek i dodaje się lit. m w brzmieniu: Rozdział 12 | Przepisy przejściowe, dostosowujące i końcowe Art. 49. 1. Zwierzę, o którym mowa w art. 73 ust. 3 ustawy zmienianej w art. 44, które w dniu wejścia w życie niniejszej ustawy jest przetrzymywane w cyrku, podmiot prowadzący cyrk:"
+    },
+    {
+     "context": "art. 33 ust. 1 pkt 10",
+     "reason": "brak formuły dla: 'zgłasza regionalnemu dyrektorowi ochrony środowiska właściwemu ze względu na miejsce zarejestrowania działalności cyrkowej albo'",
+     "ref": "Art. 48 pkt 1",
+     "text": "zgłasza regionalnemu dyrektorowi ochrony środowiska właściwemu ze względu na miejsce zarejestrowania działalności cyrkowej albo"
+    },
+    {
+     "context": "art. 33 ust. 1 pkt 10",
+     "reason": "brak formuły dla: 'przekazuje podmiotowi uprawnionemu do przetrzymywania tego zwierzęcia @cw[ust] w terminie 6 miesięcy od dnia wejścia w życie niniejszej ustawy. 2. Do zwierzęcia zgłoszonego zgodnie z ust. 1 pkt 1 stosuje się art. 73 ust. 2 ustawy zmienianej w art. 44 w brzmieniu dotychczasowym. 3. Zgłoszenie, o którym mowa w ust. 1 pkt 1, zawiera:'",
+     "ref": "Art. 48 pkt 2",
+     "text": "przekazuje podmiotowi uprawnionemu do przetrzymywania tego zwierzęcia @cw[ust] w terminie 6 miesięcy od dnia wejścia w życie niniejszej ustawy. 2. Do zwierzęcia zgłoszonego zgodnie z ust. 1 pkt 1 stosuje się art. 73 ust. 2 ustawy zmienianej w art. 44 w brzmieniu dotychczasowym. 3. Zgłoszenie, o którym mowa w ust. 1 pkt 1, zawiera:"
+    },
+    {
+     "context": "art. 33 ust. 1 pkt 10",
+     "reason": "brak formuły dla: 'imię i nazwisko oraz adres i siedzibę podmiotu przetrzymującego zwierzę'",
+     "ref": "Art. 48 pkt 1",
+     "text": "imię i nazwisko oraz adres i siedzibę podmiotu przetrzymującego zwierzę;"
+    },
+    {
+     "context": "art. 33 ust. 1 pkt 10",
+     "reason": "brak formuły dla: 'adres miejsca przetrzymywania zwierzęcia'",
+     "ref": "Art. 48 pkt 2",
+     "text": "adres miejsca przetrzymywania zwierzęcia;"
+    },
+    {
+     "context": "art. 33 ust. 1 pkt 10",
+     "reason": "brak formuły dla: 'liczbę przetrzymywanych zwierząt'",
+     "ref": "Art. 48 pkt 3",
+     "text": "liczbę przetrzymywanych zwierząt;"
+    },
+    {
+     "context": "art. 33 ust. 1 pkt 10",
+     "reason": "brak formuły dla: 'nazwę naukową gatunku zwierzęcia oraz nazwę polską, jeżeli nazwa polska istnieje'",
+     "ref": "Art. 48 pkt 4",
+     "text": "nazwę naukową gatunku zwierzęcia oraz nazwę polską, jeżeli nazwa polska istnieje;"
+    },
+    {
+     "context": "art. 33 ust. 1 pkt 10",
+     "reason": "brak formuły dla: 'datę, miejsce urodzenia lub wyklucia zwierzęcia'",
+     "ref": "Art. 48 pkt 5",
+     "text": "datę, miejsce urodzenia lub wyklucia zwierzęcia;"
+    },
+    {
+     "context": "art. 33 ust. 1 pkt 10",
+     "reason": "brak formuły dla: 'datę wejścia w posiadanie zwierzęcia oraz źródło jego pochodzenia'",
+     "ref": "Art. 48 pkt 6",
+     "text": "datę wejścia w posiadanie zwierzęcia oraz źródło jego pochodzenia;"
+    },
+    {
+     "context": "art. 33 ust. 1 pkt 10",
+     "reason": "brak formuły dla: 'płeć zwierzęcia, jeżeli jest możliwa do ustalenia'",
+     "ref": "Art. 48 pkt 7",
+     "text": "płeć zwierzęcia, jeżeli jest możliwa do ustalenia;"
+    },
+    {
+     "context": "art. 33 ust. 1 pkt 10",
+     "reason": "brak formuły dla: 'opis trwałego oznakowania zwierzęcia, w tym numer mikroczipa, jeżeli zwierzę zostało oznakowane przez wszczepienie mikroczipa. 4. Właściwy miejscowo regionalny dyrektor ochrony środowiska prowadzi ewidencję zgłoszeń, o których mowa w ust. 1 pkt 1. Ewidencja zgłoszeń, o których mowa w ust. 1 pkt 1, zawiera informacje, o których mowa w ust. 3 i 5. 5. Podmiot prowadzący cyrk zawiadamia regionalnego dyrektora ochrony środowiska właściwego ze względu na miejsce zarejestrowania działalności cyrkowej o każdej zmianie danych, o których mowa w ust. 3, lub o padnięciu zwierzęcia przetrzymywanego w cyrku w terminie 30 dni o dnia zaistnienia zmiany tych danych lub padnięcia tego zwierzęcia. 6. Właściwy miejscowo regionalny dyrektor ochrony środowiska właściwy ze względu na miejsce zarejestrowania działalności cyrkowej wydaje podmiotowi prowadzącemu cyrk zgłaszającemu zwierzę zaświadczenie o wpisie do ewidencji zgłoszeń, o których mowa w ust. 1, zawierające informacje, o których mowa w ust. 3. 7. Rada gminy może ustanowić, w drodze uchwały będącej aktem prawa miejscowego, zakaz przetrzymywania w cyrku zwierząt zgłoszonych zgodnie z ust. 1 pkt 1 na nieruchomościach będących we władaniu tej gminy'",
+     "ref": "Art. 48 pkt 8",
+     "text": "opis trwałego oznakowania zwierzęcia, w tym numer mikroczipa, jeżeli zwierzę zostało oznakowane przez wszczepienie mikroczipa. 4. Właściwy miejscowo regionalny dyrektor ochrony środowiska prowadzi ewidencję zgłoszeń, o których mowa w ust. 1 pkt 1. Ewidencja zgłoszeń, o których mowa w ust. 1 pkt 1, zawiera informacje, o których mowa w ust. 3 i 5. 5. Podmiot prowadzący cyrk zawiadamia regionalnego dyrektora ochrony środowiska właściwego ze względu na miejsce zarejestrowania działalności cyrkowej o każdej zmianie danych, o których mowa w ust. 3, lub o padnięciu zwierzęcia przetrzymywanego w cyrku w terminie 30 dni o dnia zaistnienia zmiany tych danych lub padnięcia tego zwierzęcia. 6. Właściwy miejscowo regionalny dyrektor ochrony środowiska właściwy ze względu na miejsce zarejestrowania działalności cyrkowej wydaje podmiotowi prowadzącemu cyrk zgłaszającemu zwierzę zaświadczenie o wpisie do ewidencji zgłoszeń, o których mowa w ust. 1, zawierające informacje, o których mowa w ust. 3. 7. Rada gminy może ustanowić, w drodze uchwały będącej aktem prawa miejscowego, zakaz przetrzymywania w cyrku zwierząt zgłoszonych zgodnie z ust. 1 pkt 1 na nieruchomościach będących we władaniu tej gminy."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2021/1718",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

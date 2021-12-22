@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-12-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 53 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 297 w § 1 w pkt 11 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 11 lit. b"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 298",
+     "reason": "brak formuły dla: 'dodany ustawą z dnia 4 lipca 2019 r. o zmianie ustawy o ochronie konkurencji i konsumentów oraz niektórych innych ustaw (Dz. U. poz. 1667) otrzymuje brzmienie:'",
+     "ref": "Art. 53 pkt 2 lit. a",
+     "text": "pkt 6f dodany ustawą z dnia 4 lipca 2019 r. o zmianie ustawy o ochronie konkurencji i konsumentów oraz niektórych innych ustaw (Dz. U. poz. 1667) otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 298",
+     "reason": "brak formuły dla: 'uchyla się pkt 6f dodany ustawą z dnia 19 lipca 2019 r. o zmianie niektórych ustaw w celu ograniczenia zatorów płatniczych (Dz. U. poz. 1649)'",
+     "ref": "Art. 53 pkt 2 lit. b",
+     "text": "uchyla się pkt 6f dodany ustawą z dnia 19 lipca 2019 r. o zmianie niektórych ustaw w celu ograniczenia zatorów płatniczych (Dz. U. poz. 1649)."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2021/2262",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

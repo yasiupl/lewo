@@ -1,0 +1,151 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1681",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1006",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1853",
+     "failed": [
+      "Art. 4 pkt 2: repeal_unit art. 41 pkt 3a"
+     ],
+     "ok": 4,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-12-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 4 lit. a"
+    },
+    {
+     "effective": "2021-12-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 4 lit. b"
+    },
+    {
+     "effective": "2021-12-24",
+     "kind": "insert_unit",
+     "message": "dodano lit. c",
+     "ref": "Art. 3 pkt 1 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się lit. c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2021-12-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 5e"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1681",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1006",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1853",
+     "failed": [
+      "Art. 4 pkt 2: repeal_unit art. 41 pkt 3a"
+     ],
+     "ok": 4,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-12-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 4 lit. a"
+    },
+    {
+     "effective": "2021-12-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 4 lit. b"
+    },
+    {
+     "effective": "2021-12-24",
+     "kind": "insert_unit",
+     "message": "dodano lit. c",
+     "ref": "Art. 4 pkt 1 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się lit. c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2021-12-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 5e"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2269",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

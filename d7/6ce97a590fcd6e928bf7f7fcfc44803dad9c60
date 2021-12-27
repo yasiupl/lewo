@@ -1,0 +1,83 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 27,
+     "refs": [
+      "Art. 9"
+     ],
+     "target": "ustawie z dnia 29 października 2021 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (Dz. U. poz. 2105 i 2349)"
+    }
+   ],
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 18,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-12-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 27c ust. 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27c ust. 11"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 18,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2021-12-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5ac",
+     "ref": "Art. 5 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5ab dodaje się ust. 5ac w brzmieniu:",
+     "status": "ok",
+     "target": "art. 103"
+    },
+    {
+     "effective": "2021-12-28",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 5 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5c po wyrazach „ust. 5a pkt 1 i 2” dodaje się wyrazy „oraz ust. 5ac”.",
+     "status": "ok",
+     "target": "art. 103 ust. 5c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2427",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

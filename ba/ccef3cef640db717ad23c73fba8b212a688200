@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2021-12-29",
+     "kind": "insert_unit",
+     "message": "dodano art. 52ub",
+     "ref": "Art. 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52ua dodaje się art. 52ub w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2430",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

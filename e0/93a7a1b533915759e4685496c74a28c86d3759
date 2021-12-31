@@ -1,0 +1,305 @@
+{
+ "acts": {
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2022/1265",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2023/1723",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/1844",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 29 w ust. 1 po wyrazach „art. 30 ust. 1” dodaje się wyrazy „i 1a”;",
+     "status": "ok",
+     "target": "art. 29 ust. 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2022/1265",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2023/1723",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/1844",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 39 po pkt 2a dodaje się pkt 2aa w brzmieniu:",
+     "status": "skip",
+     "target": "art. 39"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 40 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 § 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1a dodaje się § 1aa i 1ab w brzmieniu:",
+     "status": "skip",
+     "target": "art. 41"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 § 1b"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 244 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 244"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 181c",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 181c dodaje się art. 181d w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 2,
+   "source": "html"
+  },
+  "DU/1997/679": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2022/1265",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2023/1723",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/1844",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 4a",
+     "ref": "Art. 5 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 4 dodaje się art. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 5 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 ust. 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 5 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wprowadza się następując zmiany:'",
+     "ref": "Art. 5",
+     "text": "wprowadza się następując zmiany:"
+    }
+   ]
+  },
+  "DU/2010/857": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/1265",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2023/1723",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/1844",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 49a",
+     "ref": "Art. 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 49 dodaje się art. 49a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/1265",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2023/1723",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/1844",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 54a",
+     "ref": "Art. 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 54 dodaje się art. 54a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2054",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

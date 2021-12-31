@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 10 w § 5 wyrazy „art. 80 ust. 1 i 1a” zastępuje się wyrazami „art. 80 ust. 1”.",
+     "status": "ok",
+     "target": "art. 10 § 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 1 w pkt 24 wyrazy „art. 80 ust. 1 i 1a” zastępuje się wyrazami „art. 80 ust. 1”.",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 24"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 11 pkt 1 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w pkt 1 uchyla się lit. c,",
+     "status": "ok",
+     "target": "art. 188 ust. 5e pkt 1 lit. c"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 11 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 ust. 5e pkt 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 11 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188 ust. 5e"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 11 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5f zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 5f"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 11 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5g otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 5g"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5h",
+     "ref": "Art. 11 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5g dodaje się ust. 5h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/1981",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

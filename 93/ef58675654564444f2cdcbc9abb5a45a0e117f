@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 10 w § 5 wyrazy „art. 80 ust. 1 i 1a” zastępuje się wyrazami „art. 80 ust. 1”.",
+     "status": "ok",
+     "target": "art. 10 § 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 1 w pkt 24 wyrazy „art. 80 ust. 1 i 1a” zastępuje się wyrazami „art. 80 ust. 1”.",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 24"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/1981",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

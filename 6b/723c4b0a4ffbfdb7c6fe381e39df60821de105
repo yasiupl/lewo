@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 37",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 1 w pkt 44 po wyrazie „szkoleniach,” dodaje się wyrazy „ćwiczeniach, działaniach ratowniczych,”.",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 44"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2021/2490",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

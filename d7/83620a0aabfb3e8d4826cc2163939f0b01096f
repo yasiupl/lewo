@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 39 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 § 4"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 39 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 80 w § 2a pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80 § 2a pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2270",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

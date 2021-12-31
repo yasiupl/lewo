@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/2015/1916": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1956 (chpt_3-arti_12-pass_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 12 ust. 5"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1956 (chpt_3-arti_12-pass_8)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 12 ust. 8"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2021/1956 (chpt_3-arti_12-pass_9)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 12 ust. 9"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2021/1956",
+ "kind": "future",
+ "parser": "0.2.0"
+}

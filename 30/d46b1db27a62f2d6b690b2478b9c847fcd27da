@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 165 § 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 165"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 3 pkt 2",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 166l dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 166l"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 166l dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 166l"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 166m otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 166m"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/1236",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

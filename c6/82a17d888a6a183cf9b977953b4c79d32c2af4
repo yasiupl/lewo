@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "jednostka dodana w t.j. DU/2021/1285 (bran_II-chpt_1-arti_15-pass_2a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 31da",
+     "ref": "jednostka dodana w t.j. DU/2021/1285 (bran_II-chpt_1a-arti_31da)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2021/1285",
+ "kind": "future",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,247 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 13,
+   "ops": 23,
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 45 kropkę zastępuje się średnikiem i dodaje się pkt 46 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 pkt 45"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 45 kropkę zastępuje się średnikiem i dodaje się pkt 46 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 23 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 11e dodaje się ust. 11f w brzmieniu:",
+     "status": "skip",
+     "target": "art. 109"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 23 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 15 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 109"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 29 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 29 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 4 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 127 ust. 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 29 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 ust. 4 pkt 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 29 lit. b tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 4,",
+     "status": "skip",
+     "target": "art. 127 ust. 4 pkt 4"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 1 pkt 29 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 ust. 5"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 29 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 8 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 ust. 8 pkt 3"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 29 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 11b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 127 ust. 11b"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 30",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 127 dodaje się art. 127a w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 31 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 128"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 128 ust. 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 128 ust. 3"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 31 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4,",
+     "status": "skip",
+     "target": "art. 128 ust. 4"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 128 ust. 5"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 31 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 128"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „i 4” w art. 129 ust. 1 pkt 1",
+     "ref": "Art. 1 pkt 32 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 skreśla się wyrazy „i 4”,",
+     "status": "conflict",
+     "target": "art. 129 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 129 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 129 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 130 w ust. 1 pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 130 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 130 w ust. 1 pkt 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 130 ust. 1 pkt 3"
+    }
+   ],
+   "skip": 9,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/2419",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

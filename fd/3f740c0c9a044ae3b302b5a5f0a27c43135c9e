@@ -1,0 +1,113 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 6,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2020/875",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2020/1747",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2020/2338",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2021/223",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „1542 zł/1000 litrów” w art. 89 ust. 1 pkt 2",
+     "ref": "Art. 40 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 wyrazy „1542 zł/1000 litrów” zastępuje się wyrazami „1529 zł/1000 litrów”,",
+     "status": "conflict",
+     "target": "art. 89 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „1173,00 zł/1000 litrów” w art. 89 ust. 1 pkt 6",
+     "ref": "Art. 40 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 6 wyrazy „1173,00 zł/1000 litrów” zastępuje się wyrazami „1160 zł/1000 litrów”,",
+     "status": "conflict",
+     "target": "art. 89 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „1173,00 zł/1000 litrów” w art. 89 ust. 1 pkt 8",
+     "ref": "Art. 40 pkt 1 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 8 wyrazy „1173,00 zł/1000 litrów” zastępuje się wyrazami „1160 zł/1000 litrów”,",
+     "status": "conflict",
+     "target": "art. 89 ust. 1 pkt 8"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „672,00 zł/1000 kilogramów” w art. 89 ust. 1 pkt 12 lit. a tiret 1",
+     "ref": "Art. 40 pkt 1 lit. d tiret pierwsze podwójne tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w tiret pierwszym wyrazy „672,00 zł/1000 kilogramów” zastępuje się wyrazami „659 zł/1000 kilogramów”,",
+     "status": "conflict",
+     "target": "art. 89 ust. 1 pkt 12 lit. a tiret 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 40 pkt 1 lit. d tiret pierwsze podwójne tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w tiret drugim wyrazy „10,58 zł/1 gigadżul (GJ)” zastępuje się wyrazami „10,32 zł/1 gigadżul (GJ)”,",
+     "status": "ok",
+     "target": "art. 89 ust. 1 pkt 12 lit. a tiret 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „14,26 zł/1 GJ” w art. 89 ust. 1 pkt 12 lit. c",
+     "ref": "Art. 40 pkt 1 lit. d tiret pierwsze podwójne tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. c wyrazy „14,26 zł/1 GJ” zastępuje się wyrazami „14,00 zł/1 gigadżul (GJ)”,",
+     "status": "conflict",
+     "target": "art. 89 ust. 1 pkt 12 lit. c"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „1799,00 zł/1000 litrów” w art. 89 ust. 1 pkt 14",
+     "ref": "Art. 40 pkt 1 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 14 wyrazy „1799,00 zł/1000 litrów” zastępuje się wyrazami „1786 zł/1000 litrów”;",
+     "status": "conflict",
+     "target": "art. 89 ust. 1 pkt 14"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2019/1123",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

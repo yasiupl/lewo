@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/2015/1916": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 5,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a, pkt 3b",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 po pkt 3 dodaje się pkt 3a i 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. a tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 7,",
+     "status": "ok",
+     "target": "art. 7 ust. 1 pkt 7"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7a",
+     "ref": "Art. 1 pkt 3 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 7 dodaje się pkt 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7 ust. 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14a",
+     "ref": "Art. 1 pkt 3 lit. a tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 14 dodaje się pkt 14a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7 ust. 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 1 wyrazy „ust. 1 pkt 1, 2 i 4–14” zastępuje się wyrazami „ust. 1 pkt 1, 2 i 4–14a”;",
+     "status": "fuzzy",
+     "target": "art. 7 ust. 2 pkt 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 8a, art. 8b, art. 8c, art. 8d, art. 8e, art. 8f, art. 8g, art. 8h, art. 8i, art. 8j, art. 8k, art. 8l, art. 8m, art. 8n, art. 8o, art. 8p, art. 8q",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 2 dodaje się rozdział 2a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00 ”'",
+     "ref": "Art. 1 pkt 2",
+     "text": "w art. 5 w ust. 1 wyrazy „jednostkami właściwymi w sprawach przeciwdziałania uzależnieniom” zastępuje się wyrazami „Krajowym Centrum Przeciwdziałania Uzależnieniom, zwanym dalej „Centrum” ”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2021/2469",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

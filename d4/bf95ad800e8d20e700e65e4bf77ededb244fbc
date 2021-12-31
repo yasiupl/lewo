@@ -1,0 +1,375 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 193a po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 193a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 28,
+   "ops": 29,
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 32a",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 po pkt 32 dodaje się pkt 32a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 29a w ust. 15 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 29a ust. 15 pkt 3"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 29a w ust. 15 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 29a ust. 15"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42 ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 6"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 19d",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 19c dodaje się ust. 19d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 86"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „ust. 6” zastępuje się wyrazami „ust. 5b, 6”,",
+     "status": "ok",
+     "target": "art. 87 ust. 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2c wyrazy „ust. 2, 5a” zastępuje się wyrazami „ust. 2, 5a, 5b”,",
+     "status": "ok",
+     "target": "art. 87 ust. 2c"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5b, ust. 5c, ust. 5d",
+     "ref": "Art. 1 pkt 5 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5a dodaje się ust. 5b-5d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 87"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 88 w ust. 3b po wyrazach „do duplikatów faktur” dodaje się wyrazy „oraz kolejnych egzemplarzy faktur”;",
+     "status": "ok",
+     "target": "art. 88 ust. 3b"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 106f w ust. 1 w pkt 4 skreśla się wyrazy „cenę jednostkową netto,”;",
+     "status": "ok",
+     "target": "art. 106f ust. 1 pkt 4"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b, ust. 3c",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a-3c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 106g"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 4 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 106g ust. 4"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 106i w ust. 7 we wprowadzeniu do wyliczenia wyrazy „30. dnia” zastępuje się wyrazami „60. dnia”;",
+     "status": "ok",
+     "target": "art. 106i ust. 7"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106j ust. 1 pkt 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 2,",
+     "status": "ok",
+     "target": "art. 106j ust. 1 pkt 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106j ust. 1 pkt 5"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. b tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 1,",
+     "status": "ok",
+     "target": "art. 106j ust. 2 pkt 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 1 pkt 10 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 106j ust. 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 3 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106j ust. 2 pkt 3 lit. a"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. b tiret czwarte",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 4,",
+     "status": "ok",
+     "target": "art. 106j ust. 2 pkt 4"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 10 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 106j"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106j ust. 3"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 1 pkt 10 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 106j"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 106l ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106l ust. 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 wyrazy „jej danych.” zastępuje się wyrazami „jej danych, lub”,",
+     "status": "ok",
+     "target": "art. 106m ust. 5 pkt 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 106m ust. 5"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 106na, art. 106nb, art. 106nc, art. 106nd, art. 106ne",
+     "ref": "Art. 1 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 106n dodaje się art. 106na-106ne w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 106r",
+     "ref": "Art. 1 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 106q dodaje się art. 106r w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 112aa",
+     "ref": "Art. 1 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 112a dodaje się art. 112aa w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 86",
+     "reason": "brak formuły dla: 'zdania pierwsze i drugie otrzymują brzmienie:'",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "text": "w ust. 19a zdania pierwsze i drugie otrzymują brzmienie:"
+    }
+   ]
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 1 w lit. e średnik zastępuje się przecinkiem i dodaje się lit. f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35 ust. 3 pkt 1 lit. e"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. f",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3 w pkt 1 w lit. e średnik zastępuje się przecinkiem i dodaje się lit. f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35 ust. 3 pkt 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 skreśla się wyrazy „zawarte w dokumentach i informacjach”.",
+     "status": "ok",
+     "target": "art. 35 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2076",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

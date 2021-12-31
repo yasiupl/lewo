@@ -1,0 +1,733 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 18,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 16u",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 16t dodaje się art. 16u w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 28h ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28h ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 66,
+   "ops": 67,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 18,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "w lit. a uchyla się tiret czwarte,",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 3 lit. a tiret 4"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "w lit. b uchyla się tiret trzecie,",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 3 lit. b tiret 3"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret czwarte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 10 wyrazy „produkowane, magazynowane,” zastępuje się wyrazami „produkowane, w tym przetwarzane, lub magazynowane, w tym przechowywane, lub”,",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 10"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret piąte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 12 wyrazy „produkcji, magazynowania,” zastępuje się wyrazami „produkcji, w tym przetwarzania, lub magazynowania, w tym przechowywania, lub”,",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 12"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret szóste",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 14a po wyrazach „z miejsca importu” dodaje się wyrazy „innego niż skład podatkowy”,",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 14a"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret siódme",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 16,",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 16"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16a, pkt 16b, pkt 16c, pkt 16d",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret ósme",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 16 dodaje się pkt 16a-16d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret dziewiąte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 20 w lit. e średnik zastępuje się przecinkiem i dodaje się lit. f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 20 lit. e"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. f",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret dziewiąte",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 20 w lit. e średnik zastępuje się przecinkiem i dodaje się lit. f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 20"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret dziesiąte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 25 skreśla się wyrazy „inne niż skład podatkowy”,",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 25"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 26 w lit. c średnik zastępuje się przecinkiem i dodaje się lit. d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 26 lit. c"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. d",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 26 w lit. c średnik zastępuje się przecinkiem i dodaje się lit. d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 26"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 27 i 28 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 27"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 27 i 28 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 28"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 30a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 30a"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 30b",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 30a dodaje się pkt 30b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret 15",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 31 w lit. f średnik zastępuje się przecinkiem i dodaje się lit. g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 31 lit. f"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. g",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 31 w lit. f średnik zastępuje się przecinkiem i dodaje się lit. g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 31"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret 16",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 32 w lit. e średnik zastępuje się przecinkiem i dodaje się lit. f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 32 lit. e"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. f",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 32 w lit. e średnik zastępuje się przecinkiem i dodaje się lit. f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 32"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 32a",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 32 dodaje się pkt 32a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret 18",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 39 kropkę zastępuje się średnikiem i dodaje się pkt 40 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 39"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 40",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze podwójne tiret 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 39 kropkę zastępuje się średnikiem i dodaje się pkt 40 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 6 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 2a"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 6 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 po wyrazach „osoby fizycznej” dodaje się wyrazy „, a w przypadku podmiotu zużywającego prowadzącego działalność gospodarczą i nieposiadającego numeru identyfikacji podatkowej (NIP) - numer PESEL”;",
+     "status": "ok",
+     "target": "art. 16 ust. 2a pkt 3"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 7 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w zdaniu pierwszym po wyrazach „numer identyfikacji podatkowej (NIP)” dodaje się wyrazy „albo numer PESEL,”,",
+     "status": "ok",
+     "target": "art. 18 ust. 3"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 7 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w zdaniu drugim po wyrazach „nieprowadzącego działalności gospodarczej” dodaje się wyrazy „lub prowadzącego działalność gospodarczą i nieposiadającego numeru identyfikacji podatkowej (NIP)”,",
+     "status": "ok",
+     "target": "art. 18 ust. 3"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 19 w ust. 7 w pkt 1 w lit. b i w pkt 2 w lit. b, w ust. 12 i 16 wyrazy „Agencję Rezerw Materiałowych” zastępuje się wyrazami „Rządową Agencję Rezerw Strategicznych”;",
+     "status": "ok",
+     "target": "art. 19 ust. 7 pkt 1 lit. b"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 19 w ust. 7 w pkt 1 w lit. b i w pkt 2 w lit. b, w ust. 12 i 16 wyrazy „Agencję Rezerw Materiałowych” zastępuje się wyrazami „Rządową Agencję Rezerw Strategicznych”;",
+     "status": "ok",
+     "target": "art. 19 ust. 7 pkt 2 lit. b"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 19 w ust. 7 w pkt 1 w lit. b i w pkt 2 w lit. b, w ust. 12 i 16 wyrazy „Agencję Rezerw Materiałowych” zastępuje się wyrazami „Rządową Agencję Rezerw Strategicznych”;",
+     "status": "ok",
+     "target": "art. 19 ust. 12"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 8",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 19 w ust. 7 w pkt 1 w lit. b i w pkt 2 w lit. b, w ust. 12 i 16 wyrazy „Agencję Rezerw Materiałowych” zastępuje się wyrazami „Rządową Agencję Rezerw Strategicznych”;",
+     "status": "ok",
+     "target": "art. 19 ust. 16"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 24e po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24e"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 14 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 skreśla się wyrazy „w szczególności Centrum Szkolenia Sił Połączonych,”,",
+     "status": "ok",
+     "target": "art. 31 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31a ust. 3 pkt 1 lit. a"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 1 pkt 15 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. b średnik zastępuje się przecinkiem i dodaje się lit. c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31a ust. 3 pkt 1 lit. b"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. c",
+     "ref": "Art. 1 pkt 15 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w lit. b średnik zastępuje się przecinkiem i dodaje się lit. c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31a ust. 3 pkt 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 15 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3a skreśla się wyrazy „tiret pierwsze”,",
+     "status": "ok",
+     "target": "art. 31a ust. 3a"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 15 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3b wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31a ust. 3b"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 15 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3c we wprowadzeniu do wyliczenia wyrazy „w ust. 3 pkt 1 lit. a” zastępuje się wyrazami „w ust. 3 pkt 1 lit. a i c”,",
+     "status": "ok",
+     "target": "art. 31a ust. 3c"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 15 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3d zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31a ust. 3d"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 15 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3f wyrazy „w ust. 3 pkt 1 lit. a” zastępuje się wyrazami „w ust. 3 pkt 1 lit. a i c”,",
+     "status": "ok",
+     "target": "art. 31a ust. 3f"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 15 lit. g tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 wyrazy „w ust. 3 pkt 1 lit. a” zastępuje się wyrazami „w ust. 3 pkt 1 lit. a i c”,",
+     "status": "ok",
+     "target": "art. 31a ust. 3j pkt 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 15 lit. g tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 wyrazy „w ust. 3 pkt 1 lit. a” zastępuje się wyrazami „w ust. 3 pkt 1 lit. a i c”;",
+     "status": "ok",
+     "target": "art. 31a ust. 3j pkt 3"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 32 w ust. 4 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 4 pkt 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4, ust. 5, ust. 6, ust. 7, ust. 8",
+     "ref": "Art. 1 pkt 28",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 46d dodaje się ust. 4-8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 46d"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 29 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5a wyrazy „W przypadku, o którym mowa w art. 46d ust. 2” zastępuje się wyrazami „W przypadkach, o których mowa w art. 46d ust. 2 i 4”,",
+     "status": "ok",
+     "target": "art. 46j ust. 5a"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5b",
+     "ref": "Art. 1 pkt 29 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5a dodaje się ust. 5b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 46j"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 29 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 46j ust. 6"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 46na ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 46na ust. 5"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 65 ust. 1a"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 43",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 77;",
+     "status": "ok",
+     "target": "art. 77"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 50 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 50 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 10 lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 1 pkt 10 lit. b"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 50 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 1 pkt 13"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 2)",
+     "ref": "Art. 1 pkt 50 lit. a tiret czwarte podwójne tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w lit. a tiret drugie otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 89 ust. 1 pkt 15 lit. a tiret 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 50 lit. a tiret czwarte podwójne tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 1 pkt 15 lit. b"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5, ust. 6, ust. 7",
+     "ref": "Art. 1 pkt 51",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 93 dodaje się ust. 5-7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 93"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 52",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 94 po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 94"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 53 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 w pkt 2 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 95 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5, ust. 6, ust. 7, ust. 8, ust. 9",
+     "ref": "Art. 1 pkt 53 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 5-9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 54 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 w pkt 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 96 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5, ust. 6, ust. 7, ust. 8, ust. 9, ust. 10",
+     "ref": "Art. 1 pkt 54 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 5-10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 96"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5, ust. 6, ust. 7, ust. 8, ust. 9",
+     "ref": "Art. 1 pkt 55",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 97 dodaje się ust. 5-9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 97a",
+     "ref": "Art. 1 pkt 56",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 97 dodaje się art. 97a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 61",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 134 ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 134 ust. 1"
+    },
+    {
+     "effective": "2022-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 61",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 134 ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 134 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2427",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

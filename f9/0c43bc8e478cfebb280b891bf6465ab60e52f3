@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-01-04",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 7 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 10 w § 4 po wyrazach „o którym mowa w art. 64c ust. 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2021 r. poz. 75, 952, 1901 i 2270)” dodaje się wyrazy „, oraz dodatek osłonowy, o którym mowa w ustawie z dnia 17 grudnia 2021 r. o dodatku osłonowym (Dz. U. z 2022 r. poz. 1)”;",
+     "status": "ok",
+     "target": "art. 10 § 4"
+    },
+    {
+     "effective": "2022-01-04",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 7 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 80 w § 2a w pkt 1 po wyrazach „o którym mowa w art. 64c ust. 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3” dodaje się wyrazy „, oraz dodatku osłonowego, o którym mowa w ustawie z dnia 17 grudnia 2021 r. o dodatku osłonowym”.",
+     "status": "ok",
+     "target": "art. 80 § 2a pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-01-04",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 8 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 w ust. 7e zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 7e"
+    },
+    {
+     "effective": "2022-01-04",
+     "kind": "insert_unit",
+     "message": "dodano art. 52jc",
+     "ref": "Art. 8 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52jb dodaje się art. 52jc w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

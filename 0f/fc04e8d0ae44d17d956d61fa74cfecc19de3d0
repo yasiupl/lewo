@@ -1,0 +1,159 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-01-12",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 3",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 224a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 224a"
+    },
+    {
+     "effective": "2022-01-12",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 224a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 224a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2022-01-12",
+     "kind": "insert_unit",
+     "message": "dodano art. 236b",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 236a dodaje się art. 236b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-01-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 291 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 291 § 2"
+    },
+    {
+     "effective": "2022-01-12",
+     "kind": "insert_unit",
+     "message": "dodano § 5a",
+     "ref": "Art. 4 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 293 po § 5 dodaje się § 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 293"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2018/723": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2022-01-12",
+     "kind": "insert_unit",
+     "message": "dodano ust. 11a",
+     "ref": "Art. 11 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 11 dodaje się ust. 11a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 86"
+    },
+    {
+     "effective": "2022-01-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 11 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86 ust. 13"
+    },
+    {
+     "effective": "2022-01-12",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a",
+     "ref": "Art. 11 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 89"
+    },
+    {
+     "effective": "2022-01-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 11 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się przecinek i pkt 13 w brzmieniu: Art. 12. 1. Komendant Główny Policji w terminie 7 dni od dnia wejścia w życie ustawy wyznaczy spośród oficerów starszych Policji służby kryminalnej lub śledczej Pełnomocnika Komendanta Głównego Policji do spraw utworzenia służby zwalczania cyberprzestępczości, zwanego dalej \\x000\\x00, w celu podjęcia czynności przygotowawczych i organizacyjnych niezbędnych do rozpoczęcia funkcjonowania Centralnego Biura Zwalczania Cyberprzestępczości. 2. Pełnomocnik w terminie 6 miesięcy od dnia wejścia w życie ustawy wskazuje Komendantowi Głównemu Policji policjantów przewidzianych do przeniesienia do dalszego pełnienia służby w Centralnym Biurze Zwalczania Cyberprzestępczości:'",
+     "ref": "Art. 11 pkt 3",
+     "text": "w art. 105 w ust. 1 po pkt 12 dodaje się przecinek i pkt 13 w brzmieniu: Art. 12. 1. Komendant Główny Policji w terminie 7 dni od dnia wejścia w życie ustawy wyznaczy spośród oficerów starszych Policji służby kryminalnej lub śledczej Pełnomocnika Komendanta Głównego Policji do spraw utworzenia służby zwalczania cyberprzestępczości, zwanego dalej „Pełnomocnikiem”, w celu podjęcia czynności przygotowawczych i organizacyjnych niezbędnych do rozpoczęcia funkcjonowania Centralnego Biura Zwalczania Cyberprzestępczości. 2. Pełnomocnik w terminie 6 miesięcy od dnia wejścia w życie ustawy wskazuje Komendantowi Głównemu Policji policjantów przewidzianych do przeniesienia do dalszego pełnienia służby w Centralnym Biurze Zwalczania Cyberprzestępczości:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'do zadań na stanowisku związanym z bezpośrednim rozpoznawaniem i zwalczaniem przestępstw popełnionych przy użyciu systemu informatycznego, systemu teleinformatycznego lub sieci teleinformatycznej oraz zapobieganiem tym przestępstwom, a także wykrywaniem i ściganiem sprawców tych przestępstw, mając na względzie wiedzę i umiejętności oraz znajomość języka, w zakresie, o którym mowa w art. 25 ust. 12 pkt 2 ustawy zmienianej w art. 1'",
+     "ref": "Art. 11 pkt 1",
+     "text": "do zadań na stanowisku związanym z bezpośrednim rozpoznawaniem i zwalczaniem przestępstw popełnionych przy użyciu systemu informatycznego, systemu teleinformatycznego lub sieci teleinformatycznej oraz zapobieganiem tym przestępstwom, a także wykrywaniem i ściganiem sprawców tych przestępstw, mając na względzie wiedzę i umiejętności oraz znajomość języka, w zakresie, o którym mowa w art. 25 ust. 12 pkt 2 ustawy zmienianej w art. 1,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'do wsparcia w realizacji zadań, o których mowa w art. 5d ust. 1 ustawy zmienianej w art. 1 @cw[ust] w celu zapewnienia wysokiego poziomu realizacji zadań przez służbę zwalczania cyberprzestępczości. 3. Pełnomocnik kończy swoją działalność z dniem powołania Komendanta Centralnego Biura Zwalczania Cyberprzestępczości i przekazania mu kierowania Centralnym Biurem Zwalczania Cyberprzestępczości. Art. 13. 1. Pracownicy zatrudnieni w Biurze do Walki z Cyberprzestępczością Komendy Głównej Policji oraz pracownicy zatrudnieni w wydziałach do walki z cyberprzestępczością komend wojewódzkich Policji albo Komendy Stołecznej Policji stają się pracownikami Centralnego Biura Zwalczania Cyberprzestępczości z zachowaniem dotychczasowych warunków pracy i płacy oraz z zachowaniem ciągłości pracy. 2. Stosunki pracy pracowników Centralnego Biura Zwalczania Cyberprzestępczości wygasają:'",
+     "ref": "Art. 11 pkt 2",
+     "text": "do wsparcia w realizacji zadań, o których mowa w art. 5d ust. 1 ustawy zmienianej w art. 1 @cw[ust] w celu zapewnienia wysokiego poziomu realizacji zadań przez służbę zwalczania cyberprzestępczości. 3. Pełnomocnik kończy swoją działalność z dniem powołania Komendanta Centralnego Biura Zwalczania Cyberprzestępczości i przekazania mu kierowania Centralnym Biurem Zwalczania Cyberprzestępczości. Art. 13. 1. Pracownicy zatrudnieni w Biurze do Walki z Cyberprzestępczością Komendy Głównej Policji oraz pracownicy zatrudnieni w wydziałach do walki z cyberprzestępczością komend wojewódzkich Policji albo Komendy Stołecznej Policji stają się pracownikami Centralnego Biura Zwalczania Cyberprzestępczości z zachowaniem dotychczasowych warunków pracy i płacy oraz z zachowaniem ciągłości pracy. 2. Stosunki pracy pracowników Centralnego Biura Zwalczania Cyberprzestępczości wygasają:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po upływie 5 miesięcy od dnia wejścia w życie ustawy, jeżeli pracownik w terminie 2 miesięcy od dnia wejścia w życie ustawy nie otrzyma od Pełnomocnika pisemnej propozycji określającej nowe warunki pracy lub warunki płacy'",
+     "ref": "Art. 11 pkt 1",
+     "text": "po upływie 5 miesięcy od dnia wejścia w życie ustawy, jeżeli pracownik w terminie 2 miesięcy od dnia wejścia w życie ustawy nie otrzyma od Pełnomocnika pisemnej propozycji określającej nowe warunki pracy lub warunki płacy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po upływie 3 miesięcy, licząc od pierwszego dnia miesiąca następującego po miesiącu, w którym pracownik Centralnego Biura Zwalczania Cyberprzestępczości złoży oświadczenie o odmowie przyjęcia propozycji, o której mowa w pkt 1, jednak nie później niż po upływie 5 miesięcy od dnia wejścia w życie ustawy. 3. Pełnomocnik, przedstawiając propozycję, o której mowa w ust. 2 pkt 1, bierze pod uwagę przebieg pracy w Policji oraz przydatność do pracy w Centralnym Biurze Zwalczania Cyberprzestępczości. 4. Pracownik Centralnego Biura Zwalczania Cyberprzestępczości, któremu Pełnomocnik przedstawił propozycję, o której mowa w ust. 2 pkt 1, składa w terminie 14 dni od dnia jej otrzymania oświadczenie o przyjęciu albo odmowie przyjęcia tej propozycji. Niezłożenie oświadczenia w tym terminie jest równoznaczne z odmową przyjęcia propozycji zatrudnienia. 5. Pracownik Centralnego Biura Zwalczania Cyberprzestępczości, który otrzymał i przyjął propozycję, o której mowa w ust. 2 pkt 1, zachowuje ciągłość pracy. Pracownik Centralnego Biura Zwalczania Cyberprzestępczości, któremu nie zostanie złożona propozycja, o której mowa w ust. 2 pkt 1, w terminie miesiąca od dnia wejścia w życie ustawy otrzymuje pisemną informację o braku tej propozycji. 6. Propozycja, o której mowa w ust. 2 pkt 1, albo informacja o braku tej propozycji, jeżeli nie jest możliwe doręczenie jej w miejscu wykonywania pracy, może zostać doręczona pracownikowi Centralnego Biura Zwalczania Cyberprzestępczości na ostatni znany adres zamieszkania. Pismo wysłane na taki adres uważa się za doręczone. 7. W przypadku przyjęcia propozycji zatrudnienia dotychczasowy stosunek pracy na podstawie umowy o pracę na czas nieokreślony albo określony z dniem określonym w propozycji przekształca się odpowiednio w stosunek pracy w Centralnym Biurze Zwalczania Cyberprzestępczości na podstawie umowy o pracę na czas nieokreślony albo określony'",
+     "ref": "Art. 11 pkt 2",
+     "text": "po upływie 3 miesięcy, licząc od pierwszego dnia miesiąca następującego po miesiącu, w którym pracownik Centralnego Biura Zwalczania Cyberprzestępczości złoży oświadczenie o odmowie przyjęcia propozycji, o której mowa w pkt 1, jednak nie później niż po upływie 5 miesięcy od dnia wejścia w życie ustawy. 3. Pełnomocnik, przedstawiając propozycję, o której mowa w ust. 2 pkt 1, bierze pod uwagę przebieg pracy w Policji oraz przydatność do pracy w Centralnym Biurze Zwalczania Cyberprzestępczości. 4. Pracownik Centralnego Biura Zwalczania Cyberprzestępczości, któremu Pełnomocnik przedstawił propozycję, o której mowa w ust. 2 pkt 1, składa w terminie 14 dni od dnia jej otrzymania oświadczenie o przyjęciu albo odmowie przyjęcia tej propozycji. Niezłożenie oświadczenia w tym terminie jest równoznaczne z odmową przyjęcia propozycji zatrudnienia. 5. Pracownik Centralnego Biura Zwalczania Cyberprzestępczości, który otrzymał i przyjął propozycję, o której mowa w ust. 2 pkt 1, zachowuje ciągłość pracy. Pracownik Centralnego Biura Zwalczania Cyberprzestępczości, któremu nie zostanie złożona propozycja, o której mowa w ust. 2 pkt 1, w terminie miesiąca od dnia wejścia w życie ustawy otrzymuje pisemną informację o braku tej propozycji. 6. Propozycja, o której mowa w ust. 2 pkt 1, albo informacja o braku tej propozycji, jeżeli nie jest możliwe doręczenie jej w miejscu wykonywania pracy, może zostać doręczona pracownikowi Centralnego Biura Zwalczania Cyberprzestępczości na ostatni znany adres zamieszkania. Pismo wysłane na taki adres uważa się za doręczone. 7. W przypadku przyjęcia propozycji zatrudnienia dotychczasowy stosunek pracy na podstawie umowy o pracę na czas nieokreślony albo określony z dniem określonym w propozycji przekształca się odpowiednio w stosunek pracy w Centralnym Biurze Zwalczania Cyberprzestępczości na podstawie umowy o pracę na czas nieokreślony albo określony."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2021/2447",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

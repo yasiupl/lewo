@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/2018/305": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2022-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 7"
+    },
+    {
+     "effective": "2022-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 14 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 14"
+    },
+    {
+     "effective": "2022-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 24 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 24"
+    },
+    {
+     "effective": "2022-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a tiret czwarte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 32 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 32"
+    },
+    {
+     "effective": "2022-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 2"
+    },
+    {
+     "effective": "2022-02-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4, ust. 5, ust. 6, ust. 7",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3-7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6"
+    },
+    {
+     "effective": "2022-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/1891",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

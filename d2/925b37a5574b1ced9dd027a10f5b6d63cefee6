@@ -1,0 +1,105 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 8,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 18,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-02-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „przemieszczanych” w art. 46w ust. 1 pkt 1",
+     "ref": "Art. 1 pkt 37 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 skreśla się wyraz „przemieszczanych”,",
+     "status": "conflict",
+     "target": "art. 46w ust. 1 pkt 1"
+    },
+    {
+     "effective": "2022-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 37 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 46w ust. 1 pkt 2"
+    },
+    {
+     "effective": "2022-02-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „przemieszczanych” w art. 46w ust. 2 pkt 1",
+     "ref": "Art. 1 pkt 37 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 skreśla się wyraz „przemieszczanych”,",
+     "status": "conflict",
+     "target": "art. 46w ust. 2 pkt 1"
+    },
+    {
+     "effective": "2022-02-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „w przypadku przemieszczania wyrobów akcyzowych poza procedurą zawieszenia poboru akcyzy z użyciem Systemu” w art. 46w ust. 2 pkt 2",
+     "ref": "Art. 1 pkt 37 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 skreśla się wyrazy „w przypadku przemieszczania wyrobów akcyzowych poza procedurą zawieszenia poboru akcyzy z użyciem Systemu”,",
+     "status": "conflict",
+     "target": "art. 46w ust. 2 pkt 2"
+    },
+    {
+     "effective": "2022-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 37 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 46w ust. 3 pkt 1"
+    },
+    {
+     "effective": "2022-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 37 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 46w ust. 3 pkt 2"
+    },
+    {
+     "effective": "2022-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 37 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 46w ust. 3 pkt 3"
+    },
+    {
+     "effective": "2022-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 37 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 1-4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 46w ust. 3 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2427",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

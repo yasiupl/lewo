@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-02-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 1 w pkt 71a wyrazy „40 000 zł rocznie” zastępuje się wyrazami „100 000 zł rocznie”.",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 71a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/138",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-02-19",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2c",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 po pkt 2b dodaje się pkt 2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/275",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

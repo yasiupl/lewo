@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-02-26",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 829[4]",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 829[4] dodaje się art. 829[5] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/366",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

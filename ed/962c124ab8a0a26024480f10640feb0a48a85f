@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-03-03",
+     "kind": "insert_unit",
+     "message": "dodano art. 52ze",
+     "ref": "Art. 29",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52zd dodaje się art. 52ze w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/501",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

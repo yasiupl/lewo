@@ -1,0 +1,130 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 45",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20 ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 49 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 47 w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2022-03-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 49 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 ust. 1b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 1b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2017/623": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-03-07",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 51",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 9 w ust. 2 w pkt 20 kropkę zastępuje się średnikiem i dodaje się pkt 21 i 22 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9 ust. 2 pkt 20"
+    },
+    {
+     "effective": "2022-03-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 21, pkt 22",
+     "ref": "Art. 51",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 9 w ust. 2 w pkt 20 kropkę zastępuje się średnikiem i dodaje się pkt 21 i 22 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2018/646": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'tytuł ustawy otrzymuje brzmienie:'",
+     "ref": "Art. 50 pkt 1",
+     "text": "tytuł ustawy otrzymuje brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Rozdział 7 | Przepisy przejściowe i końcowe Art. 53. 1. Z dniem wejścia w życie ustawy rejestr, o którym mowa w art. 17 ust. 1 ustawy zmienianej w art. 50, staje się rejestrem, o którym mowa w art. 7 ust. 1, z tym że wpisy przedsiębiorców do rejestru dokonane na podstawie:'",
+     "ref": "Art. 52",
+     "text": "w art. 6 w ust. 1 pkt 3 otrzymuje brzmienie: Rozdział 7 | Przepisy przejściowe i końcowe Art. 53. 1. Z dniem wejścia w życie ustawy rejestr, o którym mowa w art. 17 ust. 1 ustawy zmienianej w art. 50, staje się rejestrem, o którym mowa w art. 7 ust. 1, z tym że wpisy przedsiębiorców do rejestru dokonane na podstawie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'ustawy zmienianej w art. 50 stają się wpisami, o których mowa w art. 9 ust. 1 pkt 1, w zakresie wyrobu wina owocowego jakościowego, cydru jakościowego, perry jakościowego, cydru lodowego, perry lodowego, cydru lub perry, w tym rozlewu tych wyrobów, w ilości nie większej niż 100 hektolitrów przypadających proporcjonalnie na każdy posiadany hektar gruntu rolnego obsadzonego drzewami lub krzewami owocowymi, w łącznej, maksymalnej ilości wyrobu fermentowanych napojów winiarskich nie większej niż 1000 hektolitrów'",
+     "ref": "Art. 52 pkt 1",
+     "text": "art. 19 ust. 1 pkt 1 ustawy zmienianej w art. 50 stają się wpisami, o których mowa w art. 9 ust. 1 pkt 1, w zakresie wyrobu wina owocowego jakościowego, cydru jakościowego, perry jakościowego, cydru lodowego, perry lodowego, cydru lub perry, w tym rozlewu tych wyrobów, w ilości nie większej niż 100 hektolitrów przypadających proporcjonalnie na każdy posiadany hektar gruntu rolnego obsadzonego drzewami lub krzewami owocowymi, w łącznej, maksymalnej ilości wyrobu fermentowanych napojów winiarskich nie większej niż 1000 hektolitrów;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'ustawy zmienianej w art. 50 stają się wpisami, o których mowa w art. 9 ust. 1 pkt 2, w zakresie wyrobu miodu pitnego jakościowego, w tym rozlewu tego wyrobu, w ilości nie większej niż 20 litrów przypadających proporcjonalnie na każdy posiadany pień pszczeli, w łącznej, maksymalnej ilości wyrobu fermentowanych napojów winiarskich nie większej niż 1000 hektolitrów. 2. Dyrektor Generalny KOWR w terminie 30 dni od dnia wejścia w życie ustawy dokonuje z urzędu zmiany wpisów, o których mowa w ust. 1, w zakresie wynikającym z tego przepisu, i wystawia przedsiębiorcy wpisanemu do rejestru na podstawie ust. 1 zaświadczenie o dokonaniu zmiany wpisu. Art. 54. 1. Do postępowań prowadzonych przez ministra właściwego do spraw rynków rolnych na podstawie ustawy zmienianej w art. 50, wszczętych i niezakończonych do dnia wejścia w życie niniejszej ustawy, w zakresie spraw związanych z wykonywaniem zadań przejętych przez Dyrektora Generalnego KOWR stosuje się przepisy niniejszej ustawy. 2. Minister właściwy do spraw rynków rolnych przekazuje Dyrektorowi Generalnemu KOWR akta spraw, o których mowa w ust. 1, w terminie 7 dni od dnia wejścia w życie ustawy. 3. W przypadku spraw, o których mowa w ust. 1, termin określony w art. 11 ust. 1 liczy się od dnia przekazania akt danej sprawy na podstawie ust. 2. 4. Do uchylenia i zmiany decyzji oraz wznowienia postępowania w sprawach rozstrzygniętych przed dniem wejścia w życie niniejszej ustawy przez ministra właściwego do spraw rynków rolnych na podstawie ustawy zmienianej w art. 50:'",
+     "ref": "Art. 52 pkt 2",
+     "text": "art. 19 ust. 1 pkt 2 ustawy zmienianej w art. 50 stają się wpisami, o których mowa w art. 9 ust. 1 pkt 2, w zakresie wyrobu miodu pitnego jakościowego, w tym rozlewu tego wyrobu, w ilości nie większej niż 20 litrów przypadających proporcjonalnie na każdy posiadany pień pszczeli, w łącznej, maksymalnej ilości wyrobu fermentowanych napojów winiarskich nie większej niż 1000 hektolitrów. 2. Dyrektor Generalny KOWR w terminie 30 dni od dnia wejścia w życie ustawy dokonuje z urzędu zmiany wpisów, o których mowa w ust. 1, w zakresie wynikającym z tego przepisu, i wystawia przedsiębiorcy wpisanemu do rejestru na podstawie ust. 1 zaświadczenie o dokonaniu zmiany wpisu. Art. 54. 1. Do postępowań prowadzonych przez ministra właściwego do spraw rynków rolnych na podstawie ustawy zmienianej w art. 50, wszczętych i niezakończonych do dnia wejścia w życie niniejszej ustawy, w zakresie spraw związanych z wykonywaniem zadań przejętych przez Dyrektora Generalnego KOWR stosuje się przepisy niniejszej ustawy. 2. Minister właściwy do spraw rynków rolnych przekazuje Dyrektorowi Generalnemu KOWR akta spraw, o których mowa w ust. 1, w terminie 7 dni od dnia wejścia w życie ustawy. 3. W przypadku spraw, o których mowa w ust. 1, termin określony w art. 11 ust. 1 liczy się od dnia przekazania akt danej sprawy na podstawie ust. 2. 4. Do uchylenia i zmiany decyzji oraz wznowienia postępowania w sprawach rozstrzygniętych przed dniem wejścia w życie niniejszej ustawy przez ministra właściwego do spraw rynków rolnych na podstawie ustawy zmienianej w art. 50:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'stosuje się przepisy niniejszej ustawy'",
+     "ref": "Art. 52 pkt 1",
+     "text": "stosuje się przepisy niniejszej ustawy;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'jest właściwy Dyrektor Generalny KOWR'",
+     "ref": "Art. 52 pkt 2",
+     "text": "jest właściwy Dyrektor Generalny KOWR."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2022/24",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2022/143 (bran_III-chpt_2-arti_47-pass_1-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 47 ust. 1 pkt 2"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2022/143 (bran_VI-chpt_1-arti_116-pass_1b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 116 ust. 1b"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2022/143 (bran_III-chpt_2-arti_47-pass_1-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 47 ust. 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2022/143",
+ "kind": "future",
+ "parser": "0.2.0"
+}

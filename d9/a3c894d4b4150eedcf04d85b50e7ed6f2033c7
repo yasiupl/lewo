@@ -1,0 +1,91 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/682",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/683",
+     "failed": [
+      "Art. 1 pkt 3 lit. b: insert_unit art. 26"
+     ],
+     "ok": 11,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2022/684",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-03-12",
+     "kind": "insert_unit",
+     "message": "dodano art. 52zf, art. 52zg, art. 52zh, art. 52zi",
+     "ref": "Art. 74",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52ze dodaje się art. 52zf-52zi w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/682",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/683",
+     "failed": [
+      "Art. 1 pkt 3 lit. b: insert_unit art. 26"
+     ],
+     "ok": 11,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2022/684",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-03-12",
+     "kind": "insert_unit",
+     "message": "dodano art. 38w, art. 38x, art. 38y, art. 38z",
+     "ref": "Art. 76",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38v dodaje się art. 38w-38z w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/583",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,205 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/682",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/683",
+     "failed": [
+      "Art. 1 pkt 3 lit. b: insert_unit art. 26"
+     ],
+     "ok": 11,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2022/684",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-03-12",
+     "kind": "insert_unit",
+     "message": "dodano art. 52zf, art. 52zg, art. 52zh, art. 52zi",
+     "ref": "Art. 74",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52ze dodaje się art. 52zf-52zi w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/682",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/683",
+     "failed": [
+      "Art. 1 pkt 3 lit. b: insert_unit art. 26"
+     ],
+     "ok": 11,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2022/684",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-03-12",
+     "kind": "insert_unit",
+     "message": "dodano art. 38w, art. 38x, art. 38y, art. 38z",
+     "ref": "Art. 76",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38v dodaje się art. 38w-38z w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2022/682",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/683",
+     "failed": [
+      "Art. 1 pkt 3 lit. b: insert_unit art. 26"
+     ],
+     "ok": 11,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2022/684",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-03-12",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 81 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 12 w pkt 12 kropkę zastępuje się średnikiem i dodaje się pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 pkt 12"
+    },
+    {
+     "effective": "2022-03-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13",
+     "ref": "Art. 81 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 w pkt 12 kropkę zastępuje się średnikiem i dodaje się pkt 13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2022-03-12",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2d",
+     "ref": "Art. 81 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 188 po ust. 2c dodaje się ust. 2d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 188"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2022/682",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/683",
+     "failed": [
+      "Art. 1 pkt 3 lit. b: insert_unit art. 26"
+     ],
+     "ok": 11,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2022/684",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-03-12",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 5)",
+     "ref": "Art. 85 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w lit. b tiret piąte otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 45a pkt 4 lit. b tiret 5"
+    },
+    {
+     "effective": "2022-03-12",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 5)",
+     "ref": "Art. 85 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w lit. c tiret piąte otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 45a pkt 4 lit. c tiret 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/583",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

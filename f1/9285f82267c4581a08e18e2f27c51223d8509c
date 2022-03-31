@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-04-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8c, pkt 8d",
+     "ref": "Art. 40",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 8b dodaje się pkt 8c i 8d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2270",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

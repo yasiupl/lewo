@@ -1,0 +1,63 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2022/1561",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-04-13",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 10 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81 ust. 2"
+    },
+    {
+     "effective": "2022-04-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 10 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 2c w pkt 4 na końcu kropkę zastępuje się średnikiem i dodaje pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81"
+    },
+    {
+     "effective": "2022-04-13",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 10 pkt 3",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 2g dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81 ust. 2g"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 81",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się średnikiem'",
+     "ref": "Art. 10 pkt 2",
+     "text": "w ust. 2c w pkt 4 na końcu kropkę zastępuje się średnikiem i dodaje pkt 5 w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2022/807",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

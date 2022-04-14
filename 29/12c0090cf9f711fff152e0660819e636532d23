@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2022-04-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 3 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52zf ust. 1"
+    },
+    {
+     "effective": "2022-04-15",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52zf"
+    },
+    {
+     "effective": "2022-04-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 52zj",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52zi dodaje się art. 52zj w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-04-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 38w w ust. 1 po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 38w ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/830",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

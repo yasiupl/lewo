@@ -1,0 +1,149 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2022/974",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2022/1725",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 709 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 15 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 15 lit. a"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 709 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 82a wyrazy „w art. 90 ust. 1ba ustawy z dnia 11 września 2003 r. o służbie wojskowej żołnierzy zawodowych (Dz. U. z 2020 r. poz. 860, 2112 i 2320 oraz z 2021 r. poz. 159)” zastępuje się wyrazami „w art. 454 ust. 4 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. poz. 655)”;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 82a"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "insert_unit",
+     "message": "dodano pkt 83d",
+     "ref": "Art. 709 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 83c dodaje się pkt 83d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 709 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 90c wyrazy „w art. 67 ust. 6 i 6d ustawy z dnia 11 września 2003 r. o służbie wojskowej żołnierzy zawodowych” zastępuje się wyrazami „w art. 288 ust. 14 i 18 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny”.",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 90c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2022/974",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2022/1725",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 710",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 6 w ust. 1 w pkt 23 kropkę zastępuje się średnikiem i dodaje się pkt 24 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 23"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "insert_unit",
+     "message": "dodano pkt 24",
+     "ref": "Art. 710",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 w pkt 23 kropkę zastępuje się średnikiem i dodaje się pkt 24 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/974",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2022/1725",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 743",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 1 w lit. e wyrazy „powszechnego obowiązku obrony” zastępuje się wyrazami „obowiązku obrony Ojczyzny”.",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 1 lit. e"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/655",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,513 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2022/974",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2022/1725",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 709 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 15 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 15 lit. a"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 709 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 82a wyrazy „w art. 90 ust. 1ba ustawy z dnia 11 września 2003 r. o służbie wojskowej żołnierzy zawodowych (Dz. U. z 2020 r. poz. 860, 2112 i 2320 oraz z 2021 r. poz. 159)” zastępuje się wyrazami „w art. 454 ust. 4 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. poz. 655)”;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 82a"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "insert_unit",
+     "message": "dodano pkt 83d",
+     "ref": "Art. 709 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 83c dodaje się pkt 83d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 709 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 90c wyrazy „w art. 67 ust. 6 i 6d ustawy z dnia 11 września 2003 r. o służbie wojskowej żołnierzy zawodowych” zastępuje się wyrazami „w art. 288 ust. 14 i 18 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny”.",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 90c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2022/974",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2022/1725",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 710",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 6 w ust. 1 w pkt 23 kropkę zastępuje się średnikiem i dodaje się pkt 24 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 23"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "insert_unit",
+     "message": "dodano pkt 24",
+     "ref": "Art. 710",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 w ust. 1 w pkt 23 kropkę zastępuje się średnikiem i dodaje się pkt 24 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2022/974",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2022/1725",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-04-23",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 718 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 289 w § 1 skreśla się wyrazy „oraz pełniącego służbę w charakterze kandydata na żołnierza zawodowego”;",
+     "status": "ok",
+     "target": "art. 289 § 1"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 718 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 527 w § 3 skreśla się wyrazy „lub pełniący służbę wojskową w charakterze kandydata na żołnierza zawodowego”;",
+     "status": "ok",
+     "target": "art. 527 § 3"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 718 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 625 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 625"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 718 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 671 w § 1 skreśla się wyrazy „albo pełniącemu służbę w charakterze kandydata na żołnierza zawodowego”.",
+     "status": "ok",
+     "target": "art. 671 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 10,
+   "patched_by": [
+    {
+     "eli": "DU/2022/974",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2022/1725",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-04-23",
+     "kind": "insert_unit",
+     "message": "dodano art. 11b",
+     "ref": "Art. 741 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 11a dodaje się art. 11b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 741 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 12 uchyla się pkt 1a;",
+     "status": "ok",
+     "target": "art. 12 pkt 1a"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 741 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 29 wyrazy „z zastrzeżeniem art. 56b i art. 69b ustawy z dnia 21 listopada 1967 r. o powszechnym obowiązku obrony Rzeczypospolitej Polskiej” zastępuje się wyrazami „z zastrzeżeniem art. 325 i art. 599 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny”;",
+     "status": "ok",
+     "target": "art. 29"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 741 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 30 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 741 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 31 w ust. 1 wyrazy „z zastrzeżeniem art. 56b i art. 69b ustawy z dnia 21 listopada 1967 r. o powszechnym obowiązku obrony Rzeczypospolitej Polskiej” zastępuje się wyrazami „z zastrzeżeniem art. 325 i art. 599 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny”;",
+     "status": "ok",
+     "target": "art. 31 ust. 1"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 741 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 47c w ust. 1 w pkt 12 kropkę zastępuje się średnikiem i dodaje się pkt 13 i 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47c ust. 1 pkt 12"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13, pkt 14",
+     "ref": "Art. 741 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 47c w ust. 1 w pkt 12 kropkę zastępuje się średnikiem i dodaje się pkt 13 i 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47c ust. 1"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 741 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 65 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 65 pkt 2"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 741 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 66 w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 66 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 741 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 106 w ust. 2 w pkt 7 wyrazy „wojewódzkiego sztabu wojskowego” zastępuje się wyrazami „Centralnego Wojskowego Centrum Rekrutacji”.",
+     "status": "ok",
+     "target": "art. 106 ust. 2 pkt 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/974",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2022/1725",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 743",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 1 w lit. e wyrazy „powszechnego obowiązku obrony” zastępuje się wyrazami „obowiązku obrony Ojczyzny”.",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 1 lit. e"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/112": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/974",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2022/1725",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 752",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 30 w § 1 wyrazy „Żołnierze pełniący zasadniczą lub okresową służbę wojskową oraz pełniący służbę w charakterze kandydatów na żołnierzy zawodowych lub odbywający ćwiczenia i przeszkolenie wojskowe,” zastępuje się wyrazami „Żołnierze pełniący zasadniczą służbę wojskową albo odbywający ćwiczenia wojskowe,”.",
+     "status": "ok",
+     "target": "art. 30 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/177": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2022/974",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2022/1725",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 761 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 55 w § 1 wyrazy „w art. 74 ust. 2 ustawy z dnia 11 września 2003 r. o służbie wojskowej żołnierzy zawodowych (Dz. U. z 2020 r. poz. 860)” zastępuje się wyrazami „w art. 433 ust. 2 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. poz. 655)”;",
+     "status": "ok",
+     "target": "art. 55 § 1"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 761 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 69 w § 2 wyrazy „przepisy ustawy z dnia 9 października 2009 r. o dyscyplinie wojskowej (Dz. U. z 2019 r. poz. 1508 i 2020)” zastępuje się wyrazami „przepisy ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny”;",
+     "status": "ok",
+     "target": "art. 69 § 2"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 761 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 119 w § 3 wyrazy „w ustawie z dnia 11 września 2003 r. o służbie wojskowej żołnierzy zawodowych” zastępuje się wyrazami „w ustawie z dnia 11 marca 2022 r. o obronie Ojczyzny”;",
+     "status": "ok",
+     "target": "art. 119 § 3"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 761 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 131 w § 2 wyrazy „ustawy z dnia 21 listopada 1967 r. o powszechnym obowiązku obrony Rzeczypospolitej Polskiej (Dz. U. z 2019 r. poz. 1541 i 2020 oraz z 2020 r. poz. 374) i ustawy z dnia 11 września 2003 r. o służbie wojskowej żołnierzy zawodowych” zastępuje się wyrazami „ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny”.",
+     "status": "ok",
+     "target": "art. 131 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2022/974",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2022/1725",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 763",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 28a w ust. 8 w pkt 2 i w ust. 10 w pkt 3 wyrazy „Wojewódzkiego Sztabu Wojskowego” zastępuje się wyrazami „Centralnego Wojskowego Centrum Rekrutacji”.",
+     "status": "ok",
+     "target": "art. 28a ust. 8 pkt 2"
+    },
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 763",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "w art. 28a w ust. 8 w pkt 2 i w ust. 10 w pkt 3 wyrazy „Wojewódzkiego Sztabu Wojskowego” zastępuje się wyrazami „Centralnego Wojskowego Centrum Rekrutacji”.",
+     "status": "ok",
+     "target": "art. 28a ust. 10 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2018/723": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/974",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2022/1725",
+     "failed": [],
+     "ok": 16,
+     "ops": 16
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-04-23",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 766",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 16 w ust. 3 wyrazy „może skierować żołnierza zawodowego na stanowisko służbowe w trybie art. 22 ustawy z dnia 11 września 2003 r. o służbie wojskowej żołnierzy zawodowych (Dz. U. z 2020 r. poz. 860, 2112 i 2320 oraz z 2021 r. poz. 159)” zastępuje się wyrazami „może oddelegować żołnierza zawodowego do pełnienia obowiązków służbowych w trybie art. 209 ustawy z dnia 11 marca 2022 r. o obronie ",
+     "status": "fuzzy",
+     "target": "art. 16 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/655",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

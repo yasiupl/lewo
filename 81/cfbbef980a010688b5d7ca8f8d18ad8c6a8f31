@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-05-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 130d",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 130c dodaje się pkt 130d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2022-05-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 24b, pkt 24c",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 w ust. 4 po pkt 24a dodaje się pkt 24b i 24c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4"
+    },
+    {
+     "effective": "2022-05-07",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 4 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 15 w ust. 1h w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 i 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15 ust. 1h pkt 4"
+    },
+    {
+     "effective": "2022-05-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5, pkt 6",
+     "ref": "Art. 4 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 w ust. 1h w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 i 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15 ust. 1h"
+    },
+    {
+     "effective": "2022-05-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16 w ust. 1 pkt 58 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 58"
+    },
+    {
+     "effective": "2022-05-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 50e",
+     "ref": "Art. 4 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 50d dodaje się pkt 50e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "2022-05-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 4 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 55,",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 55"
+    },
+    {
+     "effective": "2022-05-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 56c, pkt 56d, pkt 56e, pkt 56f, pkt 56g, pkt 56h, pkt 56i, pkt 56j",
+     "ref": "Art. 4 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 56b dodaje się pkt 56c-56j w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/872",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

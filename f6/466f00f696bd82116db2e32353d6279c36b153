@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 0,
+     "refs": [
+      "Art. 7"
+     ],
+     "target": "ustawie z dnia 9 grudnia 2021 r. o zmianie ustawy o podatku akcyzowym oraz niektórych innych ustaw (Dz. U. poz. 2349)"
+    }
+   ],
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2022-05-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 163d w ust. 1 oraz w art. 164a w ust. 2 we wprowadzeniu do wyliczenia i w ust. 3 wyrazy „31 maja 2022 r.” zastępuje się wyrazami „31 lipca 2022 r.”;",
+     "status": "ok",
+     "target": "art. 163d ust. 1"
+    },
+    {
+     "effective": "2022-05-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 163d w ust. 1 oraz w art. 164a w ust. 2 we wprowadzeniu do wyliczenia i w ust. 3 wyrazy „31 maja 2022 r.” zastępuje się wyrazami „31 lipca 2022 r.”;",
+     "status": "ok",
+     "target": "art. 164a ust. 2"
+    },
+    {
+     "effective": "2022-05-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 163d w ust. 1 oraz w art. 164a w ust. 2 we wprowadzeniu do wyliczenia i w ust. 3 wyrazy „31 maja 2022 r.” zastępuje się wyrazami „31 lipca 2022 r.”;",
+     "status": "ok",
+     "target": "art. 164a ust. 3"
+    },
+    {
+     "effective": "2022-05-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 164b",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 164a dodaje się art. 164b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1137",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

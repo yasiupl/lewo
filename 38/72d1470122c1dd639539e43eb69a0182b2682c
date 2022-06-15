@@ -1,0 +1,61 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 29,
+     "refs": [
+      "Art. 13"
+     ],
+     "target": "ustawie z dnia 29 października 2021 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (Dz. U. poz. 2105, 2349, 2427 i 2469)"
+    }
+   ],
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2022/1964",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/2180",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-06-16",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 12 w ust. 4 w pkt 29 kropkę zastępuje się średnikiem i dodaje się pkt 30 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4 pkt 29"
+    },
+    {
+     "effective": "2022-06-16",
+     "kind": "insert_unit",
+     "message": "dodano pkt 30",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 w ust. 4 w pkt 29 kropkę zastępuje się średnikiem i dodaje się pkt 30 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1265",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

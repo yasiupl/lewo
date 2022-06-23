@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2022-06-24",
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 388[1] - 388[3]'], treść: ['art. 388[1]', 'art. 388[2]', 'art. 388[3]']",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 388 dodaje się art. 388[1] - 388[3] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-06-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 518[2] § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 518[2] § 1"
+    },
+    {
+     "effective": "2022-06-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 598[5] § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 598[5] § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się art. 598[5a] w brzmieniu: Art. 2. 1. Do spraw wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy prawomocnym postanowieniem w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką w sprawie prowadzonej na podstawie Konwencji dotyczącej cywilnych aspektów uprowadzenia dziecka za granicę, sporządzonej w Hadze dnia 25 października 1980 r. (Dz. U. z 1995 r. poz. 528 oraz z 1999 r. poz. 1085) stosuje się przepisy ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą. 2. W sprawach o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonych na podstawie Konwencji dotyczącej cywilnych aspektów uprowadzenia dziecka za granicę, sporządzonej w Hadze dnia 25 października 1980 r., w których została wniesiona i nie została rozpoznana przed dniem wejścia w życie niniejszej ustawy skarga nadzwyczajna, o której mowa w art. 89 ustawy z dnia 8 grudnia 2017 r. o Sądzie Najwyższym (Dz. U. z 2021 r. poz. 1904 oraz z 2022 r. poz. 480), wstrzymuje się z mocy prawa wykonanie postanowienia w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką do czasu zakończenia postępowania z tej skargi'",
+     "ref": "Art. 1 pkt 4",
+     "text": "po art. 598[5] dodaje się art. 598[5a] w brzmieniu: Art. 2. 1. Do spraw wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy prawomocnym postanowieniem w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką w sprawie prowadzonej na podstawie Konwencji dotyczącej cywilnych aspektów uprowadzenia dziecka za granicę, sporządzonej w Hadze dnia 25 października 1980 r. (Dz. U. z 1995 r. poz. 528 oraz z 1999 r. poz. 1085) stosuje się przepisy ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą. 2. W sprawach o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonych na podstawie Konwencji dotyczącej cywilnych aspektów uprowadzenia dziecka za granicę, sporządzonej w Hadze dnia 25 października 1980 r., w których została wniesiona i nie została rozpoznana przed dniem wejścia w życie niniejszej ustawy skarga nadzwyczajna, o której mowa w art. 89 ustawy z dnia 8 grudnia 2017 r. o Sądzie Najwyższym (Dz. U. z 2021 r. poz. 1904 oraz z 2022 r. poz. 480), wstrzymuje się z mocy prawa wykonanie postanowienia w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką do czasu zakończenia postępowania z tej skargi."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2022/1098",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

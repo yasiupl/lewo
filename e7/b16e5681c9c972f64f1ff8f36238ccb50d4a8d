@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2022-06-29",
+     "kind": "insert_unit",
+     "message": "dodano art. 31ha",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 31h dodaje się art. 31ha w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-06-29",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31lc ust. 2 pkt 3"
+    },
+    {
+     "effective": "2022-06-29",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4, pkt 5",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 2 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31lc ust. 2"
+    },
+    {
+     "effective": "2022-06-29",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a, ust. 4b, ust. 4c, ust. 4d",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a-4d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31lc"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się pkt 2c w brzmieniu: Art. 4. 1. Porozumienie, o którym mowa w art. 3 ust. 1 pkt 1 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą, zawiera się w terminie 14 dni od dnia wejścia w życie niniejszej ustawy, z mocą od dnia 1 lipca 2022 r. 2. Jeżeli porozumienie nie zostanie zawarte w terminie określonym w ust. 1, sposób podwyższania wynagrodzenia zasadniczego ustala, w terminie 7 dni od dnia upływu terminu, o którym mowa w ust. 1, w drodze zarządzenia w sprawie podwyższenia wynagrodzenia, z mocą od dnia 1 lipca 2022 r.:'",
+     "ref": "Art. 3 pkt 3",
+     "text": "w art. 31n po pkt 2b dodaje się pkt 2c w brzmieniu: Art. 4. 1. Porozumienie, o którym mowa w art. 3 ust. 1 pkt 1 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą, zawiera się w terminie 14 dni od dnia wejścia w życie niniejszej ustawy, z mocą od dnia 1 lipca 2022 r. 2. Jeżeli porozumienie nie zostanie zawarte w terminie określonym w ust. 1, sposób podwyższania wynagrodzenia zasadniczego ustala, w terminie 7 dni od dnia upływu terminu, o którym mowa w ust. 1, w drodze zarządzenia w sprawie podwyższenia wynagrodzenia, z mocą od dnia 1 lipca 2022 r.:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'kierownik podmiotu leczniczego'",
+     "ref": "Art. 3 pkt 1",
+     "text": "kierownik podmiotu leczniczego;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'podmiot tworzący, o którym mowa w art. 4 pkt 1 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą - w przypadku podmiotów leczniczych działających w formie jednostek budżetowych i jednostek wojskowych, o których mowa w art. 4 ust. 1 pkt 3 i 7 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2022 r. poz. 633, 655, 974 i 1079). 3. Strony umowy o pracę, o której mowa w art. 5a ustawy zmienianej w art. 1, dostosują umowy o pracę pracowników wykonujących zawód medyczny lub pracowników działalności podstawowej, innych niż pracownicy wykonujący zawód medyczny, zawarte przed dniem wejścia w życie niniejszej ustawy do wymogów określonych w tym przepisie, w terminie 6 miesięcy od dnia wejścia w życie niniejszej ustawy'",
+     "ref": "Art. 3 pkt 2",
+     "text": "podmiot tworzący, o którym mowa w art. 4 pkt 1 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą - w przypadku podmiotów leczniczych działających w formie jednostek budżetowych i jednostek wojskowych, o których mowa w art. 4 ust. 1 pkt 3 i 7 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2022 r. poz. 633, 655, 974 i 1079). 3. Strony umowy o pracę, o której mowa w art. 5a ustawy zmienianej w art. 1, dostosują umowy o pracę pracowników wykonujących zawód medyczny lub pracowników działalności podstawowej, innych niż pracownicy wykonujący zawód medyczny, zawarte przed dniem wejścia w życie niniejszej ustawy do wymogów określonych w tym przepisie, w terminie 6 miesięcy od dnia wejścia w życie niniejszej ustawy."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2022/1352",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

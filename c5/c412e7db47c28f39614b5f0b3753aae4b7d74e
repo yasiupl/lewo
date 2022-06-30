@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 3b; numeracja poza porządkiem",
+     "ref": "jednostka dodana w t.j. DU/2022/479 (bran_I-chpt_1-arti_3b)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2022/479 (bran_II-chpt_9-schp_1-arti_115-para_5b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 115 § 5b"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 5c",
+     "ref": "jednostka dodana w t.j. DU/2022/479 (bran_II-chpt_9-schp_1-arti_115-para_5c)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 115"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2022/479",
+ "kind": "future",
+ "parser": "0.2.0"
+}

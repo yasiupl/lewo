@@ -1,0 +1,355 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2021/2427",
+     "failed": [
+      "Art. 9 pkt 2 lit. b tiret drugie podwójne tiret drugie: insert_unit art. 2 pkt 28 lit. j → ",
+      "Art. 9 pkt 7: renumber art. 70"
+     ],
+     "ok": 25,
+     "ops": 27
+    },
+    {
+     "eli": "DU/2021/2469",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/1301",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2022/1265",
+     "failed": [],
+     "ok": 29,
+     "ops": 29
+    },
+    {
+     "eli": "DU/2022/1719",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2022/2180",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2023/1059",
+     "failed": [
+      "Art. 13 pkt 5 lit. a: replace_unit art. 89 pkt 5"
+     ],
+     "ok": 10,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2023/1414",
+     "failed": [
+      "Art. 1 pkt 1 lit. b: repeal_unit art. 1 pkt 10 lit. b tiret 3 →  pkt 22",
+      "Art. 1 pkt 2 lit. b: repeal_unit art. 2 pkt 27 lit. a tiret 8 →  pkt 16"
+     ],
+     "ok": 5,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2023/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1593",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2024/1685",
+     "failed": [
+      "Art. 146 pkt 1: delete_text art. 89 pkt 6"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/222",
+     "failed": [
+      "Art. 6 pkt 3: repeal_unit art. 89 pkt 6a"
+     ],
+     "ok": 2,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 3a dodaje się art. 3b w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2021/2427",
+     "failed": [
+      "Art. 9 pkt 2 lit. b tiret drugie podwójne tiret drugie: insert_unit art. 2 pkt 28 lit. j → ",
+      "Art. 9 pkt 7: renumber art. 70"
+     ],
+     "ok": 25,
+     "ops": 27
+    },
+    {
+     "eli": "DU/2021/2469",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/1301",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2022/1265",
+     "failed": [],
+     "ok": 29,
+     "ops": 29
+    },
+    {
+     "eli": "DU/2022/1719",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2022/2180",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2023/1059",
+     "failed": [
+      "Art. 13 pkt 5 lit. a: replace_unit art. 89 pkt 5"
+     ],
+     "ok": 10,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2023/1414",
+     "failed": [
+      "Art. 1 pkt 1 lit. b: repeal_unit art. 1 pkt 10 lit. b tiret 3 →  pkt 22",
+      "Art. 1 pkt 2 lit. b: repeal_unit art. 2 pkt 27 lit. a tiret 8 →  pkt 16"
+     ],
+     "ok": 5,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2023/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1593",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2024/1685",
+     "failed": [
+      "Art. 146 pkt 1: delete_text art. 89 pkt 6"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/222",
+     "failed": [
+      "Art. 6 pkt 3: repeal_unit art. 89 pkt 6a"
+     ],
+     "ok": 2,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-01",
+     "kind": "insert_unit",
+     "message": "polecenie: ['§ 2c'], treść: ['ust. 2c']",
+     "ref": "Art. 7 pkt 33",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 133 po § 2b dodaje się § 2c w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 133"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2021/2427",
+     "failed": [
+      "Art. 9 pkt 2 lit. b tiret drugie podwójne tiret drugie: insert_unit art. 2 pkt 28 lit. j → ",
+      "Art. 9 pkt 7: renumber art. 70"
+     ],
+     "ok": 25,
+     "ops": 27
+    },
+    {
+     "eli": "DU/2021/2469",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/1301",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2022/1265",
+     "failed": [],
+     "ok": 29,
+     "ops": 29
+    },
+    {
+     "eli": "DU/2022/1719",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2022/2180",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2023/1059",
+     "failed": [
+      "Art. 13 pkt 5 lit. a: replace_unit art. 89 pkt 5"
+     ],
+     "ok": 10,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2023/1414",
+     "failed": [
+      "Art. 1 pkt 1 lit. b: repeal_unit art. 1 pkt 10 lit. b tiret 3 →  pkt 22",
+      "Art. 1 pkt 2 lit. b: repeal_unit art. 2 pkt 27 lit. a tiret 8 →  pkt 16"
+     ],
+     "ok": 5,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2023/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1593",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2024/1685",
+     "failed": [
+      "Art. 146 pkt 1: delete_text art. 89 pkt 6"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/222",
+     "failed": [
+      "Art. 6 pkt 3: repeal_unit art. 89 pkt 6a"
+     ],
+     "ok": 2,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 20 pkt 8 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 48 ust. 1"
+    },
+    {
+     "effective": "2022-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 8 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 48 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2022-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 20 pkt 8 lit. a tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 po wyrazach „z podaniem” dodaje się wyrazy „okresu, na jaki zostały zawarte,”,",
+     "status": "ok",
+     "target": "art. 48 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2022-07-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 20 pkt 8 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 10 wyrazy „mogą być przekazane” zastępuje się wyrazami „są przekazywane”;",
+     "status": "skip",
+     "target": "art. 48 ust. 10"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2105",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

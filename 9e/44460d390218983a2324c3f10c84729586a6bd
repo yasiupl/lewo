@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 65 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 § 5b"
+    },
+    {
+     "effective": "2022-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 65 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5b dodaje się § 5c w brzmieniu:",
+     "status": "skip",
+     "target": "art. 115"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/1177",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

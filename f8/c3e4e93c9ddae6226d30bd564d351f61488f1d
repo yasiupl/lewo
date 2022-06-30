@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2011/112": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/1265",
+     "failed": [],
+     "ok": 3,
+     "ops": 3
+    },
+    {
+     "eli": "DU/2023/1723",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/1844",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 160 po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 160"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2054",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

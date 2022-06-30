@@ -1,0 +1,49 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2022/931 (bran_X-chpt_1-arti_96-pass_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 96 ust. 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 11g",
+     "ref": "jednostka dodana w t.j. DU/2022/931 (bran_XI-chpt_2-arti_109-pass_11g)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 109"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 11h",
+     "ref": "jednostka dodana w t.j. DU/2022/931 (bran_XI-chpt_2-arti_109-pass_11h)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 109"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 11i",
+     "ref": "jednostka dodana w t.j. DU/2022/931 (bran_XI-chpt_2-arti_109-pass_11i)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 109"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2022/931",
+ "kind": "future",
+ "parser": "0.2.0"
+}

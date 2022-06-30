@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "jednostka dodana w t.j. DU/2022/143 (bran_II-chpt_6-arti_31-pass_1-pint_3a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 31 ust. 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2022/143 (bran_II-chpt_6-arti_31-pass_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 31 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2022/143",
+ "kind": "future",
+ "parser": "0.2.0"
+}

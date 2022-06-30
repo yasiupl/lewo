@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2022-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 2"
+    },
+    {
+     "effective": "2022-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 45 w ust. 1 pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 1 pkt 9"
+    },
+    {
+     "effective": "2022-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2022-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 1 pkt 3 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 89 ust. 1"
+    },
+    {
+     "effective": "2022-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1137",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

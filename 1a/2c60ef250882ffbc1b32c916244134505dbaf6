@@ -1,0 +1,717 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3a dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5 § 1 pkt 5"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5 § 1"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 5 § 4"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17c § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17c § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 8,
+     "refs": [
+      "Art. 20"
+     ],
+     "target": "ustawie z dnia 29 października 2021 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (Dz. U. poz. 2105, 2349, 2427 i 2469)"
+    }
+   ],
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 45cd w ust. 1 we wprowadzeniu do wyliczenia i w ust. 6 oraz w art. 52va w ust. 3 wyrazy „portalu podatkowego” zastępuje się wyrazami „e-Urzędu Skarbowego”.",
+     "status": "ok",
+     "target": "art. 45cd ust. 1"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 45cd w ust. 1 we wprowadzeniu do wyliczenia i w ust. 6 oraz w art. 52va w ust. 3 wyrazy „portalu podatkowego” zastępuje się wyrazami „e-Urzędu Skarbowego”.",
+     "status": "ok",
+     "target": "art. 45cd ust. 6"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 45cd w ust. 1 we wprowadzeniu do wyliczenia i w ust. 6 oraz w art. 52va w ust. 3 wyrazy „portalu podatkowego” zastępuje się wyrazami „e-Urzędu Skarbowego”.",
+     "status": "ok",
+     "target": "art. 52va ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 ust. 2"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 5"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 ust. 9"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 6 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15 ust. 2 pkt 8"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "Art. 6 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 2 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15 ust. 2"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 3"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 6 pkt 3 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4.",
+     "status": "ok",
+     "target": "art. 15 ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 23,
+   "ops": 23,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 7 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 3 uchyla się pkt 14;",
+     "status": "ok",
+     "target": "art. 3 pkt 14"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 7 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 3f;",
+     "status": "ok",
+     "target": "art. 3f"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 7 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 14 uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 14 § 4"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 20zu w § 2 w pkt 2 i w art. 20zzd w § 2 wyrazy „przez portal podatkowy” zastępuje się wyrazami „za pośrednictwem konta w e-Urzędzie Skarbowym”;",
+     "status": "ok",
+     "target": "art. 20zu § 2 pkt 2"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7 pkt 4",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 20zu w § 2 w pkt 2 i w art. 20zzd w § 2 wyrazy „przez portal podatkowy” zastępuje się wyrazami „za pośrednictwem konta w e-Urzędzie Skarbowym”;",
+     "status": "ok",
+     "target": "art. 20zzd § 2"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 50 wyrazy „grupy podatników” zastępuje się wyrazami „grupy obowiązanych”;",
+     "status": "ok",
+     "target": "art. 50"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7 pkt 6",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 61b w § 3 wyrazy „portalu podatkowego” zastępuje się wyrazami „konta w e-Urzędzie Skarbowym”;",
+     "status": "ok",
+     "target": "art. 61b § 3"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 62 § 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62 § 6"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 7 pkt 9",
+     "rule": "uchylenie",
+     "source_text": "w art. 86n uchyla się § 4;",
+     "status": "ok",
+     "target": "art. 86n § 4"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_unit",
+     "message": "dodano § 3b",
+     "ref": "Art. 7 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 92 po § 3a dodaje się § 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 92"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 7 pkt 11",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 119zma;",
+     "status": "ok",
+     "target": "art. 119zma"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7 pkt 12",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 119zv w § 9 wyrazy „art. 119zma” zastępuje się wyrazami „art. 11b ust. 1 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej”;",
+     "status": "ok",
+     "target": "art. 119zv § 9"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 144 § 1a"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 7 pkt 13 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2-2d;",
+     "status": "ok",
+     "target": "art. 144 § 2"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 14 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 168 § 1"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7 pkt 14 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3a wyrazy „przez portal podatkowy” zastępuje się wyrazami „za pośrednictwem konta w systemie teleinformatycznym organu podatkowego”;",
+     "status": "ok",
+     "target": "art. 168 § 3a"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_punct",
+     "message": "dodano „,” na końcu",
+     "ref": "Art. 7 pkt 15",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 297e w § 1 w pkt 6 na końcu dodaje się przecinek i dodaje się pkt 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 297e § 1 pkt 6"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7, pkt 8",
+     "ref": "Art. 7 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 297e w § 1 w pkt 6 na końcu dodaje się przecinek i dodaje się pkt 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 297e § 1"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 299e § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299e § 1"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 7 pkt 18",
+     "rule": "uchylenie",
+     "source_text": "w art. 306e w § 4 w pkt 1 uchyla się lit. c;",
+     "status": "ok",
+     "target": "art. 306e § 4 pkt 1 lit. c"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 19 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 306i § 1"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 19 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 306i § 2"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_unit",
+     "message": "dodano art. 306ka",
+     "ref": "Art. 7 pkt 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 306k dodaje się art. 306ka w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 8",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21c w ust. 1 i 4 wyrazy „portalu podatkowego” zastępuje się wyrazami „konta w e-Urzędzie Skarbowym”.",
+     "status": "ok",
+     "target": "art. 21c ust. 1"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 8",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21c w ust. 1 i 4 wyrazy „portalu podatkowego” zastępuje się wyrazami „konta w e-Urzędzie Skarbowym”.",
+     "status": "ok",
+     "target": "art. 21c ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_unit",
+     "message": "dodano § 4a",
+     "ref": "Art. 9 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16 po § 4 dodaje § 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_unit",
+     "message": "dodano art. 114c",
+     "ref": "Art. 9 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 114b dodaje się art. 114c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00 \\x001\\x00, \\x002\\x00 „'",
+     "ref": "Art. 9 pkt 2",
+     "text": "w art. 53 w § 31 po wyrazach „„urzędowe sprawdzenie” „dodaje się wyrazy „„, składanie za pośrednictwem konta w e-Urzędzie Skarbowym”, „doręczenie na konto w e-Urzędzie Skarbowym” „;"
+    }
+   ]
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 108b w ust. 14 we wprowadzeniu do wyliczenia w zdaniu pierwszym po wyrazach „Naczelnik urzędu skarbowego przekazuje,” dodaje się wyrazy „przy wykorzystaniu systemu teleinformatycznego albo”.",
+     "status": "ok",
+     "target": "art. 108b ust. 14"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_unit",
+     "message": "dodano art. 3b",
+     "ref": "Art. 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 3a dodaje się art. 3b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_unit",
+     "message": "dodano art. 11a, art. 11b",
+     "ref": "Art. 15 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 11 dodaje się art. 11a i art. 11b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 15 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 29 w ust. 1 w pkt 3 wyrazy „portalu podatkowego” zastępuje się wyrazami „e-Urzędu Skarbowego”;",
+     "status": "ok",
+     "target": "art. 29 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 1"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 15 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 3"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_unit",
+     "message": "dodano art. 35a, art. 35b, art. 35c, art. 35d, art. 35e",
+     "ref": "Art. 15 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 35 dodaje się art. 35a-35e w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_unit",
+     "message": "dodano art. 49aa, art. 49ab, art. 49ac",
+     "ref": "Art. 15 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 49a dodaje się art. 49aa-49ac w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 15 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 49b zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49b"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 15 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 51 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 51"
+    },
+    {
+     "effective": "2022-07-07",
+     "kind": "insert_unit",
+     "message": "dodano art. 278b, art. 278c, art. 278d, art. 278e, art. 278f",
+     "ref": "Art. 15 pkt 8",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po dziale VIII dodaje się dział VIIIA w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1301",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

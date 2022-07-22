@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-23",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 7 pkt 8 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "po wyrazach „w przypadku gdy podatnik” dodaje się wyrazy „mający miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej”,",
+     "status": "ok",
+     "target": "art. 77b § 1 pkt 2"
+    },
+    {
+     "effective": "2022-07-23",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 7 pkt 8 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 77b § 1 pkt 2"
+    },
+    {
+     "effective": "2022-07-23",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 7 pkt 8 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 77b § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1301",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

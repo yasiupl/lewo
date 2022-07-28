@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2640",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-29",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 68 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 po wyrazach „innych umów dotyczących obrotu instrumentami finansowymi” dodaje się wyrazy „lub świadczenia usług finansowania społecznościowego dla przedsięwzięć gospodarczych”,",
+     "status": "ok",
+     "target": "art. 127a ust. 1"
+    },
+    {
+     "effective": "2022-07-29",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 68 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 127a ust. 2 pkt 5"
+    },
+    {
+     "effective": "2022-07-29",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 68 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 2 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 127a ust. 2"
+    },
+    {
+     "effective": "2022-07-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 68 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 143c pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 143c pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1488",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

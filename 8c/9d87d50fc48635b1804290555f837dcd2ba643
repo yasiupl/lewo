@@ -1,0 +1,123 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 0,
+     "refs": [
+      "Art. 72"
+     ],
+     "target": "ustawie z dnia 12 maja 2022 r. o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw (Dz. U. poz. 1137)"
+    }
+   ],
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2640",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 53",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 146da w ust. 1 we wprowadzeniu do wyliczenia, w art. 146db we wprowadzeniu do wyliczenia oraz w art. 146dc we wprowadzeniu do wyliczenia wyrazy „31 lipca 2022 r.” zastępuje się wyrazami „31 października 2022 r.”.",
+     "status": "ok",
+     "target": "art. 146da ust. 1"
+    },
+    {
+     "effective": "2022-07-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 53",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 146da w ust. 1 we wprowadzeniu do wyliczenia, w art. 146db we wprowadzeniu do wyliczenia oraz w art. 146dc we wprowadzeniu do wyliczenia wyrazy „31 lipca 2022 r.” zastępuje się wyrazami „31 października 2022 r.”.",
+     "status": "ok",
+     "target": "art. 146db"
+    },
+    {
+     "effective": "2022-07-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 53",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 146da w ust. 1 we wprowadzeniu do wyliczenia, w art. 146db we wprowadzeniu do wyliczenia oraz w art. 146dc we wprowadzeniu do wyliczenia wyrazy „31 lipca 2022 r.” zastępuje się wyrazami „31 października 2022 r.”.",
+     "status": "ok",
+     "target": "art. 146dc"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2640",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-07-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 60",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 163d w ust. 1, w art. 164a w ust. 2 we wprowadzeniu do wyliczenia i w ust. 3 oraz w art. 164b we wprowadzeniu do wyliczenia wyrazy „31 lipca 2022 r.” zastępuje się wyrazami „31 października 2022 r.”.",
+     "status": "ok",
+     "target": "art. 163d ust. 1"
+    },
+    {
+     "effective": "2022-07-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 60",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 163d w ust. 1, w art. 164a w ust. 2 we wprowadzeniu do wyliczenia i w ust. 3 oraz w art. 164b we wprowadzeniu do wyliczenia wyrazy „31 lipca 2022 r.” zastępuje się wyrazami „31 października 2022 r.”.",
+     "status": "ok",
+     "target": "art. 164a ust. 2"
+    },
+    {
+     "effective": "2022-07-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 60",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 163d w ust. 1, w art. 164a w ust. 2 we wprowadzeniu do wyliczenia i w ust. 3 oraz w art. 164b we wprowadzeniu do wyliczenia wyrazy „31 lipca 2022 r.” zastępuje się wyrazami „31 października 2022 r.”.",
+     "status": "ok",
+     "target": "art. 164a ust. 3"
+    },
+    {
+     "effective": "2022-07-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 60",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 163d w ust. 1, w art. 164a w ust. 2 we wprowadzeniu do wyliczenia i w ust. 3 oraz w art. 164b we wprowadzeniu do wyliczenia wyrazy „31 lipca 2022 r.” zastępuje się wyrazami „31 października 2022 r.”.",
+     "status": "ok",
+     "target": "art. 164b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1488",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

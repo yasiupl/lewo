@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-08-10",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 1 w pkt 131a wyrazy „niektórych formach popierania budownictwa mieszkaniowego (Dz. U. z 2019 r. poz. 2195 oraz z 2021 r. poz. 11, 1177 i 1243)” zastępuje się wyrazami „społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2021 r. poz. 2224 oraz z 2022 r. poz. 807 i 1561)”.",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 131a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-08-10",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 44 wyrazy „niektórych formach popierania budownictwa mieszkaniowego (Dz. U. z 2019 r. poz. 2195 oraz z 2021 r. poz. 11, 1177, 1243 i 1535)” zastępuje się wyrazami „społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2021 r. poz. 2224 oraz z 2022 r. poz. 807 i 1561)”;",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 44"
+    },
+    {
+     "effective": "2022-08-10",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 61 wyrazy „niektórych formach popierania budownictwa mieszkaniowego” zastępuje się wyrazami „społecznych formach rozwoju mieszkalnictwa”.",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 61"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-08-10",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 43 w ust. 1 w pkt 36 wyrazy „niektórych formach popierania budownictwa mieszkaniowego (Dz. U. z 2019 r. poz. 2195 oraz z 2021 r. poz. 11, 1177 i 1243)” zastępuje się wyrazami „społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2021 r. poz. 2224 oraz z 2022 r. poz. 807 i 1561)”.",
+     "status": "fuzzy",
+     "target": "art. 43 ust. 1 pkt 36"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1561",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

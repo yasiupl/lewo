@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-08-18",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 143b w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 143b pkt 2"
+    },
+    {
+     "effective": "2022-08-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 143b w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 143b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1713",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

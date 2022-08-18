@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1672",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-08-19",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10e, pkt 10f",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14 w ust. 1 po pkt 10d dodaje się pkt 10e i 10f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14 ust. 1"
+    },
+    {
+     "effective": "2022-08-19",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1d, pkt 1e",
+     "ref": "Art. 4 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 95 w ust. 1 po pkt 1c dodaje się pkt 1d i 1e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1730",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,143 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 62c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62c"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 3 pkt 6 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 w zdaniu pierwszym po wyrazach „pomiędzy organem egzekucyjnym a komornikiem sądowym dokonuje się” dodaje się wyrazy „przy wykorzystaniu systemu teleinformatycznego albo”,",
+     "status": "ok",
+     "target": "art. 63a § 1"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 6 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63a § 2 pkt 3"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89a § 1"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a, § 1b",
+     "ref": "Art. 3 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 89a"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 7 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 89a § 2"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 7 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 89a § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-09-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5a, § 5b",
+     "ref": "Art. 7 pkt 16 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5 dodaje się § 5a i 5b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6a",
+     "ref": "Art. 7 pkt 16 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 6 dodaje się § 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 16 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 7"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1301",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

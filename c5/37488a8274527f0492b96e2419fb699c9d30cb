@@ -1,0 +1,177 @@
+{
+ "acts": {
+  "DU/2022/655": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 15,
+   "ops": 16,
+   "results": [
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41 ust. 3 pkt 3"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4, pkt 5",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41 ust. 3"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. b tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 6,",
+     "status": "ok",
+     "target": "art. 41 ust. 4 pkt 6"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 1 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 7 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 4 pkt 7"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 4 pkt 9"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14a",
+     "ref": "Art. 1 pkt 1 lit. b tiret czwarte",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 14 dodaje się pkt 14a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41 ust. 4"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 8 po wyrazach „ust. 2 i 3 pkt 1,” dodaje się wyrazy „4 i 5,”;",
+     "status": "ok",
+     "target": "art. 41 ust. 8"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 5"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 44 skreśla się wyraz „wykonawczych”;",
+     "status": "ok",
+     "target": "art. 44"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 1"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 2"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45 ust. 4"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9, ust. 10, ust. 11",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 9-11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 45a; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 45 dodaje się art. 45a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9",
+     "ref": "Art. 1 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 49 dodaje się ust. 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 49"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1725",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

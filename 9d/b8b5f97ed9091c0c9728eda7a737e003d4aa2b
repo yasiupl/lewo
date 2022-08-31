@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 7 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 165 ust. 7"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 9 wyrazy „12 miesięcy” zastępuje się wyrazami „24 miesięcy”;",
+     "status": "ok",
+     "target": "art. 165 ust. 9"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 165",
+     "reason": "brak formuły dla: 'skreśla się wyrazy \\x000\\x00. Art. 8. 1. W okresie 14 dni od dnia wejścia w życie niniejszej ustawy podmioty, które zapewniały zakwaterowanie i wyżywienie obywatelom Ukrainy nieposiadającym numeru PESEL, mogą składać wnioski o świadczenie pieniężne, o którym mowa w art. 13 ust. 1 ustawy zmienianej w art. 1, obejmujące okres przed dniem 30 kwietnia 2022 r. Wnioski składa się na formularzu według wzoru wniosku o świadczenie pieniężne za zapewnienie zakwaterowania i wyżywienia obywatelom Ukrainy przybywającym na terytorium Rzeczypospolitej Polskiej w związku z działaniami wojennymi, obowiązującego przed dniem 30 kwietnia 2022 r. 2. Wniosek o świadczenie pieniężne, o którym mowa w art. 13 ust. 1 ustawy zmienianej w art. 1, obejmujący okres, w którym zapewniano zakwaterowanie i wyżywienie obywatelowi Ukrainy do dnia wejścia w życie niniejszej ustawy, składa się w terminie do dnia 31 lipca 2022 r. 3. Wnioski złożone z uchybieniem terminów, o których mowa w ust. 1 i 2, pozostawia się bez rozpoznania'",
+     "ref": "Art. 7 pkt 3",
+     "text": "w ust. 14 skreśla się wyrazy „szkołach sportowych, szkołach mistrzostwa sportowego,”. Art. 8. 1. W okresie 14 dni od dnia wejścia w życie niniejszej ustawy podmioty, które zapewniały zakwaterowanie i wyżywienie obywatelom Ukrainy nieposiadającym numeru PESEL, mogą składać wnioski o świadczenie pieniężne, o którym mowa w art. 13 ust. 1 ustawy zmienianej w art. 1, obejmujące okres przed dniem 30 kwietnia 2022 r. Wnioski składa się na formularzu według wzoru wniosku o świadczenie pieniężne za zapewnienie zakwaterowania i wyżywienia obywatelom Ukrainy przybywającym na terytorium Rzeczypospolitej Polskiej w związku z działaniami wojennymi, obowiązującego przed dniem 30 kwietnia 2022 r. 2. Wniosek o świadczenie pieniężne, o którym mowa w art. 13 ust. 1 ustawy zmienianej w art. 1, obejmujący okres, w którym zapewniano zakwaterowanie i wyżywienie obywatelowi Ukrainy do dnia wejścia w życie niniejszej ustawy, składa się w terminie do dnia 31 lipca 2022 r. 3. Wnioski złożone z uchybieniem terminów, o których mowa w ust. 1 i 2, pozostawia się bez rozpoznania."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2022/1383",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

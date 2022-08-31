@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 82 § 3"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 82"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 145 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 145"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 154 § 2"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 154"
+    },
+    {
+     "effective": "2022-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 162 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 162"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1726",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

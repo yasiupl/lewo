@@ -1,0 +1,51 @@
+{
+ "acts": {
+  "DU/2017/623": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-09-02",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9a",
+     "ref": "Art. 35 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 9 dodaje się pkt 9a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9 ust. 2"
+    },
+    {
+     "effective": "2022-09-02",
+     "kind": "insert_unit",
+     "message": "dodano pkt 17a",
+     "ref": "Art. 35 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 17 dodaje się pkt 17a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 9 ust. 2",
+     "reason": "brak formuły dla: 'dodanym ustawą z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021-2027 (Dz. U. poz. 1079) kropkę zastępuje się średnikiem'",
+     "ref": "Art. 35 pkt 3",
+     "text": "w pkt 23 dodanym ustawą z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021-2027 (Dz. U. poz. 1079) kropkę zastępuje się średnikiem;"
+    },
+    {
+     "context": "art. 9 ust. 2",
+     "reason": "brak formuły dla: 'dodany ustawą z dnia 23 czerwca 2022 r. o rolnictwie ekologicznym i produkcji ekologicznej (Dz. U. poz. 1370) oznacza się jako pkt 24'",
+     "ref": "Art. 35 pkt 4",
+     "text": "pkt 23 dodany ustawą z dnia 23 czerwca 2022 r. o rolnictwie ekologicznym i produkcji ekologicznej (Dz. U. poz. 1370) oznacza się jako pkt 24."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2022/1846",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,543 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 48,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 51,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2770",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_punct",
+     "message": "brak jednostki § 3 (szukano: art. 6 § 3 pkt 3)",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 w pkt 3 na końcu dodaje się przecinek i dodaje się pkt 4 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 6 § 3 pkt 3"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki § 3 (szukano: art. 6 § 3)",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 3 w pkt 3 na końcu dodaje się przecinek i dodaje się pkt 4 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 6 § 3"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5, § 6",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 8 dodaje się § 4-6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 8"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 43r",
+     "ref": "Art. 1 pkt 21",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 43r dodaje się art. 43ra w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 83 § 1",
+     "ref": "Art. 1 pkt 34",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 83 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 83"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 88d (szukano: art. 88d § 1)",
+     "ref": "Art. 1 pkt 38 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 88d § 1"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 88d (szukano: art. 88d § 1 pkt 3)",
+     "ref": "Art. 1 pkt 38 lit. a tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 3,",
+     "status": "conflict",
+     "target": "art. 88d § 1 pkt 3"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 88d (szukano: art. 88d § 1)",
+     "ref": "Art. 1 pkt 38 lit. a tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 4-11 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 88d § 1"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 88d (szukano: art. 88d § 2 pkt 1)",
+     "ref": "Art. 1 pkt 38 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 pkt 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 88d § 2 pkt 1"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 88d (szukano: art. 88d)",
+     "ref": "Art. 1 pkt 38 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a i 2b w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 88d"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 88d (szukano: art. 88d § 3)",
+     "ref": "Art. 1 pkt 38 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 88d § 3"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 88d (szukano: art. 88d § 5)",
+     "ref": "Art. 1 pkt 38 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 88d § 5"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 88d (szukano: art. 88d § 7)",
+     "ref": "Art. 1 pkt 38 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 7 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 88d § 7"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 7 (szukano: art. 90 pkt 7)",
+     "ref": "Art. 1 pkt 40 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 7 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 90 pkt 7"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 9 (szukano: art. 90 pkt 9)",
+     "ref": "Art. 1 pkt 40 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 9 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 90 pkt 9"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 4 (szukano: art. 91 pkt 4)",
+     "ref": "Art. 1 pkt 41 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 91 pkt 4"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 11 (szukano: art. 91 pkt 11)",
+     "ref": "Art. 1 pkt 41 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 11 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 91 pkt 11"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 4 (szukano: art. 92 pkt 4)",
+     "ref": "Art. 1 pkt 42 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 92 pkt 4"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "repeal_unit",
+     "message": "brak jednostki pkt 5 (szukano: art. 92 pkt 5)",
+     "ref": "Art. 1 pkt 42 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 5,",
+     "status": "conflict",
+     "target": "art. 92 pkt 5"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 11 (szukano: art. 92 pkt 11)",
+     "ref": "Art. 1 pkt 42 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 11 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 92 pkt 11"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 13 (szukano: art. 92 pkt 13)",
+     "ref": "Art. 1 pkt 42 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 13 i 14 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 92 pkt 13"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 14 (szukano: art. 92 pkt 14)",
+     "ref": "Art. 1 pkt 42 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 13 i 14 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 92 pkt 14"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 3 (szukano: art. 105 § 3)",
+     "ref": "Art. 1 pkt 46 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 105 § 3"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 4 (szukano: art. 105 § 4)",
+     "ref": "Art. 1 pkt 46 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 105 § 4"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 105a (szukano: art. 105a)",
+     "ref": "Art. 1 pkt 47 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 105a"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 105b (szukano: art. 105b § 1)",
+     "ref": "Art. 1 pkt 48 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 105b § 1"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 105b (szukano: art. 105b § 2)",
+     "ref": "Art. 1 pkt 48 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "conflict",
+     "target": "art. 105b § 2"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 105b",
+     "ref": "Art. 1 pkt 49",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 105b dodaje się art. 105c w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 110a (szukano: art. 110a § 4)",
+     "ref": "Art. 1 pkt 51 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 110a § 4"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 110a (szukano: art. 110a)",
+     "ref": "Art. 1 pkt 51 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 110a"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 15 (szukano: art. 138 § 1 pkt 15)",
+     "ref": "Art. 1 pkt 64 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 15 kropkę zastępuje się średnikiem i dodaje się pkt 16 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 138 § 1 pkt 15"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 138 § 1 pkt 15",
+     "ref": "Art. 1 pkt 64 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 15 kropkę zastępuje się średnikiem i dodaje się pkt 16 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 138 § 1"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 143 § 1 pkt 7",
+     "ref": "Art. 1 pkt 67 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 1 po pkt 7 dodaje się pkt 7a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 143 § 1"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 68 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 144 § 1"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "repeal_unit",
+     "message": "brak jednostki § 5 (szukano: art. 144 § 5)",
+     "ref": "Art. 1 pkt 68 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 5;",
+     "status": "conflict",
+     "target": "art. 144 § 5"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 212ba (szukano: art. 212ba § 1)",
+     "ref": "Art. 1 pkt 80 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 212ba § 1"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_punct",
+     "message": "brak jednostki art. 212ba (szukano: art. 212ba § 1 pkt 4)",
+     "ref": "Art. 1 pkt 80 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5-12 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 212ba § 1 pkt 4"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 212ba (szukano: art. 212ba § 1)",
+     "ref": "Art. 1 pkt 80 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5-12 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 212ba § 1"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 212ba (szukano: art. 212ba § 2 pkt 1)",
+     "ref": "Art. 1 pkt 80 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 pkt 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 212ba § 2 pkt 1"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 212ba (szukano: art. 212ba)",
+     "ref": "Art. 1 pkt 80 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a i 2b w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 212ba"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 212ba (szukano: art. 212ba § 3)",
+     "ref": "Art. 1 pkt 80 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 3 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 212ba § 3"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 212ba (szukano: art. 212ba § 5)",
+     "ref": "Art. 1 pkt 80 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 212ba § 5"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 212ba (szukano: art. 212ba § 7)",
+     "ref": "Art. 1 pkt 80 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 7 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 212ba § 7"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 212ba (szukano: art. 212ba § 9)",
+     "ref": "Art. 1 pkt 80 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 9 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 212ba § 9"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 212c (szukano: art. 212c § 1)",
+     "ref": "Art. 1 pkt 81 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 zdanie drugie otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 212c § 1"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 212c (szukano: art. 212c)",
+     "ref": "Art. 1 pkt 81 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 212c"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 1e (szukano: art. 217 § 1e)",
+     "ref": "Art. 1 pkt 83 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1e otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 217 § 1e"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 1f (szukano: art. 217 § 1f)",
+     "ref": "Art. 1 pkt 83 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1f otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 217 § 1f"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 217c (szukano: art. 217c § 1)",
+     "ref": "Art. 1 pkt 85 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 217c § 1"
+    },
+    {
+     "effective": "2022-09-17",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 217c (szukano: art. 217c § 4)",
+     "ref": "Art. 1 pkt 85 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 217c § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 105a",
+     "reason": "brak formuły dla: 'i trzecie otrzymują brzmienie:'",
+     "ref": "Art. 1 pkt 47 lit. a",
+     "text": "w § 2 zdanie drugie i trzecie otrzymują brzmienie:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2022/1855",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

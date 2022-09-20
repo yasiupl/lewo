@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-09-21",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 86a skreśla się wyrazy „chodniku lub”;",
+     "status": "ok",
+     "target": "art. 86a"
+    },
+    {
+     "effective": "2022-09-21",
+     "kind": "replace_text",
+     "message": "brak jednostki ust. 1 (szukano: art. 86b § 1 ust. 1 pkt 5)",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 86b w § 1 w ust. 1 w pkt 5 wyraz „chodniku” zastępuje się wyrazami „drodze dla pieszych”.",
+     "status": "conflict",
+     "target": "art. 86b § 1 ust. 1 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1768",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,80 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2021/72",
+     "failed": [
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 1",
+      "Art. 5 pkt 1: repeal_unit art. 113 pkt 2",
+      "Art. 5 pkt 2: replace_text art. 113 pkt 3",
+      "Art. 5 pkt 3: repeal_unit art. 113 pkt 5"
+     ],
+     "ok": 0,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2021/1163",
+     "failed": [
+      "Art. 10: replace_unit art. 101 pkt 3"
+     ],
+     "ok": 0,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2021/1135",
+     "failed": [
+      "Art. 1 pkt 1: replace_text art. 151 ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 2 lit. a: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. a: replace_text ust. 1",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 2",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 3",
+      "Art. 1 pkt 3 lit. b: replace_text ust. 4",
+      "Art. 1 pkt 4 lit. a: replace_text (akt)",
+      "Art. 1 pkt 4 lit. b: replace_text pkt 5"
+     ],
+     "ok": 0,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2021/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-10-01",
+     "kind": "insert_unit",
+     "message": "§ 5, § 6 już istniały – nadpisano",
+     "ref": "Art. 63 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 125 dodaje się § 5 i 6 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 125"
+    },
+    {
+     "effective": "2022-10-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 63 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 131[1]dodaje się art. 131[2] w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2020/2320",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,82 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w tytule I dodaje się dział IV w brzmieniu:'",
+     "ref": "Art. 1 pkt 4",
+     "text": "w tytule I dodaje się dział IV w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w§ 1 w pkt 4 kropkę zastępuje się średnikiem'",
+     "ref": "Art. 1 pkt 21",
+     "text": "w art. 300[61]w§ 1 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w§ 1 pkt 3 otrzymuje brzmienie:'",
+     "ref": "Art. 2",
+     "text": "w art. 458[2]w§ 1 pkt 3 otrzymuje brzmienie:"
+    },
+    {
+     "context": "art. 81",
+     "reason": "brak formuły dla: 'na końcu kropkę zastępuje się średnikiem'",
+     "ref": "Art. 10 pkt 2",
+     "text": "w ust. 2c w pkt 4 na końcu kropkę zastępuje się średnikiem i dodaje pkt 5 w brzmieniu:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00 wyrazy \\x001\\x00 zastępuje się wyrazami \\x002\\x00'",
+     "ref": "Art. 14 pkt 3",
+     "text": "w art. 38 w ust. 1 w pkt 14 po wyrazach „w tym również na zlecenie” wyrazy „ministra właściwego do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa” zastępuje się wyrazami „ministra właściwego do spraw rozwoju regionalnego”."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/2016/2259": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2022/1561",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-10-13",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4",
+     "ref": "Art. 13 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 9 dodaje się ust. 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9"
+    },
+    {
+     "effective": "2022-10-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/807",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

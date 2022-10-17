@@ -1,0 +1,95 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2243",
+     "failed": [],
+     "ok": 22,
+     "ops": 22
+    },
+    {
+     "eli": "DU/2022/2687",
+     "failed": [],
+     "ok": 11,
+     "ops": 11
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-10-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 40 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 § 4"
+    },
+    {
+     "effective": "2022-10-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 40 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 80 w § 2a pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80 § 2a pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2243",
+     "failed": [],
+     "ok": 22,
+     "ops": 22
+    },
+    {
+     "eli": "DU/2022/2687",
+     "failed": [],
+     "ok": 11,
+     "ops": 11
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-10-18",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 41 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 w ust. 7e zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 7e"
+    },
+    {
+     "effective": "2022-10-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 41 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 52jc otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52jc"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2127",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

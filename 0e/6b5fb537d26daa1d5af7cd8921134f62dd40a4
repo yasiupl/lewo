@@ -1,0 +1,211 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 6,
+     "refs": [
+      "Art. 14"
+     ],
+     "target": "ustawie z dnia 29 października 2021 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (Dz. U. poz. 2105, z późn. zm.)"
+    },
+    {
+     "applied": true,
+     "ops": 4,
+     "refs": [
+      "Art. 15"
+     ],
+     "target": "ustawie z dnia 9 czerwca 2022 r. o zmianie ustawy o podatku dochodowym od osób fizycznych oraz niektórych innych ustaw (Dz. U. poz. 1265)"
+    }
+   ],
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-10-25",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 6 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1a i 1b,",
+     "status": "ok",
+     "target": "art. 23za ust. 1a"
+    },
+    {
+     "effective": "2022-10-25",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 6 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1a i 1b,",
+     "status": "ok",
+     "target": "art. 23za ust. 1b"
+    },
+    {
+     "effective": "2022-10-25",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 6 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 skreśla się wyrazy „i 1a”;",
+     "status": "ok",
+     "target": "art. 23za ust. 2"
+    },
+    {
+     "effective": "2022-10-25",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 7 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1a skreśla się wyrazy „i 1a”,",
+     "status": "ok",
+     "target": "art. 23zc ust. 1a"
+    },
+    {
+     "effective": "2022-10-25",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 7 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3a w pkt 2 skreśla się wyrazy „i 1a”;",
+     "status": "ok",
+     "target": "art. 23zc ust. 3a pkt 2"
+    },
+    {
+     "effective": "2022-10-25",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23ze w ust. 4 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23ze ust. 4"
+    },
+    {
+     "effective": "2022-10-25",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 5 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23zf w ust. 3 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23zf ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 6,
+     "refs": [
+      "Art. 14"
+     ],
+     "target": "ustawie z dnia 29 października 2021 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (Dz. U. poz. 2105, z późn. zm.)"
+    }
+   ],
+   "ok": 7,
+   "ops": 7,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-10-25",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1a i 1b,",
+     "status": "ok",
+     "target": "art. 11o ust. 1a"
+    },
+    {
+     "effective": "2022-10-25",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1a i 1b,",
+     "status": "ok",
+     "target": "art. 11o ust. 1b"
+    },
+    {
+     "effective": "2022-10-25",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 skreśla się wyrazy „i 1a”,",
+     "status": "ok",
+     "target": "art. 11o ust. 2"
+    },
+    {
+     "effective": "2022-10-25",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 6 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1a skreśla się wyrazy „i 1a”,",
+     "status": "ok",
+     "target": "art. 11q ust. 1a"
+    },
+    {
+     "effective": "2022-10-25",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3a w pkt 2 skreśla się wyrazy „i 1a”;",
+     "status": "ok",
+     "target": "art. 11q ust. 3a pkt 2"
+    },
+    {
+     "effective": "2022-10-25",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11s w ust. 4 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11s ust. 4"
+    },
+    {
+     "effective": "2022-10-25",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11t w ust. 3 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11t ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2180",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

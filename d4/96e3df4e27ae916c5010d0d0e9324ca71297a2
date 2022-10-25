@@ -1,0 +1,431 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 15,
+   "ops": 16,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 ust. 48 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 48"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 22o w ust. 1 wyrazy „w okresie trzech kwartałów w roku poprzedzającym rok podatkowy w stosunku do analogicznego okresu” zastępuje się wyrazami „w okresie dwóch kwartałów oraz w okresie czterech kwartałów danego roku kalendarzowego w stosunku do analogicznych okresów”;",
+     "status": "ok",
+     "target": "art. 22o ust. 1"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 23n otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23n"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 23u otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23u"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23w ust. 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23w ust. 2a"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23za ust. 1"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 31c",
+     "ref": "Art. 5 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 31c dodaje się art. 31d w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 16 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 20 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 20"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 5 pkt 16 lit. d tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 21"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 18 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia skreśla się wyrazy „dokumentu elektronicznego”,",
+     "status": "ok",
+     "target": "art. 45b ust. 1"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 18 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyrazy „art. 30da ust. 14” zastępuje się wyrazami „art. 30da ust. 14, art. 30h ust. 4”,",
+     "status": "ok",
+     "target": "art. 45b ust. 1 pkt 1"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 18 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 we wprowadzeniu do wyliczenia wyrazy „Ustalone wzory dokumentu elektronicznego” zastępuje się wyrazami „Wzory, o których mowa w ust. 1,”;",
+     "status": "ok",
+     "target": "art. 45b ust. 2"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 5 pkt 19 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia po wyrazach „zeznania, o których mowa w art. 45 ust. 1 oraz ust. 1a pkt 1,” dodaje się wyrazy „oraz informację, o której mowa w art. 21 ust. 46 pkt 1,”,",
+     "status": "ok",
+     "target": "art. 45cd ust. 1"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 19 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 2a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45cd ust. 2"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 19 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 2a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 45cd ust. 2a"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 19 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45cd ust. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 19,
+   "ops": 19,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11b pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11b pkt 1"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 11i otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11i"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11k ust. 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11k ust. 2a"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11o ust. 1"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11o ust. 3"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 12 w ust. 15 w pkt 1 po wyrazie „spółek” dodaje się wyrazy „lub podmiotów”;",
+     "status": "ok",
+     "target": "art. 12 ust. 15 pkt 1"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 wyrazy „w okresie trzech kwartałów w roku poprzedzającym rok podatkowy w stosunku do analogicznego okresu” zastępuje się wyrazami „w okresie dwóch kwartałów oraz w okresie czterech kwartałów danego roku kalendarzowego w stosunku do analogicznych okresów”;",
+     "status": "ok",
+     "target": "art. 15 ust. 5"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15c w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15c ust. 1"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16 w ust. 1 pkt 13f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 13f"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 7f"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 23 lit. f tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 7g"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 28 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 we wprowadzeniu do wyliczenia skreśla się wyrazy „dokumentu elektronicznego”,",
+     "status": "ok",
+     "target": "art. 28a ust. 1"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 28 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 we wprowadzeniu do wyliczenia wyrazy „Ustalone wzory dokumentu elektronicznego” zastępuje się wyrazami „Wzory, o których mowa w ust. 1,”;",
+     "status": "ok",
+     "target": "art. 28a ust. 2"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 32 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 1 wyrazy „w miesiącu” zastępuje się wyrazami „w roku podatkowym”,",
+     "status": "ok",
+     "target": "art. 28n ust. 1 pkt 1"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 32 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2;",
+     "status": "ok",
+     "target": "art. 28n ust. 2"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 28r ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28r ust. 3"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 28t w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 28t ust. 1 pkt 1"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 28t w ust. 1 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 28t ust. 1 pkt 2"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "insert_unit",
+     "message": "dodano art. 38ec",
+     "ref": "Art. 1 pkt 35",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38eb dodaje się art. 38ec w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-10-26",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 we wprowadzeniu do wyliczenia skreśla się wyrazy „dokumentu elektronicznego”,",
+     "status": "ok",
+     "target": "art. 52 ust. 1"
+    },
+    {
+     "effective": "2022-10-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7 pkt 3 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 we wprowadzeniu do wyliczenia wyrazy „Ustalone wzory dokumentu elektronicznego” zastępuje się wyrazami „Wzory, o których mowa w ust. 1,”.",
+     "status": "ok",
+     "target": "art. 52 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2180",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

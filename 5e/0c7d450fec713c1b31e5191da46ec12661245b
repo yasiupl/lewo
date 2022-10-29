@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2017/623": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-10-30",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 24 (szukano: art. 9 ust. 2 pkt 24)",
+     "ref": "Art. 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 9 w ust. 2 w pkt 24 kropkę zastępuje się średnikiem i dodaje się pkt 25 i 26 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 9 ust. 2 pkt 24"
+    },
+    {
+     "effective": "2022-10-30",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 9 ust. 2 pkt 24",
+     "ref": "Art. 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 9 w ust. 2 w pkt 24 kropkę zastępuje się średnikiem i dodaje się pkt 25 i 26 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 9 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2015",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

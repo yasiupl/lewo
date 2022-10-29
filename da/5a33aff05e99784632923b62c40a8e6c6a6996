@@ -1,0 +1,75 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-10-30",
+     "kind": "replace_punct",
+     "message": "„.” → „”",
+     "ref": "Art. 9 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1a w pkt 2 skreśla się kropkę i dodaje się część wspólną w brzmieniu:",
+     "status": "ok",
+     "target": "art. 146aa ust. 1a pkt 2"
+    },
+    {
+     "effective": "2022-10-30",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 9 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1a w pkt 2 skreśla się kropkę i dodaje się część wspólną w brzmieniu:",
+     "status": "ok",
+     "target": "art. 146aa ust. 1a"
+    },
+    {
+     "effective": "2022-10-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 9 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2 i 3;",
+     "status": "ok",
+     "target": "art. 146aa ust. 2"
+    },
+    {
+     "effective": "2022-10-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 9 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2 i 3;",
+     "status": "ok",
+     "target": "art. 146aa ust. 3"
+    },
+    {
+     "effective": "2022-10-30",
+     "kind": "insert_unit",
+     "message": "dodano art. 146ea, art. 146eb, art. 146ec, art. 146ed, art. 146ee, art. 146ef, art. 146eg, art. 146eh, art. 146ei, art. 146ej",
+     "ref": "Art. 9 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 146e dodaje się art. 146ea-146ej w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2180",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

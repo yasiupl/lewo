@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-10-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 163d w ust. 1, w art. 164a w ust. 2 we wprowadzeniu do wyliczenia i w ust. 3 oraz w art. 164b we wprowadzeniu do wyliczenia wyrazy „31 października 2022 r.” zastępuje się wyrazami „31 grudnia 2022 r.”.",
+     "status": "ok",
+     "target": "art. 163d ust. 1"
+    },
+    {
+     "effective": "2022-10-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 163d w ust. 1, w art. 164a w ust. 2 we wprowadzeniu do wyliczenia i w ust. 3 oraz w art. 164b we wprowadzeniu do wyliczenia wyrazy „31 października 2022 r.” zastępuje się wyrazami „31 grudnia 2022 r.”.",
+     "status": "ok",
+     "target": "art. 164a ust. 2"
+    },
+    {
+     "effective": "2022-10-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 163d w ust. 1, w art. 164a w ust. 2 we wprowadzeniu do wyliczenia i w ust. 3 oraz w art. 164b we wprowadzeniu do wyliczenia wyrazy „31 października 2022 r.” zastępuje się wyrazami „31 grudnia 2022 r.”.",
+     "status": "ok",
+     "target": "art. 164a ust. 3"
+    },
+    {
+     "effective": "2022-10-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 163d w ust. 1, w art. 164a w ust. 2 we wprowadzeniu do wyliczenia i w ust. 3 oraz w art. 164b we wprowadzeniu do wyliczenia wyrazy „31 października 2022 r.” zastępuje się wyrazami „31 grudnia 2022 r.”.",
+     "status": "ok",
+     "target": "art. 164b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2180",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

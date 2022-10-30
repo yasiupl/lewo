@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-10-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 9 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 146da w ust. 1 we wprowadzeniu do wyliczenia, w art. 146db we wprowadzeniu do wyliczenia oraz w art. 146dc we wprowadzeniu do wyliczenia wyrazy „31 października 2022 r.” zastępuje się wyrazami „31 grudnia 2022 r.”;",
+     "status": "ok",
+     "target": "art. 146da ust. 1"
+    },
+    {
+     "effective": "2022-10-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 9 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 146da w ust. 1 we wprowadzeniu do wyliczenia, w art. 146db we wprowadzeniu do wyliczenia oraz w art. 146dc we wprowadzeniu do wyliczenia wyrazy „31 października 2022 r.” zastępuje się wyrazami „31 grudnia 2022 r.”;",
+     "status": "ok",
+     "target": "art. 146db"
+    },
+    {
+     "effective": "2022-10-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 9 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 146da w ust. 1 we wprowadzeniu do wyliczenia, w art. 146db we wprowadzeniu do wyliczenia oraz w art. 146dc we wprowadzeniu do wyliczenia wyrazy „31 października 2022 r.” zastępuje się wyrazami „31 grudnia 2022 r.”;",
+     "status": "ok",
+     "target": "art. 146dc"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2180",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

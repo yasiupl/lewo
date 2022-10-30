@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-10-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 18k § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 18k § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1301",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,40 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części II w ust. 21 w kolumnie 4 \\x000\\x00 dodaje się pkt 20 w brzmieniu:'",
+     "ref": "Art. 23",
+     "text": "w załączniku do ustawy w części II w ust. 21 w kolumnie 4 „Zwolnienia” dodaje się pkt 20 w brzmieniu:"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-11-03",
+     "kind": "insert_unit",
+     "message": "dodano art. 163e",
+     "ref": "Art. 24",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 163d dodaje się art. 163e w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2236",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

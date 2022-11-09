@@ -1,0 +1,127 @@
+{
+ "acts": {
+  "DU/2010/857": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-11-10",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7, ust. 8",
+     "ref": "Art. 30 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15 dodaje się ust. 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15"
+    },
+    {
+     "effective": "2022-11-10",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4",
+     "ref": "Art. 30 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 dodaje się ust. 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2012/161": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2022-11-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 29 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9"
+    },
+    {
+     "effective": "2022-11-10",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 29 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 21 w ust. 1 i w art. 49 w ust. 1 wyrazy „art. 9” zastępuje się wyrazami „art. 9 pkt 1”.",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2022-11-10",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 29 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 21 w ust. 1 i w art. 49 w ust. 1 wyrazy „art. 9” zastępuje się wyrazami „art. 9 pkt 1”.",
+     "status": "ok",
+     "target": "art. 49 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2013/455": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-11-10",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 34",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 62 po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2018/723": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-11-10",
+     "kind": "replace_text",
+     "message": "zastąpiono 2× – wiele wystąpień, sprawdź zakres",
+     "ref": "Art. 40",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 60 w ust. 1 i 1a wyrazy „7 dni” zastępuje się wyrazami „14 dni”.",
+     "status": "fuzzy",
+     "target": "art. 60 ust. 1"
+    },
+    {
+     "effective": "2022-11-10",
+     "kind": "replace_text",
+     "message": "zastąpiono 3× – wiele wystąpień, sprawdź zakres",
+     "ref": "Art. 40",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 60 w ust. 1 i 1a wyrazy „7 dni” zastępuje się wyrazami „14 dni”.",
+     "status": "fuzzy",
+     "target": "art. 60 ust. 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2185",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

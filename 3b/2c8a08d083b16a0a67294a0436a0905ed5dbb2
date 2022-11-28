@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2022-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33 w ust. 1 w pkt 10 lit. k otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 1 pkt 10 lit. k"
+    },
+    {
+     "effective": "2022-11-29",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12a",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 54 w ust. 2 po pkt 12 dodaje się pkt 12a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 54 ust. 2"
+    },
+    {
+     "effective": "2022-11-29",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12a",
+     "ref": "Art. 3 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 62 w ust. 5 po pkt 12 dodaje się pkt 12a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62 ust. 5"
+    },
+    {
+     "effective": "2022-11-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 84 w ust. 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 84 ust. 1 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2015",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

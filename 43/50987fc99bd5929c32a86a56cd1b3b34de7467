@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2022-12-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 24 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 95 ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 95 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1933",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

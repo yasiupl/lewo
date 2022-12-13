@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 9a",
+     "ref": "jednostka dodana w t.j. DU/2022/2651 (bran_VII-arti_297-para_1-pint_9a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 297 § 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2022/2651 (bran_VII-arti_298-pint_5b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 298 pkt 5b"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2022/2651",
+ "kind": "future",
+ "parser": "0.2.0"
+}

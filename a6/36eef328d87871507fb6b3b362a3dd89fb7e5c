@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/2018/723": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-12-15",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7a",
+     "ref": "Art. 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 72 w ust. 6 po pkt 7 dodaje się pkt 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 72 ust. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2180",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

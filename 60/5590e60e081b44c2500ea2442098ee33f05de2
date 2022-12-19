@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2022-12-20",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2h",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3 po pkt 2g dodaje się pkt 2h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3"
+    },
+    {
+     "effective": "2022-12-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 8c"
+    },
+    {
+     "effective": "2022-12-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 w ust. 1 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 1 pkt 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2022-12-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 pkt 24a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 24a"
+    },
+    {
+     "effective": "2022-12-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 40a ust. 2"
+    },
+    {
+     "effective": "2022-12-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 40a ust. 3"
+    },
+    {
+     "effective": "2022-12-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40a ust. 7"
+    },
+    {
+     "effective": "2022-12-20",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7a",
+     "ref": "Art. 4 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7 dodaje się ust. 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 40a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2674",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

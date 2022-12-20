@@ -1,0 +1,181 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2023/295",
+     "failed": [
+      "Art. 11 pkt 6: renumber art. 64",
+      "Art. 11 pkt 6: insert_unit art. 64",
+      "Art. 11 pkt 8: replace_text art. 80 ust. 2"
+     ],
+     "ok": 6,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2023/556",
+     "failed": [
+      "Art. 10 pkt 9 lit. a: replace_unit art. 85 ust. 1 pkt 1",
+      "Art. 10 pkt 9 lit. b: insert_unit art. 85"
+     ],
+     "ok": 10,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2023/1234",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2023/1785",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/2760",
+     "failed": [
+      "Art. 3 pkt 19 lit. c tiret pierwsze: replace_text art. 22 ust. 6",
+      "Art. 3 pkt 19 lit. c tiret drugie: replace_text art. 22 ust. 6",
+      "Art. 3 pkt 25 lit. a: insert_unit art. 81",
+      "Art. 3 pkt 25 lit. b: insert_unit art. 81",
+      "Art. 3 pkt 26 lit. a: replace_text art. 85 ust. 1",
+      "Art. 3 pkt 26 lit. b tiret pierwsze: delete_text art. 85 ust. 1a",
+      "Art. 3 pkt 26 lit. b tiret drugie: insert_text art. 85 ust. 1a"
+     ],
+     "ok": 57,
+     "ops": 64
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-12-21",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 33 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 10 w § 4 kropkę zastępuje się przecinkiem i dodaje się wyrazy „refundacja podatku VAT, o której mowa w art. 18 ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. w związku z sytuacją na rynku gazu (Dz. U. poz. 2687).”;",
+     "status": "ok",
+     "target": "art. 10 § 4"
+    },
+    {
+     "effective": "2022-12-21",
+     "kind": "insert_text",
+     "message": "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję",
+     "ref": "Art. 33 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 10 w § 4 kropkę zastępuje się przecinkiem i dodaje się wyrazy „refundacja podatku VAT, o której mowa w art. 18 ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. w związku z sytuacją na rynku gazu (Dz. U. poz. 2687).”;",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-12-21",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 33 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 80 w § 2a w pkt 1 kropkę zastępuje się przecinkiem i dodaje się wyrazy „a także refundacji podatku VAT, o której mowa w art. 18 ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. w związku z sytuacją na rynku gazu.”.",
+     "status": "ok",
+     "target": "art. 80 § 2a pkt 1"
+    },
+    {
+     "effective": "2022-12-21",
+     "kind": "insert_text",
+     "message": "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję",
+     "ref": "Art. 33 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 80 w § 2a w pkt 1 kropkę zastępuje się przecinkiem i dodaje się wyrazy „a także refundacji podatku VAT, o której mowa w art. 18 ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. w związku z sytuacją na rynku gazu.”.",
+     "status": "conflict",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2023/295",
+     "failed": [
+      "Art. 11 pkt 6: renumber art. 64",
+      "Art. 11 pkt 6: insert_unit art. 64",
+      "Art. 11 pkt 8: replace_text art. 80 ust. 2"
+     ],
+     "ok": 6,
+     "ops": 9
+    },
+    {
+     "eli": "DU/2023/556",
+     "failed": [
+      "Art. 10 pkt 9 lit. a: replace_unit art. 85 ust. 1 pkt 1",
+      "Art. 10 pkt 9 lit. b: insert_unit art. 85"
+     ],
+     "ok": 10,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2023/1234",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2023/1785",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/2760",
+     "failed": [
+      "Art. 3 pkt 19 lit. c tiret pierwsze: replace_text art. 22 ust. 6",
+      "Art. 3 pkt 19 lit. c tiret drugie: replace_text art. 22 ust. 6",
+      "Art. 3 pkt 25 lit. a: insert_unit art. 81",
+      "Art. 3 pkt 25 lit. b: insert_unit art. 81",
+      "Art. 3 pkt 26 lit. a: replace_text art. 85 ust. 1",
+      "Art. 3 pkt 26 lit. b tiret pierwsze: delete_text art. 85 ust. 1a",
+      "Art. 3 pkt 26 lit. b tiret drugie: insert_text art. 85 ust. 1a"
+     ],
+     "ok": 57,
+     "ops": 64
+    }
+   ],
+   "results": [
+    {
+     "effective": "2022-12-21",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 35 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 26 w ust. 7e zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 7e"
+    },
+    {
+     "effective": "2022-12-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 35 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 52jc otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52jc"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2687",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

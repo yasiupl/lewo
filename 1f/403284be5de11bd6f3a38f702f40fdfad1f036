@@ -1,0 +1,71 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 4,
+     "refs": [
+      "Art. 7"
+     ],
+     "target": "ustawie z dnia 18 marca 2016 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (Dz. U. poz. 652 oraz z 2018 r. poz. 2092)"
+    },
+    {
+     "applied": true,
+     "ops": 5,
+     "refs": [
+      "Art. 9"
+     ],
+     "target": "ustawie z dnia 4 listopada 2016 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (Dz. U. poz. 2173, z 2017 r. poz. 1774, z 2018 r. poz. 2435, z 2020 r. poz. 278 i 2400 oraz z 2021 r. poz. 2445)"
+    },
+    {
+     "applied": true,
+     "ops": 11,
+     "refs": [
+      "Art. 10"
+     ],
+     "target": "ustawie z dnia 25 maja 2017 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (Dz. U. poz. 1200 oraz z 2019 r. poz. 399)"
+    },
+    {
+     "applied": true,
+     "ops": 8,
+     "refs": [
+      "Art. 12"
+     ],
+     "target": "ustawie z dnia 16 kwietnia 2020 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (Dz. U. poz. 945)"
+    }
+   ],
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2022-12-27",
+     "kind": "insert_unit",
+     "message": "dodano art. 95ba",
+     "ref": "Art. 2 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 95b dodaje się art. 95ba w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2022-12-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 131d ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131d ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2770",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

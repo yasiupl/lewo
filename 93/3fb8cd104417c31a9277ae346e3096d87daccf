@@ -1,0 +1,277 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2022-12-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 20zy w § 4 w zdaniu pierwszym wyrazy „do dnia” zastępuje się wyrazami „od dnia”;",
+     "status": "ok",
+     "target": "art. 20zy § 4"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "insert_unit",
+     "message": "dodano § 1b, § 1c",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1a dodaje się § 1b i 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 60"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 60 § 2"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 61 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 61 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 11"
+     ],
+     "target": "ustawie z dnia 15 marca 2019 r. o zmianie ustawy o podatku od towarów i usług oraz ustawy - Prawo o miarach (Dz. U. poz. 675)"
+    }
+   ],
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2022-12-31",
+     "kind": "replace_punct",
+     "message": "dodano „,” na końcu",
+     "ref": "Art. 6 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 87 w ust. 6j w pkt 3 na końcu dodaje się przecinek i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 87 ust. 6j pkt 3"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 6 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 87 w ust. 6j w pkt 3 na końcu dodaje się przecinek i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 87 ust. 6j"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 145a w ust. 7 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 145a ust. 7 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 16,
+   "ops": 16,
+   "results": [
+    {
+     "effective": "2022-12-31",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 9 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 po wyrazach „przy użyciu terminala płatniczego,” dodaje się wyrazy „oprogramowania lub systemu teleinformatycznego,”,",
+     "status": "ok",
+     "target": "art. 49aa ust. 1"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 9 pkt 1 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 5 po wyrazach „przy użyciu terminala płatniczego” dodaje się wyrazy „, oprogramowania lub systemu teleinformatycznego,”,",
+     "status": "ok",
+     "target": "art. 49aa ust. 2 pkt 5"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 1 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49aa ust. 2 pkt 6"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 9 pkt 1 lit. b tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 7 po wyrazach „z terminalem płatniczym” dodaje się wyrazy „, oprogramowaniem lub systemem teleinformatycznym”,",
+     "status": "ok",
+     "target": "art. 49aa ust. 2 pkt 7"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 49aa ust. 4"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 9 pkt 1 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5;",
+     "status": "ok",
+     "target": "art. 49aa ust. 5"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 9 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „do dnia 31 grudnia 2024 r.” zastępuje się wyrazami „do dnia 31 grudnia 2022 r.”,",
+     "status": "ok",
+     "target": "art. 278b ust. 1"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 9 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 278b"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 9 pkt 2 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 1 wyrazy „rok i miesiąc” zastępuje się wyrazem „okres”,",
+     "status": "ok",
+     "target": "art. 278b ust. 2 pkt 1"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 9 pkt 2 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 278b"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 2 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 278b ust. 3"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 9 pkt 2 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 278b"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 9 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 278d skreśla się wyrazy „i 5”;",
+     "status": "ok",
+     "target": "art. 278d"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 9 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 278e"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 9 pkt 4 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 po wyrazach „o której mowa w ust. 1” dodaje się wyrazy „i 1a”;",
+     "status": "ok",
+     "target": "art. 278e ust. 2"
+    },
+    {
+     "effective": "2022-12-31",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 9 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 278f po wyrazach „o której mowa w art. 278b ust. 1” dodaje się wyrazy „lub 1a”.",
+     "status": "ok",
+     "target": "art. 278f"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2707",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

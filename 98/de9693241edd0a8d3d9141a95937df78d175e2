@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "jednostka dodana w t.j. DU/2022/2500 (chpt_2-arti_5-pass_3-pint_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 5 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2022/2500",
+ "kind": "future",
+ "parser": "0.2.0"
+}

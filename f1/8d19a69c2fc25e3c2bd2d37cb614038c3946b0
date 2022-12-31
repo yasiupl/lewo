@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia po wyrazach „o zdrowiu publicznym (Dz. U. z 2021 r. poz. 1956 i 2469)” dodaje się wyrazy „, opłaty, o której mowa w art. 20 ust. 1 ustawy z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (Dz. U. z 2022 r. poz. 187, 1488 i 2640)”,",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 13a",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 13 dodaje się pkt 13a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_text",
+     "message": "nie znaleziono kotwicy „o której mowa w art. 13[2]ust. 2 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi”",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 1 po wyrazach „o której mowa w art. 13[2]ust. 2 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi” dodaje się wyrazy „, w deklaracji, o której mowa w art. 20 ust. 7 pkt 1 ustawy z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej”.",
+     "status": "conflict",
+     "target": "art. 3a § 2 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 17 w ust. 1 uchyla się pkt 30a.",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 30a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2640",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

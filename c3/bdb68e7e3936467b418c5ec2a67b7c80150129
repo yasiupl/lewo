@@ -1,0 +1,565 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2021/2427",
+     "failed": [
+      "Art. 9 pkt 2 lit. b tiret drugie podwójne tiret drugie: insert_unit art. 2 pkt 28 lit. j → ",
+      "Art. 9 pkt 7: renumber art. 70"
+     ],
+     "ok": 25,
+     "ops": 27
+    },
+    {
+     "eli": "DU/2021/2469",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/1301",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2022/1265",
+     "failed": [],
+     "ok": 29,
+     "ops": 29
+    },
+    {
+     "eli": "DU/2022/1719",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2022/2180",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2023/1059",
+     "failed": [
+      "Art. 13 pkt 5 lit. a: replace_unit art. 89 pkt 5"
+     ],
+     "ok": 10,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2023/1414",
+     "failed": [
+      "Art. 1 pkt 1 lit. b: repeal_unit art. 1 pkt 10 lit. b tiret 3 →  pkt 22",
+      "Art. 1 pkt 2 lit. b: repeal_unit art. 2 pkt 27 lit. a tiret 8 →  pkt 16"
+     ],
+     "ok": 5,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2023/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1593",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2024/1685",
+     "failed": [
+      "Art. 146 pkt 1: delete_text art. 89 pkt 6"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/222",
+     "failed": [
+      "Art. 6 pkt 3: repeal_unit art. 89 pkt 6a"
+     ],
+     "ok": 2,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 39 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 4 w lit. b wyrazy „lub wystąpieniem z takiej spółki” zastępuje się wyrazami „, wystąpieniem z takiej spółki lub zmniejszeniem udziału kapitałowego w takiej spółce”,",
+     "status": "skip",
+     "target": "art. 24a ust. 3 pkt 4 lit. b"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „i zdrowotne” w art. 33 ust. 4",
+     "ref": "Art. 1 pkt 63 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 skreśla się wyrazy „i zdrowotne”;",
+     "status": "conflict",
+     "target": "art. 33 ust. 4"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 9,
+   "patched_by": [
+    {
+     "eli": "DU/2021/2427",
+     "failed": [
+      "Art. 9 pkt 2 lit. b tiret drugie podwójne tiret drugie: insert_unit art. 2 pkt 28 lit. j → ",
+      "Art. 9 pkt 7: renumber art. 70"
+     ],
+     "ok": 25,
+     "ops": 27
+    },
+    {
+     "eli": "DU/2021/2469",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/1301",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2022/1265",
+     "failed": [],
+     "ok": 29,
+     "ops": 29
+    },
+    {
+     "eli": "DU/2022/1719",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2022/2180",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2023/1059",
+     "failed": [
+      "Art. 13 pkt 5 lit. a: replace_unit art. 89 pkt 5"
+     ],
+     "ok": 10,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2023/1414",
+     "failed": [
+      "Art. 1 pkt 1 lit. b: repeal_unit art. 1 pkt 10 lit. b tiret 3 →  pkt 22",
+      "Art. 1 pkt 2 lit. b: repeal_unit art. 2 pkt 27 lit. a tiret 8 →  pkt 16"
+     ],
+     "ok": 5,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2023/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1593",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2024/1685",
+     "failed": [
+      "Art. 146 pkt 1: delete_text art. 89 pkt 6"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/222",
+     "failed": [
+      "Art. 6 pkt 3: repeal_unit art. 89 pkt 6a"
+     ],
+     "ok": 2,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 7 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 1 po pkt 1a dodaje się pkt 1b w brzmieniu:",
+     "status": "skip",
+     "target": "art. 14n § 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14n § 2"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 75 § 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 § 2a"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 7 pkt 13",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 77b w § 5 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 77b § 5 pkt 3"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 7 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 77b w § 5 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 77b § 5"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 16 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86a § 6"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 86j § 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86j § 6"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 7 pkt 38 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 284ab"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 7 pkt 38 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 284ab"
+    }
+   ],
+   "skip": 4,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 5,
+   "ops": 16,
+   "patched_by": [
+    {
+     "eli": "DU/2021/2427",
+     "failed": [
+      "Art. 9 pkt 2 lit. b tiret drugie podwójne tiret drugie: insert_unit art. 2 pkt 28 lit. j → ",
+      "Art. 9 pkt 7: renumber art. 70"
+     ],
+     "ok": 25,
+     "ops": 27
+    },
+    {
+     "eli": "DU/2021/2469",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/1301",
+     "failed": [],
+     "ok": 8,
+     "ops": 8
+    },
+    {
+     "eli": "DU/2022/1265",
+     "failed": [],
+     "ok": 29,
+     "ops": 29
+    },
+    {
+     "eli": "DU/2022/1719",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2022/2180",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2023/1059",
+     "failed": [
+      "Art. 13 pkt 5 lit. a: replace_unit art. 89 pkt 5"
+     ],
+     "ok": 10,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2023/1414",
+     "failed": [
+      "Art. 1 pkt 1 lit. b: repeal_unit art. 1 pkt 10 lit. b tiret 3 →  pkt 22",
+      "Art. 1 pkt 2 lit. b: repeal_unit art. 2 pkt 27 lit. a tiret 8 →  pkt 16"
+     ],
+     "ok": 5,
+     "ops": 7
+    },
+    {
+     "eli": "DU/2023/1598",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1593",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2024/1685",
+     "failed": [
+      "Art. 146 pkt 1: delete_text art. 89 pkt 6"
+     ],
+     "ok": 0,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/222",
+     "failed": [
+      "Art. 6 pkt 3: repeal_unit art. 89 pkt 6a"
+     ],
+     "ok": 2,
+     "ops": 3
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 14 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w pkt 46 kropkę zastępuje się średnikiem i dodaje się pkt 47 i 48 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 pkt 46"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 14 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w pkt 46 kropkę zastępuje się średnikiem i dodaje się pkt 47 i 48 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 14 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 dodaje się ust. 7 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 8c, art. 8d, art. 8e",
+     "ref": "Art. 14 pkt 3",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale II po rozdziale 2a dodaje się rozdział 2b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "art. 15a już istniały – nadpisano",
+     "ref": "Art. 14 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 15 dodaje się art. 15a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 14 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 86 w ust. 2g wyrazy „art. 90 ust. 5, 6, 9a i 10” zastępuje się wyrazami „art. 90 ust. 5, 6, 9a, 10 i 10c-10g”;",
+     "status": "skip",
+     "target": "art. 86 ust. 2g"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 14 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 90 po ust. 10b dodaje się ust. 10c-10g w brzmieniu:",
+     "status": "skip",
+     "target": "art. 90"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 12",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 90a w ust. 1 wyrazy „art. 90 ust. 3-10a” zastępuje się wyrazami „art. 90 ust. 3-10a i 10c-10g”;",
+     "status": "ok",
+     "target": "art. 90a ust. 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 14 pkt 13",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 91 w ust. 1 wyrazy „w art. 90 ust. 2-6, 10 lub 10a” zastępuje się wyrazami „w art. 90 ust. 2-6, 10, 10a lub 10c-10g”;",
+     "status": "skip",
+     "target": "art. 91 ust. 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 14 pkt 14 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3a dodaje się ust. 3b w brzmieniu:",
+     "status": "skip",
+     "target": "art. 96"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 14 pkt 14 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4c dodaje się ust. 4d w brzmieniu:",
+     "status": "skip",
+     "target": "art. 96"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 14 pkt 14 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7b dodaje się ust. 7ba i 7bb w brzmieniu:",
+     "status": "skip",
+     "target": "art. 96"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 14 pkt 14 lit. e",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 9j dodaje się ust. 9k w brzmieniu:",
+     "status": "skip",
+     "target": "art. 96"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 14 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 96b po ust. 3b dodaje się ust. 3c w brzmieniu:",
+     "status": "skip",
+     "target": "art. 96b"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 14 pkt 16 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 po wyrazach „o których mowa w art. 15” dodaje się wyrazy „i art. 15a”,",
+     "status": "ok",
+     "target": "art. 97 ust. 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 14 pkt 16 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 16 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 16"
+    }
+   ],
+   "skip": 10,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2105",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

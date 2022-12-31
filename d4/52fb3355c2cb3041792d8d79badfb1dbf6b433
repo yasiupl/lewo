@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2022/2561 (bran_II-chpt_1-arti_12a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 12a"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2022/2561",
+ "kind": "future",
+ "parser": "0.2.0"
+}

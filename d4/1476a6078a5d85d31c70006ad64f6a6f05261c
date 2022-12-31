@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "pkt 43a już istniały – nadpisano",
+     "ref": "Art. 67",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 43 dodaje się pkt 43a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1812",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

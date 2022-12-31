@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 18,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3b dodaje się ust. 3ba w brzmieniu:",
+     "status": "skip",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 20j, art. 20k, art. 20l, art. 20m, art. 20n, art. 20o",
+     "ref": "Art. 1 pkt 9",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale II po rozdziale 3a dodaje się rozdział 3b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2427",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

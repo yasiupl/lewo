@@ -1,0 +1,789 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 1,
+   "ok": 24,
+   "ops": 58,
+   "patched_by": [
+    {
+     "eli": "DU/2022/1964",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/2180",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 7 w ust. 1 wyrazy „z wyjątkiem dochodów z ich pracy,” zastępuje się wyrazami „z wyjątkiem dochodów z ich pracy, rent,”;",
+     "status": "ok",
+     "target": "art. 7 ust. 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6bb otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 6bb"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26eb w ust. 2 we wprowadzeniu do wyliczenia, w art. 38 w ust. 2a we wprowadzeniu do wyliczenia, w art. 39 w ust. 1 w zdaniu pierwszym i w ust. 2 oraz w art. 41b wyrazy „art. 31” zastępuje się wyrazami „art. 32”;",
+     "status": "ok",
+     "target": "art. 26eb ust. 2"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26eb w ust. 2 we wprowadzeniu do wyliczenia, w art. 38 w ust. 2a we wprowadzeniu do wyliczenia, w art. 39 w ust. 1 w zdaniu pierwszym i w ust. 2 oraz w art. 41b wyrazy „art. 31” zastępuje się wyrazami „art. 32”;",
+     "status": "ok",
+     "target": "art. 38 ust. 2a"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26eb w ust. 2 we wprowadzeniu do wyliczenia, w art. 38 w ust. 2a we wprowadzeniu do wyliczenia, w art. 39 w ust. 1 w zdaniu pierwszym i w ust. 2 oraz w art. 41b wyrazy „art. 31” zastępuje się wyrazami „art. 32”;",
+     "status": "ok",
+     "target": "art. 39 ust. 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26eb w ust. 2 we wprowadzeniu do wyliczenia, w art. 38 w ust. 2a we wprowadzeniu do wyliczenia, w art. 39 w ust. 1 w zdaniu pierwszym i w ust. 2 oraz w art. 41b wyrazy „art. 31” zastępuje się wyrazami „art. 32”;",
+     "status": "skip",
+     "target": "art. 39 ust. 2"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 11",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 26eb w ust. 2 we wprowadzeniu do wyliczenia, w art. 38 w ust. 2a we wprowadzeniu do wyliczenia, w art. 39 w ust. 1 w zdaniu pierwszym i w ust. 2 oraz w art. 41b wyrazy „art. 31” zastępuje się wyrazami „art. 32”;",
+     "status": "skip",
+     "target": "art. 41b"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26hb ust. 1 pkt 2"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 12 lit. a tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 3,",
+     "status": "skip",
+     "target": "art. 26hb ust. 1 pkt 3"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26hb ust. 2 pkt 2"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 12 lit. b tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 3,",
+     "status": "skip",
+     "target": "art. 26hb ust. 2 pkt 3"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 12 lit. c",
+     "rule": "uchylenie",
+     "source_text": "w ust. 3 uchyla się pkt 3,",
+     "status": "skip",
+     "target": "art. 26hb ust. 3 pkt 3"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 12 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5,",
+     "status": "skip",
+     "target": "art. 26hb ust. 5"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 26hb ust. 7 pkt 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 7 pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 26hb ust. 7 pkt 2"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 9 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26hb ust. 9 pkt 3"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 1c"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 13 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2 i 3;",
+     "status": "skip",
+     "target": "art. 27 ust. 2"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 13 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2 i 3;",
+     "status": "skip",
+     "target": "art. 27 ust. 3"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 19",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 31;",
+     "status": "skip",
+     "target": "art. 31"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "art. 31a, art. 31b, art. 31c już istniały – nadpisano",
+     "ref": "Art. 1 pkt 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 31 dodaje się art. 31a-31c w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 32 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 2"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 23 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 2"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 23 lit. h",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7a,",
+     "status": "skip",
+     "target": "art. 34 ust. 7a"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 35 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 25",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 36;",
+     "status": "skip",
+     "target": "art. 36"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 26 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w zdaniu pierwszym wyrazy „art. 31 i art. 33-35” zastępuje się wyrazami „art. 32-35”,",
+     "status": "ok",
+     "target": "art. 38 ust. 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 26 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1a wyrazy „art. 31 i art. 33-35” zastępuje się wyrazami „art. 32-35”,",
+     "status": "ok",
+     "target": "art. 38 ust. 1a"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 26 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1b wyrazy „art. 31 i art. 33-35” zastępuje się wyrazami „art. 32-35”;",
+     "status": "ok",
+     "target": "art. 38 ust. 1b"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „art. 31, 33, 34 i 35” w art. 40",
+     "ref": "Art. 1 pkt 27",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 40 wyrazy „art. 31, 33, 34 i 35” zastępuje się wyrazami „art. 32-35”;",
+     "status": "conflict",
+     "target": "art. 40"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 28 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1b wyrazy „art. 32 ust. 1f” zastępuje się wyrazami „art. 32 ust. 6”,",
+     "status": "skip",
+     "target": "art. 41 ust. 1b"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 28 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1c,",
+     "status": "skip",
+     "target": "art. 41 ust. 1c"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 28 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 11a i 11b;",
+     "status": "skip",
+     "target": "art. 41 ust. 11a"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 28 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 11a i 11b;",
+     "status": "skip",
+     "target": "art. 41 ust. 11b"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 29",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 41a wyrazy „art. 31, art. 33-35” zastępuje się wyrazami „art. 32-35”;",
+     "status": "skip",
+     "target": "art. 41a"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 30",
+     "rule": "uchylenie",
+     "source_text": "w art. 42e uchyla się ust. 3;",
+     "status": "skip",
+     "target": "art. 42e ust. 3"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 31",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 42f w ust. 1 wyrazy „art. 31, art. 35 ust. 1 pkt 8” zastępuje się wyrazami „art. 32, art. 35 ust. 1 pkt 9”;",
+     "status": "skip",
+     "target": "art. 42f ust. 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 32",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 42g w ust. 1 we wprowadzeniu do wyliczenia wyrazy „art. 35 ust. 10” zastępuje się wyrazami „art. 35 ust. 6”;",
+     "status": "ok",
+     "target": "art. 42g ust. 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 33",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43 ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43 ust. 4"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 34 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3ab otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 ust. 3ab"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 36",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 45a w pkt 3 oraz w art. 45c w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3, 3b i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "skip",
+     "target": "art. 45a pkt 3"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 36",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 45a w pkt 3 oraz w art. 45c w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3, 3b i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "ok",
+     "target": "art. 45c ust. 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 36",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 45a w pkt 3 oraz w art. 45c w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3, 3b i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "skip",
+     "target": "art. 45c ust. 3"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 36",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 45a w pkt 3 oraz w art. 45c w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3, 3b i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "skip",
+     "target": "art. 45c ust. 3b"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 36",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 45a w pkt 3 oraz w art. 45c w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3, 3b i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "skip",
+     "target": "art. 45c ust. 4"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 36",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 45a w pkt 3 oraz w art. 45c w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3, 3b i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "ok",
+     "target": "art. 45c ust. 6"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 36",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 45a w pkt 3 oraz w art. 45c w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3, 3b i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "skip",
+     "target": "art. 45c ust. 6 pkt 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 36",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 45a w pkt 3 oraz w art. 45c w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3, 3b i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "skip",
+     "target": "art. 45c ust. 8"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 37 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 wyrazy „art. 35 ust. 10” zastępuje się wyrazami „art. 35 ust. 6”,",
+     "status": "skip",
+     "target": "art. 45b ust. 1 pkt 2"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 37 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45b ust. 1 pkt 3"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 38",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 45ba wyrazy „art. 35 ust. 10” zastępuje się wyrazami „art. 35 ust. 6”;",
+     "status": "skip",
+     "target": "art. 45ba"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 39",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 45c po ust. 3b dodaje się ust. 3c-3e w brzmieniu:",
+     "status": "skip",
+     "target": "art. 45c"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 40 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 1 wyrazy „art. 35 ust. 10” zastępuje się wyrazami „art. 35 ust. 6”,",
+     "status": "skip",
+     "target": "art. 45cd ust. 1 pkt 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 40 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 wyrazy „art. 35 ust. 10” zastępuje się wyrazami „art. 35 ust. 6”;",
+     "status": "skip",
+     "target": "art. 45cd ust. 4"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 42 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2 i 3,",
+     "status": "skip",
+     "target": "art. 52va ust. 2"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 42 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2 i 3,",
+     "status": "skip",
+     "target": "art. 52va ust. 3"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 42 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 wyrazy „ust. 1-3” zastępuje się wyrazami „ust. 1”;",
+     "status": "skip",
+     "target": "art. 52va ust. 4"
+    }
+   ],
+   "skip": 32,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2022/1964",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/2180",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 77c w § 1 wyrazy „1%” zastępuje się wyrazami „1,5%”.",
+     "status": "skip",
+     "target": "art. 77c § 1"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 12,
+   "patched_by": [
+    {
+     "eli": "DU/2022/1964",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2022/2180",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1a"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 2 lit. b",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w ust. 1h, w ust. 1i w pkt 1 i w ust. 1j w pkt 1 i 2 wyrazy „w terminie, o którym mowa w ust. 2” zastępuje się wyrazami „w terminie do dnia 20 stycznia następnego roku podatkowego”,",
+     "status": "skip",
+     "target": "art. 21 ust. 1h"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 2 lit. b",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w ust. 1h, w ust. 1i w pkt 1 i w ust. 1j w pkt 1 i 2 wyrazy „w terminie, o którym mowa w ust. 2” zastępuje się wyrazami „w terminie do dnia 20 stycznia następnego roku podatkowego”,",
+     "status": "skip",
+     "target": "art. 21 ust. 1i"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 2 lit. b",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w ust. 1h, w ust. 1i w pkt 1 i w ust. 1j w pkt 1 i 2 wyrazy „w terminie, o którym mowa w ust. 2” zastępuje się wyrazami „w terminie do dnia 20 stycznia następnego roku podatkowego”,",
+     "status": "skip",
+     "target": "art. 21 ust. 1j pkt 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 2 lit. b",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w ust. 1h, w ust. 1i w pkt 1 i w ust. 1j w pkt 1 i 2 wyrazy „w terminie, o którym mowa w ust. 2” zastępuje się wyrazami „w terminie do dnia 20 stycznia następnego roku podatkowego”,",
+     "status": "skip",
+     "target": "art. 21 ust. 1j pkt 2"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 21b w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3 i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "ok",
+     "target": "art. 21b ust. 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 21b w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3 i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "skip",
+     "target": "art. 21b ust. 3"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 21b w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3 i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "skip",
+     "target": "art. 21b ust. 4"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 21b w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3 i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "ok",
+     "target": "art. 21b ust. 6"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 21b w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3 i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "skip",
+     "target": "art. 21b ust. 6 pkt 1"
+    },
+    {
+     "effective": "2023-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 21b w ust. 1 we wprowadzeniu do wyliczenia, w ust. 3 i 4, w ust. 6 we wprowadzeniu do wyliczenia i w pkt 1 i w ust. 8 wyrazy „1%” zastępuje się wyrazami „1,5%”;",
+     "status": "skip",
+     "target": "art. 21b ust. 8"
+    }
+   ],
+   "skip": 8,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/1265",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

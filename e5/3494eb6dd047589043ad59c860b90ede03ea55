@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-01-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 52zk, art. 52zl, art. 52zm, art. 52zn",
+     "ref": "Art. 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52zj dodaje się art. 52zk-52zn w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2023-01-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 38wa, art. 38wb",
+     "ref": "Art. 5 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38w dodaje się art. 38wa i art. 38wb w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-01-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 38xa",
+     "ref": "Art. 5 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38x dodaje się art. 38xa w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/185",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

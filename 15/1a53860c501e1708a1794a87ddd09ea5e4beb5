@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2023-01-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „Szef Krajowej Administracji Skarbowej” zastępuje się wyrazami „naczelnik urzędu celno-skarbowego”;",
+     "status": "ok",
+     "target": "art. 143e ust. 1"
+    },
+    {
+     "effective": "2023-01-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 14 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2.",
+     "status": "ok",
+     "target": "art. 143e ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-01-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 15",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 165 w ust. 13 wyrazy „zakończenia zajęć dydaktyczno-wychowawczych w roku szkolnym” zastępuje się wyrazami „końca roku szkolnego”.",
+     "status": "ok",
+     "target": "art. 165 ust. 13"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/185",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

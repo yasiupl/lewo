@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-02-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 52jb po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52jb"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-02-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 38eb po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 38eb"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2745",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

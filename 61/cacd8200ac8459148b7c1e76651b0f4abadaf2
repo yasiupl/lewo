@@ -1,0 +1,127 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2023-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 579[2]otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 579[2]"
+    },
+    {
+     "effective": "2023-02-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 3 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 579[3]we wprowadzeniu do wyliczenia po wyrazach „§ 1” dodaje się wyrazy „i § 2”;",
+     "status": "ok",
+     "target": "art. 579[3]"
+    },
+    {
+     "effective": "2023-02-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 3 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 586 w § 5 po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 586 § 5"
+    },
+    {
+     "effective": "2023-02-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 3 pkt 4",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 588 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 588"
+    },
+    {
+     "effective": "2023-02-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2, § 3",
+     "ref": "Art. 3 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 588 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 588"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1964/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2023-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 112[7]otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 112[7]"
+    },
+    {
+     "effective": "2023-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 120[1]§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 120[1] § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2023-02-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 11 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w pkt 1 uchyla się lit. d;",
+     "status": "skip",
+     "target": "art. 188 ust. 5e pkt 1 lit. d"
+    },
+    {
+     "effective": "2023-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 11 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 188 ust. 5e pkt 3"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2140",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

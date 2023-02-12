@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2023-02-13",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 15 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 skreśla się wyrazy „, uwzględniając konieczność zapewnienia właściwej informacji dotyczącej wyrobów akcyzowych”,",
+     "status": "ok",
+     "target": "art. 46w ust. 2 pkt 1"
+    },
+    {
+     "effective": "2023-02-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 46w ust. 2 pkt 2"
+    },
+    {
+     "effective": "2023-02-13",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 15 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 4 po wyrazach „dotyczących wyrobów akcyzowych” dodaje się wyrazy „, w tym wyrobów akcyzowych”;",
+     "status": "ok",
+     "target": "art. 46w ust. 3 pkt 4"
+    },
+    {
+     "effective": "2023-02-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 117 w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 117 ust. 2 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2707",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

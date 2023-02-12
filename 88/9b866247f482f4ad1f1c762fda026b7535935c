@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2022/859 (titl_I-bran_I-chpt_5-arti_53-para_30d)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 53 § 30d"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2022/859 (titl_I-bran_II-chpt_6-arti_69c-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 69c § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2022/859",
+ "kind": "future",
+ "parser": "0.2.0"
+}

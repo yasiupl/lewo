@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2016/177": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-02-21",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 11",
+     "rule": "uchylenie",
+     "source_text": "w art. 118 uchyla się § 6.",
+     "status": "ok",
+     "target": "art. 118 § 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2018/729": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2023-02-21",
+     "kind": "insert_unit",
+     "message": "dodano art. 50a",
+     "ref": "Art. 14 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 50 dodaje się art. 50a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-02-21",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 90 w ust. 2 w pkt 2 wyraz „pracownik” zastępuje się wyrazami „funkcjonariusz Straży Marszałkowskiej”;",
+     "status": "ok",
+     "target": "art. 90 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2023-02-21",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 14 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 91 w ust. 1 wyrazy „art. 85” zastępuje się wyrazami „art. 87”.",
+     "status": "ok",
+     "target": "art. 91 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/240",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

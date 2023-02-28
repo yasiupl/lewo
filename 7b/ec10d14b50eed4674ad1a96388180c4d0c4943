@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-03-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 6 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „, komornicy sądowi oraz notariusze” zastępuje się wyrazami „i komornicy sądowi”,",
+     "status": "skip",
+     "target": "art. 84 § 1"
+    },
+    {
+     "effective": "2023-03-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „, komorników sądowych i notariuszy” zastępuje się wyrazami „i komorników sądowych”;",
+     "status": "skip",
+     "target": "art. 84 § 2"
+    }
+   ],
+   "skip": 2,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2180",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

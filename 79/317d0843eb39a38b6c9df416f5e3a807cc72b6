@@ -1,0 +1,217 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1530",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-03-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 120",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 w ust. 1 pkt 53b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 53b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2003/592": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1530",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-03-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 124 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2a w ust. 4 w pkt 3 lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 4 pkt 3 lit. a"
+    },
+    {
+     "effective": "2023-03-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 124 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2a w ust. 4 w pkt 3 lit. a i b otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 4 pkt 3 lit. b"
+    },
+    {
+     "effective": "2023-03-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 124 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2b w ust. 4 w pkt 1 lit. e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2b ust. 4 pkt 1 lit. e"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1530",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-03-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 132",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w ust. 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2013/455": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1530",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-03-15",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 137 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 58 w ust. 8 w pkt 1 wyrazy „art. 60” zastępuje się wyrazami „art. 60 ust. 1 pkt 1-2, 3 i 4”;",
+     "status": "ok",
+     "target": "art. 58 ust. 8 pkt 1"
+    },
+    {
+     "effective": "2023-03-15",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1 i w tym ust. po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "ref": "Art. 137 pkt 2 lit. a",
+     "rule": "przenumerowanie",
+     "source_text": "dotychczasową treść oznacza się jako ust. 1 i w tym ust. po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 60"
+    },
+    {
+     "effective": "2023-03-15",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2, ust. 3, ust. 4, ust. 5, ust. 6, ust. 7",
+     "ref": "Art. 137 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 2-7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 60"
+    },
+    {
+     "effective": "2023-03-15",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 137 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 61 w ust. 3a po wyrazie „inspektorowi” dodaje się wyrazy „oraz Prezesowi Agencji Restrukturyzacji i Modernizacji Rolnictwa”;",
+     "status": "ok",
+     "target": "art. 61 ust. 3a"
+    },
+    {
+     "effective": "2023-03-15",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 137 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 4 wyrazy „art. 60” zastępuje się wyrazami „art. 60 ust. 1”,",
+     "status": "ok",
+     "target": "art. 62 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2023-03-15",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 137 pkt 4 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 6 w pkt 1 wyrazy „art. 60” zastępuje się wyrazami „art. 60 ust. 1 pkt 1-2, 3 i 4”.",
+     "status": "ok",
+     "target": "art. 62 ust. 6 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1530",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-03-15",
+     "kind": "insert_unit",
+     "message": "pkt 15a już istniały – nadpisano",
+     "ref": "Art. 140",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14 w ust. 1 po pkt 15 dodaje się pkt 15a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 14 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/412",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

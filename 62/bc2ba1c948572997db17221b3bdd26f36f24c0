@@ -1,0 +1,91 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1530",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-03-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 120",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 w ust. 1 pkt 53b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 53b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1530",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-03-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 132",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w ust. 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1530",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-03-15",
+     "kind": "insert_unit",
+     "message": "pkt 15a już istniały – nadpisano",
+     "ref": "Art. 140",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14 w ust. 1 po pkt 15 dodaje się pkt 15a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 14 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/412",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

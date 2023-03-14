@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 15a",
+     "ref": "jednostka dodana w t.j. DU/2023/615 (bran_II-arti_14-pass_1-pint_15a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 14 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2023/615",
+ "kind": "future",
+ "parser": "0.2.0"
+}

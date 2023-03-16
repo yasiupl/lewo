@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/2011/112": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2023-03-17",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10 w § 1 w pkt 3 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 § 1 pkt 3 lit. a"
+    },
+    {
+     "effective": "2023-03-17",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11 § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 § 3"
+    },
+    {
+     "effective": "2023-03-17",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 120",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 426 § 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 426 § 3"
+    },
+    {
+     "effective": "2023-03-17",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 120",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 426 § 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 426 § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 337",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie \\x000\\x00 i zamieszcza w Biuletynie Informacji Publicznej łączne liczby wyborców w kraju ujętych w Centralnym Rejestrze Wyborców w obwodach głosowania położonych na obszarze poszczególnych okręgów wyborczych według stanu na koniec kwartału poprzedzającego dzień ogłoszenia postanowienia o zarządzeniu wyborów.”'",
+     "ref": "Art. 1 pkt 106 lit. b",
+     "text": "§ 2 otrzymuje brzmienie „§ 2. Państwowa Komisja Wyborcza, w terminie 14 dni od dnia zarządzenia wyborów, ogłasza w formie komunikatu w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” i zamieszcza w Biuletynie Informacji Publicznej łączne liczby wyborców w kraju ujętych w Centralnym Rejestrze Wyborców w obwodach głosowania położonych na obszarze poszczególnych okręgów wyborczych według stanu na koniec kwartału poprzedzającego dzień ogłoszenia postanowienia o zarządzeniu wyborów.”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2023/497",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

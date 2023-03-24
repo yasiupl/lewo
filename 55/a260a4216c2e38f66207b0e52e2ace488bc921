@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-03-25",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 2 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia po wyrazach „podatków wykazanych w zgłoszeniu celnym” dodaje się wyrazy „i rozliczeniu zamknięcia”,",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2023-03-25",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 1 pkt 2 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2023-03-25",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a"
+    },
+    {
+     "effective": "2023-03-25",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 § 3b i 3c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 15 § 3b"
+    },
+    {
+     "effective": "2023-03-25",
+     "kind": "insert_unit",
+     "message": "dodano § 1c",
+     "ref": "Art. 1 pkt 13 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1b dodaje się § 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27"
+    },
+    {
+     "effective": "2023-03-25",
+     "kind": "insert_unit",
+     "message": "dodano § 4a",
+     "ref": "Art. 1 pkt 24 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4 dodaje się § 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 59"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/556",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

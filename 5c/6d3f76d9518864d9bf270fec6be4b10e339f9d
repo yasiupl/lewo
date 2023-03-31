@@ -1,0 +1,121 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2023-04-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14 w ust. 1 po pkt 13 dodaje się pkt 13a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 14 ust. 1"
+    },
+    {
+     "effective": "2023-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 2 pkt 2 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2023-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2023-04-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 2"
+    },
+    {
+     "effective": "2023-04-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 2 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4;",
+     "status": "ok",
+     "target": "art. 16 ust. 4"
+    },
+    {
+     "effective": "2023-04-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 16 dodaje się art. 16a i art. 16b w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 2,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 3. 1. Minister właściwy do spraw rolnictwa i minister właściwy do spraw rynków rolnych oraz Główny Inspektor Jakości Handlowej Artykułów Rolno-Spożywczych przekażą Szefowi Krajowej Administracji Skarbowej, a wojewódzcy inspektorzy jakości handlowej artykułów rolno-spożywczych - właściwym miejscowo dyrektorom izb administracji skarbowej wykazy zarchiwizowanych akt spraw dotyczące:'",
+     "ref": "Art. 2 pkt 4",
+     "text": "w art. 25 w ust. 1 pkt 5a otrzymuje brzmienie: Art. 3. 1. Minister właściwy do spraw rolnictwa i minister właściwy do spraw rynków rolnych oraz Główny Inspektor Jakości Handlowej Artykułów Rolno-Spożywczych przekażą Szefowi Krajowej Administracji Skarbowej, a wojewódzcy inspektorzy jakości handlowej artykułów rolno-spożywczych - właściwym miejscowo dyrektorom izb administracji skarbowej wykazy zarchiwizowanych akt spraw dotyczące:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'przeprowadzonych kontroli prawidłowości dokonanych transakcji finansowanych z Europejskiego Funduszu Rolniczego Gwarancji, realizowanych w ramach Wspólnej Polityki Rolnej, z wyłączeniem refundacji eksportowych'",
+     "ref": "Art. 2 pkt 1",
+     "text": "przeprowadzonych kontroli prawidłowości dokonanych transakcji finansowanych z Europejskiego Funduszu Rolniczego Gwarancji, realizowanych w ramach Wspólnej Polityki Rolnej, z wyłączeniem refundacji eksportowych,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'przeprowadzonych analiz ryzyka w zakresie prawidłowości dokonanych transakcji, o których mowa w pkt 1'",
+     "ref": "Art. 2 pkt 2",
+     "text": "przeprowadzonych analiz ryzyka w zakresie prawidłowości dokonanych transakcji, o których mowa w pkt 1,"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'programów kontroli, o których mowa w art. 84 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1306/2013 z dnia 17 grudnia 2013 r. w sprawie finansowania wspólnej polityki rolnej, zarządzania nią i monitorowania jej oraz uchylającego rozporządzenia Rady (EWG) nr 352/78, (WE) nr 165/94, (WE) nr 2799/98, (WE) nr 814/2000, (WE) nr 1290/2005 i (WE) nr 485/2008 (Dz. Urz. UE L 347 z 20.12.2013, str. 549, z późn. zm.) @cw[ust] z podziałem na lata, w terminie 30 dni od dnia wejścia w życie niniejszej ustawy. 2. Minister właściwy do spraw rolnictwa i minister właściwy do spraw rynków rolnych oraz organy Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych udostępniają, na żądanie Szefa Krajowej Administracji Skarbowej lub dyrektora izby administracji skarbowej, akta spraw dotyczące:'",
+     "ref": "Art. 2 pkt 3",
+     "text": "programów kontroli, o których mowa w art. 84 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1306/2013 z dnia 17 grudnia 2013 r. w sprawie finansowania wspólnej polityki rolnej, zarządzania nią i monitorowania jej oraz uchylającego rozporządzenia Rady (EWG) nr 352/78, (WE) nr 165/94, (WE) nr 2799/98, (WE) nr 814/2000, (WE) nr 1290/2005 i (WE) nr 485/2008 (Dz. Urz. UE L 347 z 20.12.2013, str. 549, z późn. zm.) @cw[ust] z podziałem na lata, w terminie 30 dni od dnia wejścia w życie niniejszej ustawy. 2. Minister właściwy do spraw rolnictwa i minister właściwy do spraw rynków rolnych oraz organy Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych udostępniają, na żądanie Szefa Krajowej Administracji Skarbowej lub dyrektora izby administracji skarbowej, akta spraw dotyczące:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'przeprowadzonych kontroli prawidłowości dokonanych transakcji finansowanych z Europejskiego Funduszu Rolniczego Gwarancji, realizowanych w ramach Wspólnej Polityki Rolnej, z wyłączeniem refundacji eksportowych'",
+     "ref": "Art. 2 pkt 1",
+     "text": "przeprowadzonych kontroli prawidłowości dokonanych transakcji finansowanych z Europejskiego Funduszu Rolniczego Gwarancji, realizowanych w ramach Wspólnej Polityki Rolnej, z wyłączeniem refundacji eksportowych;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'przeprowadzonych analiz ryzyka w zakresie prawidłowości dokonanych transakcji, o których mowa w pkt 1'",
+     "ref": "Art. 2 pkt 2",
+     "text": "przeprowadzonych analiz ryzyka w zakresie prawidłowości dokonanych transakcji, o których mowa w pkt 1;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'programów kontroli, o których mowa w art. 84 rozporządzenia wymienionego w ust. 1 pkt 3. 3. Kopie akt spraw dotyczących kontroli prawidłowości dokonanych transakcji finansowanych z Europejskiego Funduszu Rolniczego Gwarancji, realizowanych w ramach Wspólnej Polityki Rolnej, z wyłączeniem refundacji eksportowych, które zostały rozpoczęte przed dniem wejścia w życie niniejszej ustawy i zakończone w dniu wejścia w życie niniejszej ustawy albo po tym dniu, Główny Inspektor Jakości Handlowej Artykułów Rolno-Spożywczych przekazuje Szefowi Krajowej Administracji Skarbowej, a wojewódzcy inspektorzy jakości handlowej artykułów rolno-spożywczych - właściwym miejscowo dyrektorom izb administracji skarbowej, w terminie 30 dni od dnia podpisania protokołu kontroli, o którym mowa w art. 28 ust. 1 ustawy zmienianej w art. 1. Art. 4. 1. Minister właściwy do spraw rolnictwa i minister właściwy do spraw rynków rolnych oraz Główny Inspektor Jakości Handlowej Artykułów Rolno-Spożywczych przekazują Szefowi Krajowej Administracji Skarbowej, a wojewódzcy inspektorzy jakości handlowej artykułów rolno-spożywczych - właściwym miejscowo dyrektorom izb administracji skarbowej, w terminie do dnia 28 lutego 2023 r., imienne wykazy pracowników odpowiednio urzędu obsługującego ministra właściwego do spraw rolnictwa i ministra właściwego do spraw rynków rolnych, Głównego Inspektoratu Jakości Handlowej Artykułów Rolno-Spożywczych oraz wojewódzkich inspektoratów jakości handlowej artykułów rolno-spożywczych zatrudnionych na stanowiskach związanych z przeprowadzaniem kontroli prawidłowości dokonanych transakcji finansowanych z Europejskiego Funduszu Rolniczego Gwarancji, realizowanych w ramach Wspólnej Polityki Rolnej, z wyłączeniem refundacji eksportowych, wraz z podaniem stanowisk pracy poszczególnych pracowników oraz z oświadczeniami tych pracowników dotyczącymi spełniania wymagań, o których mowa w ust. 2, według stanu najpóźniej na dzień wejścia w życie niniejszego przepisu. 2. Pracownicy wskazani w wykazie, o którym mowa w ust. 1, z dniem wejścia w życie niniejszej ustawy stają się pracownikami odpowiednio urzędu obsługującego ministra właściwego do spraw finansów publicznych albo izby administracji skarbowej odpowiadającej właściwością miejscową wojewódzkiemu inspektoratowi jakości handlowej artykułów rolno-spożywczych, którego byli pracownikami do dnia wejścia w życie niniejszej ustawy, jeżeli złożą oświadczenia, że spełniają wymagania określone w art. 144 ust. 1 i art. 147 ust. 1 ustawy zmienianej w art. 2 oraz 4 ustawy z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. z 2022 r. poz. 1110) odpowiednio ministrowi właściwemu do spraw rolnictwa i ministrowi właściwemu do spraw rynków rolnych albo Głównemu Inspektorowi Jakości Handlowej Artykułów Rolno-Spożywczych, albo wojewódzkiemu inspektorowi jakości handlowej artykułów rolno-spożywczych. 3. Do pracowników, o których mowa w ust. 2, przepis art. 144 ust. 2 ustawy zmienianej w art. 2 stosuje się odpowiednio. 4. Do pracowników, o których mowa w ust. 2, w zakresie nieuregulowanym w niniejszej ustawie stosuje się przepisy art. 23[1]§ 1-4 i 6 ustawy z dnia 26 czerwca 1974 r. - Kodeks pracy (Dz. U. z 2022 r. poz. 1510, 1700 i 2140)'",
+     "ref": "Art. 2 pkt 3",
+     "text": "programów kontroli, o których mowa w art. 84 rozporządzenia wymienionego w ust. 1 pkt 3. 3. Kopie akt spraw dotyczących kontroli prawidłowości dokonanych transakcji finansowanych z Europejskiego Funduszu Rolniczego Gwarancji, realizowanych w ramach Wspólnej Polityki Rolnej, z wyłączeniem refundacji eksportowych, które zostały rozpoczęte przed dniem wejścia w życie niniejszej ustawy i zakończone w dniu wejścia w życie niniejszej ustawy albo po tym dniu, Główny Inspektor Jakości Handlowej Artykułów Rolno-Spożywczych przekazuje Szefowi Krajowej Administracji Skarbowej, a wojewódzcy inspektorzy jakości handlowej artykułów rolno-spożywczych - właściwym miejscowo dyrektorom izb administracji skarbowej, w terminie 30 dni od dnia podpisania protokołu kontroli, o którym mowa w art. 28 ust. 1 ustawy zmienianej w art. 1. Art. 4. 1. Minister właściwy do spraw rolnictwa i minister właściwy do spraw rynków rolnych oraz Główny Inspektor Jakości Handlowej Artykułów Rolno-Spożywczych przekazują Szefowi Krajowej Administracji Skarbowej, a wojewódzcy inspektorzy jakości handlowej artykułów rolno-spożywczych - właściwym miejscowo dyrektorom izb administracji skarbowej, w terminie do dnia 28 lutego 2023 r., imienne wykazy pracowników odpowiednio urzędu obsługującego ministra właściwego do spraw rolnictwa i ministra właściwego do spraw rynków rolnych, Głównego Inspektoratu Jakości Handlowej Artykułów Rolno-Spożywczych oraz wojewódzkich inspektoratów jakości handlowej artykułów rolno-spożywczych zatrudnionych na stanowiskach związanych z przeprowadzaniem kontroli prawidłowości dokonanych transakcji finansowanych z Europejskiego Funduszu Rolniczego Gwarancji, realizowanych w ramach Wspólnej Polityki Rolnej, z wyłączeniem refundacji eksportowych, wraz z podaniem stanowisk pracy poszczególnych pracowników oraz z oświadczeniami tych pracowników dotyczącymi spełniania wymagań, o których mowa w ust. 2, według stanu najpóźniej na dzień wejścia w życie niniejszego przepisu. 2. Pracownicy wskazani w wykazie, o którym mowa w ust. 1, z dniem wejścia w życie niniejszej ustawy stają się pracownikami odpowiednio urzędu obsługującego ministra właściwego do spraw finansów publicznych albo izby administracji skarbowej odpowiadającej właściwością miejscową wojewódzkiemu inspektoratowi jakości handlowej artykułów rolno-spożywczych, którego byli pracownikami do dnia wejścia w życie niniejszej ustawy, jeżeli złożą oświadczenia, że spełniają wymagania określone w art. 144 ust. 1 i art. 147 ust. 1 ustawy zmienianej w art. 2 oraz w art. 4 ustawy z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. z 2022 r. poz. 1110) odpowiednio ministrowi właściwemu do spraw rolnictwa i ministrowi właściwemu do spraw rynków rolnych albo Głównemu Inspektorowi Jakości Handlowej Artykułów Rolno-Spożywczych, albo wojewódzkiemu inspektorowi jakości handlowej artykułów rolno-spożywczych. 3. Do pracowników, o których mowa w ust. 2, przepis art. 144 ust. 2 ustawy zmienianej w art. 2 stosuje się odpowiednio. 4. Do pracowników, o których mowa w ust. 2, w zakresie nieuregulowanym w niniejszej ustawie stosuje się przepisy art. 23[1]§ 1-4 i 6 ustawy z dnia 26 czerwca 1974 r. - Kodeks pracy (Dz. U. z 2022 r. poz. 1510, 1700 i 2140)."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2023/177",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

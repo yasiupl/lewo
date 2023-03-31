@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-04-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 145e, art. 145f, art. 145g, art. 145h, art. 145i, art. 145j, art. 145k",
+     "ref": "Art. 4",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale XIII po rozdziale 1b dodaje się rozdział 1c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/556",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

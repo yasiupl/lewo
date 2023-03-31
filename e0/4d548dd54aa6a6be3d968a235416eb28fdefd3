@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 13a",
+     "ref": "jednostka dodana w t.j. DU/2023/615 (bran_II-arti_14-pass_1-pint_13a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 14 ust. 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2023/615 (bran_II-arti_16-pass_1-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 2"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 16a",
+     "ref": "jednostka dodana w t.j. DU/2023/615 (bran_II-arti_16a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 16b",
+     "ref": "jednostka dodana w t.j. DU/2023/615 (bran_II-arti_16b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2023/615 (bran_II-arti_25-pass_1-pint_5a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25 ust. 1 pkt 5a"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2023/615",
+ "kind": "future",
+ "parser": "0.2.0"
+}

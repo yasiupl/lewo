@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-04-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4b",
+     "ref": "Art. 80",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 4a dodaje się pkt 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2023-04-14",
+     "kind": "replace_punct",
+     "message": "dodano „,” na końcu",
+     "ref": "Art. 83 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 8 dodaje się przecinek i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 131c ust. 3 pkt 8"
+    },
+    {
+     "effective": "2023-04-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "Art. 83 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 8 dodaje się przecinek i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 131c ust. 3"
+    },
+    {
+     "effective": "2023-04-14",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 83 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131c ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2023-04-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1b",
+     "ref": "Art. 85 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 28 w ust. 2a po pkt 1a dodaje się pkt 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 28 ust. 2a"
+    },
+    {
+     "effective": "2023-04-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 85 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2023-04-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10b",
+     "ref": "Art. 85 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 10a dodaje się pkt 10b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2023-04-14",
+     "kind": "insert_unit",
+     "message": "dodano art. 55a",
+     "ref": "Art. 85 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 55 dodaje się art. 55a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/605",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

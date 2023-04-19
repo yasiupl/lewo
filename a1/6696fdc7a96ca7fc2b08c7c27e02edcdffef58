@@ -1,0 +1,255 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 23,
+   "ops": 23,
+   "patched_by": [
+    {
+     "eli": "DU/2024/414",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-04-20",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6a",
+     "ref": "Art. 44 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 po pkt 6 dodaje się pkt 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 44 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 ust. 3"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 44 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 15 ust. 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 2a"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 44 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 20 w ust. 13 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 20 ust. 13"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 44 pkt 5 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „w art. 31n pkt 1-3d, 4a i 4b” zastępuje się wyrazami „w art. 31n pkt 1-3d i 4a-4d”,",
+     "status": "ok",
+     "target": "art. 31lc ust. 3"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 44 pkt 5 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4d wyrazy „w art. 31n pkt 1a i 2c” zastępuje się wyrazami „w art. 31n pkt 1a, 2c, 4c i 4d”;",
+     "status": "ok",
+     "target": "art. 31lc ust. 4d"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4c, pkt 4d",
+     "ref": "Art. 44 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 31n po pkt 4b dodaje się pkt 4c i 4d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31n"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1f",
+     "ref": "Art. 44 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 31o w ust. 2 po pkt 1e dodaje się pkt 1f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31o ust. 2"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 44 pkt 8",
+     "rule": "uchylenie",
+     "source_text": "w art. 32a uchyla się ust. 2a, 4, 7, 8, 16 i 17;",
+     "status": "ok",
+     "target": "art. 32a ust. 2a"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 44 pkt 8",
+     "rule": "uchylenie",
+     "source_text": "w art. 32a uchyla się ust. 2a, 4, 7, 8, 16 i 17;",
+     "status": "ok",
+     "target": "art. 32a ust. 4"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 44 pkt 8",
+     "rule": "uchylenie",
+     "source_text": "w art. 32a uchyla się ust. 2a, 4, 7, 8, 16 i 17;",
+     "status": "ok",
+     "target": "art. 32a ust. 7"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 44 pkt 8",
+     "rule": "uchylenie",
+     "source_text": "w art. 32a uchyla się ust. 2a, 4, 7, 8, 16 i 17;",
+     "status": "ok",
+     "target": "art. 32a ust. 8"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 44 pkt 8",
+     "rule": "uchylenie",
+     "source_text": "w art. 32a uchyla się ust. 2a, 4, 7, 8, 16 i 17;",
+     "status": "ok",
+     "target": "art. 32a ust. 16"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 44 pkt 8",
+     "rule": "uchylenie",
+     "source_text": "w art. 32a uchyla się ust. 2a, 4, 7, 8, 16 i 17;",
+     "status": "ok",
+     "target": "art. 32a ust. 17"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 44 pkt 9",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 32b-32d;",
+     "status": "ok",
+     "target": "art. 32b"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 44 pkt 9",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 32b-32d;",
+     "status": "ok",
+     "target": "art. 32c"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 44 pkt 9",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 32b-32d;",
+     "status": "ok",
+     "target": "art. 32d"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 44 pkt 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 97 w ust. 3 w pkt 18 kropkę zastępuje się średnikiem i dodaje się pkt 19-22 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3 pkt 18"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "insert_unit",
+     "message": "dodano pkt 19, pkt 20, pkt 21, pkt 22",
+     "ref": "Art. 44 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 97 w ust. 3 w pkt 18 kropkę zastępuje się średnikiem i dodaje się pkt 19-22 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 44 pkt 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 102 w ust. 5 w pkt 39 kropkę zastępuje się średnikiem i dodaje się pkt 40-44 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5 pkt 39"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "insert_unit",
+     "message": "dodano pkt 40, pkt 41, pkt 42, pkt 43, pkt 44",
+     "ref": "Art. 44 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 102 w ust. 5 w pkt 39 kropkę zastępuje się średnikiem i dodaje się pkt 40-44 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 44 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 132 ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 132 ust. 2"
+    },
+    {
+     "effective": "2023-04-20",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 44 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 138 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/650",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

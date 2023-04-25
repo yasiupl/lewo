@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-04-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 82a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 82a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2023-04-26",
+     "kind": "insert_unit",
+     "message": "dodano art. 158a, art. 158b",
+     "ref": "Art. 17 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 158 dodaje się art. 158a i art. 158b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-04-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 214 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 214"
+    },
+    {
+     "effective": "2023-04-26",
+     "kind": "insert_unit",
+     "message": "dodano art. 218a, art. 218b",
+     "ref": "Art. 17 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 218 dodaje się art. 218a i art. 218b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-04-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 231 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 231"
+    },
+    {
+     "effective": "2023-04-26",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 17 pkt 6 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. a po wyrazach „urlopu rodzicielskiego,” dodaje się wyrazy „urlopu opiekuńczego,”,",
+     "status": "ok",
+     "target": "art. 242 ust. 4 pkt 1 lit. a"
+    },
+    {
+     "effective": "2023-04-26",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 17 pkt 6 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. d średnik zastępuje się przecinkiem i dodaje się lit. e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 242 ust. 4 pkt 1 lit. d"
+    },
+    {
+     "effective": "2023-04-26",
+     "kind": "insert_unit",
+     "message": "dodano lit. e",
+     "ref": "Art. 17 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w lit. d średnik zastępuje się przecinkiem i dodaje się lit. e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 242 ust. 4 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/641",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

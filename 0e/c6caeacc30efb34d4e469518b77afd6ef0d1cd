@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2023-04-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 67 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33 w ust. 1 w pkt 10 lit. k otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 ust. 1 pkt 10 lit. k"
+    },
+    {
+     "effective": "2023-04-28",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 67 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 47 w ust. 1 w pkt 2 w lit. k, w art. 54 w ust. 2 w pkt 12a w części wspólnej oraz w art. 62 w ust. 5 w pkt 12a w części wspólnej wyrazy „oraz o rejestracji i ochronie oznaczeń geograficznych napojów spirytusowych”.",
+     "status": "ok",
+     "target": "art. 47 ust. 1 pkt 2 lit. k"
+    },
+    {
+     "effective": "2023-04-28",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 67 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 47 w ust. 1 w pkt 2 w lit. k, w art. 54 w ust. 2 w pkt 12a w części wspólnej oraz w art. 62 w ust. 5 w pkt 12a w części wspólnej wyrazy „oraz o rejestracji i ochronie oznaczeń geograficznych napojów spirytusowych”.",
+     "status": "ok",
+     "target": "art. 54 ust. 2 pkt 12a"
+    },
+    {
+     "effective": "2023-04-28",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 67 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 47 w ust. 1 w pkt 2 w lit. k, w art. 54 w ust. 2 w pkt 12a w części wspólnej oraz w art. 62 w ust. 5 w pkt 12a w części wspólnej wyrazy „oraz o rejestracji i ochronie oznaczeń geograficznych napojów spirytusowych”.",
+     "status": "ok",
+     "target": "art. 62 ust. 5 pkt 12a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/588",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

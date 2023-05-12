@@ -1,0 +1,60 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2023-05-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 200b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 200b"
+    },
+    {
+     "effective": "2023-05-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 202 § 1"
+    },
+    {
+     "effective": "2023-05-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 202 § 4b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się ust. 5 w brzmieniu: Art. 6. 1. Do spraw wszczętych i niezakończonych na podstawie ustaw zmienianych w art. 1 i art. 3 przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy w brzmieniu nadanym niniejszą ustawą. 2. W sprawach wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy zachowują moc czynności dokonane zgodnie z przepisami dotychczasowymi'",
+     "ref": "Art. 5 pkt 2",
+     "text": "w art. 17 dodaje się ust. 5 w brzmieniu: Art. 6. 1. Do spraw wszczętych i niezakończonych na podstawie ustaw zmienianych w art. 1 i art. 3 przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy w brzmieniu nadanym niniejszą ustawą. 2. W sprawach wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy zachowują moc czynności dokonane zgodnie z przepisami dotychczasowymi."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2023/818",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

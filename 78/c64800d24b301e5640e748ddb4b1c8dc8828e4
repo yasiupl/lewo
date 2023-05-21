@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/2018/723": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2023/1124 (chpt_1-arti_2-pass_2-pint_1-lett_b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 2 ust. 2 pkt 1 lit. b"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2023/1124 (chpt_1-arti_2-pass_2-pint_24)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 2 ust. 2 pkt 24"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2023/1124",
+ "kind": "future",
+ "parser": "0.2.0"
+}

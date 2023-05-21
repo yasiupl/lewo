@@ -1,0 +1,397 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 11,
+   "ops": 12,
+   "patched_by": [
+    {
+     "eli": "DU/2023/825",
+     "failed": [
+      "Art. 18 pkt 2 lit. a tiret drugie: insert_unit art. 133",
+      "Art. 18 pkt 2 lit. c tiret pierwsze: replace_punct art. 133 ust. 1 pkt 2",
+      "Art. 18 pkt 2 lit. c tiret pierwsze: insert_unit art. 133 ust. 1",
+      "Art. 18 pkt 2 lit. c tiret drugie: insert_unit art. 133",
+      "Art. 18 pkt 2 lit. c tiret trzecie: insert_text art. 133 ust. 6"
+     ],
+     "ok": 4,
+     "ops": 9
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-05-22",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 132 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5a w pkt 49 kropkę zastępuje się średnikiem i dodaje się pkt 50 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a pkt 49"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 50",
+     "ref": "Art. 132 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5a w pkt 49 kropkę zastępuje się średnikiem i dodaje się pkt 50 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1g",
+     "ref": "Art. 132 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 20 po ust. 1f dodaje się ust. 1g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 132 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 156 kropkę zastępuje się średnikiem i dodaje się pkt 157 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 156"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 157",
+     "ref": "Art. 132 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 156 kropkę zastępuje się średnikiem i dodaje się pkt 157 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano ust. 49, ust. 50",
+     "ref": "Art. 132 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 49 i 50 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 132 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 16 kropkę zastępuje się średnikiem i dodaje się pkt 17 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30 ust. 1 pkt 16"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 17",
+     "ref": "Art. 132 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 16 kropkę zastępuje się średnikiem i dodaje się pkt 17 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30 ust. 1"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 132 pkt 4 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „oraz 13-16” zastępuje się wyrazami „oraz 13-17”,",
+     "status": "ok",
+     "target": "art. 30 ust. 3"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 132 pkt 4 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 9 wyrazy „ust. 1 pkt 2, 4‒4b, 5a i 7a” zastępuje się wyrazami „ust. 1 pkt 2, 4‒4b, 5a, 7a i 17”;",
+     "status": "fuzzy",
+     "target": "art. 30 ust. 9"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 132 pkt 5 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 wyrazy „13-16” zastępuje się wyrazami „13-17”,",
+     "status": "ok",
+     "target": "art. 41 ust. 4"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7a, ust. 7b",
+     "ref": "Art. 132 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7 dodaje się ust. 7a i 7b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 13,
+   "ops": 14,
+   "patched_by": [
+    {
+     "eli": "DU/2023/825",
+     "failed": [
+      "Art. 18 pkt 2 lit. a tiret drugie: insert_unit art. 133",
+      "Art. 18 pkt 2 lit. c tiret pierwsze: replace_punct art. 133 ust. 1 pkt 2",
+      "Art. 18 pkt 2 lit. c tiret pierwsze: insert_unit art. 133 ust. 1",
+      "Art. 18 pkt 2 lit. c tiret drugie: insert_unit art. 133",
+      "Art. 18 pkt 2 lit. c tiret trzecie: insert_text art. 133 ust. 6"
+     ],
+     "ok": 4,
+     "ops": 9
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-05-22",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 133 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1 ust. 3 pkt 2"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 133 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1 ust. 3"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "Art. 133 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 133 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 4a w pkt 35 kropkę zastępuje się średnikiem i dodaje się pkt 36 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4a pkt 35"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 36",
+     "ref": "Art. 133 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 4a w pkt 35 kropkę zastępuje się średnikiem i dodaje się pkt 36 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4a"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 133 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 24 kropkę zastępuje się przecinkiem i dodaje się pkt 25 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1 pkt 24"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 25",
+     "ref": "Art. 133 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 24 kropkę zastępuje się przecinkiem i dodaje się pkt 25 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6 ust. 1"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "Art. 133 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 6-10 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 6"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "Art. 133 pkt 3a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 15c po ust. 1a dodaje się ust. 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15c"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 133 pkt 3b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 19 ust. 1b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 1b"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano ust. 19",
+     "ref": "Art. 133 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 24b dodaje się ust. 19 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24b"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano art. 24q, art. 24r, art. 24s",
+     "ref": "Art. 133 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 24p dodaje się art. 24q-24s w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 133 pkt 6 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 po wyrazach „z zastrzeżeniem ust. 1d” dodaje się wyrazy „i 1da”,",
+     "status": "ok",
+     "target": "art. 27 ust. 1"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1da",
+     "ref": "Art. 133 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1d dodaje się ust. 1da w brzmieniu:",
+     "status": "ok",
+     "target": "art. 27"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00 dodaje się wyrazy \\x001\\x00; 7. Przez podmiot powiązany, o którym mowa w ust. 1a pkt 1-4, rozumie się podmiot powiązany w rozumieniu art. 11a ust. 1 pkt 4, przy czym, z wyjątkiem ust. 1a pkt 4, wielkość udziałów i praw, o których mowa w art. 11a ust. 2 pkt 1, wynosi co najmniej 5%. 8. W przypadku określonym w art. 6 ust. 8 podatek, o którym mowa w ust. 1, może być pomniejszony o kwotę zapłaconego przez fundację rodzinną podatku obliczonego zgodnie z art. 19 w wysokości nie większej niż kwota należnego podatku, o którym mowa w ust. 1. 9. Pomniejszenia, o którym mowa w ust. 8, dokonuje się, jeżeli zobowiązanie z tytułu podatku obliczonego zgodnie z art. 19 nie uległo przedawnieniu'",
+     "ref": "Art. 133 pkt 7",
+     "text": "w art. 28a w ust. 1 w pkt 1 po wyrazach „art. 24j ust. 1,” dodaje się wyrazy „art. 24s ust. 1,”; 7. Przez podmiot powiązany, o którym mowa w ust. 1a pkt 1-4, rozumie się podmiot powiązany w rozumieniu art. 11a ust. 1 pkt 4, przy czym, z wyjątkiem ust. 1a pkt 4, wielkość udziałów i praw, o których mowa w art. 11a ust. 2 pkt 1, wynosi co najmniej 5%. 8. W przypadku określonym w art. 6 ust. 8 podatek, o którym mowa w ust. 1, może być pomniejszony o kwotę zapłaconego przez fundację rodzinną podatku obliczonego zgodnie z art. 19 w wysokości nie większej niż kwota należnego podatku, o którym mowa w ust. 1. 9. Pomniejszenia, o którym mowa w ust. 8, dokonuje się, jeżeli zobowiązanie z tytułu podatku obliczonego zgodnie z art. 19 nie uległo przedawnieniu."
+    }
+   ]
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2023/825",
+     "failed": [
+      "Art. 18 pkt 2 lit. a tiret drugie: insert_unit art. 133",
+      "Art. 18 pkt 2 lit. c tiret pierwsze: replace_punct art. 133 ust. 1 pkt 2",
+      "Art. 18 pkt 2 lit. c tiret pierwsze: insert_unit art. 133 ust. 1",
+      "Art. 18 pkt 2 lit. c tiret drugie: insert_unit art. 133",
+      "Art. 18 pkt 2 lit. c tiret trzecie: insert_text art. 133 ust. 6"
+     ],
+     "ok": 4,
+     "ops": 9
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-05-22",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 134 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14n § 1 pkt 3"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 134 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 1 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14n § 1"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 134 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14n § 2"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 134 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116a § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116a § 1"
+    },
+    {
+     "effective": "2023-05-22",
+     "kind": "insert_unit",
+     "message": "dodano art. 117e",
+     "ref": "Art. 134 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 117d dodaje się art. 117e w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/326",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

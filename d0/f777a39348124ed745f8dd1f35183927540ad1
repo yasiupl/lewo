@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1999/549": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2023-05-31",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 43 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2023-05-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 43 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 18 w ust. 1 po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 18 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1030",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

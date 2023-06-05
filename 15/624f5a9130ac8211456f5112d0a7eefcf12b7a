@@ -1,0 +1,155 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1705",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1723",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-06-06",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 25 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w części wspólnej wyrazy „odpowiadającej 30%” zastępuje się wyrazami „do 30%”,",
+     "status": "ok",
+     "target": "art. 112b ust. 1"
+    },
+    {
+     "effective": "2023-06-06",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 25 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w części wspólnej wyrazy „wysokość dodatkowego zobowiązania podatkowego wynosi 20%” zastępuje się wyrazami „naczelnik urzędu skarbowego lub naczelnik urzędu celno-skarbowego ustala dodatkowe zobowiązanie podatkowe w wysokości do 20%”,",
+     "status": "ok",
+     "target": "art. 112b ust. 2"
+    },
+    {
+     "effective": "2023-06-06",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 25 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2a wyrazy „wysokość dodatkowego zobowiązania podatkowego wynosi 15%” zastępuje się wyrazami „naczelnik urzędu celno-skarbowego ustala dodatkowe zobowiązanie podatkowe w wysokości do 15%”,",
+     "status": "ok",
+     "target": "art. 112b ust. 2a"
+    },
+    {
+     "effective": "2023-06-06",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2b",
+     "ref": "Art. 1 pkt 25 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2a dodaje się ust. 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 112b"
+    },
+    {
+     "effective": "2023-06-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 26",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 112c ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 112c ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1705",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1723",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-06-06",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "Art. 10 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 10 po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 10"
+    },
+    {
+     "effective": "2023-06-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40 ust. 5"
+    },
+    {
+     "effective": "2023-06-06",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a",
+     "ref": "Art. 10 pkt 13 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 40"
+    },
+    {
+     "effective": "2023-06-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 46pa otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 46pa"
+    },
+    {
+     "effective": "2023-06-06",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 10 pkt 15",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 82 w ust. 3 w pkt 1 we wprowadzeniu do wyliczenia po wyrazach „stawka zerowa,” dodaje się wyrazy „wyrobów akcyzowych, o których mowa w art. 40 ust. 5a, przemieszczanych poza procedurą zawieszenia poboru akcyzy w opakowaniach jednostkowych bez użycia Systemu”.",
+     "status": "ok",
+     "target": "art. 82 ust. 3 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1059",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

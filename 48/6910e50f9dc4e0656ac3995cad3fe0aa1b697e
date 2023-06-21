@@ -1,0 +1,38 @@
+{
+ "acts": {
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1234",
+     "failed": [
+      "Art. 59: renumber art. 28",
+      "Art. 59: insert_unit art. 28"
+     ],
+     "ok": 0,
+     "ops": 2
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-06-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 208",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 19 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2705",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

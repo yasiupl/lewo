@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1705",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1723",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-06-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 35 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „W okresie od dnia 1 stycznia 2022 r. do dnia 31 grudnia 2023 r.” zastępuje się wyrazami „W okresie od dnia 1 stycznia 2022 r. do dnia 30 czerwca 2023 r.”,",
+     "status": "ok",
+     "target": "art. 146k ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1059",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

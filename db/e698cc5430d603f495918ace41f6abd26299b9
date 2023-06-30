@@ -1,0 +1,35 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 7",
+     "rule": "uchylenie",
+     "source_text": "w art. 33 w ust. 1 uchyla się pkt 3.",
+     "status": "ok",
+     "target": "art. 33 ust. 1 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/556",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

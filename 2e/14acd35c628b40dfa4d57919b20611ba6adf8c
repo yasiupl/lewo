@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1059",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 1 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 1a,",
+     "status": "ok",
+     "target": "art. 13 § 1 pkt 1a"
+    },
+    {
+     "effective": "2023-07-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 w lit. a skreśla się wyrazy „z zastrzeżeniem pkt 1a,”;",
+     "status": "ok",
+     "target": "art. 13 § 1 pkt 2 lit. a"
+    },
+    {
+     "effective": "2023-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 141 w § 1 uchyla się pkt 2;",
+     "status": "ok",
+     "target": "art. 141 § 1 pkt 2"
+    },
+    {
+     "effective": "2023-07-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 3 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 220 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 220"
+    },
+    {
+     "effective": "2023-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 221a;",
+     "status": "ok",
+     "target": "art. 221a"
+    },
+    {
+     "effective": "2023-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "w art. 248 w § 2 uchyla się pkt 1a;",
+     "status": "ok",
+     "target": "art. 248 § 2 pkt 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/556",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

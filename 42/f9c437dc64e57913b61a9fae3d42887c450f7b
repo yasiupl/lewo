@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2023-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 18 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia po wyrazach „ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2021 r. poz. 1672, 1901 i 1927),” dodaje się wyrazy „oraz wpłat, o których mowa w art. 3 ust. 1 ustawy z dnia 9 maja 2023 r. o Funduszu Ochrony Rolnictwa (Dz. U. poz. 1130),”,",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2023-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 18 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 14 kropkę zastępuje się średnikiem i dodaje się pkt 15 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a § 1 pkt 14"
+    },
+    {
+     "effective": "2023-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 15",
+     "ref": "Art. 18 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 14 kropkę zastępuje się średnikiem i dodaje się pkt 15 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2023-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 18 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 1 wyrazy „lub w oświadczeniu, o którym mowa w art. 37a ust. 2 pkt 1 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego,” zastępuje się wyrazami „w oświadczeniu, o którym mowa w art. 37a ust. 2 pkt 1 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego, lub w kwartalnej deklaracji, o której mowa w art. 5 ust. 1 ustawy z dnia 9 ",
+     "status": "ok",
+     "target": "art. 3a § 2 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 47h",
+     "ref": "Art. 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 47g dodaje się pkt 47h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 36b",
+     "ref": "Art. 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 36a dodaje się pkt 36b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1130",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

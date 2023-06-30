@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2023-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 23 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 156 po wyrazach „o rodzinnym kredycie mieszkaniowym” dodaje się wyrazy „i bezpiecznym kredycie 2%”;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 156"
+    },
+    {
+     "effective": "2023-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 156a",
+     "ref": "Art. 23 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 156 dodaje się pkt 156a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2023-07-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 23 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 157 kropkę zastępuje się średnikiem i dodaje się pkt 158 i 159 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 157"
+    },
+    {
+     "effective": "2023-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 158, pkt 159",
+     "ref": "Art. 23 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 157 kropkę zastępuje się średnikiem i dodaje się pkt 158 i 159 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1114",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

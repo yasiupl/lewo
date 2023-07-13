@@ -1,0 +1,157 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2023-07-14",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 26 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15 ust. 2 pkt 9"
+    },
+    {
+     "effective": "2023-07-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10",
+     "ref": "Art. 26 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 2 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15 ust. 2"
+    },
+    {
+     "effective": "2023-07-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 26 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 3 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1996/350": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-07-14",
+     "kind": "insert_unit",
+     "message": "polecenie: ['ust. 1a', 'ust. 1b'], treść: ['ust. 1b']",
+     "ref": "Art. 27",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 45 po ust. 1 dodaje się ust. 1a i 1b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 45"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 44"
+     ],
+     "target": "ustawie z dnia 20 marca 2015 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw (Dz. U. poz. 541, z późn. zm.)"
+    }
+   ],
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-07-14",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 30",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 269b w § 1 wyrazy „albo art. 269a” zastępuje się wyrazami „, art. 269a, art. 270 § 1 albo art. 270a § 1”.",
+     "status": "ok",
+     "target": "art. 269b § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-07-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 33",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 297e w § 1 po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 297e § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-07-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 50 w ust. 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 50 ust. 2 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-07-14",
+     "kind": "insert_unit",
+     "message": "dodano art. 35f",
+     "ref": "Art. 47",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 35e dodaje się art. 35f w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1234",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

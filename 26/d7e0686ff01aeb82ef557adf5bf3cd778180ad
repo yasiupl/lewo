@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2023-07-14",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 26 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15 ust. 2 pkt 9"
+    },
+    {
+     "effective": "2023-07-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10",
+     "ref": "Art. 26 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 2 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 15 ust. 2"
+    },
+    {
+     "effective": "2023-07-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 26 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 ust. 3 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-07-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 33",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 297e w § 1 po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 297e § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-07-14",
+     "kind": "insert_unit",
+     "message": "dodano art. 35f",
+     "ref": "Art. 47",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 35e dodaje się art. 35f w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1234",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

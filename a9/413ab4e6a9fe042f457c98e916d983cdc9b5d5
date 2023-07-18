@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/2006/1635": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2023-07-19",
+     "kind": "repeal_unit",
+     "message": "brak jednostki pkt 1 (szukano: pkt 1 lit. b)",
+     "ref": "Art. 47 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w pkt 1 uchyla się lit. b;",
+     "status": "conflict",
+     "target": "pkt 1 lit. b"
+    },
+    {
+     "effective": "2023-07-19",
+     "kind": "repeal_unit",
+     "message": "brak jednostki pkt 2 (szukano: pkt 2)",
+     "ref": "Art. 47 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 2.",
+     "status": "conflict",
+     "target": "pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w załączniku do ustawy w części III w kolumnie 2 w ust. 22:'",
+     "ref": "Art. 47",
+     "text": "w załączniku do ustawy w części III w kolumnie 2 w ust. 22:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2023/1273",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

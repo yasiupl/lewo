@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2023-08-07",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 23",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 95 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95"
+    },
+    {
+     "effective": "2023-08-07",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 23",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 95 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1234",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

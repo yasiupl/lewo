@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-08-08",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „oraz dodatkowego rocznego świadczenia pieniężnego dla emerytów i rencistów” w art. 26 ust. 7e (zdanie drugim)",
+     "ref": "Art. 15",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26 w ust. 7e w zdaniu drugim wyrazy „oraz dodatkowego rocznego świadczenia pieniężnego dla emerytów i rencistów” zastępuje się wyrazami „, dodatkowego rocznego świadczenia pieniężnego dla emerytów i rencistów oraz kolejnego dodatkowego rocznego świadczenia pieniężnego dla emerytów i rencistów”.",
+     "status": "conflict",
+     "target": "art. 26 ust. 7e"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1407",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

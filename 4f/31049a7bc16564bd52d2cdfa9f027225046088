@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2024/852",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2024/1721",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2025/1203",
+     "failed": [],
+     "ok": 60,
+     "ops": 60
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-08-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 143 w § 2 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 143 § 2 pkt 4"
+    },
+    {
+     "effective": "2023-08-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2d",
+     "ref": "Art. 3 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 297 w § 1 po pkt 2c dodaje się pkt 2d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 297 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2024/852",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2024/1721",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2025/1203",
+     "failed": [],
+     "ok": 60,
+     "ops": 60
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-08-12",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 2 skreśla się wyrazy „, przy czym czynności podejmowane przez tych użytkowników na kontach jednostek organizacyjnych w e-Urzędzie Skarbowym uznaje się za czynności podejmowane przez te jednostki”,",
+     "status": "ok",
+     "target": "art. 35b ust. 2 pkt 2"
+    },
+    {
+     "effective": "2023-08-12",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 7 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35b"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1598",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

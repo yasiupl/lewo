@@ -1,0 +1,81 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 4,
+   "fuzzy": 3,
+   "ok": 1,
+   "ops": 8,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (§ 1) ≠ cel (art. 755)",
+     "ref": "brzmienie odroczone w t.j. DU/2023/1550 (part_DRUGA-titl_I-titl_III-arti_755_2-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 755"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 755 (szukano: art. 755)",
+     "ref": "brzmienie odroczone w t.j. DU/2023/1550 (part_DRUGA-titl_I-titl_III-arti_755_2-para_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 755"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 755 (szukano: art. 755)",
+     "ref": "brzmienie odroczone w t.j. DU/2023/1550 (part_DRUGA-titl_I-titl_III-arti_755_2-para_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 755"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 755'], treść: ['§ 6']",
+     "ref": "jednostka dodana w t.j. DU/2023/1550 (part_DRUGA-titl_I-titl_III-arti_755_2-para_6)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 755 (szukano: art. 755)",
+     "ref": "brzmienie odroczone w t.j. DU/2023/1550 (part_DRUGA-titl_I-titl_III-arti_755_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 755"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 755 (szukano: art. 755)",
+     "ref": "brzmienie odroczone w t.j. DU/2023/1550 (part_DRUGA-titl_I-titl_III-arti_755_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 755"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['§ 1'], treść: ['§ 1[1]']",
+     "ref": "jednostka dodana w t.j. DU/2023/1550 (part_TRZECIA-titl_I-bran_I-bran_II-arti_782-para_1_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 782"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 12",
+     "ref": "jednostka dodana w t.j. DU/2023/1550 (part_TRZECIA-titl_I-titl_III-bran_I-arti_1046-para_12)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 1046"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2023/1550",
+ "kind": "future",
+ "parser": "0.2.0"
+}

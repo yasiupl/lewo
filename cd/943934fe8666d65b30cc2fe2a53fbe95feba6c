@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2023-08-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 99-99[2] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 99"
+    },
+    {
+     "effective": "2023-08-29",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 99[2]",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 99[2] dodaje się art. 99[2a] w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-08-29",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 99[3] (szukano: art. 99[3])",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 99[3] otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 99[3]"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1606",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2010/857": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-09-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 36a, art. 36b, art. 36c, art. 36d, art. 36e, art. 36f, art. 36g, art. 36h",
+     "ref": "Art. 2",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 6 dodaje się rozdział 6a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b, ust. 2c, ust. 2d",
+     "ref": "Art. 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 28 po ust. 2 dodaje się ust. 2a-2d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 28"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1718",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

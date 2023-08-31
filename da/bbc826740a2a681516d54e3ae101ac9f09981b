@@ -1,0 +1,71 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1705",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1723",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 62 § 4"
+    },
+    {
+     "effective": "2023-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 7 pkt 5 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 4a,",
+     "status": "ok",
+     "target": "art. 62 § 4a"
+    },
+    {
+     "effective": "2023-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7 pkt 5 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 5 wyrazy „§ 1-4a” zastępuje się wyrazami „§ 1-4”;",
+     "status": "ok",
+     "target": "art. 62 § 5"
+    },
+    {
+     "effective": "2023-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 76a § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 76a § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1059",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

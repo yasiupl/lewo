@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2024/852",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2024/1721",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2025/1203",
+     "failed": [],
+     "ok": 60,
+     "ops": 60
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 106b po ust. 1 dodaje się ust. 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 106b"
+    },
+    {
+     "effective": "2023-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 106e po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 106e"
+    },
+    {
+     "effective": "2023-09-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106f ust. 3"
+    },
+    {
+     "effective": "2023-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106f ust. 4"
+    },
+    {
+     "effective": "2023-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 106j w ust. 2 pkt 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106j ust. 2 pkt 2a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1598",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

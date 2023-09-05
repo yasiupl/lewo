@@ -1,0 +1,105 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "patched_by": [
+    {
+     "eli": "DU/2024/123",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano ust. 14a",
+     "ref": "Art. 10 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 63 po ust. 14 dodaje się ust. 14a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 63"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano ust. 11, ust. 12, ust. 13",
+     "ref": "Art. 10 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 91 dodaje się ust. 11-13 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 91"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 10 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 169 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 10 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 169 ust. 1"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 10 pkt 3 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 wyrazy „ust. 1 pkt 3” zastępuje się wyrazami „ust. 1 pkt 2-4 i 6”;",
+     "status": "ok",
+     "target": "art. 169 ust. 4"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 180 ust. 2"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 10 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 180"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano art. 188a",
+     "ref": "Art. 10 pkt 5",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po art. 188 dodaje się rozdział 10 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1672",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

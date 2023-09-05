@@ -1,0 +1,307 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4c",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 4b dodaje się pkt 4c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 6,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2023-09-06",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 47c w ust. 1 w pkt 14 kropkę zastępuje się średnikiem i dodaje się pkt 15 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47c ust. 1 pkt 14"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 15",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 47c w ust. 1 w pkt 14 kropkę zastępuje się średnikiem i dodaje się pkt 15 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47c ust. 1"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "polecenie: ['ust. 3i oraz 3j'], treść: ['ust. 3i', 'ust. 3j']",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 97 po ust. 3h dodaje się ust. 3i oraz 3j w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 97"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 1a"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "replace_punct",
+     "message": "dodano „,” na końcu",
+     "ref": "Art. 3 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 9 dodaje się przecinek i dodaje się pkt 10 i 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 131c ust. 3 pkt 9"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10, pkt 11",
+     "ref": "Art. 3 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 9 dodaje się przecinek i dodaje się pkt 10 i 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 131c ust. 3"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 3 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 131c ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 19,
+   "ops": 19,
+   "results": [
+    {
+     "effective": "2023-09-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1 pkt 6"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w ust. 1 w pkt 10 kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 10"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 11",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 w ust. 1 w pkt 10 kropkę zastępuje się średnikiem i dodaje się pkt 11 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 1"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2a,",
+     "status": "ok",
+     "target": "art. 14 ust. 2a"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 skreśla się wyrazy „i ust. 2a”;",
+     "status": "ok",
+     "target": "art. 14 ust. 3"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "w art. 26 w ust. 3 uchyla się pkt 9 i 10;",
+     "status": "ok",
+     "target": "art. 26 ust. 3 pkt 9"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "w art. 26 w ust. 3 uchyla się pkt 9 i 10;",
+     "status": "ok",
+     "target": "art. 26 ust. 3 pkt 10"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 2,",
+     "status": "ok",
+     "target": "art. 28 ust. 2a pkt 2"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 28 ust. 2a"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 32 ust. 2b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 32 ust. 2b"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano art. 40a",
+     "ref": "Art. 1 pkt 7",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 11 dodaje się rozdział 11a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3b",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 3a dodaje się pkt 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7a",
+     "ref": "Art. 1 pkt 8 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 7 dodaje się pkt 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9b, pkt 9c",
+     "ref": "Art. 1 pkt 8 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 9a dodaje się pkt 9b i 9c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 47a w ust. 2 wyrazy „pkt 1-3a” zastępuje się wyrazami „pkt 1-3b”;",
+     "status": "ok",
+     "target": "art. 47a ust. 2"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "repeal_unit",
+     "message": "uchylono rozdział 13a (16 art.)",
+     "ref": "Art. 1 pkt 10",
+     "rule": "uchylenie",
+     "source_text": "uchyla się rozdział 13a;",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "insert_unit",
+     "message": "dodano art. 67q, art. 67r, art. 67s, art. 67t, art. 67u, art. 67v, art. 67w, art. 67x, art. 67y, art. 67z, art. 67za, art. 67zb, art. 67zc, art. 67zd, art. 67ze, art. 67zf, art. 67zg, art. 67zh, art. 67zi",
+     "ref": "Art. 1 pkt 11",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 13a dodaje się rozdział 13b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-09-06",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 69 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 69"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1675",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

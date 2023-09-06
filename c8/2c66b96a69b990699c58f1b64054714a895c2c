@@ -1,0 +1,76 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2024/859",
+     "failed": [
+      "Art. 26 pkt 2 lit. a: replace_text art. 48 pkt 3",
+      "Art. 26 pkt 2 lit. b: replace_text art. 48 pkt 6",
+      "Art. 26 pkt 2 lit. c: delete_text art. 48 pkt 7",
+      "Art. 26 pkt 2 lit. d: repeal_unit art. 48 pkt 8"
+     ],
+     "ok": 1,
+     "ops": 5
+    },
+    {
+     "eli": "DU/2025/759",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-09-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia wyrazy „oraz wpłat, o których mowa w art. 3 ust. 1 ustawy z dnia 9 maja 2023 r. o Funduszu Ochrony Rolnictwa (Dz. U. poz. 1130),” zastępuje się wyrazami „wpłat, o których mowa w art. 3 ust. 1 ustawy z dnia 9 maja 2023 r. o Funduszu Ochrony Rolnictwa (Dz. U. poz. 1130), oraz opłaty koncesyjnej, o której mowa w art. 34 ust. 1 ustawy z dnia 10 kwietnia 1997 r. - Prawo en",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2023-09-07",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 15 kropkę zastępuje się średnikiem i dodaje się pkt 16 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a § 1 pkt 15"
+    },
+    {
+     "effective": "2023-09-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 16",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 15 kropkę zastępuje się średnikiem i dodaje się pkt 16 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2023-09-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 1 wyrazy „lub w kwartalnej deklaracji, o której mowa w art. 5 ust. 1 ustawy z dnia 9 maja 2023 r. o Funduszu Ochrony Rolnictwa,” zastępuje się wyrazami „w kwartalnej deklaracji, o której mowa w art. 5 ust. 1 ustawy z dnia 9 maja 2023 r. o Funduszu Ochrony Rolnictwa, lub w formularzu, o którym mowa w art. 34 ust. 4 ustawy z dnia 10 kwietnia 1997 r. - Prawo energetyczne,”.",
+     "status": "ok",
+     "target": "art. 3a § 2 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1681",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

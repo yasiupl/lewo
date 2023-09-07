@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2023-09-08",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 54 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 95m w ust. 3 w pkt 2 w lit. c w tiret drugim kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95m ust. 3 pkt 2 lit. c tiret 2"
+    },
+    {
+     "effective": "2023-09-08",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 54 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 95m w ust. 3 w pkt 2 w lit. c w tiret drugim kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-09-08",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 54 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 3 pkt 1"
+    },
+    {
+     "effective": "2023-09-08",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 54 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 22 kropkę zastępuje się średnikiem i dodaje się pkt 23 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3 pkt 22"
+    },
+    {
+     "effective": "2023-09-08",
+     "kind": "insert_unit",
+     "message": "dodano pkt 23",
+     "ref": "Art. 54 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 22 kropkę zastępuje się średnikiem i dodaje się pkt 23 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3"
+    },
+    {
+     "effective": "2023-09-08",
+     "kind": "insert_unit",
+     "message": "dodano pkt 36a",
+     "ref": "Art. 54 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 102 w ust. 5 po pkt 36 dodaje się pkt 36a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1692",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

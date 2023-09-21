@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2023-09-22",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 477[2] § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 477[2] § 2"
+    },
+    {
+     "effective": "2023-09-22",
+     "kind": "insert_unit",
+     "message": "dodano art. 755[5]",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 755[4] dodaje się art. 755[5] w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1667",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

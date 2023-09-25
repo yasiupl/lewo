@@ -1,0 +1,183 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 10,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2026/1206",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-09-26",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 30 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5a w pkt 50 kropkę zastępuje się średnikiem i dodaje się pkt 51 i 52 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a pkt 50"
+    },
+    {
+     "effective": "2023-09-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 51, pkt 52",
+     "ref": "Art. 30 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5a w pkt 50 kropkę zastępuje się średnikiem i dodaje się pkt 51 i 52 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5a"
+    },
+    {
+     "effective": "2023-09-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1h",
+     "ref": "Art. 30 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 20 po ust. 1g dodaje się ust. 1h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    },
+    {
+     "effective": "2023-09-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 58aa, pkt 58ab, pkt 58ac",
+     "ref": "Art. 30 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 58a dodaje się pkt 58aa-58ac w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    },
+    {
+     "effective": "2023-09-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7b",
+     "ref": "Art. 30 pkt 4 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 7a dodaje się pkt 7b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30 ust. 1"
+    },
+    {
+     "effective": "2023-09-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14a",
+     "ref": "Art. 30 pkt 4 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 14 dodaje się pkt 14a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30 ust. 1"
+    },
+    {
+     "effective": "2023-09-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3b",
+     "ref": "Art. 30 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3a dodaje się ust. 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30"
+    },
+    {
+     "effective": "2023-09-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 30 pkt 4 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 9 wyrazy „ust. 1 pkt 2, 4-4b, 5a, 7a i 17” zastępuje się wyrazami „ust. 1 pkt 2, 4-4b, 5a, 7a, 7b, 14a i 17”;",
+     "status": "fuzzy",
+     "target": "art. 30 ust. 9"
+    },
+    {
+     "effective": "2023-09-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10a",
+     "ref": "Art. 30 pkt 5 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 10 dodaje się pkt 10a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30a ust. 1"
+    },
+    {
+     "effective": "2023-09-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 30 pkt 5 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „ust. 1 pkt 1-5” zastępuje się wyrazami „ust. 1 pkt 1-5, 10a i 11a-11f”,",
+     "status": "ok",
+     "target": "art. 30a ust. 2"
+    },
+    {
+     "effective": "2023-09-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8f",
+     "ref": "Art. 30 pkt 5 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8e dodaje się ust. 8f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2026/1206",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-09-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 31 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 58 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 58"
+    },
+    {
+     "effective": "2023-09-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 71a",
+     "ref": "Art. 31 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 71 dodaje się pkt 71a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2023-09-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 56k, pkt 56l, pkt 56m",
+     "ref": "Art. 31 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 56j dodaje się pkt 56k-56m w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1843",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

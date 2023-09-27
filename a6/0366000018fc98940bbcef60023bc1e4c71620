@@ -1,0 +1,815 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 1,
+   "fuzzy": 7,
+   "ok": 15,
+   "ops": 23,
+   "results": [
+    {
+     "effective": "2023-09-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 15",
+     "rule": "uchylenie",
+     "source_text": "w art. 367 uchyla się § 3;",
+     "status": "ok",
+     "target": "art. 367 § 3"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 367[1]; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 367 dodaje się art. 367[1] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 387 § 1"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 1 pkt 17 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 387"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie trzecie",
+     "ref": "Art. 1 pkt 17 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 zdanie trzecie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 387 § 2"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 1[2]",
+     "ref": "Art. 1 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 394[1a] po § 1[1] dodaje się § 1[2] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 394[1a]"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 19 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 394[2] § 1[1] pkt 4[1]"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5[1]",
+     "ref": "Art. 1 pkt 19 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 5 dodaje się pkt 5[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 394[2] § 1[1]"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 1[3]",
+     "ref": "Art. 1 pkt 19 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1[2] dodaje się § 1[3] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 394[2]"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 397 § 1 i 1[1] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 397 § 1"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 20",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 397 § 1 i 1[1] otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 397 § 1[1]"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 446[1]; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 22",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 446 dodaje się art. 446[1] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1, który otrzymuje brzmienie:",
+     "ref": "Art. 1 pkt 23 lit. a",
+     "rule": "przenumerowanie",
+     "source_text": "dotychczasową treść oznacza się jako § 1, który otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 451"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 23 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 451"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 479[34a]; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 24",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 479[34] dodaje się art. 479[34a] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 479[55a]; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 25",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 479[55] dodaje się art. 479[55a] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 479[66b]; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 26",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 479[66a] dodaje się art. 479[66b] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 479[77b]; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 27",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 479[77a] dodaje się art. 479[77b] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 479[87a]; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 28",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 479[87] dodaje się art. 479[87a] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 29",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 479[90] dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 479[90]"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 30",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 505[10];",
+     "status": "ok",
+     "target": "art. 505[10]"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 544 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 544 § 1"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 560 (szukano: art. 560)",
+     "ref": "Art. 1 pkt 34",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 560 dodaje się § 3 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 560"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w§ 1 skreśla się wyrazy \\x000\\x00'",
+     "ref": "Art. 1 pkt 31",
+     "text": "w art. 505[27]w§ 1 skreśla się wyrazy „art. 505[10],”;"
+    }
+   ]
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 17,
+   "ops": 18,
+   "results": [
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 3× – wiele wystąpień, sprawdź zakres",
+     "ref": "Art. 3 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 52a wyrazy „art. 390 § 2 i 3” zastępuje się wyrazami „art. 390 § 2-4”;",
+     "status": "fuzzy",
+     "target": "art. 52a"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 3 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 55 dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 55"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 60 § 1"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 3 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4 dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 60"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 133 § 2a"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 5 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2b i 2c;",
+     "status": "ok",
+     "target": "art. 133 § 2b"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 5 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2b i 2c;",
+     "status": "ok",
+     "target": "art. 133 § 2c"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 3 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1a zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 177 § 1a"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 1c, § 1d",
+     "ref": "Art. 3 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1b dodaje się § 1c i 1d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 177"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 3 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 249 po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 249"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 3 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 287 dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 287"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 313 § 1"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 3 pkt 11 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 313"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 3 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 330 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 330"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 3b",
+     "ref": "Art. 3 pkt 13 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3a dodaje się § 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 339"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 13 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 339 § 5"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 368a",
+     "ref": "Art. 3 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 368 dodaje się art. 368a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 4, § 5",
+     "ref": "Art. 3 pkt 15",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 390 dodaje się § 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 390"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/177": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 36,
+   "ops": 36,
+   "results": [
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b",
+     "ref": "Art. 21 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 7 po § 2 dodaje się § 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 3a, § 3b",
+     "ref": "Art. 21 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 13 po § 3 dodaje się § 3a i 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano art. 13a",
+     "ref": "Art. 21 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 13 dodaje się art. 13a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 § 1"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14 § 5"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 15 § 1"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 21 pkt 5 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 i 3 wyrazy „Prokurator Generalny” zastępuje się wyrazami „Prokurator Krajowy”;",
+     "status": "ok",
+     "target": "art. 15 § 2"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 21 pkt 5 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 i 3 wyrazy „Prokurator Generalny” zastępuje się wyrazami „Prokurator Krajowy”;",
+     "status": "ok",
+     "target": "art. 15 § 3"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 21 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 19 § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 § 5"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 29 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 33 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33 § 2"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 57 § 2"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 57 § 3"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 3a, § 3b",
+     "ref": "Art. 21 pkt 10 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a i 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 57"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 10 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57 § 5"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63 § 2"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 11 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63 § 4"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 21 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 76 dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 76"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 106 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 106 § 2"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 106 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 106 § 3"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 106a § 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106a § 1a"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 135 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 135 § 2"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 139 § 7 i 8 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 139 § 7"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 139 § 7 i 8 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 139 § 8"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 140 § 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 140 § 6"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 18 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 153 § 1"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 18 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 153 § 4"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 154 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 154 § 1"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 21 pkt 20 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 191a"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 21 pkt 20 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 191a § 2"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 21 pkt 20 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 191a § 2 pkt 1"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 21 pkt 20 lit. b tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 191a § 2 pkt 3"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 21 pkt 20 lit. b tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 191a § 2"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 21 pkt 20 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 191a § 3 pkt 7"
+    },
+    {
+     "effective": "2023-09-28",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8",
+     "ref": "Art. 21 pkt 20 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 3 w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 191a § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1860",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

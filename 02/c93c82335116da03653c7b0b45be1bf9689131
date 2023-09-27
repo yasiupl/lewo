@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2016/2259": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-09-28",
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (tiret 1) ≠ cel (tiret 8)",
+     "ref": "Art. 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 w pkt 8 w lit. a tiret ósme otrzymuje brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 2 pkt 8 lit. a tiret 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1859",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

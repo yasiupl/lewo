@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/403",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1860",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 115 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2023/403",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1860",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 13 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 20 w § 2 wyrazy „art. 86 § 1a, 2 i 3” zastępuje się wyrazami „art. 86 § 2 i 3”;",
+     "status": "skip",
+     "target": "art. 20 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 39 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 39 § 2"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2600",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

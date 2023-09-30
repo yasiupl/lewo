@@ -1,0 +1,2645 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/403",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1860",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 115 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1971/114": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 11,
+   "patched_by": [
+    {
+     "eli": "DU/2023/403",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1860",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 65a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 65a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „do 1500 złotych” w art. 107",
+     "ref": "Art. 4 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 107 skreśla się wyrazy „do 1500 złotych”;",
+     "status": "conflict",
+     "target": "art. 107"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 107a § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107a § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 4 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „nie przestrzega zakazów, nakazów, ograniczeń lub obowiązków określonych w przepisach o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi lub w przepisach o Państwowej Inspekcji Sanitarnej albo nie przestrzega decyzji wydanych na podstawie tych przepisów przez organy inspekcji sanitarnej,” zastępuje się wyrazami „nie przestrzega zakazu, nakazu, ograniczenia lub obowiązku",
+     "status": "skip",
+     "target": "art. 116 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1a i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 116 § 1a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 4 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1a i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 116 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 120 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 120 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 122 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 122 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 122 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 122 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 124 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 124 § 1"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 20,
+   "fuzzy": 5,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 2,
+     "refs": [
+      "Art. 17"
+     ],
+     "target": "ustawie z dnia 20 lutego 2015 r. o zmianie ustawy - Kodeks karny oraz niektórych innych ustaw (Dz. U. poz. 396)"
+    }
+   ],
+   "ok": 183,
+   "ops": 208,
+   "patched_by": [
+    {
+     "eli": "DU/2023/403",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1860",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 2 (szukano: art. 10 § 2)",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 10 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 10 § 2",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 10"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 3 (szukano: art. 10 § 3)",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 10 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "w art. 32 uchyla się pkt 4;",
+     "status": "ok",
+     "target": "art. 32 pkt 4"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1aa",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 34 po § 1a dodaje się § 1aa w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 37 i art. 37a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 37"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 37 i art. 37a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 37a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 38 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 38 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 38 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 38 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 39 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 39 pkt 8"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 9",
+     "ref": "Art. 1 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 39 w pkt 8 kropkę zastępuje się średnikiem i dodaje się pkt 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 39"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 8",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 40 w § 2 w pkt 2 wyrazy „oraz art. 305 § 1 i 2” zastępuje się wyrazami „, art. 305 § 1-4 oraz art. 306b”;",
+     "status": "ok",
+     "target": "art. 40 § 2 pkt 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 § 1a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1aa w części wspólnej wyrazy „oraz art. 305 § 1 i 2” zastępuje się wyrazami „, art. 305 § 1-4 oraz art. 306b”,",
+     "status": "ok",
+     "target": "art. 41 § 1aa"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1ab wyrazy „oraz art. 305 § 1 i 2” zastępuje się wyrazami „, art. 305 § 1-4 oraz art. 306b”;",
+     "status": "ok",
+     "target": "art. 41 § 1ab"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41a § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 1 pkt 10 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42 § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 42 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 43a dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 43a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 43ba, art. 43bb; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 43b dodaje się art. 43ba i art. 43bb w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 53 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b, § 2c, § 2d, § 2e",
+     "ref": "Art. 1 pkt 15 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a-2e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 53"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 57 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 57b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 57b"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 60 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 18 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 60 § 6"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 18 lit. b tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 1,",
+     "status": "ok",
+     "target": "art. 60 § 6 pkt 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18 lit. b tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 60 § 6 pkt 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18 lit. b tiret czwarte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 60 § 6 pkt 4"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 1 pkt 18 lit. b tiret piąte",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 60 § 6"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 60 § 7"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 7a",
+     "ref": "Art. 1 pkt 18 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 7 dodaje się § 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 60"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 18 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 8;",
+     "status": "ok",
+     "target": "art. 60 § 8"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 64 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 64 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 64 § 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 64 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 64a; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 64 dodaje się art. 64a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 73 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 73 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 75 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 75 § 4"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 23",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 75a;",
+     "status": "ok",
+     "target": "art. 75a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 76 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 24 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1a,",
+     "status": "ok",
+     "target": "art. 76 § 1a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 76 § 1b"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 25 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 77 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4",
+     "ref": "Art. 1 pkt 25 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 77"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 26",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 78 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 78"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 27",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 79 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 79"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 1 pkt 28 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 80"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 80 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 29",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 81 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 30",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 85a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 85a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 31 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 1a,",
+     "status": "ok",
+     "target": "art. 86 § 1a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 31 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 86 § 2b"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 88 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 88"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 33",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 93c w pkt 3 wyrazy „art. 200 § 1” zastępuje się wyrazami „art. 200 § 1, 3 lub 4”;",
+     "status": "ok",
+     "target": "art. 93c pkt 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 34",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 93d § 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 93d § 5"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 35",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 93g § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 93g § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 35",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 93g § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 93g § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 36 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 101 § 1 pkt 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 36 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 101 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 1 pkt 36 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 101"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 36 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 101 § 4"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 37",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 102 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 37",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 102 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 38",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 105 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 39 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 39 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 107 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 40 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 40 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 9a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 § 9a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „, karze 25 lat pozbawienia wolności” w art. 117 § 1",
+     "ref": "Art. 1 pkt 41",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 117 w § 1 skreśla się wyrazy „, karze 25 lat pozbawienia wolności”;",
+     "status": "conflict",
+     "target": "art. 117 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 42 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 skreśla się wyrazy „, karze 25 lat pozbawienia wolności”,",
+     "status": "ok",
+     "target": "art. 118 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 2 (szukano: art. 118 § 2)",
+     "ref": "Art. 1 pkt 42 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „na czas nie krótszy od lat 5 albo karze 25 lat pozbawienia wolności” zastępuje się wyrazami „od lat 5 do 25”;",
+     "status": "conflict",
+     "target": "art. 118 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 43 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 skreśla się wyrazy „, karze 25 lat pozbawienia wolności”,",
+     "status": "ok",
+     "target": "art. 118a § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 2 (szukano: art. 118a § 2)",
+     "ref": "Art. 1 pkt 43 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „na czas nie krótszy od lat 5 albo karze 25 lat pozbawienia wolności” zastępuje się wyrazami „od lat 5 do 25”,",
+     "status": "conflict",
+     "target": "art. 118a § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 3 (szukano: art. 118a § 3)",
+     "ref": "Art. 1 pkt 43 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”;",
+     "status": "conflict",
+     "target": "art. 118a § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 44",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 120 skreśla się wyrazy „, karze 25 lat pozbawienia wolności”;",
+     "status": "ok",
+     "target": "art. 120"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 45",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 122 w § 1 wyrazy „na czas nie krótszy od lat 5 albo karze 25 lat pozbawienia wolności” zastępuje się wyrazami „od lat 5 do 25”;",
+     "status": "ok",
+     "target": "art. 122 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 46 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 skreśla się wyrazy „, karze 25 lat pozbawienia wolności”,",
+     "status": "ok",
+     "target": "art. 123 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 2 (szukano: art. 123 § 2)",
+     "ref": "Art. 1 pkt 46 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „na czas nie krótszy od lat 5 albo karze 25 lat pozbawienia wolności” zastępuje się wyrazami „od lat 5 do 25”;",
+     "status": "conflict",
+     "target": "art. 123 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 47",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 124 w § 1 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”;",
+     "status": "ok",
+     "target": "art. 124 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "brak jednostki § 2 (szukano: art. 125 § 2)",
+     "ref": "Art. 1 pkt 48",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 125 w § 2 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”;",
+     "status": "conflict",
+     "target": "art. 125 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 49",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 126c w § 1 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”;",
+     "status": "ok",
+     "target": "art. 126c § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 50 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 skreśla się wyrazy „, karze 25 lat pozbawienia wolności”,",
+     "status": "ok",
+     "target": "art. 127 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 50 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”;",
+     "status": "ok",
+     "target": "art. 127 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 51",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 128 w § 1 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”;",
+     "status": "ok",
+     "target": "art. 128 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 52 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”,",
+     "status": "ok",
+     "target": "art. 130 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 52 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 wyrazy „na czas nie krótszy od lat 5 albo karze 25 lat pozbawienia wolności” zastępuje się wyrazami „od lat 5 do 25”;",
+     "status": "ok",
+     "target": "art. 130 § 4"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 53",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 134 skreśla się wyrazy „, karze 25 lat pozbawienia wolności”;",
+     "status": "ok",
+     "target": "art. 134"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 54",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 140 w § 2 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”;",
+     "status": "ok",
+     "target": "art. 140 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 55 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „od lat 8, karze 25 lat pozbawienia wolności” zastępuje się wyrazami „od lat 10”,",
+     "status": "ok",
+     "target": "art. 148 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 55 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „od lat 12, karze 25 lat pozbawienia wolności” zastępuje się wyrazami „od lat 15”,",
+     "status": "ok",
+     "target": "art. 148 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 55 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 148"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 148a; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 56",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 148 dodaje się art. 148a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 57",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 154 w § 2 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”;",
+     "status": "ok",
+     "target": "art. 154 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 58 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”,",
+     "status": "ok",
+     "target": "art. 156 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 58 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 wyrazy „od lat 5, karze 25 lat pozbawienia wolności” zastępuje się wyrazami „na czas nie krótszy od lat 5”;",
+     "status": "ok",
+     "target": "art. 156 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 59 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „do lat 3” zastępuje się wyrazami „od 3 miesięcy do lat 5”,",
+     "status": "ok",
+     "target": "art. 158 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 59 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „od 6 miesięcy do lat 8” zastępuje się wyrazami „od roku do lat 10”,",
+     "status": "ok",
+     "target": "art. 158 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 59 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 wyrazy „od roku do lat 10” zastępuje się wyrazami „od lat 2 do 15”;",
+     "status": "ok",
+     "target": "art. 158 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 60 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 161 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 60 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "ok",
+     "target": "art. 161 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 60 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 161 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 60 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 161 § 4"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 61",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 163 w § 3 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”;",
+     "status": "ok",
+     "target": "art. 163 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 62",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 165 w § 3 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”;",
+     "status": "ok",
+     "target": "art. 165 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 63",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 165a w § 1 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”;",
+     "status": "ok",
+     "target": "art. 165a § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 64 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 166 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 64 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”,",
+     "status": "ok",
+     "target": "art. 166 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „na czas nie krótszy od lat 5 albo karze 25 lat pozbawienia wolności” w art. 166 § 3",
+     "ref": "Art. 1 pkt 64 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 wyrazy „na czas nie krótszy od lat 5 albo karze 25 lat pozbawienia wolności” zastępuje się wyrazami „od lat 5 do 25”;",
+     "status": "conflict",
+     "target": "art. 166 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 65",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 167 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 167 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 66",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 173 w § 3 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”;",
+     "status": "ok",
+     "target": "art. 173 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 67 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 178 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 67 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 178"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 68 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „grzywnie, karze ograniczenia wolności albo pozbawienia wolności do lat 2” zastępuje się wyrazami „karze pozbawienia wolności do lat 3”,",
+     "status": "ok",
+     "target": "art. 178a § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 68 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 178a § 4"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 69",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 185 w § 3 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”;",
+     "status": "ok",
+     "target": "art. 185 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 70 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2a wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”,",
+     "status": "ok",
+     "target": "art. 189 § 2a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 70 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 5 do 25”;",
+     "status": "ok",
+     "target": "art. 189 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 71",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 189a w § 1 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”;",
+     "status": "ok",
+     "target": "art. 189a § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 72",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 190 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 190 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 73",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 190a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 190a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 74 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 191 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 74 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 1a otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 191 § 1a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 74 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 191 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1 pkt 75",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 193 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 193"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1 pkt 75",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 193 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 193"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 76 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”,",
+     "status": "ok",
+     "target": "art. 197 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 76 lit. b tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 2,",
+     "status": "ok",
+     "target": "art. 197 § 3 pkt 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4, pkt 5, pkt 6",
+     "ref": "Art. 1 pkt 76 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 4-6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 197 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 76 lit. b tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”,",
+     "status": "ok",
+     "target": "art. 197 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 76 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 197 § 4"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "Art. 1 pkt 76 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 197"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 77 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”,",
+     "status": "ok",
+     "target": "art. 200 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 1 pkt 77 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 200"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 78",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 200a § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 200a § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 79",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 202 w § 3 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”;",
+     "status": "ok",
+     "target": "art. 202 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 80",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 203 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 203"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 81",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 207 w § 3 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”;",
+     "status": "ok",
+     "target": "art. 207 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 82",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 210 w § 2 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”;",
+     "status": "ok",
+     "target": "art. 210 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 83",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 223 w § 2 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”;",
+     "status": "ok",
+     "target": "art. 223 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 84",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 224a w § 2 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”;",
+     "status": "ok",
+     "target": "art. 224a § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 85 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 5 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”,",
+     "status": "ok",
+     "target": "art. 228 § 5"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 5a",
+     "ref": "Art. 1 pkt 85 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5 dodaje się § 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 228"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 85 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 228 § 6"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 86 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”,",
+     "status": "ok",
+     "target": "art. 229 § 4"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4a",
+     "ref": "Art. 1 pkt 86 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 4 dodaje się § 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 229"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 86 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 229 § 5"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 87",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 230 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 230 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 88",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 230a § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 230a § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 89",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 234 wyrazy „grzywnie, karze ograniczenia wolności albo pozbawienia wolności do lat 2” zastępuje się wyrazami „karze pozbawienia wolności od 3 miesięcy do lat 5”;",
+     "status": "ok",
+     "target": "art. 234"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 90",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 235 wyrazy „do lat 3” zastępuje się wyrazami „od 3 miesięcy do lat 5”;",
+     "status": "ok",
+     "target": "art. 235"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 91",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 239 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 239 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 92",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 240 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 240 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 93",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 241 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 241"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 244c; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 94",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 244b dodaje się art. 244c w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 95 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”,",
+     "status": "ok",
+     "target": "art. 252 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 95 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „na czas nie krótszy od lat 5 albo karze 25 lat pozbawienia wolności” zastępuje się wyrazami „od lat 5 do 25”;",
+     "status": "ok",
+     "target": "art. 252 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 96 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 256 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 96 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 256"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 96 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 256 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 97 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „od 3 miesięcy do lat 5” zastępuje się wyrazami „od 6 miesięcy do lat 8”,",
+     "status": "ok",
+     "target": "art. 258 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 97 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „od 6 miesięcy do lat 8” zastępuje się wyrazami „od roku do lat 10”,",
+     "status": "ok",
+     "target": "art. 258 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 97 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 258 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 97 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”;",
+     "status": "ok",
+     "target": "art. 258 § 4"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 1 pkt 98",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 264 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 264"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 99",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 270 w § 1 wyrazy „grzywnie, karze ograniczenia wolności albo pozbawienia wolności od 3 miesięcy do lat 5” zastępuje się wyrazami „karze pozbawienia wolności od 3 miesięcy do lat 5”;",
+     "status": "ok",
+     "target": "art. 270 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 100",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 270a w § 2 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”;",
+     "status": "ok",
+     "target": "art. 270a § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 101",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 271a w § 2 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”;",
+     "status": "ok",
+     "target": "art. 271a § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 102",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 277a w § 1 wyrazy „na czas nie krótszy od lat 5 albo karze 25 lat pozbawienia wolności” zastępuje się wyrazami „od lat 5 do 25”;",
+     "status": "ok",
+     "target": "art. 277a § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 103 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 278"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 103 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 278 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 1 pkt 103 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 278"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 103 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 278 § 5"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 104",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 278a;",
+     "status": "ok",
+     "target": "art. 278a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 105 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”,",
+     "status": "ok",
+     "target": "art. 280 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 105 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 wyrazy „na czas nie krótszy od lat 3” zastępuje się wyrazami „od lat 3 do 20”;",
+     "status": "ok",
+     "target": "art. 280 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 106",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 282 i art. 283 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 282"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 106",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 282 i art. 283 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 283"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 107 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 294 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4",
+     "ref": "Art. 1 pkt 107 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 294"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 108",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 296 § 4a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 296 § 4a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 109",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 305 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 305"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 306b, art. 306c; numeracja poza porządkiem",
+     "ref": "Art. 1 pkt 110",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 306a dodaje się art. 306b i art. 306c w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 111",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 307 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 307 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 112",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 309 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 309"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 113",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 310 w § 1 wyrazy „na czas nie krótszy od lat 5 albo karze 25 lat pozbawienia wolności” zastępuje się wyrazami „od lat 5 do 25”;",
+     "status": "ok",
+     "target": "art. 310 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 114",
+     "rule": "uchylenie",
+     "source_text": "w art. 324 w § 1 uchyla się pkt 3;",
+     "status": "ok",
+     "target": "art. 324 § 1 pkt 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 115",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 327 i art. 328;",
+     "status": "ok",
+     "target": "art. 327"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 115",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 327 i art. 328;",
+     "status": "ok",
+     "target": "art. 328"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 116",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 352 w § 3 wyrazy „od lat 2 do 12” zastępuje się wyrazami „od lat 2 do 15”.",
+     "status": "ok",
+     "target": "art. 352 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 43la (szukano: art. 43la § 1 pkt 1)",
+     "ref": "Art. 10 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 43la § 1 pkt 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_text",
+     "message": "brak jednostki art. 43la (szukano: art. 43la § 6)",
+     "ref": "Art. 10 pkt 7 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 6 w części wspólnej po wyrazach „w art. 64 § 2” dodaje się wyrazy „lub art. 64a”;",
+     "status": "conflict",
+     "target": "art. 43la § 6"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 43lla (szukano: art. 43lla § 1 pkt 1)",
+     "ref": "Art. 10 pkt 7a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43lla w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 43lla § 1 pkt 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 10 pkt 7b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 85 w § 2 po wyrazach „w art. 10 § 2” dodaje się wyrazy „lub 2a”;",
+     "status": "ok",
+     "target": "art. 85 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 3 (szukano: art. 88 § 3 pkt 2)",
+     "ref": "Art. 10 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 88 w § 3 pkt 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 88 § 3 pkt 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 2b (szukano: art. 110 § 2b pkt 2)",
+     "ref": "Art. 10 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 110 w § 2b pkt 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 110 § 2b pkt 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 6 (szukano: art. 139 § 6)",
+     "ref": "Art. 10 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 139 § 6 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 139 § 6"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 2 (szukano: art. 151 § 2)",
+     "ref": "Art. 10 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 151 § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 151 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 1 (szukano: art. 159 § 1)",
+     "ref": "Art. 10 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 159 § 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 159 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 161 § 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 161 § 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 161 § 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 161 § 4"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 169b (szukano: art. 169b § 3 pkt 1)",
+     "ref": "Art. 10 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 169b w § 3 pkt 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 169b § 3 pkt 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "delete_text",
+     "message": "nie znaleziono wyrazów „i art. 75a § 1 i 5” w art. 178a",
+     "ref": "Art. 10 pkt 18",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 178a skreśla się wyrazy „i art. 75a § 1 i 5”.",
+     "status": "conflict",
+     "target": "art. 178a"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dotychczasowy art. 153a oznacza się jako art. 153b'",
+     "ref": "Art. 10 pkt 12",
+     "text": "dotychczasowy art. 153a oznacza się jako art. 153b i po art. 153 dodaje się art. 153a w brzmieniu:"
+    }
+   ]
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 28,
+   "ops": 28,
+   "patched_by": [
+    {
+     "eli": "DU/2023/403",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1860",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 9 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 12 dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 25 w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 25 § 1 pkt 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 29 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 37 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 9 pkt 5",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 49a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 49a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 9 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 49a dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 49a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 55 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 55 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2b",
+     "ref": "Art. 9 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2a dodaje się § 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 55"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 114 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 114"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 213 § 1"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 213 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 258a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 258a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 9 pkt 10 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 1a dodaje się zdania trzecie i czwarte w brzmieniu:",
+     "status": "ok",
+     "target": "art. 266 § 1a"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 9 pkt 10 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 266"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 306 w § 1a pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 306 § 1a pkt 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 14",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 325b w § 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 325b § 1 pkt 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 15 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 330 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a",
+     "ref": "Art. 9 pkt 15 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 330"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 332 w § 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 332 § 1 pkt 3"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 9 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 338 dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 338"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 18",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 387 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 387 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 9 pkt 19",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 413 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 413"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 20 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 418 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 9 pkt 20 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 418"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 21",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 426 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 426 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 22",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 457 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 457 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 23",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 618f § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 618f § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2023/403",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1860",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 13 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 20 w § 2 wyrazy „art. 86 § 1a, 2 i 3” zastępuje się wyrazami „art. 86 § 2 i 3”;",
+     "status": "skip",
+     "target": "art. 20 § 2"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 13 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 39 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 39 § 2"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2600",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

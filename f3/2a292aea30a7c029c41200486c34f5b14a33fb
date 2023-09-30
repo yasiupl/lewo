@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2023-10-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 40 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 40"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 130 i art. 131 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 130"
+    },
+    {
+     "effective": "2023-10-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 130 i art. 131 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 131"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1834",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

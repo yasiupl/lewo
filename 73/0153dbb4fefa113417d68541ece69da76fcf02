@@ -1,0 +1,1075 @@
+{
+ "acts": {
+  "DU/2003/592": {
+   "conflict": 2,
+   "fuzzy": 3,
+   "ok": 88,
+   "ops": 93,
+   "results": [
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1a pkt 1 lit. b"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 4 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. e średnik zastępuje się przecinkiem i dodaje się lit. f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1a pkt 1 lit. e"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano lit. f",
+     "ref": "Art. 4 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w lit. e średnik zastępuje się przecinkiem i dodaje się lit. f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1a pkt 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 2 pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2 pkt 6"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "brak jednostki lit. ca (szukano: art. 2a ust. 3 pkt 1 lit. ca)",
+     "ref": "Art. 4 pkt 3 lit. a tiret pierwsze podwójne tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w lit. ca wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 2a ust. 3 pkt 1 lit. ca"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 3 lit. a tiret pierwsze podwójne tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. g skreśla się wyraz „przez”,",
+     "status": "ok",
+     "target": "art. 2a ust. 3 pkt 1 lit. g"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. a tiret pierwsze podwójne tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. h otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 3 pkt 1 lit. h"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. a tiret pierwsze podwójne tiret czwarte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. j otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 3 pkt 1 lit. j"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. a tiret pierwsze podwójne tiret szóste",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 11 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 3 pkt 11"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 4 pkt 3 lit. a tiret pierwsze podwójne tiret siódme",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2a ust. 3 pkt 13"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano pkt 14",
+     "ref": "Art. 4 pkt 3 lit. a tiret pierwsze podwójne tiret siódme",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2a ust. 3"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 3a"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 4 pkt 3 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 w pkt 1 w lit. c średnik zastępuje się przecinkiem i dodaje się lit. d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2a ust. 4 pkt 1 lit. c"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano lit. d",
+     "ref": "Art. 4 pkt 3 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 4 w pkt 1 w lit. c średnik zastępuje się przecinkiem i dodaje się lit. d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2a ust. 4 pkt 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4a pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 4a pkt 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 3 lit. e tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyrazy „, oraz” zastępuje się średnikiem,",
+     "status": "ok",
+     "target": "art. 2a ust. 4b pkt 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. e tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 4b pkt 2"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 4 pkt 3 lit. e tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2a ust. 4b"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4c pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 4c pkt 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. g tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 1 lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 4e pkt 1 lit. c"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. g tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 4e pkt 2"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4ea",
+     "ref": "Art. 4 pkt 3 lit. h",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4e dodaje się ust. 4ea w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2a"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. i",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5c pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 5c pkt 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. j",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 6"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. k",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2a ust. 9"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3b, ust. 3c",
+     "ref": "Art. 4 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3a dodaje się ust. 3b i 3c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2b"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 4 pkt 4 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 2b ust. 4"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 4 lit. b tiret drugie podwójne tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. d-g otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2b ust. 4 pkt 1 lit. d"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "polecenie: ['lit. k-m'], treść: ['lit. k', 'lit. l', 'lit. m']",
+     "ref": "Art. 4 pkt 4 lit. b tiret drugie podwójne tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się lit. k-m w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 2b ust. 4 pkt 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 4 lit. b tiret drugie podwójne tiret czwarte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2b ust. 4 pkt 3"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 4 lit. b tiret drugie podwójne tiret czwarte",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 2b ust. 4 pkt 4"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5, pkt 6, pkt 7, pkt 8, pkt 9",
+     "ref": "Art. 4 pkt 4 lit. b tiret drugie podwójne tiret piąte",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 5-9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2b ust. 4 pkt 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5",
+     "ref": "Art. 4 pkt 4 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2b"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano art. 2ba",
+     "ref": "Art. 4 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 2b dodaje się art. 2ba w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 2"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "Art. 4 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "brak jednostki lit. ba (szukano: art. 3 ust. 5 pkt 1 lit. ba)",
+     "ref": "Art. 4 pkt 6 lit. c tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. ba i bb otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 3 ust. 5 pkt 1 lit. ba"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie; w treści także lit. ba – dodano jako rodzeństwo",
+     "ref": "Art. 4 pkt 6 lit. c tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. ba i bb otrzymują brzmienie:",
+     "status": "fuzzy",
+     "target": "art. 3 ust. 5 pkt 1 lit. bb"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 6 lit. c tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. e otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 5 pkt 1 lit. e"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 4 pkt 6 lit. c tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. g średnik zastępuje się przecinkiem i dodaje się lit. h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 5 pkt 1 lit. g"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano lit. h",
+     "ref": "Art. 4 pkt 6 lit. c tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w lit. g średnik zastępuje się przecinkiem i dodaje się lit. h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 5 pkt 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 6 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 9"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 4 pkt 6 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 10 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 10"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3a ust. 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 7 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3a ust. 2 pkt 3"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 4 pkt 7 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a ust. 2 pkt 7"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8",
+     "ref": "Art. 4 pkt 7 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 7 kropkę zastępuje się średnikiem i dodaje się pkt 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a ust. 2"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 7 lit. c tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3a ust. 4 pkt 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 4 pkt 7 lit. c tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a ust. 4 pkt 5"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 4 pkt 7 lit. c tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3a ust. 4"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3b ust. 2"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 4 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3b ust. 3"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 8 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3b ust. 4a"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 9 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3c ust. 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 4 pkt 9 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3c ust. 2"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 9 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3c ust. 4"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 1 pkt 4 lit. b"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano lit. c",
+     "ref": "Art. 4 pkt 10 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się lit. c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4 ust. 1 pkt 4"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 2"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2-3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 3"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10 lit. c tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 4 pkt 2 lit. c"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10 lit. c tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. e i f otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 4 pkt 2 lit. e"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10 lit. c tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. e i f otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 4 pkt 2 lit. f"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 10 lit. c tiret trzecie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się lit. h,",
+     "status": "ok",
+     "target": "art. 4 ust. 4 pkt 2 lit. h"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_punct",
+     "message": "„;” → „,”",
+     "ref": "Art. 4 pkt 10 lit. c tiret piąte",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. j średnik zastępuje się przecinkiem i dodaje się lit. k-m w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4 ust. 4 pkt 2 lit. j"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "polecenie: ['lit. k-m'], treść: ['lit. k', 'lit. l', 'lit. m']",
+     "ref": "Art. 4 pkt 10 lit. c tiret piąte",
+     "rule": "dodanie_jednostki",
+     "source_text": "w lit. j średnik zastępuje się przecinkiem i dodaje się lit. k-m w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 4 ust. 4 pkt 2"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10 lit. d tiret pierwsze podwójne tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. a-c otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 5 pkt 1 lit. a"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 10 lit. d tiret pierwsze podwójne tiret drugie",
+     "rule": "uchylenie",
+     "source_text": "uchyla się lit. d,",
+     "status": "ok",
+     "target": "art. 4 ust. 5 pkt 1 lit. d"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10 lit. d tiret pierwsze podwójne tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 5 pkt 2"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4 ust. 6"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "Art. 4 pkt 10 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 4"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 4 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4b ust. 2"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4b ust. 3"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 6 w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 13 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 5 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 5 pkt 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 4 pkt 13 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5a zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 5a"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 13 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 7"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 14 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „spółek prawa handlowego” zastępuje się wyrazami „spółek handlowych”;",
+     "status": "ok",
+     "target": "art. 8 ust. 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 4 pkt 14 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 8"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 8a ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 8a ust. 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 4 pkt 16 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 16 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 16 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 16 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 3 pkt 1"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 16 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 3 pkt 2"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 4 pkt 16 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 3"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 4 pkt 17 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9a ust. 3"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 17 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 6-8,",
+     "status": "ok",
+     "target": "art. 9a ust. 6"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 17 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 6-8,",
+     "status": "ok",
+     "target": "art. 9a ust. 7"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 17 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 6-8,",
+     "status": "ok",
+     "target": "art. 9a ust. 8"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 17 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9a ust. 9"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano art. 9b",
+     "ref": "Art. 4 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 9a dodaje się art. 9b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 19",
+     "rule": "uchylenie",
+     "source_text": "w art. 18 uchyla się ust. 1.",
+     "status": "ok",
+     "target": "art. 18 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 2a ust. 3 pkt 1",
+     "reason": "brak formuły dla: 'uchyla się lit. k i l, dodane przez art. 136 pkt 1 ustawy z dnia 26 stycznia 2023 r. o fundacji rodzinnej (Dz. U. poz. 326)'",
+     "ref": "Art. 4 pkt 3 lit. a tiret pierwsze podwójne tiret piąte",
+     "text": "uchyla się lit. k i l, dodane przez art. 136 pkt 1 ustawy z dnia 26 stycznia 2023 r. o fundacji rodzinnej (Dz. U. poz. 326),"
+    },
+    {
+     "context": "art. 2b ust. 4 pkt 1",
+     "reason": "brak formuły dla: 'uchyla się lit. j, dodaną przez art. 136 pkt 2 ustawy z dnia 26 stycznia 2023 r. o fundacji rodzinnej (Dz. U. poz. 326)'",
+     "ref": "Art. 4 pkt 4 lit. b tiret drugie podwójne tiret drugie",
+     "text": "uchyla się lit. j, dodaną przez art. 136 pkt 2 ustawy z dnia 26 stycznia 2023 r. o fundacji rodzinnej (Dz. U. poz. 326),"
+    },
+    {
+     "context": "art. 4 ust. 4 pkt 2",
+     "reason": "brak formuły dla: 'uchyla się lit. j, dodaną przez art. 136 pkt 3 ustawy z dnia 26 stycznia 2023 r. o fundacji rodzinnej (Dz. U. poz. 326)'",
+     "ref": "Art. 4 pkt 10 lit. c tiret czwarte",
+     "text": "uchyla się lit. j, dodaną przez art. 136 pkt 3 ustawy z dnia 26 stycznia 2023 r. o fundacji rodzinnej (Dz. U. poz. 326),"
+    }
+   ]
+  },
+  "DU/2017/623": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 8,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 5 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5 ust. 3 pkt 3"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 5 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5 ust. 3"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 5 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 4 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 ust. 4"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano art. 5a",
+     "ref": "Art. 5 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 5 dodaje się art. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano art. 7a",
+     "ref": "Art. 5 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 7 dodaje się art. 7a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 5 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 9 w ust. 2 w pkt 9a wyrazy „spółki prawa handlowego” zastępuje się wyrazami „spółki handlowej”;",
+     "status": "ok",
+     "target": "art. 9 ust. 2 pkt 9a"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 2",
+     "ref": "Art. 5 pkt 5",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 10 dotychczasową treść oznacza się jako ust. 2 i dodaje się ust. 1 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 10"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1; numeracja poza porządkiem",
+     "ref": "Art. 5 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 10 dotychczasową treść oznacza się jako ust. 2 i dodaje się ust. 1 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 10"
+    },
+    {
+     "effective": "2023-10-05",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2b",
+     "ref": "Art. 5 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 11 po ust. 2a dodaje się ust. 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00. Art. 6. 1. Postępowania administracyjne w sprawach nieodpłatnego przekazania nieruchomości, o których mowa w art. 24 ust. 4 ustawy zmienianej w art. 1, wszczęte przed dniem wejścia w życie niniejszej ustawy i niezakończone przed tym dniem decyzją ostateczną, umarza się. 2. Postępowania sądowo-administracyjne dotyczące decyzji w sprawach nieodpłatnego przekazania nieruchomości, o których mowa w art. 24 ust. 4 ustawy zmienianej w art. 1, wszczęte przed dniem wejścia w życie niniejszej ustawy i niezakończone przed tym dniem prawomocnym orzeczeniem, umarza się'",
+     "ref": "Art. 5 pkt 7",
+     "text": "w art. 17 w ust. 1 wyrazy „spółki prawa handlowego” zastępuje się wyrazami „spółki handlowej”. Art. 6. 1. Postępowania administracyjne w sprawach nieodpłatnego przekazania nieruchomości, o których mowa w art. 24 ust. 4 ustawy zmienianej w art. 1, wszczęte przed dniem wejścia w życie niniejszej ustawy i niezakończone przed tym dniem decyzją ostateczną, umarza się. 2. Postępowania sądowo-administracyjne dotyczące decyzji w sprawach nieodpłatnego przekazania nieruchomości, o których mowa w art. 24 ust. 4 ustawy zmienianej w art. 1, wszczęte przed dniem wejścia w życie niniejszej ustawy i niezakończone przed tym dniem prawomocnym orzeczeniem, umarza się."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2023/1933",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

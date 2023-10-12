@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2023-10-13",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w pkt 48 kropkę zastępuje się średnikiem i dodaje się pkt 49-51 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 pkt 48"
+    },
+    {
+     "effective": "2023-10-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 49, pkt 50, pkt 51",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w pkt 48 kropkę zastępuje się średnikiem i dodaje się pkt 49-51 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2023-10-13",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 10 w pkt 2 skreśla się wyrazy „, z zastrzeżeniem ust. 11 i 12”,",
+     "status": "ok",
+     "target": "art. 29a ust. 10 pkt 2"
+    },
+    {
+     "effective": "2023-10-13",
+     "kind": "insert_unit",
+     "message": "dodano ust. 11a",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 11 dodaje się ust. 11a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 29a"
+    },
+    {
+     "effective": "2023-10-13",
+     "kind": "insert_unit",
+     "message": "dodano ust. 12a, ust. 12b",
+     "ref": "Art. 3 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 12 dodaje się ust. 12a i 12b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 29a"
+    },
+    {
+     "effective": "2023-10-13",
+     "kind": "insert_unit",
+     "message": "dodano ust. 11ia, ust. 11ib, ust. 11ic",
+     "ref": "Art. 3 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 109 po ust. 11i dodaje się ust. 11ia-11ic w brzmieniu:",
+     "status": "ok",
+     "target": "art. 109"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1852",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

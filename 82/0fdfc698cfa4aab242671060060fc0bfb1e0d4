@@ -1,0 +1,240 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 12,
+   "ops": 14,
+   "results": [
+    {
+     "effective": "2023-11-15",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 640 w § 1 dodaje się zdanie trzecie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 640 § 1"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 640[1]; numeracja poza porządkiem",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 640 dodaje się art. 640[1] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 641 § 1 pkt 1"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 3,",
+     "status": "ok",
+     "target": "art. 641 § 3"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "insert_unit",
+     "message": "polecenie: ['§ 3[1]-3[5]'], treść: ['§ 3[1]', '§ 3[2]', '§ 3[3]', '§ 3[4]', '§ 3[5]']",
+     "ref": "Art. 3 pkt 3 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3[1]-3[5] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 641"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 643 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 643"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 3 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 652 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 652"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 669 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 669"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 3 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 670 w § 1 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 670 § 1"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 672 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 672"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 3 pkt 9 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 1 skreśla się zdanie drugie,",
+     "status": "ok",
+     "target": "art. 677 § 1"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "insert_unit",
+     "message": "dodano § 1[1]",
+     "ref": "Art. 3 pkt 9 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 677"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 3 pkt 9 lit. c",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 2 dodaje się zdanie drugie w brzmieniu:",
+     "status": "ok",
+     "target": "art. 677 § 2"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1049 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1049 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1964/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2023-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 101 § 3"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "insert_unit",
+     "message": "dodano § 4",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 101"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 156 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 156"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/714": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2023-11-15",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 8 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 3 w ust. 2 uchyla się pkt 4;",
+     "status": "ok",
+     "target": "art. 3 ust. 2 pkt 4"
+    },
+    {
+     "effective": "2023-11-15",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 8 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 6.",
+     "status": "ok",
+     "target": "art. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2022/655": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Art. 11. 1. Przepisy art. 928 § 1 pkt 4 i 5 ustawy zmienianej w art. 1 stosuje się do zdarzeń stanowiących podstawę uznania za niegodnego dziedziczenia, zaistniałych po dniu wejścia w życie niniejszej ustawy. 2. Do spadków otwartych przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy art. 934 § 2 i 3 ustawy zmienianej w art. 1 w brzmieniu dotychczasowym. 3. Przepis art. 934 § 2[1] ustawy zmienianej w art. 1 stosuje się do spadków otwartych po dniu wejścia w życie niniejszej ustawy. 4. Jeżeli termin do złożenia oświadczenia o przyjęciu lub o odrzuceniu spadku albo o uchyleniu się od skutków prawnych tego oświadczenia nie upłynął przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy art. 1015 § 1[1]i1[2] oraz art. 1019 § 1 pkt 3 ustawy zmienianej w art. 1. Art. 12. 1. Do spraw wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy ustaw zmienianych w art. 2, art. 3 i art. 6 pkt 9 i 11, w brzmieniu nadanym niniejszą ustawą. 2. Do spadków otwartych przed dniem wejścia w życie niniejszej ustawy stosuje się przepis art. 101 § 4 ustawy zmienianej w art. 2, jeżeli termin do złożenia oświadczenia o przyjęciu lub o odrzuceniu spadku nie upłynął przed dniem wejścia w życie niniejszej ustawy. 3. Do oświadczeń, o których mowa w art. 640 § 1 ustawy zmienianej w art. 3, składanych przed dniem wejścia w życie niniejszej ustawy, oraz do zawiadomień, o których mowa w art. 652 ustawy zmienianej w art. 3, dokonywanych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy zmienianej w art. 3 w brzmieniu dotychczasowym. 4. Przepisy art. 57 § 1 i art. 58 § 1 ustawy zmienianej w art. 6 w brzmieniu nadanym niniejszą ustawą stosuje się do obwieszczeń o wolnych stanowiskach sędziowskich opublikowanych po dniu wejścia w życie niniejszej ustawy oraz do postępowań w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim wszczętych po dniu wejścia w życie niniejszej ustawy'",
+     "ref": "Art. 10",
+     "text": "art. 233 otrzymuje brzmienie: Art. 11. 1. Przepisy art. 928 § 1 pkt 4 i 5 ustawy zmienianej w art. 1 stosuje się do zdarzeń stanowiących podstawę uznania za niegodnego dziedziczenia, zaistniałych po dniu wejścia w życie niniejszej ustawy. 2. Do spadków otwartych przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy art. 934 § 2 i 3 ustawy zmienianej w art. 1 w brzmieniu dotychczasowym. 3. Przepis art. 934 § 2[1] ustawy zmienianej w art. 1 stosuje się do spadków otwartych po dniu wejścia w życie niniejszej ustawy. 4. Jeżeli termin do złożenia oświadczenia o przyjęciu lub o odrzuceniu spadku albo o uchyleniu się od skutków prawnych tego oświadczenia nie upłynął przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy art. 1015 § 1[1]i1[2] oraz art. 1019 § 1 pkt 3 ustawy zmienianej w art. 1. Art. 12. 1. Do spraw wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy ustaw zmienianych w art. 2, art. 3 i art. 6 pkt 9 i 11, w brzmieniu nadanym niniejszą ustawą. 2. Do spadków otwartych przed dniem wejścia w życie niniejszej ustawy stosuje się przepis art. 101 § 4 ustawy zmienianej w art. 2, jeżeli termin do złożenia oświadczenia o przyjęciu lub o odrzuceniu spadku nie upłynął przed dniem wejścia w życie niniejszej ustawy. 3. Do oświadczeń, o których mowa w art. 640 § 1 ustawy zmienianej w art. 3, składanych przed dniem wejścia w życie niniejszej ustawy, oraz do zawiadomień, o których mowa w art. 652 ustawy zmienianej w art. 3, dokonywanych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy zmienianej w art. 3 w brzmieniu dotychczasowym. 4. Przepisy art. 57 § 1 i art. 58 § 1 ustawy zmienianej w art. 6 w brzmieniu nadanym niniejszą ustawą stosuje się do obwieszczeń o wolnych stanowiskach sędziowskich opublikowanych po dniu wejścia w życie niniejszej ustawy oraz do postępowań w sprawie powołania do pełnienia urzędu na stanowisku sędziowskim wszczętych po dniu wejścia w życie niniejszej ustawy."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2023/1615",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2022/2707",
+     "failed": [],
+     "ok": 18,
+     "ops": 18
+    }
+   ],
+   "results": [
+    {
+     "effective": "2023-12-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 12 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia skreśla się wyrazy „i 3a”,",
+     "status": "ok",
+     "target": "art. 27 ust. 1"
+    },
+    {
+     "effective": "2023-12-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 12 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 27 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2023-12-01",
+     "kind": "repeal_unit",
+     "message": "jednostka już uchylona (zmiana już w tekście bazowym)",
+     "ref": "Art. 1 pkt 12 lit. c",
+     "rule": "uchylenie",
+     "source_text": "w ust. 3a uchyla się pkt 1;",
+     "status": "skip",
+     "target": "art. 27 ust. 3a pkt 1"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2427",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

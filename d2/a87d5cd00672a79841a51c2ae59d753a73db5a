@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2018/305": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2023-12-05",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 1 po wyrazach „Bożego Narodzenia” dodaje się wyrazy „, z wyłączeniem niedzieli przypadającej na dzień 24 grudnia”,",
+     "status": "ok",
+     "target": "art. 7 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2023-12-05",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7"
+    },
+    {
+     "effective": "2023-12-05",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2,",
+     "status": "ok",
+     "target": "art. 8 ust. 2"
+    },
+    {
+     "effective": "2023-12-05",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 8"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/2626",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

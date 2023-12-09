@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "jednostka dodana w t.j. DU/2023/1550 (part_PIERWSZA-book_PIERWSZA-titl_VI-bran_I-chpt_1-arti_125-para_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 125"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "jednostka dodana w t.j. DU/2023/1550 (part_PIERWSZA-book_PIERWSZA-titl_VI-bran_I-chpt_1-arti_125-para_6)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 125"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 131'], treść: ['art. 131[2]']; numeracja poza porządkiem",
+     "ref": "jednostka dodana w t.j. DU/2023/1550 (part_PIERWSZA-book_PIERWSZA-titl_VI-bran_I-chpt_2-arti_131_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2023/1550",
+ "kind": "future",
+ "parser": "0.2.0"
+}

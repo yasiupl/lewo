@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2023-12-31",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 5 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "po wyrazach „odbiorców energii elektrycznej w 2023 roku” dodaje się wyrazy „oraz w 2024 roku”;",
+     "status": "ok",
+     "target": "art. 80 § 2a pkt 1"
+    },
+    {
+     "effective": "2023-12-31",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 5 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "po wyrazach „odbiorców paliw gazowych w 2023 r.” dodaje się wyrazy „oraz w 2024 r.”.",
+     "status": "ok",
+     "target": "art. 80 § 2a pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 3,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2023-12-31",
+     "kind": "insert_text",
+     "message": "wstawiono 2×",
+     "ref": "Art. 6 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "po wyrazach „odbiorców energii elektrycznej w 2023 roku” dodaje się wyrazy „oraz w 2024 roku”,",
+     "status": "fuzzy",
+     "target": "art. 26 ust. 7e"
+    },
+    {
+     "effective": "2023-12-31",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 6 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "po wyrazach „odbiorców paliw gazowych w 2023 r.” dodaje się wyrazy „oraz w 2024 r.”;",
+     "status": "ok",
+     "target": "art. 26 ust. 7e"
+    },
+    {
+     "effective": "2023-12-31",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 6 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "po wyrazach „odbiorców energii elektrycznej w 2023 roku” dodaje się wyrazy „oraz w 2024 roku”,",
+     "status": "ok",
+     "target": "art. 52jc"
+    },
+    {
+     "effective": "2023-12-31",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 6 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "po wyrazach „odbiorców paliw gazowych w 2023 r.” dodaje się wyrazy „oraz w 2024 r.”.",
+     "status": "ok",
+     "target": "art. 52jc"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2023-12-31",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 297 w § 1 w pkt 12 po wyrazach „w 2023 roku” dodaje się wyrazy „oraz w 2024 roku”.",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/2760",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

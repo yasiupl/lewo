@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2024/1863",
+     "failed": [
+      "Art. 12: replace_unit art. 73 pkt 10"
+     ],
+     "ok": 0,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 po ust. 1f dodaje się ust. 1g w brzmieniu:",
+     "status": "skip",
+     "target": "art. 17"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1723",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

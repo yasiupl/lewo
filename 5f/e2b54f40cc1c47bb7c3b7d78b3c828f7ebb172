@@ -1,0 +1,59 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "nested": [
+    {
+     "applied": true,
+     "ops": 7,
+     "refs": [
+      "Art. 1"
+     ],
+     "target": "ustawie z dnia 29 października 2021 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (Dz. U. poz. 2105, z późn. zm.)"
+    }
+   ],
+   "ops": 0,
+   "source": "html",
+   "unparsed": [],
+   "warning": null
+  },
+  "DU/1992/86": {
+   "nested": [
+    {
+     "applied": true,
+     "ops": 7,
+     "refs": [
+      "Art. 1"
+     ],
+     "target": "ustawie z dnia 29 października 2021 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (Dz. U. poz. 2105, z późn. zm.)"
+    }
+   ],
+   "ops": 0,
+   "source": "html",
+   "unparsed": [],
+   "warning": null
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 12 w ust. 1 w pkt 7 w lit. e wyrazy „19-22” zastępuje się wyrazami „19-21”.",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 7 lit. e"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1414",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,405 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 30,
+   "ops": 30,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1705",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1723",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5a",
+     "ref": "Art. 4 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 w ust. 2b po pkt 5 dodaje się pkt 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3 ust. 2b"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9 ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 6"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 4 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 105 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 105"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 22 w ust. 1m wyrazy „odkupienia (umorzenia)” zastępuje się wyrazami „umorzenia, odkupienia, wykupienia albo unicestwienia w inny sposób”;",
+     "status": "ok",
+     "target": "art. 22 ust. 1m"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23 w ust. 1 pkt 38 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 38"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 24",
+     "ref": "Art. 4 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 24 dodaje się ust. 24 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 1 pkt 2"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 4 pkt 10 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30a ust. 1"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 1 pkt 5"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 10 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2a wyrazy „ust. 1 pkt 2, 4 lub 5” zastępuje się wyrazami „ust. 1 pkt 2, 2a, 4 lub 5”,",
+     "status": "ok",
+     "target": "art. 30a ust. 2a"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 10 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3,",
+     "status": "ok",
+     "target": "art. 30a ust. 3"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 4"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 10 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5,",
+     "status": "ok",
+     "target": "art. 30a ust. 5"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 10 lit. f",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 6 wyrazy „pkt 1-4 oraz pkt 6, 8 i 9” zastępuje się wyrazami „pkt 1, 2, 3-5, 6, 8 i 9”;",
+     "status": "ok",
+     "target": "art. 30a ust. 6"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30b ust. 1"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_punct",
+     "message": "dodano „,” na końcu",
+     "ref": "Art. 4 pkt 11 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 6 na końcu dodaje się przecinek i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30b ust. 2 pkt 6"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 4 pkt 11 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 2 w pkt 6 na końcu dodaje się przecinek i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30b ust. 2"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30b ust. 4"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11 lit. d",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30b ust. 6"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 11 lit. e",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30b ust. 7"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7a",
+     "ref": "Art. 4 pkt 11 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7 dodaje się ust. 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 30b"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 12 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4d w zdaniu pierwszym wyrazy „art. 30a ust. 1 pkt 2 i 5” zastępuje się wyrazami „art. 30a ust. 1 pkt 2, 2a i 5”,",
+     "status": "ok",
+     "target": "art. 41 ust. 4d"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 12 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 10 w zdaniu pierwszym wyrazy „art. 30a ust. 1 pkt 2 i 5” zastępuje się wyrazami „art. 30a ust. 1 pkt 2, 2a i 5”,",
+     "status": "ok",
+     "target": "art. 41 ust. 10"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 12 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 24 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 41 ust. 24"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 24a, ust. 24b, ust. 24c",
+     "ref": "Art. 4 pkt 12 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 24 dodaje się ust. 24a-24c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 12 lit. e",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w ust. 27 i 28 wyrazy „ust. 15 i 21” zastępuje się wyrazami „ust. 15, 21 i 24a”;",
+     "status": "ok",
+     "target": "art. 41 ust. 27"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 12 lit. e",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w ust. 27 i 28 wyrazy „ust. 15 i 21” zastępuje się wyrazami „ust. 15, 21 i 24a”;",
+     "status": "ok",
+     "target": "art. 41 ust. 28"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 13",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 42 w ust. 8 wyrazy „art. 30a ust. 1 pkt 2, 4 lub 5” zastępuje się wyrazami „art. 30a ust. 1 pkt 2, 2a, 4 lub 5”;",
+     "status": "ok",
+     "target": "art. 42 ust. 8"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 14",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 45 w ust. 3c wyrazy „art. 30a ust. 1 pkt 2, 4 lub 5” zastępuje się wyrazami „art. 30a ust. 1 pkt 2, 2a, 4 lub 5”;",
+     "status": "ok",
+     "target": "art. 45 ust. 3c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1705",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1723",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 5 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1aa otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 1aa"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1ad dodaje się ust. 1ae-1ag w brzmieniu:",
+     "status": "skip",
+     "target": "art. 26"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 2 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 wyrazy „ust. 1, 1c, 1d, 1m, 2c i 2e” zastępuje się wyrazami „ust. 1, 1af, 1c, 1d, 1m, 2c i 2e”,",
+     "status": "skip",
+     "target": "art. 26 ust. 7"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 2 lit. d",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w ust. 7j i 10 wyrazy „ust. 7a i 7g” zastępuje się wyrazami „ust. 1ae, 7a i 7g”;",
+     "status": "skip",
+     "target": "art. 26 ust. 7j"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "nowe wyrazy już w tekście (zmiana już zastosowana)",
+     "ref": "Art. 5 pkt 2 lit. d",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w ust. 7j i 10 wyrazy „ust. 7a i 7g” zastępuje się wyrazami „ust. 1ae, 7a i 7g”;",
+     "status": "skip",
+     "target": "art. 26 ust. 10"
+    }
+   ],
+   "skip": 4,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1059",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

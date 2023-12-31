@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2015/1916": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1 ust. 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1 ust. 1a"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 12l, art. 12m, art. 12n",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 3a dodaje się rozdział 3b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 18a, art. 18b, art. 18c",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "po rozdziale 4 dodaje się rozdział 4a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1718",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

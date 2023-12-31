@@ -1,0 +1,93 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2023/2760",
+     "failed": [
+      "Art. 14 pkt 1 lit. a: insert_text art. 833 § 6",
+      "Art. 14 pkt 1 lit. b: insert_text art. 833 § 6",
+      "Art. 14 pkt 2 lit. a: insert_text art. 10 § 4",
+      "Art. 14 pkt 2 lit. b: insert_text art. 10 § 4"
+     ],
+     "ok": 0,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10 § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 § 4"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 34 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 80 w § 2a w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 80 § 2a pkt 2"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 34 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 80 w § 2a w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 80 § 2a"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/2760",
+     "failed": [
+      "Art. 14 pkt 1 lit. a: insert_text art. 833 § 6",
+      "Art. 14 pkt 1 lit. b: insert_text art. 833 § 6",
+      "Art. 14 pkt 2 lit. a: insert_text art. 10 § 4",
+      "Art. 14 pkt 2 lit. b: insert_text art. 10 § 4"
+     ],
+     "ok": 0,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8e",
+     "ref": "Art. 36",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 8d dodaje się pkt 8e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1429",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,207 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "patched_by": [
+    {
+     "eli": "DU/2024/852",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2024/1721",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2025/1203",
+     "failed": [],
+     "ok": 60,
+     "ops": 60
+    }
+   ],
+   "results": [
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42b"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42b ust. 2 pkt 1"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4 lit. b tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 wyrazy „adres zamieszkania” zastępuje się wyrazami „adres do doręczeń”,",
+     "status": "ok",
+     "target": "art. 42b ust. 2 pkt 2"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 1 pkt 4 lit. b tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42b ust. 2"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 4 lit. b tiret czwarte",
+     "rule": "uchylenie",
+     "source_text": "w pkt 3 uchyla się lit. b,",
+     "status": "ok",
+     "target": "art. 42b ust. 2 pkt 3 lit. b"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 1 pkt 4 lit. b tiret piąte",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42b ust. 2"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 9;",
+     "status": "ok",
+     "target": "art. 42b ust. 9"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42g ust. 1"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4, ust. 5",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4 i 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42g"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2024/852",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2024/1721",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2025/1203",
+     "failed": [],
+     "ok": 60,
+     "ops": 60
+    }
+   ],
+   "results": [
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a, ust. 6b",
+     "ref": "Art. 7 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a i 6b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35a"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35a ust. 7"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7a",
+     "ref": "Art. 7 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7 dodaje się ust. 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35a"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a",
+     "ref": "Art. 7 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4 dodaje się ust. 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35e"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35e ust. 9"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1598",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

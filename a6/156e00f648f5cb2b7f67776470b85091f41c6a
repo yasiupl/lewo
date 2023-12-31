@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b, ust. 3c, ust. 3d",
+     "ref": "Art. 1 pkt 35 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a-3d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 41 lit. f",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 37 ust. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1938",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

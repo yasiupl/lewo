@@ -1,0 +1,110 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "patched_by": [
+    {
+     "eli": "DU/2024/1863",
+     "failed": [
+      "Art. 12: replace_unit art. 73 pkt 10"
+     ],
+     "ok": 0,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 2 wyrazy „z zastrzeżeniem ust. 3 pkt 13” zastępuje się wyrazami „z zastrzeżeniem ust. 3 pkt 13 i ust. 9”,",
+     "status": "ok",
+     "target": "art. 14 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 13 po wyrazach „budżetu państwa” dodaje się wyrazy „, z zastrzeżeniem ust. 9”,",
+     "status": "ok",
+     "target": "art. 14 ust. 3 pkt 13"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9",
+     "ref": "Art. 2 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 9 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14"
+    },
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 42a",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 po ust. 42 dodaje się ust. 42a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "ops": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 70zc ust. 2",
+     "reason": "brak formuły dla: 'dodaje się pkt la brzmieniu: \\x000\\x00, \\x001\\x00, @cw[lit] – w pkt 5 kropkę zastępuje się średnikiem'",
+     "ref": "Art. 14 pkt 28 lit. a tiret pierwsze",
+     "text": "po pkt 1 dodaje się pkt la brzmieniu: „la) statut lub umowę alternatywnej spółki inwestycyjnej, którą wnioskodawca zamierza zarządzać;”, „6) informację o inwestorach alternatywnej spółki inwestycyjnej, wartości wniesionych przez nich wkładów, pochodzeniu środków na wniesienie wkładów, a także przeprowadzeniu weryfikacji tych osób jako klientów profesjonalnych.”, @cw[lit] – w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:"
+    },
+    {
+     "context": "art. 34b",
+     "reason": "brak formuły dla: 'i drugie otrzymują brzmienie:'",
+     "ref": "Art. 16 pkt 15 lit. b",
+     "text": "w ust. 3 zdanie pierwsze i drugie otrzymują brzmienie:"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w lit. I średnik zastępuje się przecinkiem'",
+     "ref": "Art. 17 pkt 70",
+     "text": "w art. 148 w ust. 1 w pkt 2 w lit. I średnik zastępuje się przecinkiem i dodaje się lit. m i n w brzmieniu:"
+    },
+    {
+     "context": "art. 35",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 \\x001\\x00'",
+     "ref": "Art. 24 pkt 4 lit. c",
+     "text": "w ust. 3 w zdaniu drugim wyrazy „ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2021 r. poz. 217, 2105 i 2106 oraz z 2022 r. poz. 1488), zwanej dalej „ustawą o rachunkowości” „zastępuje się wyrazami „ustawy o rachunkowości”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: ': \\x000\\x00 zastępuje się wyrazami \\x001\\x00'",
+     "ref": "Art. 40 pkt 1",
+     "text": "w art. 9 w pkt 5, w art. 7aa: „1) w ust. 1 wyrazy „z firmą inwestycyjną uprawnioną do prowadzenia rachunków papierów wartościowych albo z bankiem powierniczym” zastępuje się wyrazami „z firmą inwestycyjną, bankiem państwowym prowadzącym działalność maklerską albo bankiem, o którym mowa w art. 70 ust. 2, uprawnionymi do prowadzenia rachunków papierów wartościowych, albo z bankiem powierniczym”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00;”'",
+     "ref": "Art. 40 pkt 4",
+     "text": "w ust. 6 wyrazy „Firma inwestycyjna i bank powierniczy” zastępuje się wyrazami „Firma inwestycyjna, bank państwowy prowadzący działalność maklerską, bank, o którym mowa w art. 70 ust. 2, i bank powierniczy”;”;"
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  }
+ },
+ "eli": "DU/2023/1723",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

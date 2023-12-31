@@ -1,0 +1,40 @@
+{
+ "acts": {
+  "DU/2016/177": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/2760",
+     "failed": [
+      "Art. 14 pkt 1 lit. a: insert_text art. 833 § 6",
+      "Art. 14 pkt 1 lit. b: insert_text art. 833 § 6",
+      "Art. 14 pkt 2 lit. a: insert_text art. 10 § 4",
+      "Art. 14 pkt 2 lit. b: insert_text art. 10 § 4"
+     ],
+     "ok": 0,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2024-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 7, § 8",
+     "ref": "Art. 53",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 127 dodaje się § 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 127"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1429",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

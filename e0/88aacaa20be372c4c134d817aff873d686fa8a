@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2024-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26 w ust. 1 w pkt 2c wyraz „500” zastępuje się wyrazem „840”.",
+     "status": "ok",
+     "target": "art. 26 ust. 1 pkt 2c"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1667",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

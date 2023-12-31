@@ -1,0 +1,33 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2023/2505 (bran_I-chpt_1-arti_10-para_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 10 § 4"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "jednostka dodana w t.j. DU/2023/2505 (bran_II-chpt_4-arti_80-para_2a-pint_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 80 § 2a"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2023/2505",
+ "kind": "future",
+ "parser": "0.2.0"
+}

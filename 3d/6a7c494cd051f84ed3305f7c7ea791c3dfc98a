@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 4,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "2024-02-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 76 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 76"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "art. 76a już istniały – nadpisano",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 76 dodaje się art. 76a w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 214 w § 2 po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 214 § 2"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 299a dodaje się art. 299b w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 300 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 300 § 1"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 360 w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 360 § 1 pkt 2"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a-3c w brzmieniu:",
+     "status": "skip",
+     "target": "art. 607l"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 607l § 4"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 618 w § 1 po pkt 12 dodaje się pkt 12a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 618 § 1"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 618i dodaje się art. 618ia w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 5,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/818",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

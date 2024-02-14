@@ -1,0 +1,167 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 6,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2024-02-15",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 zdanie drugie otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 216[1] § 1"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 216[1]"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 216[2]; numeracja poza porządkiem",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 216[1] dodaje się art. 216[2] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 572 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 572"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 2 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 576 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 576"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "dodano art. 583[1]; numeracja poza porządkiem",
+     "ref": "Art. 2 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 583 dodaje się art. 583[1] w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 585[1] § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 585[1] § 1"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4, § 5, § 6, § 7",
+     "ref": "Art. 2 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 600 dodaje się § 3-7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 600"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1964/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2024-02-15",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 183 § 1"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1[1]-1[4] w brzmieniu:",
+     "status": "skip",
+     "target": "art. 183"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2024-02-15",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w § 1 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 § 1 pkt 3"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w § 1 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 21 § 1"
+    },
+    {
+     "effective": "2024-02-15",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 51 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 51"
+    }
+   ],
+   "skip": 2,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1606",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

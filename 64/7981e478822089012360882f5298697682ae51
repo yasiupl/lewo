@@ -1,0 +1,81 @@
+{
+ "acts": {
+  "DU/1964/59": {
+   "conflict": 6,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 8,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2023/2809 (titl_II-bran_IA-chpt_II-schp_2-arti_99)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 99"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nowe brzmienie zawiera 3 jednostek, oczekiwano 1",
+     "ref": "brzmienie odroczone w t.j. DU/2023/2809 (titl_II-bran_IA-chpt_II-schp_2-arti_99_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 99"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nowe brzmienie zawiera 5 jednostek, oczekiwano 1",
+     "ref": "brzmienie odroczone w t.j. DU/2023/2809 (titl_II-bran_IA-chpt_II-schp_2-arti_99_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 99"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2023/2809 (titl_III-bran_III-arti_183-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 183 § 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "jednostka dodana w t.j. DU/2023/2809 (titl_III-bran_III-arti_183-para_1_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 183"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "jednostka dodana w t.j. DU/2023/2809 (titl_III-bran_III-arti_183-para_1_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 183"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "jednostka dodana w t.j. DU/2023/2809 (titl_III-bran_III-arti_183-para_1_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 183"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "brak treści dodawanych jednostek (nie rozpoznano cytatu)",
+     "ref": "jednostka dodana w t.j. DU/2023/2809 (titl_III-bran_III-arti_183-para_1_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 183"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2023/2809",
+ "kind": "future",
+ "parser": "0.2.0"
+}

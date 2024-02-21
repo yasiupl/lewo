@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2024-02-22",
+     "kind": "insert_unit",
+     "message": "dodano art. 52zo, art. 52zp, art. 52zq, art. 52zr",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 52zn dodaje się art. 52zo-52zr w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2024-02-22",
+     "kind": "insert_unit",
+     "message": "dodano art. 38wc, art. 38wd",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38wb dodaje się art. 38wc i art. 38wd w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2024-02-22",
+     "kind": "insert_unit",
+     "message": "dodano art. 38xb",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38xa dodaje się art. 38xb w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje sią art. 38ya w brzmieniu: Art. 4. 1. Przepisy art. 52zo-52zq ustawy zmienianej w art. 2 oraz przepisy art. 38wc, art. 38wd, art. 38xb i art. 38ya ustawy zmienianej w art. 3 stosuje się do dochodów (przychodów) uzyskanych od dnia 1 stycznia 2024 r. 2. Przepis art. 52zr ustawy zmienianej w art. 2 ma zastosowanie do oświadczeń o posiadaniu na terytorium Rzeczypospolitej Polskiej centrum interesów osobistych lub gospodarczych (ośrodka interesów życiowych) złożonych od dnia 1 stycznia 2024 r'",
+     "ref": "Art. 3 pkt 3",
+     "text": "po art. 38y dodaje sią art. 38ya w brzmieniu: Art. 4. 1. Przepisy art. 52zo-52zq ustawy zmienianej w art. 2 oraz przepisy art. 38wc, art. 38wd, art. 38xb i art. 38ya ustawy zmienianej w art. 3 stosuje się do dochodów (przychodów) uzyskanych od dnia 1 stycznia 2024 r. 2. Przepis art. 52zr ustawy zmienianej w art. 2 ma zastosowanie do oświadczeń o posiadaniu na terytorium Rzeczypospolitej Polskiej centrum interesów osobistych lub gospodarczych (ośrodka interesów życiowych) złożonych od dnia 1 stycznia 2024 r."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2024/232",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

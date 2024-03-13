@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "dodano art. 44b; numeracja poza porządkiem",
+     "ref": "jednostka dodana w t.j. DU/2024/17 (part_OGÓLNA-chpt_Va-arti_44b)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "jednostka dodana w t.j. DU/2024/17 (part_SZCZEGÓLNA-chpt_XXI-arti_178-para_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 178"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano § 5",
+     "ref": "jednostka dodana w t.j. DU/2024/17 (part_SZCZEGÓLNA-chpt_XXI-arti_178a-para_5)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 178a"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2024/17",
+ "kind": "future",
+ "parser": "0.2.0"
+}

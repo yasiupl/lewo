@@ -1,0 +1,257 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 10,
+   "fuzzy": 1,
+   "ok": 3,
+   "ops": 14,
+   "results": [
+    {
+     "effective": "2024-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 11 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 11 § 1"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "dodano art. 11a, art. 11b, art. 11c; numeracja poza porządkiem",
+     "ref": "Art. 10 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 11 dodaje się art. 11a-11c w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 12a (szukano: art. 12a § 1)",
+     "ref": "Art. 10 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12a § 1 i 2 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 12a § 1"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 12a (szukano: art. 12a § 2)",
+     "ref": "Art. 10 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12a § 1 i 2 otrzymują brzmienie:",
+     "status": "conflict",
+     "target": "art. 12a § 2"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 44 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 44 § 1"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 49 § 2",
+     "ref": "Art. 10 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 49 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 49"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 1 (szukano: art. 51 § 1)",
+     "ref": "Art. 10 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 51 § 1"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 51 § 1",
+     "ref": "Art. 10 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 51"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 7 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 187 § 1"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 187 § 1a",
+     "ref": "Art. 10 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1a dodaje się § 1b w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 187"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 195a (szukano: art. 195a § 2)",
+     "ref": "Art. 10 pkt 8",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 195a § 2 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 195a § 2"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 206 § 1",
+     "ref": "Art. 10 pkt 9 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a i 1b w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 206"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "replace_unit",
+     "message": "brak jednostki § 3 (szukano: art. 206 § 3)",
+     "ref": "Art. 10 pkt 9 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 206 § 3"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 206 § 3",
+     "ref": "Art. 10 pkt 9 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 206"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2024-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 34 § 3"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 4-6 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 34"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 133 dodaje się art. 133a w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 294 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 294 § 1"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 16",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 402 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 402"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 404 po § 2 dodaje się § 2a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 404"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 18",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się art. 404b i art. 404c w brzmieniu:",
+     "status": "skip",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 19",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 439 w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 439 § 1 pkt 2"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 3 pkt 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 448 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 448"
+    }
+   ],
+   "skip": 6,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1860",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

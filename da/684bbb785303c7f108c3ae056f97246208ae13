@@ -1,0 +1,105 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 2,
+   "ok": 0,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2023/403",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1860",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "art. 44b już istniały – nadpisano",
+     "ref": "Art. 1 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 44a dodaje się art. 44b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "§ 3 już istniały – nadpisano",
+     "ref": "Art. 1 pkt 67 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 3 w brzmieniu:",
+     "status": "fuzzy",
+     "target": "art. 178"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 1 pkt 68 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 5 w brzmieniu:",
+     "status": "skip",
+     "target": "art. 178a"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  },
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2023/403",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1860",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2024-03-14",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 9 pkt 11",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 291 w § 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 291 § 2 pkt 2"
+    },
+    {
+     "effective": "2024-03-14",
+     "kind": "insert_unit",
+     "message": "jednostki już są w tekście (zmiana już zastosowana)",
+     "ref": "Art. 9 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 295 po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "skip",
+     "target": "art. 295"
+    }
+   ],
+   "skip": 1,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2600",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

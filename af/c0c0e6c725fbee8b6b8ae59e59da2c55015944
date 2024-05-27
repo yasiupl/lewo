@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/2011/112": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2024-05-28",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 3 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2a zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 383 § 2a"
+    },
+    {
+     "effective": "2024-05-28",
+     "kind": "insert_unit",
+     "message": "dodano § 2b",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2a dodaje się § 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 383"
+    },
+    {
+     "effective": "2024-05-28",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 2a zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 492 § 2a"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 492",
+     "reason": "brak formuły dla: 'dodaje się § 2b w brzmieniu: Art. 4. 1. Osoba wyznaczona przez Prezesa Rady Ministrów do pełnienia funkcji wójta (burmistrza, prezydenta miasta) przed dniem wejścia w życie niniejszej ustawy, pełni tę funkcję do czasu objęcia obowiązków przez nowo wybranego wójta (burmistrza, prezydenta miasta). 2. Do osób, o których mowa w art. 4 ust. 3 ustawy zmienianej w art. 2, wyznaczonych lub powołanych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy art. 4 ust. 3 i 4 ustawy zmienianej w art. 2'",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "text": "po § 2a dodaje się § 2b w brzmieniu: Art. 4. 1. Osoba wyznaczona przez Prezesa Rady Ministrów do pełnienia funkcji wójta (burmistrza, prezydenta miasta) przed dniem wejścia w życie niniejszej ustawy, pełni tę funkcję do czasu objęcia obowiązków przez nowo wybranego wójta (burmistrza, prezydenta miasta). 2. Do osób, o których mowa w art. 4 ust. 3 ustawy zmienianej w art. 2, wyznaczonych lub powołanych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy art. 4 ust. 3 i 4 ustawy zmienianej w art. 2."
+    }
+   ]
+  }
+ },
+ "eli": "DU/2024/721",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

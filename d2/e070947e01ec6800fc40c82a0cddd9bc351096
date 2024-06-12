@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2024-06-13",
+     "kind": "insert_text",
+     "message": "nie znaleziono kotwicy „ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na rynku gazu (Dz. U. poz. 2687 oraz z 2023 r. poz. 295, 556, 1234 i 1785)”",
+     "ref": "Art. 9 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 10 w § 4 po wyrazach „ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na rynku gazu (Dz. U. poz. 2687 oraz z 2023 r. poz. 295, 556, 1234 i 1785)” dodaje się wyrazy „, bon energetyczny, o którym mowa w ustawie z dnia 23 maja 2024 r. o bonie energetycznym oraz o zmianie niektórych ustaw w celu ograniczen",
+     "status": "conflict",
+     "target": "art. 10 § 4"
+    },
+    {
+     "effective": "2024-06-13",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 9 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 80 w § 2a w pkt 1 po wyrazach „w ustawie z dnia 7 października 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców energii elektrycznej w 2023 roku oraz w 2024 roku w związku z sytuacją na rynku energii elektrycznej,” dodaje się wyrazy „bonu energetycznego, o którym mowa w ustawie z dnia 23 maja 2024 r. o bonie energetycznym oraz o zmianie niektórych ustaw w celu ograniczenia ",
+     "status": "ok",
+     "target": "art. 80 § 2a pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 0,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2024-06-13",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „refundacji kwoty odpowiadającej podatkowi VAT, o której mowa w art. 18 ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na rynku gazu (Dz. U. poz. 2687 oraz z 2023 r. poz. 295, 556, 1234, 1785 i 2760)” w art. 26 ust. 7e (zdanie drugim)",
+     "ref": "Art. 10 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26 w ust. 7e w zdaniu drugim wyrazy „refundacji kwoty odpowiadającej podatkowi VAT, o której mowa w art. 18 ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na rynku gazu (Dz. U. poz. 2687 oraz z 2023 r. poz. 295, 556, 1234, 1785 i 2760)” zastępuje się wyrazami „refundacji kwoty odpowiadającej podatkowi",
+     "status": "conflict",
+     "target": "art. 26 ust. 7e"
+    },
+    {
+     "effective": "2024-06-13",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „oraz refundację kwoty odpowiadającej podatkowi VAT, o której mowa w ustawie z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na rynku gazu (Dz. U. z 2023 r. poz. 295, 556, 1234, 1785 i 2760)” w art. 52jc",
+     "ref": "Art. 10 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 52jc wyrazy „oraz refundację kwoty odpowiadającej podatkowi VAT, o której mowa w ustawie z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na rynku gazu (Dz. U. z 2023 r. poz. 295, 556, 1234, 1785 i 2760)” zastępuje się wyrazami „refundację kwoty odpowiadającej podatkowi VAT, o której mowa w ustawie z dnia 15 g",
+     "status": "conflict",
+     "target": "art. 52jc"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/859",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

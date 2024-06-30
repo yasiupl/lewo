@@ -1,0 +1,137 @@
+{
+ "acts": {
+  "DU/2016/2259": {
+   "conflict": 0,
+   "fuzzy": 4,
+   "ok": 5,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 42 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 4"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 42 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 6"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 42 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 30 w ust. 2 wyraz „wynagrodzenia” zastępuje się wyrazem „diet”;",
+     "status": "ok",
+     "target": "art. 30 ust. 2"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 42 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33a w ust. 2 i w art. 33c w ust. 1 w pkt 1 i 2 oraz w ust. 2, w różnym przypadku, wyrazy „Prezes Rady Ministrów” zastępuje się użytymi w odpowiednim przypadku wyrazami „minister właściwy do spraw aktywów państwowych”;",
+     "status": "fuzzy",
+     "target": "art. 33a ust. 2"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 42 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33a w ust. 2 i w art. 33c w ust. 1 w pkt 1 i 2 oraz w ust. 2, w różnym przypadku, wyrazy „Prezes Rady Ministrów” zastępuje się użytymi w odpowiednim przypadku wyrazami „minister właściwy do spraw aktywów państwowych”;",
+     "status": "fuzzy",
+     "target": "art. 33c ust. 1 pkt 1"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 42 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33a w ust. 2 i w art. 33c w ust. 1 w pkt 1 i 2 oraz w ust. 2, w różnym przypadku, wyrazy „Prezes Rady Ministrów” zastępuje się użytymi w odpowiednim przypadku wyrazami „minister właściwy do spraw aktywów państwowych”;",
+     "status": "fuzzy",
+     "target": "art. 33c ust. 1 pkt 2"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 2× z odmianą (heurystyka końcówek)",
+     "ref": "Art. 42 pkt 3",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 33a w ust. 2 i w art. 33c w ust. 1 w pkt 1 i 2 oraz w ust. 2, w różnym przypadku, wyrazy „Prezes Rady Ministrów” zastępuje się użytymi w odpowiednim przypadku wyrazami „minister właściwy do spraw aktywów państwowych”;",
+     "status": "fuzzy",
+     "target": "art. 33c ust. 2"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 42 pkt 4 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3,",
+     "status": "ok",
+     "target": "art. 33a ust. 3"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 42 pkt 4 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 wyrazy „Kancelaria Prezesa Rady Ministrów” zastępuje się wyrazami „urząd obsługujący ministra właściwego do spraw aktywów państwowych”.",
+     "status": "ok",
+     "target": "art. 33a ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2022/655": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 54",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 651 w ust. 9 w pkt 1 i w pkt 2 w lit. b wyrazy „Prezesa Rady Ministrów” zastępuje się wyrazami „ministra właściwego do spraw wewnętrznych”.",
+     "status": "ok",
+     "target": "art. 651 ust. 9 pkt 1"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 54",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 651 w ust. 9 w pkt 1 i w pkt 2 w lit. b wyrazy „Prezesa Rady Ministrów” zastępuje się wyrazami „ministra właściwego do spraw wewnętrznych”.",
+     "status": "ok",
+     "target": "art. 651 ust. 9 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/834",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

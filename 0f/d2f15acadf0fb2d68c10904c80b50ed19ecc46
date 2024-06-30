@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2024-07-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6a",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 86a w § 1 po pkt 6 dodaje się pkt 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 86a § 1"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 86da",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 86d dodaje się art. 86da w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 291a § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 291a § 3"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 293 w § 2 pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 293 § 2 pkt 7"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 295b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 295b"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 296 w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 296 § 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2024-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 80ca, art. 80cb",
+     "ref": "Art. 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 80c dodaje się art. 80ca i art. 80cb w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 88 ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 88 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/879",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 6,
+   "patched_by": [
+    {
+     "eli": "DU/2024/1863",
+     "failed": [
+      "Art. 12: replace_unit art. 73 pkt 10"
+     ],
+     "ok": 0,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2024-07-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4a, ust. 4b, ust. 4c, ust. 4d, ust. 4e",
+     "ref": "Art. 20 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 93 po ust. 4 dodaje się ust. 4a-4e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 93"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 20 pkt 2 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia po wyrazach „o których mowa w” dodaje się wyrazy „art. 93 ust. 4a,”,",
+     "status": "ok",
+     "target": "art. 97a ust. 13"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "insert_text",
+     "message": "nie znaleziono kotwicy „o których mowa odpowiednio w”",
+     "ref": "Art. 20 pkt 2 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 po wyrazach „o których mowa odpowiednio w” dodaje się wyrazy „art. 93 ust. 4c,”,",
+     "status": "conflict",
+     "target": "art. 97a ust. 13 pkt 2"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 20 pkt 2 lit. a tiret trzecie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w części wspólnej po wyrazach „o których mowa odpowiednio w” dodaje się wyrazy „art. 93 ust. 4c,”,",
+     "status": "ok",
+     "target": "art. 97a ust. 13"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 14 i 15 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 97a ust. 14"
+    },
+    {
+     "effective": "2024-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 20 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 14 i 15 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 97a ust. 15"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1723",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

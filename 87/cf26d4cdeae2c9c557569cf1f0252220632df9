@@ -1,0 +1,49 @@
+{
+ "acts": {
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2024/930 (chpt_5-arti_34-pass_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 34 ust. 1"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "jednostka dodana w t.j. DU/2024/930 (chpt_5-arti_34-pass_1a)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 34"
+    },
+    {
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "jednostka dodana w t.j. DU/2024/930 (chpt_5-arti_34-pass_1b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 34"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2024/930 (chpt_5-arti_34-pass_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 34 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2024/930",
+ "kind": "future",
+ "parser": "0.2.0"
+}

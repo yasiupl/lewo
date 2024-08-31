@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2024-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8a",
+     "ref": "Art. 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 165 po ust. 8 dodaje się ust. 8a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 165"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/854",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

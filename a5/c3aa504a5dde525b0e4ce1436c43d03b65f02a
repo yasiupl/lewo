@@ -1,0 +1,91 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2024-10-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 58 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "skreśla się wyrazy „rodzinny kapitał opiekuńczy, o którym mowa w ustawie z dnia 17 listopada 2021 r. o rodzinnym kapitale opiekuńczym (Dz. U. z 2023 r. poz. 883), dofinansowanie obniżenia opłaty rodzica za pobyt dziecka w żłobku, klubie dziecięcym lub u dziennego opiekuna, o którym mowa w art. 64c ust. 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2023 r. poz. 20",
+     "status": "fuzzy",
+     "target": "art. 10 § 4"
+    },
+    {
+     "effective": "2024-10-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 58 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "skreśla się wyrazy „rodzinnego kapitału opiekuńczego, o którym mowa w ustawie z dnia 17 listopada 2021 r. o rodzinnym kapitale opiekuńczym, dofinansowania obniżenia opłaty rodzica za pobyt dziecka w żłobku, klubie dziecięcym lub u dziennego opiekuna, o którym mowa w art. 64c ust. 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3,”,",
+     "status": "ok",
+     "target": "art. 80 § 2a pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "art. 10 § 4",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka - \\x002\\x00 (Dz. U. poz. 858)”'",
+     "ref": "Art. 58 pkt 1 lit. b",
+     "text": "wyrazy „oraz świadczenie wspierające, o którym mowa w ustawie z dnia 7 lipca 2023 r. o świadczeniu wspierającym (Dz. U. poz. 1429)” zastępuje się wyrazami „, świadczenie wspierające, o którym mowa w ustawie z dnia 7 lipca 2023 r. o świadczeniu wspierającym (Dz. U. poz. 1429 i 2760) oraz świadczenia „aktywny rodzic”, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka - „Aktywny rodzic” (Dz. U. poz. 858)”;"
+    },
+    {
+     "context": "art. 80 § 2a pkt 1",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00 zastępuje się wyrazami \\x001\\x00, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka - \\x002\\x00 „'",
+     "ref": "Art. 58 pkt 2 lit. b",
+     "text": "wyrazy „a także refundacji podatku VAT, o której mowa w art. 18 ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na rynku gazu” zastępuje się wyrazami „refundacji podatku VAT, o której mowa w art. 18 ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na rynku gazu, a także świadczeń „aktywny rodzic”, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka - „Aktywny rodzic” „."
+    }
+   ]
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2024-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 59 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 8c i 8d;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 8c"
+    },
+    {
+     "effective": "2024-10-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 59 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 8c i 8d;",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 8d"
+    },
+    {
+     "effective": "2024-10-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8f",
+     "ref": "Art. 59 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 8e dodaje się pkt 8f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/858",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

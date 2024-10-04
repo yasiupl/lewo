@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2024-10-05",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 8 w § 1 w pkt 19 skreśla się wyrazy „uczniów i”.",
+     "status": "ok",
+     "target": "art. 8 § 1 pkt 19"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2024-10-05",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5c",
+     "ref": "Art. 12 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5b dodaje się ust. 5c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 111"
+    },
+    {
+     "effective": "2024-10-05",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7b",
+     "ref": "Art. 12 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7a dodaje się ust. 7b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 111"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/1473",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

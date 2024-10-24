@@ -1,0 +1,61 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2024/1717",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2025/1659",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2024-10-25",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 54 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia skreśla się wyrazy „a także uznanego przez jednostkę samorządu terytorialnego zwrotu do budżetu państwa całej nienależnej kwoty części oświatowej subwencji ogólnej, o którym mowa w art. 37a ust. 2 pkt 1 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2022 r. poz. 2267 oraz z 2023 r. poz. 1586 i 2005),”,",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2024-10-25",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 54 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 14;",
+     "status": "ok",
+     "target": "art. 3a § 1 pkt 14"
+    },
+    {
+     "effective": "2024-10-25",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 54 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 1 skreśla się wyrazy „w oświadczeniu, o którym mowa w art. 37a ust. 2 pkt 1 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego,”.",
+     "status": "ok",
+     "target": "art. 3a § 2 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/1572",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

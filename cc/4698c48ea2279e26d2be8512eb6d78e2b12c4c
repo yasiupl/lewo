@@ -1,0 +1,25 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "results": [
+    {
+     "kind": "insert_unit",
+     "message": "polecenie: ['art. 477'], treść: ['pkt 4b']",
+     "ref": "jednostka dodana w t.j. DU/2024/1568 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_III-chpt_3-arti_477_8-para_2-pint_4b)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2024/1568",
+ "kind": "future",
+ "parser": "0.2.0"
+}

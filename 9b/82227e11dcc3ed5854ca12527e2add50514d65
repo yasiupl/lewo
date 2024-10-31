@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2024-11-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 1 w pkt 159 kropkę zastępuje się średnikiem i dodaje się pkt 160 w brzmieniu: „160) kwoty składek na ubezpieczenia społeczne zwolnione z obowiązku ich opłacenia zgodnie z art. 17a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, kwoty składek na Fundusz Pracy zwolnione z obowiązku ich opłacenia zgodnie z art. 104 ust. 1 pkt 3 lit. I ustawy z dnia 20 kwietn",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 159"
+    },
+    {
+     "effective": "2024-11-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 160",
+     "ref": "Art. 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 w pkt 159 kropkę zastępuje się średnikiem i dodaje się pkt 160 w brzmieniu: „160) kwoty składek na ubezpieczenia społeczne zwolnione z obowiązku ich opłacenia zgodnie z art. 17a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, kwoty składek na Fundusz Pracy zwolnione z obowiązku ich opłacenia zgodnie z art. 104 ust. 1 pkt 3 lit. I ustawy z dnia 20 kwietn",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2024-11-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 10 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2024-11-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1",
+     "ref": "Art. 6",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 52aa dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52aa"
+    },
+    {
+     "effective": "2024-11-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2",
+     "ref": "Art. 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 52aa dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52aa"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/863",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2002/1204": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2024/1513 (chpt_1-arti_2-pint_3)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 2 pkt 3"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2024/1513 (chpt_1-arti_2-pint_4)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 2 pkt 4"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2024/1513 (chpt_1-arti_3b)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 3b"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2024/1513 (chpt_3-arti_12-pass_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 12 ust. 1"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "brzmienie odroczone w t.j. DU/2024/1513 (chpt_5-arti_25)",
+     "rule": "brzmienie_odroczone",
+     "status": "ok",
+     "target": "art. 25"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2024/1513",
+ "kind": "future",
+ "parser": "0.2.0"
+}

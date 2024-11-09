@@ -1,0 +1,49 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 3,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 4,
+   "results": [
+    {
+     "kind": "replace_unit",
+     "message": "oznaczenie w nowym brzmieniu (pkt 2) ≠ cel (art. 479)",
+     "ref": "brzmienie odroczone w t.j. DU/2024/1568 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_IVd-arti_479_57-pint_2)",
+     "rule": "brzmienie_odroczone",
+     "status": "fuzzy",
+     "target": "art. 479"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479 (szukano: art. 479)",
+     "ref": "brzmienie odroczone w t.j. DU/2024/1568 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_IVd-arti_479_58-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 479"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479 (szukano: art. 479)",
+     "ref": "brzmienie odroczone w t.j. DU/2024/1568 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_IVd-arti_479_61-para_1)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 479"
+    },
+    {
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 479 (szukano: art. 479)",
+     "ref": "brzmienie odroczone w t.j. DU/2024/1568 (part_PIERWSZA-book_PIERWSZA-titl_VII-bran_IVd-arti_479_66_a)",
+     "rule": "brzmienie_odroczone",
+     "status": "conflict",
+     "target": "art. 479"
+    }
+   ],
+   "skip": 0,
+   "source": "tj-future"
+  }
+ },
+ "eli": "DU/2024/1568",
+ "kind": "future",
+ "parser": "0.2.0"
+}

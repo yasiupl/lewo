@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2024-11-12",
+     "kind": "insert_unit",
+     "message": "dodano art. 26he",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 26hd dodaje się art. 26he w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2024-11-12",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26i w ust. 1 we wprowadzeniu do wyliczenia wyrazy „art. 26h-26hd” zastępuje się wyrazami „art. 26h-26he”.",
+     "status": "ok",
+     "target": "art. 26i ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2024-11-12",
+     "kind": "insert_unit",
+     "message": "dodano art. 18eg",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 18ef dodaje się art. 18eg w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2024-11-12",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 18f w ust. 1 we wprowadzeniu do wyliczenia wyrazy „art. 18ea-18ef” zastępuje się wyrazami „art. 18ea-18eg”.",
+     "status": "ok",
+     "target": "art. 18f ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/1585",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

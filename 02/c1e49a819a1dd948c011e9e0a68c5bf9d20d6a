@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2024-12-12",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 297 w § 1 w pkt 12 wyrazy „w 2023 roku oraz w 2024 roku” zastępuje się wyrazami „w latach 2023-2025”.",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/1831",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

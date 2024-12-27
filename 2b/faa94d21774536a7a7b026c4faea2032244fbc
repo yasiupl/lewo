@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 20,
+     "refs": [
+      "Art. 6"
+     ],
+     "target": "ustawie z dnia 22 listopada 2018 r. o zmianie ustawy - Prawo oświatowe, ustawy o systemie oświaty oraz niektórych innych ustaw (Dz. U. poz. 2245, z późn. zm.)"
+    }
+   ],
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2024-12-28",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7b",
+     "ref": "Art. 4 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 39 po ust. 7a dodaje się ust. 7b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 39"
+    },
+    {
+     "effective": "2024-12-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 10",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 89 ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 89 ust. 9"
+    },
+    {
+     "effective": "2024-12-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 11 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 we wprowadzeniu do wyliczenia wyrazy „ust. 1” zastępuje się wyrazami „ust. 1 i 1a”,",
+     "status": "ok",
+     "target": "art. 118 ust. 3"
+    },
+    {
+     "effective": "2024-12-28",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 11 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4b skreśla się wyraz „akredytacyjnego”,",
+     "status": "ok",
+     "target": "art. 118 ust. 4b"
+    },
+    {
+     "effective": "2024-12-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 11 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4c wyrazy „zespołu akredytacyjnego” zastępuje się wyrazami „zespołu, o którym mowa w ust. 4a,”,",
+     "status": "ok",
+     "target": "art. 118 ust. 4c"
+    },
+    {
+     "effective": "2024-12-28",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 11 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4d wyrazy „zespołu akredytacyjnego” zastępuje się wyrazami „zespołu, o którym mowa w ust. 4a”;",
+     "status": "ok",
+     "target": "art. 118 ust. 4d"
+    },
+    {
+     "effective": "2024-12-28",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 122 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 122"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/1933",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

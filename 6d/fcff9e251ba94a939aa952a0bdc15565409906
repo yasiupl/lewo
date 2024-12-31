@@ -1,0 +1,357 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 1,
+     "refs": [
+      "Art. 146"
+     ],
+     "target": "ustawie z dnia 29 października 2021 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz niektórych innych ustaw (Dz. U. poz. 2105, z późn. zm.)"
+    }
+   ],
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 15b",
+     "ref": "Art. 138 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 16 w ust. 1 po pkt 15a dodaje się pkt 15b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 16 ust. 1"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2c",
+     "ref": "Art. 138 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 20 po ust. 2b dodaje się ust. 2c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 23,
+   "ops": 23,
+   "results": [
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a",
+     "ref": "Art. 140 pkt 1 lit. a tiret pierwsze",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13 § 2"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 140 pkt 1 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 13 § 2 pkt 6"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 140 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 2a po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 13 § 2a"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1c",
+     "ref": "Art. 140 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14a po § 1b dodaje się § 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14a"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 140 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 14b w § 2a w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14b § 2a pkt 2"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 140 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14b w § 2a w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14b § 2a"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 14t, art. 14u, art. 14v, art. 14w, art. 14x, art. 14y, art. 14z, art. 14za, art. 14zb, art. 14zc, art. 14zd, art. 14ze, art. 14zf, art. 14zg, art. 14zh, art. 14zi, art. 14zj, art. 14zk, art. 14zl, art. 14zm, art. 14zn, art. 14zo, art. 14zp, art. 14zq, art. 14zr, art. 14zs, art. 14zt, art. 14zu, art. 14zv, art. 14zw",
+     "ref": "Art. 140 pkt 4",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale II po rozdziale 1a dodaje się rozdziały 1b i 1c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a",
+     "ref": "Art. 140 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 20zb po pkt 1 dodaje się pkt 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20zb"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 140 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 20zc po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20zc"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 140 pkt 7 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyrazy „w sprawie, o której mowa w art. 20zb pkt 1” zastępuje się wyrazami „w sprawach, o których mowa w art. 20zb pkt 1 i 1a”,",
+     "status": "ok",
+     "target": "art. 20zd pkt 1"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 140 pkt 7 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20zd pkt 2"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 140 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20zd"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 140 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 20zt po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 20zt"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 140 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 59 w § 1 w pkt 10 po wyrazach „art. 14m” dodaje się wyrazy „lub art. 14zl”;",
+     "status": "ok",
+     "target": "art. 59 § 1 pkt 10"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 1b",
+     "ref": "Art. 140 pkt 10",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 70 po § 1a dodaje się § 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 140 pkt 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 119o w § 1 w pkt 3 wyrazy „szkół wyższych” zastępuje się wyrazem „uczelni”;",
+     "status": "ok",
+     "target": "art. 119o § 1 pkt 3"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 140 pkt 12",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 119w § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 119w § 1"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 140 pkt 13",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 119x w § 5 uchyla się zdanie drugie;",
+     "status": "ok",
+     "target": "art. 119x § 5"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 119zfp, art. 119zfq, art. 119zfr, art. 119zfs, art. 119zft, art. 119zfu, art. 119zfv, art. 119zfw, art. 119zfx, art. 119zfy, art. 119zfz",
+     "ref": "Art. 140 pkt 14",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale IIIA dodaje się rozdział 6 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 140 pkt 15",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 239d w § 1 po wyrazach „art. 14m § 3” dodaje się wyrazy „lub art. 14zl § 3”;",
+     "status": "ok",
+     "target": "art. 239d § 1"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 140 pkt 16 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 294 § 1 pkt 7"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 140 pkt 16 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 3 wyrazy „w Radzie” zastępuje się wyrazami „w Radzie GLOBE i Radzie”;",
+     "status": "ok",
+     "target": "art. 294 § 3"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 140 pkt 17",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 297g pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297g pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 56f",
+     "ref": "Art. 142 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 56e dodaje się art. 56f w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 80h",
+     "ref": "Art. 142 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 80g dodaje się art. 80h w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2b",
+     "ref": "Art. 144 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 22 w ust. 1 po pkt 2a dodaje się pkt 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22 ust. 1"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 144 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 35b w ust. 1 w pkt 2 lit. a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35b ust. 1 pkt 2 lit. a"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 144 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 278b w ust. 1a wyrazy „do dnia 31 grudnia 2024 r.” zastępuje się wyrazami „do dnia 31 marca 2025 r.”.",
+     "status": "ok",
+     "target": "art. 278b ust. 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/1685",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

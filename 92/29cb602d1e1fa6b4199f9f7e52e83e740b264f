@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2016/2259": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w ust. 1 w pkt 13 i 31 wyraz „Medyczne” zastępuje się wyrazem „Medycznego”.",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 13"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 10",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 3 w ust. 1 w pkt 13 i 31 wyraz „Medyczne” zastępuje się wyrazem „Medycznego”.",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 31"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/1897",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

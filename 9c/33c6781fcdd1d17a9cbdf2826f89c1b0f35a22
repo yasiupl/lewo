@@ -1,0 +1,310 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 0,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2025/1705",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2026/646",
+     "failed": [
+      "Art. 1 pkt 4: replace_text art. 30 ust. 3 pkt 2",
+      "Art. 1 pkt 11: replace_text (akt)",
+      "Art. 1 pkt 26 lit. a tiret pierwsze: delete_text art. 128 ust. 1",
+      "Art. 1 pkt 32: replace_text art. 133",
+      "Art. 1 pkt 51: renumber art. 206",
+      "Art. 1 pkt 51: insert_unit art. 206"
+     ],
+     "ok": 78,
+     "ops": 84
+    },
+    {
+     "eli": "DU/2026/815",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 82b; numeracja poza porządkiem",
+     "ref": "Art. 166",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 82a dodaje się art. 82b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 1,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2025/1705",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2026/646",
+     "failed": [
+      "Art. 1 pkt 4: replace_text art. 30 ust. 3 pkt 2",
+      "Art. 1 pkt 11: replace_text (akt)",
+      "Art. 1 pkt 26 lit. a tiret pierwsze: delete_text art. 128 ust. 1",
+      "Art. 1 pkt 32: replace_text art. 133",
+      "Art. 1 pkt 51: renumber art. 206",
+      "Art. 1 pkt 51: insert_unit art. 206"
+     ],
+     "ok": 78,
+     "ops": 84
+    },
+    {
+     "eli": "DU/2026/815",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 144a, art. 144b; numeracja poza porządkiem",
+     "ref": "Art. 175",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 144 dodaje się art. 144a i art. 144b w brzmieniu:",
+     "status": "fuzzy",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 176",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 12 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2000/985": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2025/1705",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2026/646",
+     "failed": [
+      "Art. 1 pkt 4: replace_text art. 30 ust. 3 pkt 2",
+      "Art. 1 pkt 11: replace_text (akt)",
+      "Art. 1 pkt 26 lit. a tiret pierwsze: delete_text art. 128 ust. 1",
+      "Art. 1 pkt 32: replace_text art. 133",
+      "Art. 1 pkt 51: renumber art. 206",
+      "Art. 1 pkt 51: insert_unit art. 206"
+     ],
+     "ok": 78,
+     "ops": 84
+    },
+    {
+     "eli": "DU/2026/815",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 181",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 29 w ust. 2 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 29 ust. 2 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2011/112": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "patched_by": [
+    {
+     "eli": "DU/2025/1705",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2026/646",
+     "failed": [
+      "Art. 1 pkt 4: replace_text art. 30 ust. 3 pkt 2",
+      "Art. 1 pkt 11: replace_text (akt)",
+      "Art. 1 pkt 26 lit. a tiret pierwsze: delete_text art. 128 ust. 1",
+      "Art. 1 pkt 32: replace_text art. 133",
+      "Art. 1 pkt 51: renumber art. 206",
+      "Art. 1 pkt 51: insert_unit art. 206"
+     ],
+     "ok": 78,
+     "ops": 84
+    },
+    {
+     "eli": "DU/2026/815",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 193 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 § 1"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 193 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 30 § 4"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 193 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 108 w § 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 108 § 1 pkt 3"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 193 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 494 w § 1 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 494 § 1 pkt 3"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 193 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 497 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 497 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2022/655": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2025/1705",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2026/646",
+     "failed": [
+      "Art. 1 pkt 4: replace_text art. 30 ust. 3 pkt 2",
+      "Art. 1 pkt 11: replace_text (akt)",
+      "Art. 1 pkt 26 lit. a tiret pierwsze: delete_text art. 128 ust. 1",
+      "Art. 1 pkt 32: replace_text art. 133",
+      "Art. 1 pkt 51: renumber art. 206",
+      "Art. 1 pkt 51: insert_unit art. 206"
+     ],
+     "ok": 78,
+     "ops": 84
+    },
+    {
+     "eli": "DU/2026/815",
+     "failed": [],
+     "ok": 5,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4",
+     "ref": "Art. 197 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 3 dodaje się ust. 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 197 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 605 w ust. 3 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 605 ust. 3 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'otrzymuje brzmienie: Rozdział 14 | Przepisy dostosowujące, przejściowe i końcowe'",
+     "ref": "Art. 197 pkt 3",
+     "text": "w art. 607 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie: Rozdział 14 | Przepisy dostosowujące, przejściowe i końcowe"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2024/1907",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

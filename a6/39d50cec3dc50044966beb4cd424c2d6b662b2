@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 zdanie pierwsze otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81 ust. 2"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2c pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81 ust. 2c pkt 5"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2ca;",
+     "status": "ok",
+     "target": "art. 81 ust. 2ca"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2fa;",
+     "status": "ok",
+     "target": "art. 81 ust. 2fa"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 2g skreśla się zdanie drugie;",
+     "status": "ok",
+     "target": "art. 81 ust. 2g"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 6",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2ga;",
+     "status": "ok",
+     "target": "art. 81 ust. 2ga"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2zd otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 81 ust. 2zd"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2ze, ust. 2zf",
+     "ref": "Art. 1 pkt 8",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2zd dodaje się ust. 2ze i 2zf w brzmieniu:",
+     "status": "ok",
+     "target": "art. 81"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/1915",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

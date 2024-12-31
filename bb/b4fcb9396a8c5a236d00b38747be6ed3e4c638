@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10b",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1a po pkt 10a dodaje się pkt 10b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 po wyrazach „rent socjalnych” dodaje się wyrazy „, dodatków dopełniających”;",
+     "status": "ok",
+     "target": "art. 34 ust. 1"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 3 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 we wprowadzeniu do wyliczenia po wyrazach „rent socjalnych,” dodaje się wyrazy „dodatków dopełniających,”;",
+     "status": "ok",
+     "target": "art. 34 ust. 7"
+    },
+    {
+     "effective": "2025-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 3 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 10 po wyrazach „rent socjalnych,” dodaje się wyrazy „dodatków dopełniających,”.",
+     "status": "ok",
+     "target": "art. 34 ust. 10"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/1615",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

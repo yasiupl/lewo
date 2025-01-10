@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2016/2259": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2025-01-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 13 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 33b w ust. 1 po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33b ust. 1"
+    },
+    {
+     "effective": "2025-01-11",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 13 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 33c w ust. 1 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33c ust. 1 pkt 3"
+    },
+    {
+     "effective": "2025-01-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 13 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 33c w ust. 1 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33c ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/1940",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

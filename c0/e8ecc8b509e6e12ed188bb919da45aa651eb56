@@ -1,0 +1,137 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2025-02-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 218a w pkt 2 skreśla się wyrazy „w dniu 24 grudnia lub”.",
+     "status": "ok",
+     "target": "art. 218a pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/2018/305": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 10,
+   "ops": 10,
+   "results": [
+    {
+     "effective": "2025-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1 ust. 1"
+    },
+    {
+     "effective": "2025-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 4"
+    },
+    {
+     "effective": "2025-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 7 ust. 1"
+    },
+    {
+     "effective": "2025-02-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 3 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 1a,",
+     "status": "ok",
+     "target": "art. 7 ust. 1a"
+    },
+    {
+     "effective": "2025-02-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1b",
+     "ref": "Art. 4 pkt 3 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1a dodaje się ust. 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7"
+    },
+    {
+     "effective": "2025-02-01",
+     "kind": "delete_text",
+     "message": "zmieniono tytuł: rozdział 3",
+     "ref": "Art. 4 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w tytule rozdziału 3 skreśla się wyrazy „w dniu 24 grudnia i”;",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2025-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 8 ust. 1"
+    },
+    {
+     "effective": "2025-02-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 5 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 3;",
+     "status": "ok",
+     "target": "art. 8 ust. 3"
+    },
+    {
+     "effective": "2025-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 9 ust. 1"
+    },
+    {
+     "effective": "2025-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 7",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 10 w ust. 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 10 ust. 2 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/1965",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

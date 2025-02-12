@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2025-02-13",
+     "kind": "replace_text",
+     "message": "brak jednostki § 2 (szukano: art. 10 § 2)",
+     "ref": "Art. 1 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 10 w § 2 wyrazy „art. 197 § 1, 3” zastępuje się wyrazami „art. 197 § 1, 1a, 3”;",
+     "status": "conflict",
+     "target": "art. 10 § 2"
+    },
+    {
+     "effective": "2025-02-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 197 § 1"
+    },
+    {
+     "effective": "2025-02-13",
+     "kind": "insert_unit",
+     "message": "dodano § 1a",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1 dodaje się § 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 197"
+    },
+    {
+     "effective": "2025-02-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 197 § 2"
+    },
+    {
+     "effective": "2025-02-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 198 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 198"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2024/1228",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

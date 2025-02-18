@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/2018/723": {
+   "conflict": 2,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2025-02-19",
+     "kind": "replace_punct",
+     "message": "brak jednostki pkt 26 (szukano: art. 2 ust. 1 pkt 26)",
+     "ref": "Art. 69 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 26 kropkę zastępuje się średnikiem i dodaje się pkt 27 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 2 ust. 1 pkt 26"
+    },
+    {
+     "effective": "2025-02-19",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 2 ust. 1 pkt 26",
+     "ref": "Art. 69 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 w pkt 26 kropkę zastępuje się średnikiem i dodaje się pkt 27 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2025-02-19",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 69 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 105 ust. 3 pkt 5"
+    },
+    {
+     "effective": "2025-02-19",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6",
+     "ref": "Art. 69 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 105 ust. 3"
+    },
+    {
+     "effective": "2025-02-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 69 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/146",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

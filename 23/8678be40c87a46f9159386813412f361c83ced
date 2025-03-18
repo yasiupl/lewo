@@ -1,0 +1,117 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2025-03-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 23 w ust. 1 pkt 16f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 16f"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2025-03-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 16 w ust. 1 pkt 19f otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 19f"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2015/1916": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2025-03-19",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 12c w ust. 1 we wprowadzeniu do wyliczenia, w art. 12h w ust. 1 i w art. 12j w ust. 1 i 2 wyrazy „o której mowa w art. 12i ust. 1” zastępuje się wyrazami „o której mowa w art. 12i ust. 1 i 1a”;",
+     "status": "ok",
+     "target": "art. 12c ust. 1"
+    },
+    {
+     "effective": "2025-03-19",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 12c w ust. 1 we wprowadzeniu do wyliczenia, w art. 12h w ust. 1 i w art. 12j w ust. 1 i 2 wyrazy „o której mowa w art. 12i ust. 1” zastępuje się wyrazami „o której mowa w art. 12i ust. 1 i 1a”;",
+     "status": "ok",
+     "target": "art. 12h ust. 1"
+    },
+    {
+     "effective": "2025-03-19",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 12c w ust. 1 we wprowadzeniu do wyliczenia, w art. 12h w ust. 1 i w art. 12j w ust. 1 i 2 wyrazy „o której mowa w art. 12i ust. 1” zastępuje się wyrazami „o której mowa w art. 12i ust. 1 i 1a”;",
+     "status": "ok",
+     "target": "art. 12j ust. 1"
+    },
+    {
+     "effective": "2025-03-19",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 12c w ust. 1 we wprowadzeniu do wyliczenia, w art. 12h w ust. 1 i w art. 12j w ust. 1 i 2 wyrazy „o której mowa w art. 12i ust. 1” zastępuje się wyrazami „o której mowa w art. 12i ust. 1 i 1a”;",
+     "status": "ok",
+     "target": "art. 12j ust. 2"
+    },
+    {
+     "effective": "2025-03-19",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12i ust. 1"
+    },
+    {
+     "effective": "2025-03-19",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b, ust. 1c, ust. 1d",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a–1d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 12i"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/340",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2025-04-09",
+     "kind": "insert_unit",
+     "message": "dodano pkt 47da",
+     "ref": "Art. 20",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 47d dodaje się pkt 47da w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/368",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

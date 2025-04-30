@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2025-05-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 3 po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 78 § 3"
+    },
+    {
+     "effective": "2025-05-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 4 skreśla się wyrazy „ , z zastrzeżeniem § 5 pkt 2”;",
+     "status": "fuzzy",
+     "target": "art. 78 § 4"
+    },
+    {
+     "effective": "2025-05-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 5.",
+     "status": "ok",
+     "target": "art. 78 § 5"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/497",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

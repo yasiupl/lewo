@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2025-05-27",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6ab",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 298 po pkt 6aa dodaje się pkt 6ab w brzmieniu:",
+     "status": "ok",
+     "target": "art. 298"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2018/646": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2025-05-27",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7",
+     "ref": "Art. 9 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 5 dodaje się ust. 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 5"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 9 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 6 w ust. 2 skreśla się wyrazy „(Dz. U. z 2022 r. poz. 470)”.",
+     "status": "ok",
+     "target": "art. 6 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/622",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

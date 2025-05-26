@@ -1,0 +1,357 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 21 w ust. 1 pkt 29a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 29a"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 w ust. 1 pkt 54 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 54"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2011/1385": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 2,
+     "refs": [
+      "Art. 16"
+     ],
+     "target": "ustawie z dnia 1 października 2024 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz niektórych innych ustaw (Dz. U. poz. 1473 i 1717)"
+    }
+   ],
+   "ok": 28,
+   "ops": 29,
+   "results": [
+    {
+     "effective": "2025-05-27",
+     "kind": "insert_unit",
+     "message": "dodano art. 7c",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 7b dodaje się art. 7c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22 ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 1"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 22b w ust. 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22b ust. 2 pkt 1"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 we wprowadzeniu do wyliczenia wyrazy „odsetkami za zwłokę” zastępuje się wyrazami „odsetkami ustawowymi za opóźnienie, w wysokości i na zasadach określonych przepisami prawa cywilnego”,",
+     "status": "ok",
+     "target": "art. 22e ust. 1"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 we wprowadzeniu do wyliczenia wyrazy „odsetkami za zwłokę” zastępuje się wyrazami „odsetkami ustawowymi za opóźnienie, w wysokości i na zasadach określonych przepisami prawa cywilnego”,",
+     "status": "ok",
+     "target": "art. 22e ust. 2"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3 wprowadzenie do wyliczenia otrzymuje brzmienie: „Świadczenie interwencyjne podlega zwrotowi wraz z odsetkami ustawowymi za opóźnienie, w wysokości i na zasadach określonych przepisami prawa cywilnego przez:”,",
+     "status": "ok",
+     "target": "art. 22e ust. 3"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 wyrazy „i odsetek za zwłokę” zastępuje się wyrazami „wraz z odsetkami ustawowymi za opóźnienie”;",
+     "status": "ok",
+     "target": "art. 22e ust. 7"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 9a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 9a"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9d",
+     "ref": "Art. 1 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 9c dodaje się ust. 9d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 23"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "insert_unit",
+     "message": "dodano art. 27c",
+     "ref": "Art. 1 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 27b dodaje się art. 27c w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 28 ust. 1"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 10 w pkt 1 po wyrazach „nie stosuje się art. 6aa” dodaje się wyrazy „i art. 12 ust. 1a pkt 1”;",
+     "status": "ok",
+     "target": "art. 28 ust. 10 pkt 1"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 skreśla się wyrazy „(Dz. U. z 2024 r. poz. 226 i 232)”,",
+     "status": "ok",
+     "target": "art. 30 ust. 3"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "delete_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 1 pkt 9 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 4 skreśla się wyrazy „(Dz. U. z 2022 r. poz. 2540)”;",
+     "status": "fuzzy",
+     "target": "art. 30 ust. 4"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2–4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 2"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2–4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 3"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2–4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 34 ust. 4"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5, ust. 6, ust. 7",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 5–7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 34"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 11 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 po wyrazach „w okresie wskazanym” dodaje się wyrazy „lub okresach wskazanych”,",
+     "status": "ok",
+     "target": "art. 35f ust. 1"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 1 pkt 11 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35f"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "wprowadzenie do wyliczenia otrzymuje brzmienie: „Wniosek o umorzenie może zostać złożony jednorazowo we wskazanym okresie do Zakładu Ubezpieczeń Społecznych i zawiera:”,",
+     "status": "ok",
+     "target": "art. 35g ust. 1"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 po wyrazach „w okresie wskazanym” dodaje się wyrazy „lub okresach wskazanych”;",
+     "status": "ok",
+     "target": "art. 35g ust. 1 pkt 2"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 13",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 35k ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35k ust. 2"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "insert_unit",
+     "message": "dodano art. 35l",
+     "ref": "Art. 1 pkt 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 35k dodaje się art. 35l w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 15",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 39 w ust. 13 skreśla się wyrazy „(Dz. U. z 2024 r. poz. 572)”;",
+     "status": "ok",
+     "target": "art. 39 ust. 13"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 16",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 39a w ust. 1 skreśla się wyrazy „(Dz. U. z 2024 r. poz. 725, 834 i 1222)”;",
+     "status": "ok",
+     "target": "art. 39a ust. 1"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40q ust. 1"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 17 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40q ust. 3"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a, ust. 3b, ust. 3c, ust. 3d, ust. 3e",
+     "ref": "Art. 1 pkt 17 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a–3e w brzmieniu:",
+     "status": "ok",
+     "target": "art. 40q"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/680",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

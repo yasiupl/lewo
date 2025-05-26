@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2025-05-27",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 90",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 299 w § 3 w pkt 17 kropkę zastępuje się średnikiem i dodaje się pkt 18–20 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 17"
+    },
+    {
+     "effective": "2025-05-27",
+     "kind": "insert_unit",
+     "message": "dodano pkt 18, pkt 19, pkt 20",
+     "ref": "Art. 90",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 299 w § 3 w pkt 17 kropkę zastępuje się średnikiem i dodaje się pkt 18–20 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/621",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

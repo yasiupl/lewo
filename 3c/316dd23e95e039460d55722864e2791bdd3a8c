@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2025-05-30",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a, pkt 1b",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 95d ust. 2"
+    },
+    {
+     "effective": "2025-05-30",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 2.",
+     "status": "ok",
+     "target": "art. 95d ust. 2 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/637",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

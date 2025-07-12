@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2025-07-13",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 7 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2025-07-13",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 7 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 3"
+    },
+    {
+     "effective": "2025-07-13",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 7 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 5 w ust. 2a po wyrazach „art. 3 ust. 1 pkt 1” dodaje się wyrazy „ , z uwzględnieniem art. 3 ust. 1a”;",
+     "status": "ok",
+     "target": "art. 5 ust. 2a"
+    },
+    {
+     "effective": "2025-07-13",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 7 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 9 w ust. 1d zdanie pierwsze otrzymuje brzmienie: „W przypadku zmiany adresu miejsca zamieszkania przez podatnika będącego osobą fizyczną mającą identyfikator podatkowy, o którym mowa w art. 3 ust. 1, nieprowadzącą działalności gospodarczej lub niebędącą zarejestrowanym podatnikiem podatku od towarów i usług albo wykonującą działalność, o której mowa w art. 5 ust. 1 ustawy z dnia 6 marca 201",
+     "status": "ok",
+     "target": "art. 9 ust. 1d"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2025-07-13",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 9 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 81b w § 2a zdanie pierwsze otrzymuje brzmienie: „Korekta złożona wraz z wnioskiem o stwierdzenie nadpłaty nie wywołuje skutków prawnych w razie odmowy stwierdzenia nadpłaty w całości lub w części oraz w razie umorzenia postępowania w związku z wycofaniem wniosku lub w przypadku, o którym mowa w art. 201 § 5.”;",
+     "status": "ok",
+     "target": "art. 81b § 2a"
+    },
+    {
+     "effective": "2025-07-13",
+     "kind": "insert_unit",
+     "message": "dodano § 5, § 6, § 7, § 8",
+     "ref": "Art. 9 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 201 dodaje się § 5–8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 201"
+    },
+    {
+     "effective": "2025-07-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a, pkt 4b",
+     "ref": "Art. 9 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 282b w § 4 po pkt 4 dodaje się pkt 4a i 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 282b § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/769",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2025-07-25",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w ust. 2 uchyla się pkt 1e;",
+     "status": "ok",
+     "target": "art. 15 ust. 2 pkt 1e"
+    },
+    {
+     "effective": "2025-07-25",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 w pkt 3 skreśla się wyrazy „1e,”.",
+     "status": "ok",
+     "target": "art. 15 ust. 3 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2025-07-25",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 5 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 297 w § 1 uchyla się pkt 9a;",
+     "status": "ok",
+     "target": "art. 297 § 1 pkt 9a"
+    },
+    {
+     "effective": "2025-07-25",
+     "kind": "delete_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 5 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 298 w pkt 5b skreśla się wyrazy „ , Inspektoratowi Wewnętrznemu Służby Więziennej”.",
+     "status": "fuzzy",
+     "target": "art. 298 pkt 5b"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2025-07-25",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 21",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 95 w ust. 5 skreśla się wyrazy „Inspektoracie Wewnętrznym Służby Więziennej,”.",
+     "status": "ok",
+     "target": "art. 95 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/820",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

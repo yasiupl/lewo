@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2025-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a",
+     "ref": "Art. 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 165 po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 165"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/622",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

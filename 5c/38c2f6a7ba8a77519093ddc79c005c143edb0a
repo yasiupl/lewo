@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 3,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2025-09-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 6 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 29 w ust. 1 w pkt 2 wyrazy „art. 63 ust. 1, 12–14, 18 i 20” zastępuje się wyrazami „art. 63 ust. 1, 12–14, 18, 20 i 21a”;",
+     "status": "fuzzy",
+     "target": "art. 29 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2025-09-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 21a, ust. 21b, ust. 21c",
+     "ref": "Art. 6 pkt 3 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 21 dodaje się ust. 21a–21c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 63"
+    },
+    {
+     "effective": "2025-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 3 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 22 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 63 ust. 22"
+    },
+    {
+     "effective": "2025-09-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 6 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 122 w ust. 11 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 122 ust. 11 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1160",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

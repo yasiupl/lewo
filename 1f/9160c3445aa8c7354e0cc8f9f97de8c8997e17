@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2025-09-10",
+     "kind": "insert_unit",
+     "message": "dodano § 3",
+     "ref": "Art. 1 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 128 dodaje się § 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 128"
+    },
+    {
+     "effective": "2025-09-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 133a § 3"
+    },
+    {
+     "effective": "2025-09-10",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 1 pkt 6 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 133a"
+    },
+    {
+     "effective": "2025-09-10",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 10 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się § 2,",
+     "status": "ok",
+     "target": "art. 611 § 2"
+    },
+    {
+     "effective": "2025-09-10",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 611"
+    },
+    {
+     "effective": "2025-09-10",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 10 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 5 wyrazy „określonych w § 2” zastępuje się wyrazami „określonych w § 3a”;",
+     "status": "ok",
+     "target": "art. 611 § 5"
+    },
+    {
+     "effective": "2025-09-10",
+     "kind": "insert_unit",
+     "message": "dodano art. 611ea",
+     "ref": "Art. 1 pkt 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 611e dodaje się art. 611ea w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2025-09-10",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 1 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 618 w § 1 po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 618 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1178",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

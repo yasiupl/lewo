@@ -1,0 +1,127 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2025-09-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2j",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 31n po pkt 2i dodaje się pkt 2j w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31n"
+    },
+    {
+     "effective": "2025-09-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1ca",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 31o w ust. 2 po pkt 1c dodaje się pkt 1ca w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31o ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2011/696": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2025-09-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 24c",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 po pkt 24b dodaje się pkt 24c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2025-09-12",
+     "kind": "insert_text",
+     "message": "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję",
+     "ref": "Art. 1 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26 w pkt 2 w lit. h przecinek po wyrazach „kosztami ich uzyskania” zastępuje się średnikiem i dodaje się wyrazy „wnioskodawca może nie przedkładać analizy klinicznej, w przypadku gdy dane, analizy, informacje oraz inne dowody zostały złożone przez podmiot opracowujący tę technologię medyczną na szczeblu Unii Europejskiej zgodnie z art. 10 ust. 1 lub 5 rozporządzenia 2021/2282 i dotyczą one ",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2025-09-12",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b",
+     "ref": "Art. 1 pkt 5 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35"
+    },
+    {
+     "effective": "2025-09-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35 ust. 5 pkt 1"
+    },
+    {
+     "effective": "2025-09-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1a, pkt 1b",
+     "ref": "Art. 1 pkt 5 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 1 dodaje się pkt 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35 ust. 5"
+    },
+    {
+     "effective": "2025-09-12",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 40a ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 40a ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'przecinek po wyrazach \\x000\\x00 zastępuje się średnikiem'",
+     "ref": "Art. 1 pkt 3",
+     "text": "w art. 25 w pkt 14 w lit. c w tiret pierwszym przecinek po wyrazach „środków publicznych” zastępuje się średnikiem i dodaje się wyrazy „wnioskodawca może nie przedkładać analizy klinicznej, w przypadku gdy dane, analizy, informacje oraz inne dowody zostały złożone przez podmiot opracowujący tę technologię medyczną na szczeblu Unii Europejskiej zgodnie z art. 10 ust. 1 lub 5 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/2282 z dnia 15 grudnia 2021 r. w sprawie oceny technologii medycznych i zmiany dyrektywy 2011/24/UE (Dz. Urz. UE L 458 z 22.12.2021, str. 1), zwanego dalej „rozporządzeniem 2021/2282”, i dotyczą one technologii medycznej w tym samym wskazaniu i w tej samej populacji docelowej, co określone we wniosku, o którym mowa w art. 24 ust. 1 pkt 1, oraz spełniają one wymagania dla analiz klinicznych określone w przepisach wydanych na podstawie art. 24 ust. 7 pkt 2 w zakresie technologii opcjonalnych,”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się wyrazy \\x001\\x00, i dotyczą one technologii medycznej w tym samym wskazaniu i w tej samej populacji docelowej, co określone we wniosku, o którym mowa w art. 24 ust. 1 pkt 1, oraz spełniają one wymagania dla analiz klinicznych określone w przepisach wydanych na podstawie art. 24 ust. 7 pkt 2 w zakresie technologii opcjonalnych,”'",
+     "ref": "Art. 1 pkt 3",
+     "text": "w art. 25 w pkt 14 w lit. c w tiret pierwszym przecinek po wyrazach „środków publicznych” zastępuje się średnikiem i dodaje się wyrazy „wnioskodawca może nie przedkładać analizy klinicznej, w przypadku gdy dane, analizy, informacje oraz inne dowody zostały złożone przez podmiot opracowujący tę technologię medyczną na szczeblu Unii Europejskiej zgodnie z art. 10 ust. 1 lub 5 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/2282 z dnia 15 grudnia 2021 r. w sprawie oceny technologii medycznych i zmiany dyrektywy 2011/24/UE (Dz. Urz. UE L 458 z 22.12.2021, str. 1), zwanego dalej „rozporządzeniem 2021/2282”, i dotyczą one technologii medycznej w tym samym wskazaniu i w tej samej populacji docelowej, co określone we wniosku, o którym mowa w art. 24 ust. 1 pkt 1, oraz spełniają one wymagania dla analiz klinicznych określone w przepisach wydanych na podstawie art. 24 ust. 7 pkt 2 w zakresie technologii opcjonalnych,”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'przecinek po wyrazach \\x000\\x00 zastępuje się średnikiem'",
+     "ref": "Art. 1 pkt 4",
+     "text": "w art. 26 w pkt 2 w lit. h przecinek po wyrazach „kosztami ich uzyskania” zastępuje się średnikiem i dodaje się wyrazy „wnioskodawca może nie przedkładać analizy klinicznej, w przypadku gdy dane, analizy, informacje oraz inne dowody zostały złożone przez podmiot opracowujący tę technologię medyczną na szczeblu Unii Europejskiej zgodnie z art. 10 ust. 1 lub 5 rozporządzenia 2021/2282 i dotyczą one technologii medycznej w tym samym wskazaniu i w tej samej populacji docelowej, co określone we wniosku, o którym mowa w art. 24 ust. 1 pkt 2, oraz spełniają one wymagania dla analiz klinicznych określone w przepisach wydanych na podstawie art. 24 ust. 7 pkt 2 w zakresie technologii opcjonalnych,”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2025/1192",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

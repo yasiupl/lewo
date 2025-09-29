@@ -1,0 +1,62 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "ops": 0,
+   "source": "pdf",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00 (Dz. U. poz. 858)” dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 8",
+     "text": "w art. 833 w § 6 po wyrazach „w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic” (Dz. U. poz. 858)” dodaje się wyrazy „ , oraz bon ciepłowniczy, o którym mowa w ustawie z dnia 12 września 2025 r. o bonie ciepłowniczym oraz o zmianie niektórych ustaw w celu ograniczenia wysokości cen energii elektrycznej (Dz. U. poz. 1302)”."
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'wyrazy \\x000\\x00, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – \\x001\\x00 (Dz. U. poz. 858)” zastępuje się wyrazami \\x002\\x00, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – \\x003\\x00 (Dz. U. poz. 858 oraz z 2025 r. poz. 619, 1083 i 1301), oraz bon ciepłowniczy, o którym mowa w ustawie z dnia 12 września 2025 r. o bonie ciepłowniczym oraz o zmianie niektórych ustaw w celu ograniczenia wysokości cen energii elektrycznej (Dz. U. poz. 1302)”'",
+     "ref": "Art. 9 pkt 1",
+     "text": "w art. 10 w § 4 wyrazy „oraz świadczenia „aktywny rodzic”, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic” (Dz. U. poz. 858)” zastępuje się wyrazami „ , świadczenia „aktywny rodzic”, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619, 1083 i 1301), oraz bon ciepłowniczy, o którym mowa w ustawie z dnia 12 września 2025 r. o bonie ciepłowniczym oraz o zmianie niektórych ustaw w celu ograniczenia wysokości cen energii elektrycznej (Dz. U. poz. 1302)”;"
+    },
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'po wyrazach \\x000\\x00 ” dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 9 pkt 2",
+     "text": "w art. 80 w § 2a w pkt 1 po wyrazach „w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic” ” dodaje się wyrazy „ , bonu ciepłowniczego, o którym mowa w ustawie z dnia 12 września 2025 r. o bonie ciepłowniczym oraz o zmianie niektórych ustaw w celu ograniczenia wysokości cen energii elektrycznej”."
+    }
+   ],
+   "warning": "nie znaleziono przepisów zmieniających ten akt"
+  },
+  "DU/1991/350": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2025-09-30",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „bonu energetycznego, o którym mowa w art. 2 ustawy z dnia 23 maja 2024 r. o bonie energetycznym oraz o zmianie niektórych ustaw w celu ograniczenia cen energii elektrycznej, gazu ziemnego i ciepła systemowego (Dz. U. poz. 859 i 1831),” w art. 26 ust. 7e (zdanie drugim)",
+     "ref": "Art. 10 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26 w ust. 7e w zdaniu drugim wyrazy „bonu energetycznego, o którym mowa w art. 2 ustawy z dnia 23 maja 2024 r. o bonie energetycznym oraz o zmianie niektórych ustaw w celu ograniczenia cen energii elektrycznej, gazu ziemnego i ciepła systemowego (Dz. U. poz. 859 i 1831),” zastępuje się wyrazami „bonu energetycznego, o którym mowa w art. 2 ustawy z dnia 23 maja 2024 r. o bonie energetycznym ",
+     "status": "conflict",
+     "target": "art. 26 ust. 7e"
+    },
+    {
+     "effective": "2025-09-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 10 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 52jc wyrazy „oraz bon energetyczny, o którym mowa w ustawie z dnia 23 maja 2024 r. o bonie energetycznym oraz o zmianie niektórych ustaw w celu ograniczenia cen energii elektrycznej, gazu ziemnego i ciepła systemowego” zastępuje się wyrazami „bon energetyczny, o którym mowa w ustawie z dnia 23 maja 2024 r. o bonie energetycznym oraz o zmianie niektórych ustaw w celu ograniczenia cen energii",
+     "status": "ok",
+     "target": "art. 52jc"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1302",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

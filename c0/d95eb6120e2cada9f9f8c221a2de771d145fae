@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2025-11-04",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako § 1",
+     "ref": "Art. 1",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 122 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 122"
+    },
+    {
+     "effective": "2025-11-04",
+     "kind": "insert_unit",
+     "message": "dodano § 2",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 122 dotychczasową treść oznacza się jako § 1 i dodaje się § 2 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 122"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1417",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2025-11-04",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 173 po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 173"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1420",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,65 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2025-12-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 952 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 952"
+    },
+    {
+     "effective": "2025-12-05",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 986[2];",
+     "status": "ok",
+     "target": "art. 986[2]"
+    },
+    {
+     "effective": "2025-12-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 986[3] § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 986[3] § 1"
+    },
+    {
+     "effective": "2025-12-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 1013[6] § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 1013[6] § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'w§ 1 skreśla się zdanie trzecie'",
+     "ref": "Art. 1 pkt 4",
+     "text": "w art. 986[5] w§ 1 skreśla się zdanie trzecie;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2025/1518",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

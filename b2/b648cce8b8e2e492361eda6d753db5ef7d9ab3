@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2025-12-13",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 39 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 476 w § 1 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4–6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 476 § 1 pkt 3"
+    },
+    {
+     "effective": "2025-12-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4, pkt 5, pkt 6",
+     "ref": "Art. 39 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 476 w § 1 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4–6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 476 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: ', w art. 63[1], 461 w § 1[1] oraz w art. 476 w § 1 w pkt 1[1] po wyrazie \\x000\\x00 dodaje się wyrazy \\x001\\x00'",
+     "ref": "Art. 39 pkt 1",
+     "text": "w art. 47 w § 2 w pkt 1 w lit. a, w art. 63[1], w art. 461 w § 1[1] oraz w art. 476 w § 1 w pkt 1[1] po wyrazie „istnienia” dodaje się wyrazy „lub treści”;"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2025/1661",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

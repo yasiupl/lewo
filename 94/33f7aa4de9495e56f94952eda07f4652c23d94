@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2017/59": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "nested": [
+    {
+     "applied": true,
+     "ops": 10,
+     "refs": [
+      "Art. 1"
+     ],
+     "target": "ustawie z dnia 30 sierpnia 2023 r. o zmianie ustawy – Prawo oświatowe oraz niektórych innych ustaw (Dz. U. poz. 2005 oraz z 2024 r. poz. 1572)"
+    }
+   ],
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2025-12-23",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 44b–44d.",
+     "status": "ok",
+     "target": "art. 44b"
+    },
+    {
+     "effective": "2025-12-23",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 44b–44d.",
+     "status": "ok",
+     "target": "art. 44c"
+    },
+    {
+     "effective": "2025-12-23",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 44b–44d.",
+     "status": "ok",
+     "target": "art. 44d"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1837",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

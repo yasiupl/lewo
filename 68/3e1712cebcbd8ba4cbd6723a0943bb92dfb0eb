@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2011/112": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2025-12-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 37f w § 1 we wprowadzeniu do wyliczenia wyrazy „o którym mowa w art. 47 ust. 1” zastępuje się wyrazami „o którym mowa w art. 41 ust. 1 pkt 2”.",
+     "status": "ok",
+     "target": "art. 37f § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1792",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

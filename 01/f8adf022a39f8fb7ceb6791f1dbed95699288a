@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2025-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 115 ust. 1"
+    },
+    {
+     "effective": "2025-12-31",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 115"
+    },
+    {
+     "effective": "2025-12-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 i 3 po wyrazie „Wytwórca” skreśla się wyraz „znaków”;",
+     "status": "ok",
+     "target": "art. 115 ust. 2"
+    },
+    {
+     "effective": "2025-12-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 i 3 po wyrazie „Wytwórca” skreśla się wyraz „znaków”;",
+     "status": "ok",
+     "target": "art. 115 ust. 3"
+    },
+    {
+     "effective": "2025-12-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 123 w ust. 3 w pkt 1 oraz w art. 131 w ust. 9 w pkt 2 wyrazy „ich wytwórcy” zastępuje się wyrazem „wytwórcy”;",
+     "status": "ok",
+     "target": "art. 123 ust. 3 pkt 1"
+    },
+    {
+     "effective": "2025-12-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 123 w ust. 3 w pkt 1 oraz w art. 131 w ust. 9 w pkt 2 wyrazy „ich wytwórcy” zastępuje się wyrazem „wytwórcy”;",
+     "status": "ok",
+     "target": "art. 131 ust. 9 pkt 2"
+    },
+    {
+     "effective": "2025-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 128 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2025-12-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 3 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „ich wytwórcę” zastępuje się wyrazem „wytwórcę”;",
+     "status": "ok",
+     "target": "art. 128 ust. 2"
+    },
+    {
+     "effective": "2025-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 130 w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 130 ust. 2 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1881",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

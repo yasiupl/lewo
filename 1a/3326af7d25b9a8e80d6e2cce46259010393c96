@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2j",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 3 po pkt 2i dodaje się pkt 2j w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 8c"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 116 w ust. 1 pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 132d",
+     "ref": "Art. 2 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 132c dodaje się art. 132d w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1739",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

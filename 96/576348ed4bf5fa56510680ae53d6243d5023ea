@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 113 w ust. 1 wyrazy „kwoty 200 000 zł” zastępuje się wyrazami „kwoty 240 000 zł”.",
+     "status": "ok",
+     "target": "art. 113 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/896",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

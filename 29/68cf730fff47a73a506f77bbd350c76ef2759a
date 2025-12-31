@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/2018/646": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 24 pkt 4 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 47 ust. 1"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a, ust. 1b",
+     "ref": "Art. 24 pkt 4 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1 dodaje się ust. 1a i 1b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 24 pkt 4 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie: „Przepisów ust. 1 i 1a nie stosuje się do kontroli:”,",
+     "status": "ok",
+     "target": "art. 47 ust. 2"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 24 pkt 4 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 47"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 55a",
+     "ref": "Art. 24 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 55 dodaje się art. 55a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 24 pkt 9",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 62 w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie: „Przepisów art. 47–49, art. 51, art. 54–55a i art. 57 nie stosuje się do działalności gospodarczej przedsiębiorców w zakresie objętym nadzorem weterynaryjnym na podstawie:”;",
+     "status": "ok",
+     "target": "art. 62 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/769",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

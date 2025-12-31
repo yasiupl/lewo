@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/2009/11": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 31d w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31d ust. 1 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1813",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

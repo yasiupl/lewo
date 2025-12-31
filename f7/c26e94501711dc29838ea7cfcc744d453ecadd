@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 14c w ust. 1 w pkt 1 wyrazy „1 000 000 zł” zastępuje się wyrazami „2 000 000 zł”.",
+     "status": "ok",
+     "target": "art. 14c ust. 1 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1858",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

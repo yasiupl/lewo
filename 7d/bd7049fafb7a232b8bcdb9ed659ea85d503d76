@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 19 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3, pkt 4, pkt 5",
+     "ref": "Art. 1 pkt 1 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 3–5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19 ust. 1"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1f",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1e dodaje się ust. 1f w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1f i 1g otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 1f"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1f i 1g otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 25 ust. 1g"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1h",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1g dodaje się ust. 1h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 38aa, art. 38ab, art. 38ac, art. 38ad",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38a dodaje się art. 38aa–38ad w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1658",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

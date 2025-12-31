@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22j ust. 7"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 10 wyrazy „ust. 7 pkt 1 i ust. 8” zastępuje się wyrazami „ust. 7 i 8”;",
+     "status": "ok",
+     "target": "art. 22j ust. 10"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 11 i 12.",
+     "status": "ok",
+     "target": "art. 22j ust. 11"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16j ust. 7"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 10 wyrazy „ust. 7 pkt 1 i ust. 8” zastępuje się wyrazami „ust. 7 i 8”;",
+     "status": "ok",
+     "target": "art. 16j ust. 10"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 11 i 12.",
+     "status": "ok",
+     "target": "art. 16j ust. 11"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1817",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

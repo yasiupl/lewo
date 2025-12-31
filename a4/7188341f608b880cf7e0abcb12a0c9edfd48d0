@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1v",
+     "ref": "Art. 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 22 po ust. 1u dodaje się ust. 1v w brzmieniu:",
+     "status": "ok",
+     "target": "art. 22"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1838",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

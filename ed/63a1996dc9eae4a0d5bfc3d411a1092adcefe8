@@ -1,0 +1,91 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1681",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1006",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1853",
+     "failed": [
+      "Art. 4 pkt 2: repeal_unit art. 41 pkt 3a"
+     ],
+     "ok": 4,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 47a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 23 ust. 1 pkt 47a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2023/1681",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1006",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2024/1853",
+     "failed": [
+      "Art. 4 pkt 2: repeal_unit art. 41 pkt 3a"
+     ],
+     "ok": 4,
+     "ops": 5
+    }
+   ],
+   "results": [
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 49a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 16 ust. 1 pkt 49a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2021/2269",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

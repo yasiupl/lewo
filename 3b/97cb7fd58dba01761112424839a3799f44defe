@@ -1,0 +1,121 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 6,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 9,
+   "patched_by": [
+    {
+     "eli": "DU/2023/403",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    },
+    {
+     "eli": "DU/2023/1860",
+     "failed": [],
+     "ok": 14,
+     "ops": 14
+    }
+   ],
+   "results": [
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki pkt 1 (szukano: art. 43a § 2 pkt 1)",
+     "ref": "Art. 10 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43a w § 2 pkt 1 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 43a § 2 pkt 1"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 10 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 43c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 43c"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 43e (szukano: art. 43e)",
+     "ref": "Art. 10 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 43e dodaje się § 4 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 43e"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 43i (szukano: art. 43i § 4)",
+     "ref": "Art. 10 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43i § 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 43i § 4"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 43k (szukano: art. 43k § 1)",
+     "ref": "Art. 10 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 43k w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 43k § 1"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "brak jednostki kotwicy art. 43k",
+     "ref": "Art. 10 pkt 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 43k dodaje się art. 43ka w brzmieniu:",
+     "status": "conflict",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 153a",
+     "ref": "Art. 10 pkt 12",
+     "rule": "dodanie_jednostki",
+     "source_text": "dotychczasowy art. 153a oznacza się jako art. 153b i po art. 153 dodaje się art. 153a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 2a, § 2b",
+     "ref": "Art. 10 pkt 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 156 po § 2 dodaje się § 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 156"
+    },
+    {
+     "effective": "2026-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „art. 156 § 1 i 2” w art. 173 § 3",
+     "ref": "Art. 10 pkt 17",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 173 w § 3 wyrazy „art. 156 § 1 i 2” zastępuje się wyrazami „art. 156 § 1-2a”;",
+     "status": "conflict",
+     "target": "art. 173 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2022/2600",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2026-01-07",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 17 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 11b w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11b pkt 3"
+    },
+    {
+     "effective": "2026-01-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4",
+     "ref": "Art. 17 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 11b w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11b"
+    },
+    {
+     "effective": "2026-01-07",
+     "kind": "insert_unit",
+     "message": "dodano pkt 37a, pkt 37b",
+     "ref": "Art. 17 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 17 w ust. 1 po pkt 37 dodaje się pkt 37a i 37b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1846",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

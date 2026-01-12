@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2026-01-13",
+     "kind": "insert_unit",
+     "message": "dodano § 6",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 297 dodaje się § 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 297"
+    },
+    {
+     "effective": "2026-01-13",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 3 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 299 w § 3 w pkt 20 kropkę zastępuje się średnikiem i dodaje się pkt 21 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3 pkt 20"
+    },
+    {
+     "effective": "2026-01-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 21",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 299 w § 3 w pkt 20 kropkę zastępuje się średnikiem i dodaje się pkt 21 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 299 § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2026-01-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 20b",
+     "ref": "Art. 7 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 po pkt 20a dodaje się pkt 20b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2026-01-13",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8a",
+     "ref": "Art. 7 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 25 w ust. 1 po pkt 8 dodaje się pkt 8a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 25 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1863",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

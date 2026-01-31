@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2026-02-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 106ba",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 106b dodaje się art. 106ba w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2026-02-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 5 po wyrazach „pkt 24 lit. b” dodaje się wyrazy „ , pkt 26 i 27”,",
+     "status": "ok",
+     "target": "art. 106e ust. 1 pkt 5"
+    },
+    {
+     "effective": "2026-02-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 25 kropkę zastępuje się średnikiem i dodaje się pkt 26 i 27 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 106e ust. 1 pkt 25"
+    },
+    {
+     "effective": "2026-02-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 26, pkt 27",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w pkt 25 kropkę zastępuje się średnikiem i dodaje się pkt 26 i 27 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 106e ust. 1"
+    },
+    {
+     "effective": "2026-02-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 106f ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 106f ust. 2"
+    },
+    {
+     "effective": "2026-02-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 4 (szukano: art. 106j ust. 4)",
+     "ref": "Art. 1 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 106j ust. 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 106j ust. 4"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1203",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

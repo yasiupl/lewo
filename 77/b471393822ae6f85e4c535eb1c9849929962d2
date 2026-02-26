@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/679": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-02-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 12 w ust. 3 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 12 ust. 3 pkt 3"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2016/2259": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-02-27",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 14",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 8a dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 8a"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/160",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

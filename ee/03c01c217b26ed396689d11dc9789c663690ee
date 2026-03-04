@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-03-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 52zr otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 52zr"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/203",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

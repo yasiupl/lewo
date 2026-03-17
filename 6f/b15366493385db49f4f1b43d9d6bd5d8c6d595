@@ -1,0 +1,137 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2026-03-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. a tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 3a pkt 2"
+    },
+    {
+     "effective": "2026-03-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 2 pkt 2 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14b § 3a"
+    },
+    {
+     "effective": "2026-03-18",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: część wspólna",
+     "ref": "Art. 2 pkt 2 lit. a tiret trzecie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "część wspólna otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 3a"
+    },
+    {
+     "effective": "2026-03-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14b § 3b"
+    },
+    {
+     "effective": "2026-03-18",
+     "kind": "insert_unit",
+     "message": "dodano § 3c, § 3d",
+     "ref": "Art. 2 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3b dodaje się § 3c i 3d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14b"
+    },
+    {
+     "effective": "2026-03-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 293 w § 2 pkt 7 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 293 § 2 pkt 7"
+    },
+    {
+     "effective": "2026-03-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 295b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 295b"
+    },
+    {
+     "effective": "2026-03-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 296 w § 1 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 296 § 1 pkt 2"
+    },
+    {
+     "effective": "2026-03-18",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 297a § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297a § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2026-03-18",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 80cb w § 1 w pkt 3 skreśla się wyraz „jednorazowej”;",
+     "status": "ok",
+     "target": "art. 80cb § 1 pkt 3"
+    },
+    {
+     "effective": "2026-03-18",
+     "kind": "insert_unit",
+     "message": "dodano art. 80cc",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 80cb dodaje się art. 80cc w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/347",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

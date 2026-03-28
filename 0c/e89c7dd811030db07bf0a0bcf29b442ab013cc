@@ -1,0 +1,57 @@
+{
+ "acts": {
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2026-03-29",
+     "kind": "insert_unit",
+     "message": "dodano pkt 12d",
+     "ref": "Art. 2 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 54 w ust. 2 po pkt 12c dodaje się pkt 12d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 54 ust. 2"
+    },
+    {
+     "effective": "2026-03-29",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7a",
+     "ref": "Art. 2 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 62 w ust. 5 po pkt 7 dodaje się pkt 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 62 ust. 5"
+    },
+    {
+     "effective": "2026-03-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 84 w ust. 1 pkt 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 84 ust. 1 pkt 3"
+    },
+    {
+     "effective": "2026-03-29",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 84 w ust. 1 pkt 3 i 4 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 84 ust. 1 pkt 4"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/415",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

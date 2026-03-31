@@ -1,0 +1,137 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 9,
+   "ops": 10,
+   "patched_by": [
+    {
+     "eli": "DU/2024/852",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2024/1721",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2025/1203",
+     "failed": [],
+     "ok": 60,
+     "ops": 60
+    }
+   ],
+   "results": [
+    {
+     "effective": "2026-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 2 pkt 2"
+    },
+    {
+     "effective": "2026-04-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a, ust. 2b, ust. 2c, ust. 2d",
+     "ref": "Art. 1 pkt 32 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a-2d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 116"
+    },
+    {
+     "effective": "2026-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 3a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 3a"
+    },
+    {
+     "effective": "2026-04-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3b, ust. 3c, ust. 3d, ust. 3e, ust. 3f, ust. 3g, ust. 3h, ust. 3i, ust. 3j, ust. 3k",
+     "ref": "Art. 1 pkt 32 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3a dodaje się ust. 3b–3k w brzmieniu:",
+     "status": "ok",
+     "target": "art. 116"
+    },
+    {
+     "effective": "2026-04-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 32 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 po wyrazach „w art. 43 ust. 1 pkt 3” dodaje się wyrazy „lub utraty prawa do tego zwolnienia”,",
+     "status": "ok",
+     "target": "art. 116 ust. 5"
+    },
+    {
+     "effective": "2026-04-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a, ust. 5b, ust. 5c, ust. 5d, ust. 5e, ust. 5f, ust. 5g, ust. 5h",
+     "ref": "Art. 1 pkt 32 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 5a-5h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 116"
+    },
+    {
+     "effective": "2026-04-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32 lit. g",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 6 pkt 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 116 ust. 6 pkt 3"
+    },
+    {
+     "effective": "2026-04-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a, ust. 6b, ust. 6c, ust. 6d",
+     "ref": "Art. 1 pkt 32 lit. h",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a-6d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 116"
+    },
+    {
+     "effective": "2026-04-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 11, ust. 12, ust. 13, ust. 14",
+     "ref": "Art. 1 pkt 32 lit. i",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 11-14 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 116"
+    },
+    {
+     "effective": "2026-04-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 1 pkt 33",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 118 wyrazy „art. 116 ust. 1–3a i 5–10” zastępuje się wyrazami „art. 116 ust. 1–3k i 5–14”;",
+     "status": "fuzzy",
+     "target": "art. 118"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1598",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

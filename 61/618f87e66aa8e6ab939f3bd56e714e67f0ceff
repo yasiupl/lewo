@@ -1,0 +1,67 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2026-04-14",
+     "kind": "insert_unit",
+     "message": "dodano § 1c",
+     "ref": "Art. 3 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 213 po § 1b dodaje się § 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 213"
+    },
+    {
+     "effective": "2026-04-14",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1b, pkt 1c",
+     "ref": "Art. 3 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 332 w § 1 po pkt 1a dodaje się pkt 1b i 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 332 § 1"
+    },
+    {
+     "effective": "2026-04-14",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 336 w § 2 zdanie pierwsze otrzymuje brzmienie: „Do wniosku stosuje się odpowiednio przepisy art. 332 § 1 pkt 1, 1b, 1c, 2, 4 i 5.”.",
+     "status": "ok",
+     "target": "art. 336 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-04-14",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 113 w § 3 w pkt 2 po wyrazach „art. 18 § 1,” dodaje się wyrazy „art. 213 § 1c,”.",
+     "status": "ok",
+     "target": "art. 113 § 3 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/421",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "patched_by": [
+    {
+     "eli": "DU/2026/900",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2026-04-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia wyrazy „oraz opłaty koncesyjnej, o której mowa w art. 34 ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43)” zastępuje się wyrazami „opłaty przedkoncesyjnej, o której mowa w art. 33d ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43 i 516), oraz opłaty koncesyjnej, o której mowa w art. 34 ust.",
+     "status": "ok",
+     "target": "art. 3a § 1"
+    },
+    {
+     "effective": "2026-04-30",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 16 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 3a § 1 pkt 16"
+    },
+    {
+     "effective": "2026-04-30",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 w pkt 1 wyrazy „w formularzu, o którym mowa w art. 34 ust. 4” zastępuje się wyrazami „w formularzach, o których mowa odpowiednio w art. 33d ust. 4 albo art. 34 ust. 4”.",
+     "status": "ok",
+     "target": "art. 3a § 2 pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/516",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2022/655": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2026-05-27",
+     "kind": "insert_unit",
+     "message": "dodano pkt 8a",
+     "ref": "Art. 17 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 41 w ust. 4 po pkt 8 dodaje się pkt 8a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 41 ust. 4"
+    },
+    {
+     "effective": "2026-05-27",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 17 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42 ust. 9 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42 ust. 9"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/635",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

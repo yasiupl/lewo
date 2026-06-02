@@ -1,0 +1,41 @@
+{
+ "acts": {
+  "DU/1971/114": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2026/180",
+     "failed": [],
+     "ok": 13,
+     "ops": 13
+    },
+    {
+     "eli": "DU/2026/982",
+     "failed": [],
+     "ok": 1,
+     "ops": 1
+    }
+   ],
+   "results": [
+    {
+     "effective": "2026-06-03",
+     "kind": "insert_unit",
+     "message": "dodano art. 89a",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 89 dodaje się art. 89a w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1676",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

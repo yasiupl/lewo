@@ -1,0 +1,55 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-06-16",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1g",
+     "ref": "Art. 1 pkt 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1f dodaje się ust. 1g w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24a"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf",
+   "unparsed": [
+    {
+     "context": "art. 24a",
+     "reason": "brak formuły dla: 'skreśla się wyrazy \\x000\\x00,”'",
+     "ref": "Art. 1 pkt 1",
+     "text": "w ust. 1 skreśla się wyrazy „zwaną dalej „księgą”,”;"
+    }
+   ]
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-06-16",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1h",
+     "ref": "Art. 2 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1g dodaje się ust. 1h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/779",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

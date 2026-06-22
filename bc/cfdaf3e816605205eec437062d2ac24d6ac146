@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1997/724": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-06-23",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 6 dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/737",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

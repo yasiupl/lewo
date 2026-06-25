@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-06-26",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 60 w § 1b w zdaniu pierwszym po wyrazach „e-Urzędzie Skarbowym” dodaje się wyrazy „lub na Platformie Usług Elektronicznych Skarbowo-Celnych”;",
+     "status": "ok",
+     "target": "art. 60 § 1b"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 5,
+   "results": [
+    {
+     "effective": "2026-06-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6",
+     "ref": "Art. 18 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 35 dodaje się ust. 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35"
+    },
+    {
+     "effective": "2026-06-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 18 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 35b ust. 2"
+    },
+    {
+     "effective": "2026-06-26",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 18 pkt 2 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2a skreśla się wyrazy „innym niż określone w ust. 2 pkt 3”,",
+     "status": "ok",
+     "target": "art. 35b ust. 2a"
+    },
+    {
+     "effective": "2026-06-26",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2b",
+     "ref": "Art. 18 pkt 2 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2a dodaje się ust. 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35b"
+    },
+    {
+     "effective": "2026-06-26",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 18 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 49a w ust. 1 w pkt 1 w lit. b wyrazy „oraz numer identyfikacji podatkowej (NIP)” zastępuje się wyrazami „oraz NIP”;",
+     "status": "ok",
+     "target": "art. 49a ust. 1 pkt 1 lit. b"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/846",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,157 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2026-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 49;",
+     "status": "ok",
+     "target": "art. 49"
+    },
+    {
+     "effective": "2026-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "uchylenie",
+     "source_text": "w ust. 1 uchyla się pkt 1,",
+     "status": "ok",
+     "target": "art. 50 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2026-07-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie: „Świadczeniobiorca uzyskuje dostęp do świadczeń opieki zdrowotnej po spełnieniu łącznie następujących warunków:”,",
+     "status": "ok",
+     "target": "art. 50 ust. 2"
+    },
+    {
+     "effective": "2026-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 16 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 50 ust. 16 pkt 1"
+    },
+    {
+     "effective": "2026-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "w art. 51 uchyla się ust. 3;",
+     "status": "ok",
+     "target": "art. 51 ust. 3"
+    },
+    {
+     "effective": "2026-07-01",
+     "kind": "replace_unit",
+     "message": "brak jednostki ust. 8 (szukano: art. 188e ust. 8)",
+     "ref": "Art. 3 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 188e ust. 8 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 188e ust. 8"
+    },
+    {
+     "effective": "2026-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 3 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 240.",
+     "status": "ok",
+     "target": "art. 240"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2009/417": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2026-07-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 4 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "w art. 26 uchyla się ust. 5;",
+     "status": "ok",
+     "target": "art. 26 ust. 5"
+    },
+    {
+     "effective": "2026-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30a ust. 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 8"
+    },
+    {
+     "effective": "2026-07-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 4 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 30a ust. 8 i 9 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 30a ust. 9"
+    },
+    {
+     "effective": "2026-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 30b",
+     "ref": "Art. 4 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 30a dodaje się art. 30b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2011/696": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-07-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 38e",
+     "ref": "Art. 7",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 38d dodaje się art. 38e w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/791",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

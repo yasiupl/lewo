@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2022/655": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2026-07-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 23 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 1 wyrazy „w jednolitym wykazie obiektów, instalacji, urządzeń i usług wchodzących w skład infrastruktury krytycznej” zastępuje się wyrazami „w wykazie, o którym mowa w art. 6r ust. 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym”;",
+     "status": "ok",
+     "target": "art. 650 pkt 1"
+    },
+    {
+     "effective": "2026-07-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 23 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 650 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/815",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

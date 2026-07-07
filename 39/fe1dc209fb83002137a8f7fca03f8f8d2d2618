@@ -1,0 +1,27 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-07-08",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 18",
+     "rule": "zmiana_zdania",
+     "source_text": "w art. 4[1] dodaje się zdanie drugie w brzmieniu: „Czynność procesowa strony lub uczestnika postępowania stanowiąca nadużycie prawa procesowego jest niedopuszczalna, chyba że przepis szczególny stanowi inaczej.”.",
+     "status": "ok",
+     "target": "art. 4[1]"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/830",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

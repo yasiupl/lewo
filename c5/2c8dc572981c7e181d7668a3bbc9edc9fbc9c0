@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2026-07-08",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a, pkt 3b",
+     "ref": "Art. 4 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 6 po pkt 3 dodaje się pkt 3a i 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70 § 6"
+    },
+    {
+     "effective": "2026-07-08",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a, pkt 3b",
+     "ref": "Art. 4 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 7 po pkt 3 dodaje się pkt 3a i 3b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 70 § 7"
+    },
+    {
+     "effective": "2026-07-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 70ca",
+     "ref": "Art. 4 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 70c dodaje się art. 70ca w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2026-07-08",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 4 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 71 we wprowadzeniu do wyliczenia wyrazy „art. 70c” zastępuje się wyrazami „art. 70c, art. 70ca”;",
+     "status": "ok",
+     "target": "art. 71"
+    },
+    {
+     "effective": "2026-07-08",
+     "kind": "insert_unit",
+     "message": "dodano § 1aa",
+     "ref": "Art. 4 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 201 po § 1a dodaje się § 1aa w brzmieniu:",
+     "status": "ok",
+     "target": "art. 201"
+    },
+    {
+     "effective": "2026-07-08",
+     "kind": "insert_unit",
+     "message": "dodano art. 299j",
+     "ref": "Art. 4 pkt 5",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 299i dodaje się art. 299j w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/473",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

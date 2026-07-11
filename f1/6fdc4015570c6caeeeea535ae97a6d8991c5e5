@@ -1,0 +1,45 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2026/421",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    }
+   ],
+   "results": [
+    {
+     "effective": "2026-07-12",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 36",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 306h w § 1 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 306h § 1 pkt 4"
+    },
+    {
+     "effective": "2026-07-12",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5",
+     "ref": "Art. 36",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 306h w § 1 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 306h § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2025/1235",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

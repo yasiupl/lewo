@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1997/555": {
+   "conflict": 0,
+   "fuzzy": 1,
+   "ok": 5,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2026-07-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 607k § 5"
+    },
+    {
+     "effective": "2026-07-16",
+     "kind": "insert_unit",
+     "message": "dodano § 6, § 7",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się § 6 i 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 607k"
+    },
+    {
+     "effective": "2026-07-16",
+     "kind": "replace_text",
+     "message": "zastąpiono 1× (po normalizacji spacji/znaków)",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 607m w § 3 w zdaniu pierwszym wyrazy „ , o których mowa w § 1 i 2” zastępuje się wyrazami „ , o których mowa w § 1–2”;",
+     "status": "fuzzy",
+     "target": "art. 607m § 3"
+    },
+    {
+     "effective": "2026-07-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 607t § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 607t § 1"
+    },
+    {
+     "effective": "2026-07-16",
+     "kind": "insert_unit",
+     "message": "dodano art. 607ya",
+     "ref": "Art. 1 pkt 4",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 607y dodaje się art. 607ya w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2026-07-16",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 607zb § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 607zb § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/882",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

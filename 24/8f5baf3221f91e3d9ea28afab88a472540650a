@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-07-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 67",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 w ust. 1 pkt 4g otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 4g"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-07-31",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3a",
+     "ref": "Art. 76",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 7 po pkt 3 dodaje się pkt 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 7"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/912",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

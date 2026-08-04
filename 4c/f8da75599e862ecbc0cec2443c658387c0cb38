@@ -1,0 +1,85 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2026-08-05",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6, pkt 7",
+     "ref": "Art. 1 pkt 1 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 6 i 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31lc ust. 2"
+    },
+    {
+     "effective": "2026-08-05",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 1 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 skreśla się wyraz „zanonimizowane”,",
+     "status": "ok",
+     "target": "art. 31lc ust. 4b pkt 2"
+    },
+    {
+     "effective": "2026-08-05",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a, pkt 2b",
+     "ref": "Art. 1 pkt 1 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 2 dodaje się pkt 2a i 2b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31lc ust. 4b"
+    },
+    {
+     "effective": "2026-08-05",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 4d otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 31lc ust. 4d"
+    },
+    {
+     "effective": "2026-08-05",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4h",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 31n po pkt 4g dodaje się pkt 4h w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31n"
+    },
+    {
+     "effective": "2026-08-05",
+     "kind": "insert_unit",
+     "message": "dodano pkt 1n",
+     "ref": "Art. 1 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 31o w ust. 2 po pkt 1m dodaje się pkt 1n w brzmieniu:",
+     "status": "ok",
+     "target": "art. 31o ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf",
+   "unparsed": [
+    {
+     "context": "art. 31lc ust. 2",
+     "reason": "brak formuły dla: 'skreśla się wyraz \\x000\\x00 i kropkę na końcu zastępuje się średnikiem'",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze",
+     "text": "w pkt 5 skreśla się wyraz „zanonimizowane” i kropkę na końcu zastępuje się średnikiem,"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2026/972",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2026-08-07",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 34 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 42b w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 42b ust. 2 pkt 2"
+    },
+    {
+     "effective": "2026-08-07",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 34 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 159a w ust. 5 w pkt 2 wyrazy „opieki zdrowotnej w zakresie” zastępuje się wyrazami „pielęgnacyjnych i opiekuńczych w ramach”;",
+     "status": "ok",
+     "target": "art. 159a ust. 5 pkt 2"
+    },
+    {
+     "effective": "2026-08-07",
+     "kind": "insert_unit",
+     "message": "dodano art. 189b",
+     "ref": "Art. 34 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "po art. 189a dodaje się art. 189b w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/986",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

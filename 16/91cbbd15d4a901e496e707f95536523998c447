@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1966/151": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-08-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 116",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 17 § 1a otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 17 § 1a"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1997/679": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2026-08-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3d",
+     "ref": "Art. 118 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 po pkt 3c dodaje się pkt 3d w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2"
+    },
+    {
+     "effective": "2026-08-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 118 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 5 w ust. 1 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 5 ust. 1 pkt 1"
+    },
+    {
+     "effective": "2026-08-11",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 118 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 10 w ust. 6 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 i 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 10 ust. 6 pkt 4"
+    },
+    {
+     "effective": "2026-08-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 5, pkt 6",
+     "ref": "Art. 118 pkt 3",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 10 w ust. 6 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 i 6 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 10 ust. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/1003",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

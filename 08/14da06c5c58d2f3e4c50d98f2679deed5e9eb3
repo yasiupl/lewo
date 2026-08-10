@@ -1,0 +1,105 @@
+{
+ "acts": {
+  "DU/2004/2135": {
+   "conflict": 3,
+   "fuzzy": 0,
+   "ok": 5,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2026-08-11",
+     "kind": "replace_unit",
+     "message": "brak jednostki art. 23e (szukano: art. 23e ust. 2 pkt 4)",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 4 otrzymuje brzmienie:",
+     "status": "conflict",
+     "target": "art. 23e ust. 2 pkt 4"
+    },
+    {
+     "effective": "2026-08-11",
+     "kind": "repeal_unit",
+     "message": "brak jednostki art. 23e (szukano: art. 23e ust. 4)",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4,",
+     "status": "conflict",
+     "target": "art. 23e ust. 4"
+    },
+    {
+     "effective": "2026-08-11",
+     "kind": "insert_unit",
+     "message": "brak jednostki art. 23e (szukano: art. 23e)",
+     "ref": "Art. 2 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 5 w pkt 3 kropkę na końcu zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:",
+     "status": "conflict",
+     "target": "art. 23e"
+    },
+    {
+     "effective": "2026-08-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 22 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 97 ust. 3 pkt 22"
+    },
+    {
+     "effective": "2026-08-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 22a",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 22 dodaje się pkt 22a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 97 ust. 3"
+    },
+    {
+     "effective": "2026-08-11",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 40 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 102 ust. 5 pkt 40"
+    },
+    {
+     "effective": "2026-08-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 41a",
+     "ref": "Art. 2 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 41 dodaje się pkt 41a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5"
+    },
+    {
+     "effective": "2026-08-11",
+     "kind": "insert_unit",
+     "message": "dodano pkt 42a",
+     "ref": "Art. 2 pkt 3 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po pkt 42 dodaje się pkt 42a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 102 ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf",
+   "unparsed": [
+    {
+     "context": "art. 23e",
+     "reason": "brak formuły dla: 'kropkę na końcu zastępuje się średnikiem'",
+     "ref": "Art. 2 pkt 1 lit. c",
+     "text": "w ust. 5 w pkt 3 kropkę na końcu zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2026/1007",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

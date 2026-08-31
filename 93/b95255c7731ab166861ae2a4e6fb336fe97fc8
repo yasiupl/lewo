@@ -1,0 +1,78 @@
+{
+ "acts": {
+  "DU/2003/592": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "patched_by": [
+    {
+     "eli": "DU/2024/1824",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2025/527",
+     "failed": [
+      "Art. 4 pkt 4: replace_text art. 54 ust. 2",
+      "Art. 4 pkt 6 lit. a: renumber art. 76"
+     ],
+     "ok": 24,
+     "ops": 26
+    },
+    {
+     "eli": "DU/2025/1543",
+     "failed": [],
+     "ok": 4,
+     "ops": 4
+    },
+    {
+     "eli": "DU/2025/1668",
+     "failed": [],
+     "ok": 2,
+     "ops": 2
+    },
+    {
+     "eli": "DU/2026/781",
+     "failed": [
+      "Art. 5 pkt 3: renumber art. 51",
+      "Art. 5 pkt 3: insert_unit art. 51",
+      "Art. 5 pkt 6: replace_text art. 76 ust. 1",
+      "Art. 5 pkt 9: replace_text art. 75 ust. 1",
+      "Art. 5 pkt 9: replace_text art. 75 ust. 2"
+     ],
+     "ok": 37,
+     "ops": 42
+    }
+   ],
+   "results": [
+    {
+     "effective": "2026-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 22 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 1b;",
+     "status": "ok",
+     "target": "art. 1b"
+    },
+    {
+     "effective": "2026-09-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 22 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 9a.",
+     "status": "ok",
+     "target": "art. 9a"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1688",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

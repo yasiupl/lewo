@@ -1,0 +1,77 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 6,
+   "ops": 6,
+   "results": [
+    {
+     "effective": "2026-09-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 23c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 23c"
+    },
+    {
+     "effective": "2026-09-10",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 2 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "we wprowadzeniu do wyliczenia po wyrazach „zaświadczenia armatora” dodaje się przecinek i wyrazy „kapitana działającego w imieniu armatora”,",
+     "status": "ok",
+     "target": "art. 21 ust. 35 pkt 2"
+    },
+    {
+     "effective": "2026-09-10",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "lit. b otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 35 pkt 2 lit. b"
+    },
+    {
+     "effective": "2026-09-10",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 35b i 35c;",
+     "status": "ok",
+     "target": "art. 21 ust. 35b"
+    },
+    {
+     "effective": "2026-09-10",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 3",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 35b i 35c;",
+     "status": "ok",
+     "target": "art. 21 ust. 35c"
+    },
+    {
+     "effective": "2026-09-10",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 35d skreśla się wyrazy „i 35b”.",
+     "status": "ok",
+     "target": "art. 21 ust. 35d"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/1079",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

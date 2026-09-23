@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2026-09-24",
+     "kind": "insert_unit",
+     "message": "dodano § 6, § 7",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 14i dodaje się § 6 i 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 14i"
+    },
+    {
+     "effective": "2026-09-24",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14j § 3 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 14j § 3"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/825",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2018/646": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2026-10-14",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 5 w ust. 2 i 4 oraz w art. 17 w ust. 1, w różnych przypadkach, wyrazy „wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej” zastępuje się użytymi w odpowiednim przypadku wyrazami „wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej z informacją o podjęciu działalności gospodarczej”.",
+     "status": "ok",
+     "target": "art. 5 ust. 2"
+    },
+    {
+     "effective": "2026-10-14",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 5 w ust. 2 i 4 oraz w art. 17 w ust. 1, w różnych przypadkach, wyrazy „wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej” zastępuje się użytymi w odpowiednim przypadku wyrazami „wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej z informacją o podjęciu działalności gospodarczej”.",
+     "status": "ok",
+     "target": "art. 5 ust. 4"
+    },
+    {
+     "effective": "2026-10-14",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej” w art. 17 ust. 1",
+     "ref": "Art. 7",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "użyte w art. 5 w ust. 2 i 4 oraz w art. 17 w ust. 1, w różnych przypadkach, wyrazy „wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej” zastępuje się użytymi w odpowiednim przypadku wyrazami „wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej z informacją o podjęciu działalności gospodarczej”.",
+     "status": "conflict",
+     "target": "art. 17 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/507",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

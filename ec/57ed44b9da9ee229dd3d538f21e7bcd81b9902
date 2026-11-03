@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 9,
+   "ops": 9,
+   "results": [
+    {
+     "effective": "2026-11-04",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 34 w ust. 2 wyrazy „z wyjątkiem przypadków określonych w art. 33a” zastępuje się wyrazami „z wyjątkiem przypadków określonych w art. 33a i art. 138i”;",
+     "status": "ok",
+     "target": "art. 34 ust. 2"
+    },
+    {
+     "effective": "2026-11-04",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 7",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 52 w ust. 1 we wprowadzeniu do wyliczenia skreśla się wyrazy „przebywającej na terytorium kraju”;",
+     "status": "ok",
+     "target": "art. 52 ust. 1"
+    },
+    {
+     "effective": "2026-11-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138i ust. 2 pkt 2"
+    },
+    {
+     "effective": "2026-11-04",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138i ust. 5"
+    },
+    {
+     "effective": "2026-11-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 5a",
+     "ref": "Art. 1 pkt 8 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 5 dodaje się ust. 5a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138i"
+    },
+    {
+     "effective": "2026-11-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a",
+     "ref": "Art. 1 pkt 8 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138i"
+    },
+    {
+     "effective": "2026-11-04",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 1 pkt 8 lit. e",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 7 skreśla się zdanie drugie,",
+     "status": "ok",
+     "target": "art. 138i ust. 7"
+    },
+    {
+     "effective": "2026-11-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 7a",
+     "ref": "Art. 1 pkt 8 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 7 dodaje się ust. 7a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138i"
+    },
+    {
+     "effective": "2026-11-04",
+     "kind": "insert_unit",
+     "message": "dodano ust. 17",
+     "ref": "Art. 1 pkt 8 lit. g",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 17 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138i"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/1446",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

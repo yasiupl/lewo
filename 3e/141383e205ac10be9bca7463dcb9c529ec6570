@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1997/553": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2026-11-21",
+     "kind": "insert_unit",
+     "message": "dodano § 1b, § 1c",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 1a dodaje się § 1b i 1c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 42"
+    },
+    {
+     "effective": "2026-11-21",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 2 skreśla się wyrazy „art. 173,”;",
+     "status": "ok",
+     "target": "art. 42 § 2"
+    },
+    {
+     "effective": "2026-11-21",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 84 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 84 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/1466",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

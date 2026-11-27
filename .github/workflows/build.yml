@@ -34,7 +34,15 @@ jobs:
       - name: Testy
         run: python -m pytest -q tests
       - name: Build historii i strony
-        run: python -m lewo all --config config/akty.yaml --repo build/prawo --www build/www
+        run: |
+          set +e
+          python -u -m lewo all --config config/akty.yaml --repo build/prawo --www build/www 2>&1 | tee build.log
+          status=${PIPESTATUS[0]}
+          if [ "$status" -ne 0 ]; then
+            # ostatnie linie logu jako adnotacja (widoczna także przez publiczne API)
+            echo "::error title=Build Lewo::$(tail -n 40 build.log | cut -c1-300 | sed 's/%/%25/g' | tr '\n' '\r' | sed 's/\r/%0A/g')"
+          fi
+          exit $status
       - name: Zapisz cache odpowiedzi API (także po błędzie)
         if: always()
         uses: actions/cache/save@v4

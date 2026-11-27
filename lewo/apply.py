@@ -155,7 +155,7 @@ def _last_text_unit(u: Unit) -> Unit:
     return u
 
 
-PL_ORDER = "aąbcćdeęfghijklłmnńoóprsśtuvwxyzźż"
+PL_ORDER = "aąbcćdeęfghijklłmnńoópqrsśtuvwxyzźż"
 
 
 def _sort_key(num: str):
@@ -164,7 +164,7 @@ def _sort_key(num: str):
     if not m:
         return (0, (), 0)
     n, suf, sup, _ = m.groups()
-    return (int(n), tuple(PL_ORDER.index(c) for c in suf), int(sup or 0))
+    return (int(n), tuple(PL_ORDER.find(c) for c in suf), int(sup or 0))
 
 
 # ---------------------------------------------------------------- apply

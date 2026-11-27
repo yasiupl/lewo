@@ -278,14 +278,42 @@ def html_to_lines(html: bytes | str, obwieszczenie: bool = False, futures: list 
     _strip_glosses(soup)
     FUTURES = futures
     MODE_TJ = obwieszczenie
-    tops = [u for u in soup.select("div.unit") if u.find_parent("div", class_="unit") is None]
     out: list[str] = []
     seen: set = set()
-    for u in tops:
-        kind = _unit_kind(u)
-        if obwieszczenie and kind in ("pass", "pint", "para"):
-            continue  # treść samego obwieszczenia, nie ustawy
-        _render_unit(u, out, seen)
+    parts = soup.select("div.part")
+    if not parts:
+        parts = [soup]
+    body_done = False
+    for part in parts:
+        h = part.find("h2", recursive=False)
+        title = clean(h.get_text(" ")) if h is not None else ""
+        if title.startswith("Treść obwieszczenia"):
+            continue
+        mz = re.match(r"^Załącznik\s+nr\s+(\S+)\s*[–-]?\s*(.*)$", title)
+        if mz and body_done:
+            if not obwieszczenie:
+                break          # załączniki ustawy zmieniającej – poza zakresem parsera
+            out.append(f"@zal {mz.group(1)} | {mz.group(2).strip()}")
+            for blk in part.find_all(recursive=False):
+                if blk.name == "h2":
+                    continue
+                for ch in (blk.find_all(recursive=False) if blk.name == "div" and "block" in (blk.get("class") or []) else [blk]):
+                    if isinstance(ch, Tag) and "unit" in (ch.get("class") or []):
+                        _render_unit(ch, out, seen)
+                    elif isinstance(ch, Tag) and (ch.name in ("table", "tr") or ch.find("table")):
+                        out.extend(_table_lines(ch))
+                    elif isinstance(ch, Tag):
+                        t = clean(ch.get_text(""))
+                        if t and not re.fullmatch(r"\[?\d+\)?\]?", t):
+                            out.append(t)
+            continue
+        tops = [u for u in part.select("div.unit") if u.find_parent("div", class_="unit") is None]
+        for u in tops:
+            kind = _unit_kind(u)
+            if obwieszczenie and kind in ("pass", "pint", "para") and parts == [soup]:
+                continue  # treść samego obwieszczenia (HTML bez podziału na części)
+            _render_unit(u, out, seen)
+        body_done = True
     FUTURES = None
     return out
 
@@ -311,7 +339,7 @@ def html_id_to_address(hid: str) -> str:
 RX_PAGE_HEAD = re.compile(r"^Dziennik Ustaw\s*[–-]\s*\d+\s*[–-]\s*Poz\.\s*\d+\s*$")
 RX_MARKER = re.compile(
     r"^(?:„)?(?:Art\.\s*\d+[a-ząćęłńóśźż]*\.|§\s*\d+[a-ząćęłńóśźż]*\.|\d+[a-ząćęłńóśźż]{0,3}\.\s|\d+[a-ząćęłńóśźż]{0,3}\)|[a-z]{1,3}\)|[–-]\s|"
-    r"DZIAŁ\s|Rozdział\s+\d|Oddział\s+\d)")
+    r"DZIAŁ\s|Rozdział\s+\d|Oddział\s+\d|Załącznik\s+nr\s+\d|@zal\s)")
 
 
 def pdf_to_lines(pdf: bytes, min_size: float = 9.5) -> list[str]:
@@ -321,14 +349,22 @@ def pdf_to_lines(pdf: bytes, min_size: float = 9.5) -> list[str]:
     import pdfplumber
 
     raw: list[tuple[float, str]] = []
+    rx_zal = re.compile(r"^Załącznik\s+nr\s+(\d+[a-z]*)$")
     with pdfplumber.open(io.BytesIO(pdf)) as doc:
         for page in doc.pages:
             p = page.filter(lambda o: o.get("object_type") != "char" or o.get("size", 10) >= min_size)
-            for ln in p.extract_text_lines(layout=False, strip=True):
-                t = NBSP.sub(" ", ln["text"]).strip()
+            lines = [(ln["top"], ln["x0"], NBSP.sub(" ", ln["text"]).strip())
+                     for ln in p.extract_text_lines(layout=False, strip=True)]
+            # nagłówki załączników bywają złożone mniejszą czcionką (9 pt) – dodajemy je wprost
+            if "Załącznik" in (page.extract_text() or ""):
+                for ln in page.extract_text_lines(layout=False, strip=True):
+                    m = rx_zal.match(NBSP.sub(" ", ln["text"]).strip())
+                    if m:
+                        lines.append((ln["top"], 0.0, f"@zal {m.group(1)} |"))
+            for top, x0, t in sorted(lines, key=lambda z: (round(z[0], 1), z[1])):
                 if not t or RX_PAGE_HEAD.match(t):
                     continue
-                raw.append((ln["x0"], t))
+                raw.append((x0, t))
     out: list[str] = []
     x_of: dict[str, float] = {}       # ostatnie wcięcie znacznika danego typu
     for x0, t in raw:

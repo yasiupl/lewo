@@ -61,7 +61,7 @@ label.sw{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px}
 .law .u.chg{background:var(--hl);box-shadow:inset 3px 0 var(--red)}
 .law .u.sel{outline:2px solid var(--red)}
 .law .lab{font-weight:500}
-.law .art{margin-top:16px}.law .art>.lab{font-weight:700}
+.law .art{margin-top:16px}.law .art>.lab{font-weight:700}.law .zal{margin-top:40px;border-top:1px solid var(--line);padding-top:16px}.law .zal>.lab{font-weight:700;display:block}
 .law .h{text-align:center;font:600 15px/1.4 "IBM Plex Sans",sans-serif;margin:28px 0 8px;letter-spacing:.01em}
 .law .h small{display:block;font-weight:400;color:var(--mute)}
 .law .rep{color:var(--mute)}
@@ -121,7 +121,7 @@ let IDX = null;
 const today = new Date().toISOString().slice(0, 10);
 const ST = {ok:'zastosowano', fuzzy:'do przeglądu', conflict:'konflikt', skip:'już w tekście'};
 const PRST = {merged:'scalony – ogłoszony w Dz.U.', changes_requested:'weto – zmiany wymagane', approved:'uchwalony, czeka na podpis', open:'w toku', closed:'zamknięty', superseded:'zastąpiony innym projektem'};
-const LBL = {art: n => `Art. ${n}.`, par: n => `§ ${n}.`, ust: n => `${n}.`, pkt: n => `${n})`, lit: n => `${n})`, tir: () => '–', tir2: () => '– –'};
+const LBL = {zal: n => `Załącznik nr ${n}`, art: n => `Art. ${n}.`, par: n => `§ ${n}.`, ust: n => `${n}.`, pkt: n => `${n})`, lit: n => `${n})`, tir: () => '–', tir2: () => '– –'};
 const slugOf = eli => eli.replace(/\//g, '-');
 const eliOf = slug => slug.replace(/-/g, '/');
 const dzu = eli => { const [p, y, n] = eli.split('/'); return `${p === 'DU' ? 'Dz.U.' : 'M.P.'} ${y} poz. ${n}`; };
@@ -154,7 +154,7 @@ function unitHTML(k, r, mark) {
   for (const hd of (r.h || [])) { const [a, b] = hd.split(' | '); h += `<div class="h">${esc(a)}${b ? `<small>${esc(b)}</small>` : ''}</div>`; }
   const lab = (LBL[r.t] || (n => n))(r.n);
   const body = r.r ? '<span class="rep">(uchylony)</span>' : textHTML(r.x);
-  let s = h + `<div class="u d${depth} ${r.t === 'art' ? 'art' : ''} ${mark ? 'chg' : ''}" id="u-${esc(k)}" data-k="${esc(k)}" tabindex="0"><span class="lab">${sup(lab)}</span> ${body}</div>`;
+  let s = h + `<div class="u d${depth} ${r.t === 'art' ? 'art' : r.t === 'zal' ? 'zal' : ''} ${mark ? 'chg' : ''}" id="u-${esc(k)}" data-k="${esc(k)}" tabindex="0"><span class="lab">${sup(lab)}</span> ${body}</div>`;
   if (r.c) s += `<div class="u cw d${depth}" data-k="${esc(k)}">– ${textHTML(r.c)}</div>`;
   return s;
 }
@@ -170,7 +170,7 @@ function wdiff(a, b) {
   return [`<div class="m">${L}</div>`, `<div class="p">${R}</div>`];
 }
 const flat = r => r ? (r.r ? '(uchylony)' : (r.x || '')) + (r.c ? ' – ' + r.c : '') : '';
-const keyLabel = k => k.split('/').map(s => { const [t, ...n] = s.split('-'); const num = n.join('-'); return ({art:'art.', par:'§', ust:'ust.', pkt:'pkt', lit:'lit.', tir:'tiret', tir2:'tiret'}[t] || t) + ' ' + num; }).join(' ').replace(/\[([0-9a-z]+)\]/g, '^$1');
+const keyLabel = k => k.split('/').map(s => { const [t, ...n] = s.split('-'); const num = n.join('-'); return ({zal:'załącznik nr', art:'art.', par:'§', ust:'ust.', pkt:'pkt', lit:'lit.', tir:'tiret', tir2:'tiret'}[t] || t) + ' ' + num; }).join(' ').replace(/\[([0-9a-z]+)\]/g, '^$1');
 function changeBlock(k, a, b, head = '') {
   let body;
   if (!a) body = `<div class="p">${esc(flat(b))}</div>`;
@@ -329,7 +329,7 @@ function viewPRs() {
 function viewQuality() {
   nav('jakosc');
   const rows = IDX.acts.map(a => `<h3>${esc(a.title)}</h3>${a.checkpoints.length ? `<div class="scroll"><table class="ops"><thead><tr><th>Tekst jednolity</th><th>Data</th><th>Zgodność</th><th>Jednostki różne</th></tr></thead><tbody>${a.checkpoints.map(c => `<tr><td><a href="#zmiana-${IDX.commits.find(x => x.eli === c.eli)?.sha.slice(0, 12)}">${esc(dzu(c.eli))}</a></td><td>${fmt(c.date)}</td><td><b>${score(c)}</b><div class="meter"><i style="width:${c.score * 100}%"></i></div></td><td style="text-align:right">${c.mismatch} / ${c.units}</td></tr>`).join('')}</tbody></table></div>` : '<p class="note">Brak późniejszych tekstów jednolitych do porównania.</p>'}`).join('');
-  return `<h1>Jakość rekonstrukcji</h1><p class="lead">Każdy kolejny tekst jednolity to test: porównujemy z nim tekst odtworzony z nowelizacji, jednostka po jednostce, z pominięciem różnic czysto redakcyjnych (aktualizacja odesłań do Dz.U., odstępy, myślniki). Potem tekst urzędowy staje się nową bazą.</p>${rows}`;
+  return `<h1>Jakość rekonstrukcji</h1><p class="lead">Każdy kolejny tekst jednolity to test: porównujemy z nim tekst odtworzony z nowelizacji, jednostka po jednostce, z pominięciem różnic czysto redakcyjnych (aktualizacja odesłań do Dz.U., odstępy, myślniki, indeksy górne gubione w PDF) i bez załączników, których tabele HTML i PDF zapisują w innym układzie. Potem tekst urzędowy staje się nową bazą.</p>${rows}`;
 }
 function viewAbout() {
   nav('o-projekcie');

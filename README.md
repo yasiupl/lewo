@@ -86,8 +86,9 @@ katalog wyjściowy `.`. `vercel.json` w `main` wyłącza wdrożenia pozostałych
 * PDF: indeks górny (art. 300³⁰ k.s.h.) i odnośnik do przypisu mają tę samą małą czcionkę, więc
   ekstrakcja usuwa oba. Dlatego kodeksy (art. 22¹ k.p.) nie są jeszcze w zakresie, a metryka zgodności
   pomija znaczniki indeksu górnego. Do zrobienia: rozróżnienie po położeniu znaku i nawiasie „)”.
-* Załączniki do ustaw (wykazy, tabele) doklejają się do ostatniego artykułu i różnią między HTML a PDF –
-  to główne źródło rozbieżności w ustawie o ryczałcie.
+* Załączniki (wykazy, tabele) są osobnymi jednostkami (`\zalacznik`), ale ich tabele w HTML i PDF mają
+  inny układ, więc metryka zgodności je pomija; zmiany załączników („załącznik nr 3 otrzymuje brzmienie
+  określone w załączniku do niniejszej ustawy”) nie są jeszcze nakładane.
 * Data wejścia w życie „określona w komunikacie” nie jest znana z tekstu – używana jest data z ELI.
 * Nie są jeszcze uwzględniane wyroki TK, sprostowania, zmiany tytułów rozdziałów i wzory w tabelach.
 * Formuły nierozpoznane przez reguły trafiają do raportu (`unparsed`), nie do tekstu; interfejs

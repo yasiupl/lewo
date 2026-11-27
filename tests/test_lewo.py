@@ -202,3 +202,12 @@ def test_site_delta_roundtrip():
         keys, m = _apply_delta_like_js(keys, m, d)
         assert keys == [k for k, _ in nxt] and all(m[k] == r for k, r in nxt)
         cur = nxt
+
+
+def test_polish_letters_in_numbering():
+    from lewo.apply import _sort_key
+    root = parse_act("Art. 15. 1l. A.\n1m. C.\n")
+    ops, _ = ops_of("1) w art. 15 po ust. 1l dodaje się ust. 1ł w brzmieniu:\n„1ł. B.”;\n")
+    new, res = apply_all(root, ops)
+    assert res[0].status == "ok" and [c.seg.num for c in new.children[0].children] == ["1l", "1ł", "1m"]
+    assert sorted(["1m", "1ł", "1l", "1"], key=_sort_key) == ["1", "1l", "1ł", "1m"]

@@ -19,7 +19,7 @@ from typing import Optional
 
 from .model import Address, AmendingAct, Operation, OpKind, Seg, UnitType
 
-NUM = r"\d+[a-z]{0,3}(?:\[\d+\])?"
+NUM = r"\d+[a-ząćęłńóśźż]{0,3}(?:\[\d+[a-z]?\])?"
 LETTER = r"[a-z]{1,3}(?:\[\d+\])?"
 ORDINALS = {
     "pierwsze": "1", "drugie": "2", "trzecie": "3", "czwarte": "4", "piąte": "5",

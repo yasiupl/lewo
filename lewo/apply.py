@@ -155,12 +155,16 @@ def _last_text_unit(u: Unit) -> Unit:
     return u
 
 
+PL_ORDER = "aąbcćdeęfghijklłmnńoóprsśtuvwxyzźż"
+
+
 def _sort_key(num: str):
-    m = re.match(r"^(\d+)([a-z]*)(?:\[(\d+)\])?$", num)
+    """Kolejność oznaczeń wg polskiego alfabetu: 1l < 1ł < 1m; 5 < 5[1] < 5a."""
+    m = re.match(r"^(\d+)([a-ząćęłńóśźż]*)(?:\[(\d+)([a-z]?)\])?$", num)
     if not m:
-        return (0, num, 0)
-    n, suf, sup = m.groups()
-    return (int(n), suf, int(sup or 0))
+        return (0, (), 0)
+    n, suf, sup, _ = m.groups()
+    return (int(n), tuple(PL_ORDER.index(c) for c in suf), int(sup or 0))
 
 
 # ---------------------------------------------------------------- apply

@@ -1,0 +1,163 @@
+import pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+from lewo.parser import AmendmentParser, parse_address
+from lewo.tree import parse_act, parse_units, render, split_glued
+from lewo.apply import apply_all, _replace_inflected
+from lewo.model import OpKind, Unit
+from lewo import latex
+from lewo.entry import parse_entry
+from lewo.textify import html_to_lines
+from lewo.versions import norm_cmp
+
+FX = pathlib.Path(__file__).resolve().parent / "fixtures"
+HEAD = "Art. 1. W ustawie z dnia 1 stycznia 2000 r. o testach (Dz. U. z 2026 r. poz. 1) wprowadza się następujące zmiany:\n"
+
+
+def ops_of(body):
+    p = AmendmentParser()
+    act = p.parse(HEAD + body)
+    return (list(act.targets.values()) or [[]])[0], p.unparsed
+
+
+# ---------------------------------------------------------------- parser
+def test_address_nested():
+    a = parse_address("w art. 30h w ust. 1 w pkt 2 lit. a wyrazy")
+    assert str(a.addr) == "art. 30h ust. 1 pkt 2 lit. a" and a.rest == "wyrazy"
+
+
+def test_replace_words_ellipsis():
+    ops, _ = ops_of("1) w art. 5 w ust. 2 wyrazy „A” zastępuje się wyrazami „B”, a wyrazy „C” – wyrazami „D”;\n")
+    assert [(o.old, o.new) for o in ops] == [("A", "B"), ("C", "D")]
+
+
+def test_multi_target_resolved_in_context():
+    ops, _ = ops_of("1) w art. 24:\na) w ust. 5 pkt 7 i 7a otrzymują brzmienie:\n„7) a;\n7a) b;”;\n")
+    assert [str(o.target) for o in ops] == ["art. 24 ust. 5 pkt 7", "art. 24 ust. 5 pkt 7a"]
+
+
+def test_insert_range_with_letter_suffix():
+    ops, _ = ops_of("1) po art. 52zj dodaje się art. 52zk–52zn w brzmieniu:\n„Art. 52zk. A.\nArt. 52zl. B.\nArt. 52zm. C.\nArt. 52zn. D.”;\n")
+    assert [str(s) for s in ops[0].new_units] == ["art. 52zk", "art. 52zl", "art. 52zm", "art. 52zn"]
+
+
+def test_repeal_list_and_postpositive():
+    ops, _ = ops_of("1) w art. 10 uchyla się ust. 3 i 4;\n2) w art. 11 ust. 2 uchyla się;\n")
+    assert [str(o.target) for o in ops] == ["art. 10 ust. 3", "art. 10 ust. 4", "art. 11 ust. 2"]
+
+
+def test_scopes():
+    ops, _ = ops_of("1) w art. 21 w ust. 1 w pkt 23c we wprowadzeniu do wyliczenia po wyrazach „X” dodaje się wyrazy „Y”;\n"
+                    "2) w art. 23ze w ust. 4 zdanie pierwsze otrzymuje brzmienie:\n„Nowe zdanie.”;\n"
+                    "3) w art. 9 w ust. 1 dodaje się zdanie drugie w brzmieniu: „Drugie.”;\n")
+    assert [o.scope for o in ops] == ["wprowadzenie do wyliczenia", "zdanie pierwsze", "na końcu"]
+
+
+def test_many_places_inflected():
+    ops, _ = ops_of("1) użyte w art. 13 w ust. 2 i 4, w art. 26 w ust. 1-3, w różnym przypadku, wyrazy „Polski Komitet Paraolimpijski” "
+                    "zastępuje się użytymi w odpowiednim przypadku wyrazami „Polski Komitet Paralimpijski”;\n")
+    assert [str(o.target) for o in ops] == ["art. 13 ust. 2", "art. 13 ust. 4", "art. 26 ust. 1", "art. 26 ust. 2", "art. 26 ust. 3"]
+    assert all(o.all_forms for o in ops)
+
+
+def test_renumber_then_add():
+    ops, _ = ops_of("1) w art. 45ba dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:\n„2. Nowy.”;\n")
+    assert [o.kind for o in ops] == [OpKind.RENUMBER, OpKind.INSERT_UNIT]
+    root = parse_act("Art. 45ba. Treść.\n")
+    new, res = apply_all(root, ops)
+    assert all(r.status == "ok" for r in res)
+    assert "1. Treść." in render(new) and "2. Nowy." in render(new)
+
+
+def test_druk_2288():
+    p = AmendmentParser()
+    act = p.parse((FX / "druk2288_fragment.txt").read_text(encoding="utf-8"))
+    (key, ops), = act.targets.items()
+    assert "Dz. U. z 2025 r. poz. 111" in key
+    assert [(o.kind.value, str(o.target)) for o in ops][:3] == [
+        ("repeal_unit", "art. 70 § 6 pkt 1"), ("replace_punct", "art. 70 § 6 pkt 6"), ("insert_unit", "art. 70 § 6")]
+
+
+# ---------------------------------------------------------------- aplikator
+def test_idempotent_apply():
+    root = parse_act("Art. 1. 1. Tekst 5%.\n2. (uchylony)\n")
+    ops, _ = ops_of("1) w art. 1 w ust. 1 wyrazy „4%” zastępuje się wyrazami „5%”;\n2) w art. 1 uchyla się ust. 2;\n")
+    _, res = apply_all(root, ops)
+    assert [r.status for r in res] == ["skip", "skip"]
+
+
+def test_inflection():
+    u = Unit(seg=None, text="członka Polskiego Komitetu Paraolimpijskiego")
+    assert _replace_inflected(u, "Polski Komitet Paraolimpijski", "Polski Komitet Paralimpijski") == 1
+    assert u.text == "członka Polskiego Komitetu Paralimpijskiego"
+
+
+def test_sentence_scope():
+    base = parse_act((FX / "ryczalt_tj_2025_843_fragment.txt").read_text(encoding="utf-8"))
+    ops, _ = ops_of("1) w art. 6 w ust. 6 w zdaniu pierwszym wyrazy „2 000 000 euro” zastępuje się wyrazami „250 000 euro”;\n")
+    new, res = apply_all(base, ops)
+    assert res[0].status == "ok" and "nie przekroczyły kwoty 250 000 euro. Od roku" in render(new)
+
+
+def test_glued_units_split():
+    root = parse_act("Art. 22. 6bc. Pierwszy. 6c. Drugi ustęp. 6d. Trzeci.\n")
+    split_glued(root)
+    assert [c.seg.num for c in root.children[0].children] == ["6bc", "6c", "6d"]
+
+
+def test_glued_articles_split():
+    root = Unit(seg=None)
+    root.children = parse_units(["Art. 36. (uchylony)Art. 37. (uchylony) Art. 38. 1. Płatnicy.", "2. Drugi."])
+    assert [str(c.seg) for c in root.children] == ["art. 36", "art. 37", "art. 38"]
+    assert [str(c.seg) for c in root.children[2].children] == ["ust. 1", "ust. 2"]
+
+
+# ---------------------------------------------------------------- wejście w życie
+def test_entry_exceptions():
+    r = parse_entry(["Art. 9. Ustawa wchodzi w życie z dniem 1 stycznia 2022 r., z wyjątkiem:",
+                     "1) art. 1 pkt 39 lit. b i pkt 63 lit. c, art. 7 pkt 3, które wchodzą w życie z dniem 1 stycznia 2023 r.;",
+                     "2) art. 6, które wchodzą w życie z dniem następującym po dniu ogłoszenia."], "2021-11-15")
+    assert r.main == "2022-01-01"
+    assert r.date_for("Art. 1 pkt 39 lit. b tiret drugie")[0] == "2023-01-01"
+    assert r.date_for("Art. 1 pkt 39 lit. a")[0] == "2022-01-01"
+    assert r.date_for("Art. 6")[0] == "2021-11-16"
+
+
+def test_entry_relative():
+    assert parse_entry(["Art. 5. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia."], "2024-03-01").main == "2024-03-16"
+    assert parse_entry(["Art. 9. Ustawa wchodzi w życie pierwszego dnia miesiąca następującego po upływie 4 miesięcy od dnia ogłoszenia."], "2024-06-10").main == "2024-11-01"
+
+
+# ---------------------------------------------------------------- formaty
+def test_latex_roundtrip():
+    src = ("Rozdział 6 | Podstawa obliczenia\nArt. 27. 1. Skala {x} 12% & więcej_\n| a | b |\n| c | d |\n"
+           "2. Wylicz:\n1) jeden,\n2) dwa\n@cw[ust] wspólna;\nArt. 22[1]. (uchylony)\n")
+    root = parse_act(src)
+    tex = latex.render(root, "DU/1/1", "Test")
+    back, meta = latex.parse(tex)
+    assert render(back) == render(root) and meta["eli"] == "DU/1/1"
+    assert r"\rozdzial{6}{Podstawa obliczenia}" in tex and r"\cw{ust}" in tex and r"\art{22[1]}{\uchylony}" in tex
+
+
+def test_html_cite_and_tail():
+    html = """<div class="block"><div class="unit unit_arti" data-id="arti_1"><h3>Art. 1.</h3><div class="unit-inner">
+      <div data-template="xText">W <span class="pro-lexlink">ustawie z dnia 1 stycznia 2000 r. o testach</span> <span class="xHidden"> (<a>Dz. U. z 2026 r. poz. 1</a>, z późn. zm.)</span> w art. 5 ust. 2 otrzymuje brzmienie: </div>
+      <div class="cite-box"><div class="qmark-opn">„</div><div class="cite-body">
+        <div class="unit unit_pass" data-id="pass_2"><h3>2.</h3><div class="unit-inner"><div data-template="xText">Nowy:</div>
+          <div class="unit unit_pint" data-id="pint_1"><h3>1)</h3><div class="unit-inner"><div data-template="xText">a,</div></div></div>
+          <div data-template="xText">– wspólna.</div></div></div>
+      </div><div class="qmark-cls">”</div></div><div class="trailer">.</div></div></div></div>"""
+    lines = html_to_lines(html)
+    assert lines[0].startswith("Art. 1. W ustawie z dnia 1 stycznia 2000 r. o testach (Dz. U. z 2026 r. poz. 1, z późn. zm.) w art. 5")
+    p = AmendmentParser()
+    act = p.parse("\n".join(lines))
+    op = list(act.targets.values())[0][0]
+    assert op.kind == OpKind.REPLACE_UNIT and str(op.target) == "art. 5 ust. 2"
+    root = parse_act("Art. 5. 1. A.\n2. B.\n")
+    new, res = apply_all(root, [op])
+    assert res[0].status == "ok" and "wspólna" in render(new)
+
+
+def test_norm_cmp_ignores_editorial():
+    a = "ustawy (Dz. U. z 2022 r. poz. 1083 i 1260) lub solidar-nościową 4 %"
+    b = "ustawy (Dz. U. z 2023 r. poz. 875) lub solidarnościową 4%"
+    assert norm_cmp(a) == norm_cmp(b)

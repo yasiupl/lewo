@@ -1,0 +1,15 @@
+# Zakres builda. start = stały punkt odniesienia (tag x-kadencja), until = horyzont
+# (nowelizacje ogłoszone, które wejdą w życie później, też trafiają do historii).
+start: 2023-11-13
+until: 2027-12-31
+akty:
+  - eli: DU/1991/350   # ustawa o podatku dochodowym od osób fizycznych
+  - eli: DU/1992/86    # ustawa o podatku dochodowym od osób prawnych
+  - eli: DU/1998/930   # ustawa o zryczałtowanym podatku dochodowym
+  - eli: DU/1997/926   # Ordynacja podatkowa
+  - eli: DU/2004/535   # ustawa o podatku od towarów i usług
+# Projekty (PR) bez publikacji w Dz.U. – gałęzie druk/<kadencja>/<nr>
+projekty:
+  - {kadencja: 10, druk: 3293}   # PIT/CIT/ryczałt – weto 27.11.2026
+  - {kadencja: 10, druk: 3147}   # pierwsza wersja tej samej reformy – zastąpiona przez 3293
+  - {kadencja: 10, druk: 2288}   # Ordynacja podatkowa i KKS – weto 11.06.2026

@@ -1,2 +1,90 @@
-# lewo
-Lewo – git dla polskiego prawa: ustawy jako PR-y do obowiązującego prawa
+# Lewo – git dla polskiego prawa
+
+Lewo traktuje prawo jak kod źródłowy:
+
+| Prawo | Git |
+| --- | --- |
+| obowiązujący tekst ustawy | plik w gałęzi `prawo` (LaTeX, jedna jednostka redakcyjna na linię) |
+| nowelizacja w dniu wejścia w życie | commit (data commita = data wejścia w życie) |
+| ustawa z kilkoma terminami wejścia w życie | kilka commitów („część 1/3”, „część 2/3”…) |
+| tekst jednolity (obwieszczenie Marszałka) | commit kontrolny „rebase” na tekst urzędowy; jego diff = błąd rekonstrukcji |
+| projekt ustawy w Sejmie | pull request (`druk/<kadencja>/<nr>` dla projektów nieogłoszonych) |
+| komisja, czytania, Senat | recenzje (review), głosowania jako wymagane checki |
+| weto Prezydenta | „changes requested” blokujące scalenie |
+| ogłoszenie w Dzienniku Ustaw | merge |
+
+Historia zaczyna się od tekstów jednolitych obowiązujących na początku X kadencji Sejmu
+(tag `x-kadencja`, 13.11.2023).
+
+## Repozytorium
+
+Jedno repozytorium, trzy rodzaje gałęzi:
+
+* `main` – kod (`lewo/`), konfiguracja (`config/`), interfejs (`www/`), testy, workflow,
+* `prawo` – **generowana** historia tekstów (gałąź-sierota, przebudowywana od zera); obok niej
+  `druk/*` (projekty), tagi `tj/*` (punkty kontrolne), `x-kadencja`, `weto/*` i notatki `refs/notes/lewo`,
+* `www` – wygenerowana strona (Vercel wdraża tę gałąź).
+
+`prawo` nie jest edytowana ręcznie. Lepszy parser = nowy build; commity, których zmiana parsera
+nie dotyczy, zachowują SHA (deterministyczne daty, autor i opisy), więc
+`git range-diff stara...nowa` pokazuje dokładnie, które nowelizacje wyszły inaczej.
+Metadane builda (wersja parsera, wynik każdej operacji) są w `git notes --ref=lewo`, żeby
+nie zmieniały SHA.
+
+Lokalnie: `git worktree add ../prawo prawo` daje gałąź `prawo` jako katalog obok kodu.
+
+## Jak to działa
+
+```
+api.sejm.gov.pl (ELI) ──► textify (HTML z ELI / PDF Dz.U.) ──► wspólny format linii
+                                                                 │
+          tekst jednolity ──► tree (drzewo jednostek) ◄──────────┤
+          nowelizacja     ──► parser (formuły ZTP) ──► operacje ──► apply ──► LaTeX ──► commit
+                              entry (przepis o wejściu w życie) ──► data każdej operacji
+```
+
+* `lewo/eli.py` – klient API z cache na dysku (`data/cache`),
+* `lewo/textify.py` – HTML (cytaty `cite-box`, tirety `ul.enum`, części wspólne, indeks górny `[1]`,
+  brzmienia odroczone z odnośników) i PDF (filtr przypisów po rozmiarze czcionki, części wspólne po wcięciu),
+* `lewo/tree.py` – drzewo jednostek (art., §, ust., pkt, lit., tiret), rozdzielanie jednostek sklejonych w źródle,
+* `lewo/parser.py` – formuły „Zasad techniki prawodawczej” (Dz. U. z 2026 r. poz. 300): nadanie brzmienia,
+  zastąpienie/skreślenie/dodanie wyrazów (także „w różnym przypadku”, w wielu miejscach), dodanie
+  i uchylenie jednostek, zdania, wprowadzenie do wyliczenia, część wspólna, interpunkcja, oznaczenie treści,
+* `lewo/apply.py` – nakładanie operacji z raportem `ok / fuzzy / conflict / skip` (zmiana już w tekście),
+* `lewo/entry.py` – częściowe daty wejścia w życie („z wyjątkiem art. 1 pkt 39 lit. b, który wchodzi…”),
+* `lewo/latex.py` – zapis źródłowy (makra `\art`, `\ust`, `\pkt`, `\lit`, `\tir`, `\cw`, `\tabela`; klasa `lewo.cls`),
+* `lewo/build.py` – oś zdarzeń, deterministyczne commity, punkty kontrolne, metryka zgodności,
+* `lewo/pr.py` – procesy z API Sejmu jako PR-y; gałęzie `druk/*` z każdą wersją tekstu projektu,
+* `lewo/site.py` + `www/index.html` – strona: tekst na dowolny dzień, historia każdej jednostki, diff zmian, PR-y.
+
+## Uruchomienie
+
+```
+pip install -r requirements.txt
+python -m pytest -q tests
+python -m lewo all --config config/akty.yaml     # build/prawo + build/www
+python -m http.server -d build/www               # podgląd strony
+```
+
+Zakres (akty, data startu, horyzont, projekty) jest w `config/akty.yaml`.
+Zdarzenia, których API jeszcze nie pokazuje (np. weto ogłoszone tego samego dnia), dopisuje się
+w `config/zdarzenia.yaml` – zawsze ze źródłem.
+
+## Wdrożenie
+
+`.github/workflows/build.yml` codziennie (i po każdej zmianie w `main`) pobiera dane, uruchamia testy,
+buduje historię i stronę, wypycha `prawo`, `druk/*`, tagi, notatki i `www`, a w podsumowaniu joba
+zapisuje zgodność z tekstami jednolitymi i `range-diff` względem poprzedniego builda.
+
+Vercel: nowy projekt z tego repozytorium, gałąź produkcyjna `www`, bez komendy builda,
+katalog wyjściowy `.`. `vercel.json` w `main` wyłącza wdrożenia pozostałych gałęzi.
+
+## Stan i ograniczenia
+
+* Tekst nieurzędowy. Wiążący jest tekst ogłoszony w Dzienniku Ustaw.
+* Metryka jakości: zgodność z kolejnymi tekstami jednolitymi (strona „Jakość” i podsumowanie CI).
+* Kodeksy z indeksami górnymi w PDF (np. art. 22¹ Kodeksu pracy) wymagają jeszcze rozróżnienia
+  indeksu górnego od odnośnika do przypisu w ekstrakcji z PDF.
+* Nie są jeszcze uwzględniane wyroki TK, sprostowania, zmiany tytułów rozdziałów i wzory w tabelach.
+* Formuły nierozpoznane przez reguły trafiają do raportu (`unparsed`), nie do tekstu; interfejs
+  `lewo/llm_fallback.py` (schemat JSON + bramki walidacji) jest przygotowany, ale nie podłączony.

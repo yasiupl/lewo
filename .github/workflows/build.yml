@@ -1,0 +1,61 @@
+name: Buduj historię prawa
+
+on:
+  push:
+    branches: [main]
+    paths: ["lewo/**", "config/**", "www/**", ".github/workflows/build.yml"]
+  schedule:
+    - cron: "17 4 * * *"      # codziennie – nowe pozycje w Dz.U. i etapy procesów
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-prawo
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Cache odpowiedzi API (ELI, PDF, HTML)
+        uses: actions/cache@v4
+        with:
+          path: data/cache
+          key: api-${{ github.run_id }}
+          restore-keys: api-
+      - name: Testy
+        run: python -m pytest -q tests
+      - name: Build historii i strony
+        run: python -m lewo all --config config/akty.yaml --repo build/prawo --www build/www
+      - name: Raport różnic względem poprzedniego builda (range-diff)
+        run: |
+          cd build/prawo
+          git fetch -q "https://github.com/${{ github.repository }}.git" prawo:refs/remotes/old/prawo || true
+          {
+            echo "## Lewo – build ${{ github.run_number }}"
+            echo
+            python3 -c "import json;r=json.load(open('../report.json'));[print(f\"- **{a}**: \" + ', '.join(f\"{c['tj']} {c['score']*100:.1f}%\" for c in v['checkpoints'])) for a,v in r['acts'].items()]"
+            echo
+            echo '```'
+            git range-diff --no-color refs/remotes/old/prawo...prawo 2>/dev/null | grep -v ' = ' | head -200 || echo "(pierwszy build)"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Wypchnij gałęzie prawo, druk/*, tagi i notatki
+        run: |
+          cd build/prawo
+          URL="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push --force "$URL" prawo:prawo 'refs/heads/druk/*:refs/heads/druk/*' 'refs/tags/*:refs/tags/*' refs/notes/lewo:refs/notes/lewo
+      - name: Wypchnij stronę (gałąź www → Vercel)
+        run: |
+          cd build/www
+          git init -q -b www && git add -A
+          git -c user.name=lewo-bot -c user.email=bot@lewo.invalid commit -q -m "Strona: build ${{ github.run_number }}"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" www:www

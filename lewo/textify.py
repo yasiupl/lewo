@@ -1,0 +1,366 @@
+"""HTML (ELI) i PDF (Dziennik Ustaw) -> wspólny format linii.
+
+Format linii (wejście dla tree.parse_units i parser.segment):
+    Rozdział 6 | Podstawa obliczenia i wysokość podatku   nagłówek systematyzujący
+    Art. 27. 1. treść                                     artykuł (+ pierwszy ustęp)
+    2. treść / 3a) treść / b) treść / – treść             ustęp / punkt / litera / tiret
+    @cw[pkt] treść                                         część wspólna jednostki danego typu
+    | k1 | k2 |                                            wiersz tabeli (kontynuacja tekstu)
+    „…”                                                    cytat (nowe brzmienie) w ustawie zmieniającej
+Spacje twarde są zamieniane na zwykłe; odnośniki (przypisy) są usuwane.
+"""
+from __future__ import annotations
+
+import io
+import re
+from typing import Iterable
+
+from bs4 import BeautifulSoup, NavigableString, Tag
+
+NBSP = re.compile(r"[    ]")
+WS = re.compile(r"\s+")
+
+HEADING_TYPES = {"part": "DZIAŁ", "chpt": "Rozdział", "schp": "Oddział", "sect": "Oddział", "book": "KSIĘGA",
+                 "titl": "TYTUŁ", "dzial": "DZIAŁ"}
+UNIT_KIND = {"arti": "art", "para": "par", "pass": "ust", "pint": "pkt", "lett": "lit", "tire": "tir",
+             "dtir": "tir2"}
+
+
+def clean(s: str) -> str:
+    s = WS.sub(" ", NBSP.sub(" ", s)).strip()
+    s = re.sub(r"\]\s*\[", "", s)            # [1][a] -> [1a]
+    s = re.sub(r"([(„])\s+", r"\1", s)
+    s = re.sub(r"\s+([),;:”])", r"\1", s)
+    s = re.sub(r"\s+\.(?=\s|$)", ".", s)
+    return s
+
+
+# ======================================================================= HTML
+
+MONTHS = {"stycznia": 1, "lutego": 2, "marca": 3, "kwietnia": 4, "maja": 5, "czerwca": 6, "lipca": 7,
+          "sierpnia": 8, "września": 9, "października": 10, "listopada": 11, "grudnia": 12}
+RX_FUT = re.compile(r"(?:wejdzie|wchodzi)\s+w\s+życie\s+z\s+dniem\s+(\d{1,2})\s+(\w+)\s+(\d{4})")
+
+
+def _annotate_future(root: Tag) -> None:
+    """Jednostka w brzmieniu odroczonym: odnośnik w nagłówku mówi 'wejdzie w życie z dniem …'."""
+    for u in root.select("div.unit"):
+        own = [g for g in u.select(".pro-gloss-inner") if g.find_parent("div", class_="unit") is u]
+        txt = " ".join(g.get_text(" ") for g in own)
+        m = RX_FUT.search(NBSP.sub(" ", txt))
+        if m and m.group(2) in MONTHS:
+            u["data-lewo-from"] = f"{int(m.group(3)):04d}-{MONTHS[m.group(2)]:02d}-{int(m.group(1)):02d}"
+
+
+def _strip_glosses(root: Tag) -> None:
+    for a in root.select("a.gloss-link, div.gloss-section, div.gloss"):
+        a.decompose()
+    # indeks górny w oznaczeniach (art. 22¹) -> zapis ZTP § 89: 22[1]
+    for sup in root.find_all(["sup", "SUP"]):
+        sup.replace_with("[" + sup.get_text("").strip() + "]")
+    for a in root.select("span.xHidden"):
+        # xHidden zawiera cytowanie Dz.U. w ustawach zmieniających – zachowujemy jego tekst
+        if a.name == "span" and "xHidden" in (a.get("class") or []):
+            a.unwrap()
+            continue
+        a.decompose()
+
+
+def _table_lines(tbl: Tag) -> list[str]:
+    rows = []
+    for tr in tbl.find_all("tr"):
+        if tr.find("table"):
+            continue
+        cells = [clean(td.get_text("")) for td in tr.find_all(["td", "th"], recursive=False)]
+        cells = [c for c in cells]
+        if any(cells):
+            # pierwsza kolumna w tabelach ELI bywa techniczna (pusta)
+            if cells and cells[0] == "" and len(cells) > 2:
+                cells = cells[1:]
+            rows.append("| " + " | ".join(cells) + " |")
+    return rows
+
+
+def _label(unit: Tag) -> str:
+    h = unit.find("h3", recursive=False)
+    if h is None:
+        inner = unit.find(class_="unit-inner", recursive=False)
+        h = inner.find("h3", recursive=False) if inner else None
+    return re.sub(r"\s+([.)])", r"\1", clean(h.get_text(" "))) if h else ""
+
+
+def _unit_kind(unit: Tag) -> str:
+    did = unit.get("data-id") or ""
+    return did.split("_")[0]
+
+
+def _render_unit(unit: Tag, out: list[str], seen: set) -> None:
+    kind = _unit_kind(unit)
+    label = _label(unit)
+    if kind in HEADING_TYPES:
+        title = ""
+        t = unit.find(class_=re.compile("title"))
+        if t is not None:
+            title = clean(t.get_text(" "))
+        # nagłówek: 'Rozdział 6 | tytuł'
+        name = label or f"{HEADING_TYPES[kind]} {(unit.get('data-id') or '').split('_', 1)[-1]}"
+        if title and title in name:
+            name = name.replace(title, "").strip(" -–")
+        out.append(f"{name} | {title}".rstrip(" |"))
+        inner = unit.find(class_="unit-inner", recursive=False) or unit
+        for ch in inner.find_all(recursive=False):
+            if isinstance(ch, Tag) and "unit" in (ch.get("class") or []):
+                _render_unit(ch, out, seen)
+        return
+    # duplikaty jednostek w t.j. (to samo oznaczenie w dwóch brzmieniach: obecnym i przyszłym)
+    key = (id(unit.parent), unit.get("data-id"))
+    if key in seen or (unit.get("data-lewo-from") and FUTURES is not None and _has_sibling_twin(unit)):
+        fut: list[str] = []
+        seen2 = set()
+        unit_copy_from = unit.get("data-lewo-from") or ""
+        _render_unit_plain(unit, fut, seen2)
+        if FUTURES is not None:
+            FUTURES.append((unit_copy_from, unit.get("id") or "", fut))
+        out.append(f"@dup {unit.get('id')} {unit_copy_from}")
+        return
+    seen.add(key)
+
+    inner = unit.find(class_="unit-inner", recursive=False)
+    texts_before: list[str] = []
+    child_lines: list[str] = []
+    tail: list[str] = []
+    had_children = False
+    if inner is not None:
+        for ch in inner.children:
+            if isinstance(ch, NavigableString):
+                continue
+            cls = ch.get("class") or []
+            if "trailer" in cls:
+                continue          # interpunkcja po cytacie – dołączona w _cite_lines
+            if "unit" in cls:
+                had_children = True
+                _render_unit(ch, child_lines, seen)
+            elif "cite-box" in cls:
+                had_children = True
+                child_lines.extend(_cite_lines(ch, seen))
+            elif ch.name == "ul" and "enum" in cls:
+                if MODE_TJ:
+                    t = clean(ch.get_text(""))
+                    t = re.sub(r"^[–-]\s*", "", t)
+                    if t:
+                        tail.append("@cwp " + t)
+                else:
+                    had_children = True
+                    child_lines.extend(_enum_lines(ch, 1, seen))
+            elif ch.get("data-template") or ch.name in ("div", "p", "span"):
+                tables = ch.find_all("table")
+                if ch.name == "tr" or tables:
+                    for tb in ch.find_all("table", recursive=True):
+                        if tb.find("table"):
+                            continue
+                        (tail if had_children else texts_before).extend(_table_lines(tb))
+                    # tekst poza tabelą
+                    for tb in tables:
+                        tb.extract()
+                txt = clean(ch.get_text(""))
+                if txt:
+                    (tail if had_children else texts_before).append(txt)
+            elif ch.name in ("tr", "table"):
+                (tail if had_children else texts_before).extend(_table_lines(ch))
+
+    first = texts_before[0] if texts_before else ""
+    prefix = label if kind != "tire" else "–"
+    if kind == "dtir":
+        prefix = "– –"
+    out.append(f"{prefix} {first}".strip())
+    out.extend(texts_before[1:])
+    out.extend(child_lines)
+    for t in tail:
+        if t.startswith("|"):
+            out.append(t)
+        elif t.startswith("@cwp "):
+            out.append("@cw " + t[5:])     # część wspólna rodzica (wyliczenia)
+        else:
+            out.append(f"@cw[{UNIT_KIND.get(kind, kind)}] {t.lstrip('–- ').strip()}")
+
+
+FUTURES: list | None = None
+MODE_TJ = False
+
+
+def _enum_lines(ul: Tag, level: int, seen: set) -> list[str]:
+    """Lista tiretów w ustawie zmieniającej (ul.enum > li): '– polecenie' + cytat + podlisty."""
+    out: list[str] = []
+    for li in ul.find_all("li", recursive=False):
+        parts = li.find_all("div", recursive=False)
+        body = parts[1] if len(parts) > 1 else li
+        texts: list[str] = []
+        sub: list[str] = []
+
+        def walk(node: Tag):
+            for ch in node.children:
+                if isinstance(ch, NavigableString):
+                    continue
+                cls = ch.get("class") or []
+                if "cite-box" in cls:
+                    sub.extend(_cite_lines(ch, seen))
+                elif ch.name == "ul" and "enum" in cls:
+                    sub.extend(_enum_lines(ch, level + 1, seen))
+                elif "unit" in cls:
+                    _render_unit(ch, sub, seen)
+                elif ch.get("data-template"):
+                    t = clean(ch.get_text(""))
+                    if t:
+                        (texts if not sub else sub).append(t)
+                else:
+                    walk(ch)
+        walk(body)
+        mark = "– – " if level > 1 else "– "
+        first = re.sub(r"^[–-]\s*", "", " ".join(texts)).strip()
+        out.append(mark + first)
+        out.extend(sub)
+    return out
+
+
+def _has_sibling_twin(unit: Tag) -> bool:
+    did = unit.get("data-id")
+    for sib in unit.find_previous_siblings("div"):
+        if sib.get("data-id") == did:
+            return True
+    return False
+
+
+def _render_unit_plain(unit: Tag, out: list[str], seen: set) -> None:
+    global FUTURES
+    saved, FUTURES = FUTURES, None
+    try:
+        _render_unit(unit, out, seen)
+    finally:
+        FUTURES = saved
+
+
+def _cite_lines(box: Tag, seen: set) -> list[str]:
+    body = box.find(class_="cite-body") or box
+    lines: list[str] = []
+    for ch in body.children:
+        if isinstance(ch, NavigableString):
+            t = clean(str(ch))
+            if t:
+                lines.append(t)
+            continue
+        if "unit" in (ch.get("class") or []):
+            _render_unit(ch, lines, set())
+        elif ch.name == "table" or ch.find("table"):
+            lines.extend(_table_lines(ch))
+        else:
+            t = clean(ch.get_text(""))
+            if t:
+                lines.append(t)
+    if not lines:
+        return []
+    trailer = ""
+    inner_tr = box.find(class_="trailer", recursive=False)
+    nxt = box.find_next_sibling()
+    if inner_tr is not None:
+        trailer = clean(inner_tr.get_text(""))
+    elif nxt is not None and "trailer" in (nxt.get("class") or []):
+        trailer = clean(nxt.get_text(""))
+    lines[0] = "„" + lines[0]
+    lines[-1] = lines[-1] + "”" + trailer
+    return lines
+
+
+def html_to_lines(html: bytes | str, obwieszczenie: bool = False, futures: list | None = None) -> list[str]:
+    """futures: jeśli podana, dostaje (data, id-HTML, linie) dla brzmień odroczonych (duplikatów w t.j.)."""
+    global FUTURES, MODE_TJ
+    soup = BeautifulSoup(html, "lxml")
+    _annotate_future(soup)
+    _strip_glosses(soup)
+    FUTURES = futures
+    MODE_TJ = obwieszczenie
+    tops = [u for u in soup.select("div.unit") if u.find_parent("div", class_="unit") is None]
+    out: list[str] = []
+    seen: set = set()
+    for u in tops:
+        kind = _unit_kind(u)
+        if obwieszczenie and kind in ("pass", "pint", "para"):
+            continue  # treść samego obwieszczenia, nie ustawy
+        _render_unit(u, out, seen)
+    FUTURES = None
+    return out
+
+
+HTML_ID_TYPES = {"arti": "art.", "para": "§", "pass": "ust.", "pint": "pkt", "lett": "lit.", "tire": "tiret"}
+
+
+def html_id_to_address(hid: str) -> str:
+    """'chpt_6-arti_26hb-pass_1-pint_2' -> 'art. 26hb ust. 1 pkt 2'."""
+    parts = []
+    for seg in hid.split("-"):
+        if "_" not in seg:
+            continue
+        k, n = seg.split("_", 1)
+        if k in HTML_ID_TYPES:
+            lab = HTML_ID_TYPES[k]
+            parts.append(f"{lab} {n}")
+    return " ".join(parts)
+
+
+# ======================================================================= PDF
+
+RX_PAGE_HEAD = re.compile(r"^Dziennik Ustaw\s*[–-]\s*\d+\s*[–-]\s*Poz\.\s*\d+\s*$")
+RX_MARKER = re.compile(
+    r"^(?:„)?(?:Art\.\s*\d+[a-z]*\.|§\s*\d+[a-z]*\.|\d+[a-z]{0,3}\.\s|\d+[a-z]{0,3}\)|[a-z]{1,3}\)|[–-]\s|"
+    r"DZIAŁ\s|Rozdział\s+\d|Oddział\s+\d)")
+
+
+def pdf_to_lines(pdf: bytes, min_size: float = 9.5) -> list[str]:
+    """Ekstrakcja z PDF Dziennika Ustaw: bez przypisów i odnośników (czcionka < 9,5 pt), bez nagłówków
+    stron, z połączonymi przeniesieniami i liniami zawiniętymi.
+    Część wspólna: linia '– …' na wcięciu znacznika wyliczenia (pkt/lit) – a nie głębiej, jak tiret."""
+    import pdfplumber
+
+    raw: list[tuple[float, str]] = []
+    with pdfplumber.open(io.BytesIO(pdf)) as doc:
+        for page in doc.pages:
+            p = page.filter(lambda o: o.get("object_type") != "char" or o.get("size", 10) >= min_size)
+            for ln in p.extract_text_lines(layout=False, strip=True):
+                t = NBSP.sub(" ", ln["text"]).strip()
+                if not t or RX_PAGE_HEAD.match(t):
+                    continue
+                raw.append((ln["x0"], t))
+    out: list[str] = []
+    x_of: dict[str, float] = {}       # ostatnie wcięcie znacznika danego typu
+    for x0, t in raw:
+        starts = bool(RX_MARKER.match(t))
+        if out and not starts:
+            prev = out[-1]
+            if prev.endswith("-") and t[:1].islower() and not prev.endswith(" -"):
+                out[-1] = prev[:-1] + t
+            else:
+                out[-1] = prev + " " + t
+            continue
+        if t.startswith("– ") and not t.startswith("– –"):
+            lvl = None
+            for k in ("lit", "pkt"):
+                if k in x_of and abs(x0 - x_of[k]) < 3:
+                    lvl = k
+                    break
+            if lvl:
+                out.append(f"@cw[^{lvl}] " + t[2:])
+                continue
+        if re.match(r"^(?:„)?[a-z]{1,3}\)", t):
+            x_of["lit"] = x0
+        elif re.match(r"^(?:„)?\d+[a-z]{0,3}\)", t):
+            x_of["pkt"] = x0
+            x_of.pop("lit", None)
+        elif re.match(r"^(?:„)?(?:Art\.|\d+[a-z]{0,3}\.\s)", t):
+            x_of.clear()
+        out.append(t)
+    return out
+
+
+def text_to_lines(kind: str, data: bytes, obwieszczenie: bool = False, futures: list | None = None) -> list[str]:
+    if kind == "html":
+        return html_to_lines(data, obwieszczenie=obwieszczenie, futures=futures)
+    return pdf_to_lines(data)

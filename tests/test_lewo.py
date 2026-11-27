@@ -211,3 +211,12 @@ def test_polish_letters_in_numbering():
     new, res = apply_all(root, ops)
     assert res[0].status == "ok" and [c.seg.num for c in new.children[0].children] == ["1l", "1ł", "1m"]
     assert sorted(["1m", "1ł", "1l", "1"], key=_sort_key) == ["1", "1l", "1ł", "1m"]
+
+
+def test_never_wipe_whole_act():
+    ops, unparsed = ops_of("1) w załączniku nr 3 uchyla się poz. 10;\n")
+    assert not [o for o in ops if o.kind == OpKind.REPEAL_UNIT and not o.target.segs]
+    from lewo.model import Operation, Address
+    root = parse_act("Art. 1. Tekst.\n")
+    new, res = apply_all(root, [Operation(OpKind.REPEAL_UNIT, target=Address())])
+    assert res[0].status == "conflict" and "Tekst." in render(new)

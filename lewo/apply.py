@@ -170,6 +170,8 @@ def _sort_key(num: str):
 # ---------------------------------------------------------------- apply
 
 def apply_op(root: Unit, op: Operation) -> Result:
+    if not op.target.segs and op.kind != OpKind.INSERT_UNIT:
+        return Result(op, "conflict", "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję")
     try:
         tgt = locate(root, op.target)
     except TargetNotFound as e:

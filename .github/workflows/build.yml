@@ -25,8 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
-      - name: Cache odpowiedzi API (ELI, PDF, HTML)
-        uses: actions/cache@v4
+      - name: Przywróć cache odpowiedzi API (ELI, PDF, HTML)
+        uses: actions/cache/restore@v4
         with:
           path: data/cache
           key: api-${{ github.run_id }}
@@ -35,6 +35,12 @@ jobs:
         run: python -m pytest -q tests
       - name: Build historii i strony
         run: python -m lewo all --config config/akty.yaml --repo build/prawo --www build/www
+      - name: Zapisz cache odpowiedzi API (także po błędzie)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/cache
+          key: api-${{ github.run_id }}
       - name: Raport różnic względem poprzedniego builda (range-diff)
         run: |
           cd build/prawo

@@ -161,3 +161,44 @@ def test_norm_cmp_ignores_editorial():
     a = "ustawy (Dz. U. z 2022 r. poz. 1083 i 1260) lub solidar-nościową 4 %"
     b = "ustawy (Dz. U. z 2023 r. poz. 875) lub solidarnościową 4%"
     assert norm_cmp(a) == norm_cmp(b)
+
+
+# ---------------------------------------------------------------- strona: delty wersji
+def _apply_delta_like_js(keys, m, d):
+    """Lustro funkcji stateAt z www/index.html."""
+    if d["del"]:
+        dels = set(d["del"])
+        keys = [k for k in keys if k not in dels]
+        for k in d["del"]:
+            m.pop(k, None)
+    for after, ks in d["ins"]:
+        s = set(ks)
+        keys = [k for k in keys if k not in s]
+        pos = 0 if after is None else (keys.index(after) + 1 if after in keys else len(keys))
+        keys[pos:pos] = ks
+    m.update(d["set"])
+    return keys, m
+
+
+def test_site_delta_roundtrip():
+    import random
+    from lewo.site import delta
+    rnd = random.Random(7)
+    cur = [(f"art-{i}", {"x": f"t{i}"}) for i in range(40)]
+    keys, m = [k for k, _ in cur], dict(cur)
+    for step in range(60):
+        nxt = list(cur)
+        for _ in range(rnd.randint(1, 4)):
+            op = rnd.choice(["ins", "del", "mod", "move"])
+            if op == "ins":
+                nxt.insert(rnd.randint(0, len(nxt)), (f"new-{step}-{rnd.random():.6f}", {"x": "n"}))
+            elif op == "del" and len(nxt) > 5:
+                nxt.pop(rnd.randrange(len(nxt)))
+            elif op == "mod":
+                i = rnd.randrange(len(nxt)); nxt[i] = (nxt[i][0], {"x": f"m{step}"})
+            elif op == "move" and len(nxt) > 5:
+                it = nxt.pop(rnd.randrange(len(nxt))); nxt.insert(rnd.randrange(len(nxt)), it)
+        d = delta(cur, nxt)
+        keys, m = _apply_delta_like_js(keys, m, d)
+        assert keys == [k for k, _ in nxt] and all(m[k] == r for k, r in nxt)
+        cur = nxt

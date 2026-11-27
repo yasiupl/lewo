@@ -149,13 +149,20 @@ def future_ops(futures: list, source: str) -> list[tuple[str, list[Operation]]]:
 
 
 def strip_obwieszczenie(lines: list[str]) -> list[str]:
-    """W PDF t.j. treść ustawy zaczyna się po 'Załącznik do obwieszczenia …' i tytule."""
+    """W PDF t.j. treść ustawy zaczyna się po obwieszczeniu (§ 1 i § 2 z cytatami przepisów).
+    Początek = pierwszy 'Art. 1.' / 'DZIAŁ I' / 'Rozdział 1' po 'nie obejmuje', przed którym
+    wszystkie cytaty „…” obwieszczenia są zamknięte."""
+    rx = re.compile(r"^(Art\.\s*1\.|DZIAŁ\s+I\b|Dział\s+I\b|Rozdział\s+1\b|KSIĘGA\s+PIERWSZA|TYTUŁ\s+I\b)")
+    k = next((i for i, l in enumerate(lines) if "nie obejmuje" in l), 0)
+    bal = 0
+    for i, l in enumerate(lines):
+        if i >= k and bal <= 0 and rx.match(l):
+            return lines[i:]
+        if i >= k:
+            bal += l.count("„") - l.count("”")
     for i, l in enumerate(lines):
         if "Załącznik do obwieszczenia" in l:
-            rest = lines[i + 1:]
-            for j, l2 in enumerate(rest):
-                if l2.startswith(("Art. 1.", "Rozdział", "DZIAŁ", "Dział", "KSIĘGA", "Księga", "TYTUŁ")):
-                    return rest[j:]
+            return lines[i + 1:]
     return lines
 
 

@@ -144,7 +144,7 @@ def _render_unit(unit: Tag, out: list[str], seen: set) -> None:
                 had_children = True
                 child_lines.extend(_cite_lines(ch, seen))
             elif ch.name == "ul" and "enum" in cls:
-                if MODE_TJ:
+                if MODE_TJ and len(ch.find_all("li", recursive=False)) <= 1:
                     t = clean(ch.get_text(""))
                     t = re.sub(r"^[–-]\s*", "", t)
                     if t:

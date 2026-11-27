@@ -100,14 +100,24 @@ def process_view(term: int, number: str) -> dict:
     p = eli.process(term, number)
     stages = flatten(p.get("stages", []))
     for ev in manual_events():
+        if not ev.get("typ"):
+            continue
         if str(ev.get("druk")) == str(number) and int(ev.get("kadencja", term)) == term:
             stages.append({"date": str(ev["data"]), "kind": ev["typ"], "name": ev.get("nazwa", ev["typ"]),
                            "actor": REVIEW.get(ev["typ"], ("",))[0], "review": REVIEW.get(ev["typ"], ("", "comment"))[1],
                            "decision": ev.get("opis", ""), "source": ev.get("zrodlo"), "manual": True,
                            "vote": None, "depth": 0})
-    stages.sort(key=lambda s: (s["date"] or "9999", s["depth"]))
+    for i, st in enumerate(stages):
+        st["_i"] = i
+    stages.sort(key=lambda s: (s["date"] or "9999", s["_i"]))   # kolejność z API w obrębie dnia
+    for st in stages:
+        st.pop("_i", None)
     kinds = {s["kind"] for s in stages}
-    if "Veto" in kinds and "PresidentSignature" not in kinds:
+    replaced = next((str(e["zastapiony_przez"]) for e in manual_events()
+                     if str(e.get("druk")) == str(number) and e.get("zastapiony_przez")), None)
+    if replaced:
+        state = "superseded"
+    elif "Veto" in kinds and "PresidentSignature" not in kinds:
         state = "changes_requested"
     elif p.get("passed") and ("ToPresident" in kinds):
         state = "approved"
@@ -115,7 +125,7 @@ def process_view(term: int, number: str) -> dict:
         state = "open"
     return {"term": term, "number": number, "title": p.get("title"), "titleFinal": p.get("titleFinal"),
             "documentDate": p.get("documentDate"), "rclNum": p.get("rclNum"), "passed": p.get("passed"),
-            "state": state, "stages": stages,
+            "state": state, "stages": stages, "superseded_by": replaced,
             "url": f"https://www.sejm.gov.pl/Sejm{term}.nsf/PrzebiegProc.xsp?nr={number}"}
 
 
@@ -183,6 +193,9 @@ def build_pr_branch(repo: pathlib.Path, term: int, number: str, acts: list[str],
             touched.append({"act": a, "ops": len(ops),
                             "results": [{"ref": r.op.source_ref, "status": r.status, "target": str(r.op.target),
                                          "message": r.message, "source_text": r.op.source_text[:300]} for r in results]})
+        if not touched:
+            log(f"  PR {number}: {label} – brak tekstu projektu (np. lista poprawek), pomijam")
+            continue
         cdate = max(date, git.run("log", "-1", "--format=%ad", "--date=short"))
         msg = (f"Druk {number}: {label}\n\n{view['title']}\n\nDruk: {term}/{number}\nEtap: {label}\n"
                f"Akty: {', '.join(t['act'] for t in touched)}\n")

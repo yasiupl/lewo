@@ -40,7 +40,7 @@ h3{font-size:17px;margin:20px 0 8px;font-weight:600}
 .log a{text-decoration:none}
 .chip{font-size:12px;font-weight:600;border-radius:99px;padding:2px 9px;border:1px solid currentColor;white-space:nowrap;display:inline-block}
 .chip.ok,.chip.merged{color:var(--ok)}.chip.fuzzy,.chip.skip{color:var(--warn)}.chip.conflict,.chip.changes_requested{color:var(--red)}
-.chip.open,.chip.approved{color:var(--mute)}.chip.fut{color:var(--mute);border-style:dashed}.chip.tj{color:var(--ink)}
+.chip.open,.chip.approved,.chip.superseded{color:var(--mute)}.chip.fut{color:var(--mute);border-style:dashed}.chip.tj{color:var(--ink)}
 .tagl{font-size:12px;color:var(--mute);font-family:"IBM Plex Mono",monospace}
 /* akt */
 .actlay{display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px}
@@ -120,7 +120,7 @@ async function load(path) { if (!cache[path]) cache[path] = fetch(path).then(r =
 let IDX = null;
 const today = new Date().toISOString().slice(0, 10);
 const ST = {ok:'zastosowano', fuzzy:'do przeglądu', conflict:'konflikt', skip:'już w tekście'};
-const PRST = {merged:'scalony – ogłoszony w Dz.U.', changes_requested:'weto – zmiany wymagane', approved:'uchwalony, czeka na podpis', open:'w toku', closed:'zamknięty'};
+const PRST = {merged:'scalony – ogłoszony w Dz.U.', changes_requested:'weto – zmiany wymagane', approved:'uchwalony, czeka na podpis', open:'w toku', closed:'zamknięty', superseded:'zastąpiony innym projektem'};
 const LBL = {art: n => `Art. ${n}.`, par: n => `§ ${n}.`, ust: n => `${n}.`, pkt: n => `${n})`, lit: n => `${n})`, tir: () => '–', tir2: () => '– –'};
 const slugOf = eli => eli.replace(/\//g, '-');
 const eliOf = slug => slug.replace(/-/g, '/');
@@ -317,7 +317,7 @@ async function viewPR(key) {
   const veto = p.state === 'changes_requested' ? `<div class="banner"><b>Scalenie zablokowane.</b> Prezydent odmówił podpisania ustawy. Aby trafiła do gałęzi głównej, Sejm musi odrzucić weto większością 3/5 głosów w obecności co najmniej połowy posłów (art. 122 ust. 5 Konstytucji).</div>` : '';
   return `<p class="note"><a href="#pr">Procesy</a> / druk ${esc(p.number)}</p><h1>${esc(p.titleFinal || p.title)} <span class="note">#${esc(p.number)}</span></h1>
   <p><span class="chip ${esc(p.state)}">${esc(PRST[p.state] || p.state)}</span> <span class="note">wniesiony ${fmt(p.documentDate)}${p.branch ? ` · gałąź <code>${esc(p.branch)}</code>` : ''} · <a href="${esc(p.url)}">przebieg procesu na sejm.gov.pl</a></span></p>
-  ${veto}<h2>Przebieg (review)</h2><div class="tl">${tl}</div>${changes}`;
+  ${veto}${p.superseded_by ? `<div class="banner">Zastąpiony przez <a href="#pr-10-${esc(p.superseded_by)}">druk ${esc(p.superseded_by)}</a>. Poprawek Senatu nie poddano pod głosowanie; ten sam projekt wniesiono ponownie.</div>` : ''}<h2>Przebieg (review)</h2><div class="tl">${tl}</div>${changes}`;
 }
 function viewPRs() {
   nav('pr');

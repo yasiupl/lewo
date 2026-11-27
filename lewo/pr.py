@@ -59,10 +59,28 @@ def _vote(v: Optional[dict]) -> Optional[dict]:
                                   "majorityType", "majorityVotes", "totalVoted", "title", "topic", "date")}
 
 
-def flatten(stages: list[dict], depth=0) -> list[dict]:
-    out = []
+def flatten(stages: list[dict], depth: int = 0, parent: Optional[dict] = None) -> list[dict]:
+    """Etapy API -> płaska oś czasu. Głosowanie trafia do etapu-rodzica, skierowania do komisji
+    są dopisywane do rodzica, etapy techniczne (CommitteeWork) są pomijane, a ich dzieci zostają."""
+    out: list[dict] = []
     for s in stages:
         kind = s.get("stageType", "")
+        children = s.get("children", []) or []
+        if kind == "Voting":
+            v = _vote(s.get("voting"))
+            if parent is not None and not parent.get("vote"):
+                parent["vote"] = v
+            elif v:
+                out.append({"date": s.get("date"), "kind": "Voting", "name": s.get("stageName", "Głosowanie"),
+                            "actor": "Sejm", "review": "comment", "decision": "", "vote": v, "depth": depth})
+            continue
+        if kind == "Referral":
+            if parent is not None and s.get("committeeCode") and s.get("committeeCode") != "Sejm":
+                parent.setdefault("referred", []).append(s.get("committeeCode"))
+            continue
+        if kind == "CommitteeWork":
+            out += flatten(children, depth + 1, None)
+            continue
         actor, review, _ = REVIEW.get(kind, ("", "comment", ""))
         dec = (s.get("decision") or s.get("position") or "")
         if kind == "SenatePosition" and "popraw" in dec and "bez" not in dec and "nie wniósł" not in dec:
@@ -71,29 +89,18 @@ def flatten(stages: list[dict], depth=0) -> list[dict]:
             review = "approve"
         if kind == "SejmReading" and "odrzucon" in dec:
             review = "close"
-        if kind == "CommitteeReport" and s.get("committeeCode"):
-            actor = f"Komisja {s['committeeCode']}"
         item = {
             "date": s.get("date"), "kind": kind, "name": s.get("stageName", ""), "actor": actor, "review": review,
             "decision": dec, "comment": s.get("comment"), "print": s.get("printNumber"),
             "sitting": s.get("sittingNum"), "rapporteur": s.get("rapporteurName"),
-            "minority": s.get("minorityMotions"), "committee": s.get("committeeCode"),
-            "textAfter3": s.get("textAfter3"), "vote": _vote(s.get("voting")), "depth": depth,
+            "minority": s.get("minorityMotions"), "textAfter3": s.get("textAfter3"),
+            "vote": _vote(s.get("voting")), "depth": depth,
         }
-        if kind not in ("Voting", "Referral") or item["vote"] or item["committee"]:
-            out.append(item)
-        out += flatten(s.get("children", []) or [], depth + 1)
-    # głosowania z etapów-dzieci przenosimy do rodzica
-    merged = []
-    for it in out:
-        if it["kind"] == "Voting" and merged and it["vote"]:
-            if not merged[-1]["vote"]:
-                merged[-1]["vote"] = it["vote"]
-            else:
-                merged.append(it)
+        if kind == "End" and not s.get("date"):
             continue
-        merged.append(it)
-    return [m for m in merged if not (m["kind"] == "End" and not m["date"])]
+        out.append(item)
+        out += flatten(children, depth + 1, item)
+    return out
 
 
 def process_view(term: int, number: str) -> dict:
@@ -129,10 +136,16 @@ def process_view(term: int, number: str) -> dict:
             "url": f"https://www.sejm.gov.pl/Sejm{term}.nsf/PrzebiegProc.xsp?nr={number}"}
 
 
+RX_PRINT_FOOT = re.compile(r"\s*Liczba stron\s*:\s*\d+\s*Data\s*:\s*[\d-]+\s*Nazwa pliku\s*:\s*\S+(?:\s+\d+)?")
+RX_PRINT_HEAD = re.compile(r"\s*\b[IVXL]+\s+kadencja/druk(?:\s+nr)?\s*[\d]+(?:-[A-Z])?")
+
+
 def bill_lines(pdf: bytes) -> list[str]:
-    lines = pdf_to_lines(pdf)
+    lines = [RX_PRINT_HEAD.sub("", RX_PRINT_FOOT.sub("", l)).strip() for l in pdf_to_lines(pdf)]
     out = []
     for l in lines:
+        if not l:
+            continue
         if re.match(r"^(UZASADNIENIE|Uzasadnienie)\b", l):
             break
         if re.match(r"^(Liczba stron|X kadencja/druk|Druk nr|Tłoczono z polecenia)", l):

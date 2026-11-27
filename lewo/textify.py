@@ -310,7 +310,7 @@ def html_id_to_address(hid: str) -> str:
 
 RX_PAGE_HEAD = re.compile(r"^Dziennik Ustaw\s*[–-]\s*\d+\s*[–-]\s*Poz\.\s*\d+\s*$")
 RX_MARKER = re.compile(
-    r"^(?:„)?(?:Art\.\s*\d+[a-z]*\.|§\s*\d+[a-z]*\.|\d+[a-z]{0,3}\.\s|\d+[a-z]{0,3}\)|[a-z]{1,3}\)|[–-]\s|"
+    r"^(?:„)?(?:Art\.\s*\d+[a-ząćęłńóśźż]*\.|§\s*\d+[a-ząćęłńóśźż]*\.|\d+[a-ząćęłńóśźż]{0,3}\.\s|\d+[a-ząćęłńóśźż]{0,3}\)|[a-z]{1,3}\)|[–-]\s|"
     r"DZIAŁ\s|Rozdział\s+\d|Oddział\s+\d)")
 
 

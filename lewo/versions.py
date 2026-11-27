@@ -61,6 +61,7 @@ def norm_cmp(s: str) -> str:
     s = _re.sub(r"[‐‑‒–—−-]", "-", s)
     s = _re.sub(r"[„”“\"]", '"', s)
     s = s.replace("|", " ")
+    s = _re.sub(r"\[[0-9a-z]{1,4}\]", "", s)   # indeks górny (PDF go gubi) – poza metryką
     # odesłania do Dz.U. aktualizowane redakcyjnie w t.j. – pomijamy w porównaniu
     s = _re.sub(r"\((?:t\.\s?j\.\s*)?Dz\.\s?U\.[^()]*(?:\([^()]*\)[^()]*)*\)", "", s)
     s = _re.sub(r"(?<=[a-ząćęłńóśźż])-(?=[a-ząćęłńóśźż])", "", s)   # przeniesienia „solidar-nościową”

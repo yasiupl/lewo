@@ -418,6 +418,9 @@ class AmendmentParser:
                     what = m.groupdict().get("what") or ""
                     if what:
                         wm = parse_address(what)
+                        if not wm.addr.segs or wm.rest.strip(" ,;."):
+                            matched = False     # np. „uchyla się poz. 10” (załącznik) – nie zgadujemy
+                            break
                         anchor = target if am.addr.segs else ctx
                         targets = [resolve(anchor, x) for x in wm.multi] or [resolve(anchor, wm.addr)]
                     else:

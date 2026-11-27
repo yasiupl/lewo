@@ -29,16 +29,19 @@ class UnitType(str, Enum):
     LIT = "lit"        # litera
     TIR = "tir"        # tiret
     TIR2 = "tir2"      # podwójne tiret
+    ZAL = "zal"        # załącznik do ustawy (poziom artykułu)
 
     @property
     def depth(self) -> int:
+        if self is UnitType.ZAL:
+            return 0
         return list(UnitType).index(self)
 
 
 UNIT_LABEL = {
     UnitType.ART: "art.", UnitType.PAR: "§", UnitType.UST: "ust.",
     UnitType.PKT: "pkt", UnitType.LIT: "lit.", UnitType.TIR: "tiret",
-    UnitType.TIR2: "podwójne tiret",
+    UnitType.TIR2: "podwójne tiret", UnitType.ZAL: "załącznik nr",
 }
 
 

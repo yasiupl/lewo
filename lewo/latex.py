@@ -17,7 +17,7 @@ import re
 from .model import Seg, Unit, UnitType
 
 MACRO = {UnitType.ART: "art", UnitType.PAR: "paragraf", UnitType.UST: "ust", UnitType.PKT: "pkt",
-         UnitType.LIT: "lit", UnitType.TIR: "tir", UnitType.TIR2: "tirr"}
+         UnitType.LIT: "lit", UnitType.TIR: "tir", UnitType.TIR2: "tirr", UnitType.ZAL: "zalacznik"}
 MACRO_INV = {v: k for k, v in MACRO.items()}
 HEAD = {"DZIAŁ": "dzial", "Dział": "dzial", "Rozdział": "rozdzial", "Oddział": "oddzial",
         "KSIĘGA": "ksiega", "Księga": "ksiega", "TYTUŁ": "tytul", "Tytuł": "tytul"}
@@ -241,5 +241,6 @@ LEWO_CLS = r"""\NeedsTeXFormat{LaTeX2e}
 \newcommand{\tirr}[1]{\par\leftskip=5.5em\hangindent=1em -- -- #1\par\leftskip=0pt}
 \newcommand{\cw}[2]{\par -- #2\par}
 \newcommand{\uchylony}{(uchylony)}
+\newcommand{\zalacznik}[2]{\clearpage{\bfseries Załącznik nr #1}\par #2\par}
 \newcommand{\tabela}[1]{\par\smallskip{\small\begin{tabular}{|l|l|l|l|}\hline #1\\\hline\end{tabular}}\par\smallskip}
 """

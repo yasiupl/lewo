@@ -36,7 +36,13 @@ RX_CW = re.compile(r"^@cw(?:\[(\^?\w+)\])?\s*(.*)$")
 REPEALED = re.compile(r"^\((?:uchylony|uchylona|uchylone|skreślony)\)$")
 
 
+RX_ZAL = re.compile(r"^(?:@zal\s+|Załącznik\s+nr\s+)(\S+?)\s*(?:\|\s*|[–-]\s+|$)(.*)$")
+
+
 def _classify(line: str) -> Optional[tuple[UnitType, Optional[str], str]]:
+    m = RX_ZAL.match(line)
+    if m and (line.startswith("@zal") or len(line) < 400):
+        return UnitType.ZAL, m.group(1), m.group(2)
     m = RX_ART.match(line)
     if m:
         return UnitType.ART, m.group(1), m.group(2)
@@ -173,6 +179,7 @@ def _label(seg: Seg) -> str:
         UnitType.LIT: f"{n})",
         UnitType.TIR: "–",
         UnitType.TIR2: "– –",
+        UnitType.ZAL: f"@zal {n} |",
     }[t]
 
 

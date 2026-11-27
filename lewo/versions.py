@@ -82,7 +82,12 @@ def _index(u: Unit, prefix: str = "") -> dict[str, str]:
     return out
 
 
-def verify(reconstructed: Version, official: Version) -> list[Mismatch]:
+def verify(reconstructed: Version, official: Version, with_annexes: bool = False) -> list[Mismatch]:
+    """Porównanie jednostka po jednostce. Załączniki (tabele, wykazy) domyślnie pominięte:
+    ich zapis w HTML i PDF różni się układem, a nie treścią prawa."""
     a, b = _index(reconstructed.root), _index(official.root)
+    if not with_annexes:
+        a = {k: v for k, v in a.items() if not k.startswith("/zal-")}
+        b = {k: v for k, v in b.items() if not k.startswith("/zal-")}
     keys = sorted(set(a) | set(b))
     return [Mismatch(k, a.get(k, "∅"), b.get(k, "∅")) for k in keys if a.get(k) != b.get(k)]

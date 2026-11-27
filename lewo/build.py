@@ -232,7 +232,7 @@ def unit_errors(ours: Unit, official: Unit) -> tuple[int, int, list]:
     a = Version("x", None, ours, "reconstructed")
     b = Version("x", None, official, "consolidated")
     mm = verify(a, b)
-    total = len(set(_keys(ours)) | set(_keys(official)))
+    total = len({k for k in set(_keys(ours)) | set(_keys(official)) if not k.startswith("/zal-")})
     return len(mm), total, mm
 
 

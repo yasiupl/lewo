@@ -1,0 +1,471 @@
+"""Builder historii prawa: deterministyczne commity w gałęzi `prawo`.
+
+Model zdarzeń (wszystkie akty w jednym repo, jedna oś czasu):
+  * baza      – tekst jednolity obowiązujący w dniu startu (np. 13.11.2023) dla każdego aktu,
+  * nowelizacja – akt zmieniający w dniu wejścia w życie: JEDEN commit zmienia wszystkie
+                  akty, które ta nowelizacja zmienia (jak w Dzienniku Ustaw),
+  * punkt kontrolny – kolejny tekst jednolity: commit "rebase" na tekst urzędowy; jego diff
+                  to błąd rekonstrukcji (metryka jakości parsera).
+
+Reguła włączenia nowelizacji do t.j. T: ogłoszona przed obwieszczeniem T i weszła w życie
+najpóźniej w dniu obwieszczenia. Pozostałe są (ponownie) nakładane po T.
+
+Deterministyczność: data autora/committera = data zdarzenia (północ, Europe/Warsaw),
+stały autor/committer, opis bez znaczników czasu builda. Metadane builda -> git notes.
+"""
+from __future__ import annotations
+
+import copy
+import dataclasses
+import datetime as dt
+import hashlib
+import json
+import os
+import pathlib
+import re
+import subprocess
+import sys
+import traceback
+from typing import Optional
+from zoneinfo import ZoneInfo
+
+from . import eli, latex
+from .apply import apply_all
+from .model import Unit
+from .parser import AmendmentParser
+from .textify import text_to_lines
+from .tree import parse_units, render as render_txt, split_glued
+from .textify import html_id_to_address
+from .parser import parse_address
+from .model import Operation, OpKind
+from .versions import verify, Version
+from .entry import parse_entry
+
+PARSER_VERSION = "0.2.0"
+TZ = ZoneInfo("Europe/Warsaw")
+DASHES = re.compile(r"[‐‑‒–—-]")
+
+
+def norm_title(s: str) -> str:
+    s = DASHES.sub(" ", s)
+    s = re.sub(r"\s+", " ", s).strip().rstrip(".")
+    return s.lower()
+
+
+def signature(title: str) -> str:
+    """'Ustawa z dnia 26 lipca 1991 r. o podatku …' -> 'z dnia 26 lipca 1991 r. o podatku …'."""
+    t = norm_title(title)
+    m = re.search(r"z dnia .*", t)
+    return m.group(0) if m else t
+
+
+@dataclasses.dataclass
+class ActState:
+    eli: str
+    title: str
+    sig: str
+    path: str
+    root: Unit
+    base_tj: str
+
+
+@dataclasses.dataclass
+class Event:
+    date: str
+    kind: str            # base | amend | checkpoint
+    eli: str             # akt zmieniający albo t.j.
+    title: str
+    acts: list[str]      # ELI aktów pierwotnych, których dotyczy
+    announced: str = ""
+
+
+# ------------------------------------------------------------------ git
+
+class Git:
+    def __init__(self, path: pathlib.Path):
+        self.path = path
+
+    def run(self, *args, env=None, input=None) -> str:
+        e = dict(os.environ)
+        if env:
+            e.update(env)
+        r = subprocess.run(["git", "-C", str(self.path), *args], capture_output=True, text=True, env=e, input=input)
+        if r.returncode != 0:
+            raise RuntimeError(f"git {' '.join(args)}: {r.stderr.strip()}")
+        return r.stdout.strip()
+
+    def commit(self, message: str, date: str, author: str, allow_empty: bool = True) -> str:
+        d = dt.datetime.fromisoformat(date).replace(tzinfo=TZ)
+        stamp = d.strftime("%Y-%m-%dT%H:%M:%S%z")
+        env = {
+            "GIT_AUTHOR_NAME": author, "GIT_AUTHOR_EMAIL": "akty@lewo.invalid", "GIT_AUTHOR_DATE": stamp,
+            "GIT_COMMITTER_NAME": "lewo-bot", "GIT_COMMITTER_EMAIL": "bot@lewo.invalid", "GIT_COMMITTER_DATE": stamp,
+        }
+        self.run("add", "-A")
+        args = ["commit", "-q", "--no-gpg-sign", "-F", "-"]
+        if allow_empty:
+            args.append("--allow-empty")
+        self.run(*args, env=env, input=message)
+        return self.run("rev-parse", "HEAD")
+
+    def note(self, sha: str, data: dict) -> None:
+        self.run("notes", "--ref=lewo", "add", "-f", "-F", "-", sha,
+                 input=json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True))
+
+    def tag(self, name: str, sha: str) -> None:
+        self.run("tag", "-f", name, sha)
+
+
+# ------------------------------------------------------------------ dane
+
+def act_file(eli_id: str) -> str:
+    return eli_id + ".tex"
+
+
+def load_tj_tree(tj_eli: str, futures: list | None = None) -> Unit:
+    meta = eli.act(tj_eli)
+    kind, data = eli.act_text(tj_eli, meta)
+    lines = text_to_lines(kind, data, obwieszczenie=True, futures=futures)
+    if kind == "pdf":
+        lines = strip_obwieszczenie(lines)
+    root = Unit(seg=None)
+    root.children = parse_units(lines)
+    split_glued(root)
+    return root
+
+
+def future_ops(futures: list, source: str) -> list[tuple[str, list[Operation]]]:
+    """Brzmienia odroczone z t.j. -> operacje 'nadaj brzmienie' w dniu wejścia w życie."""
+    out: dict[str, list[Operation]] = {}
+    for date, hid, lines in futures:
+        if not date:
+            continue
+        addr = parse_address(html_id_to_address(hid)).addr
+        op = Operation(OpKind.REPLACE_UNIT, target=addr, new="\n".join(lines),
+                       source_ref=f"brzmienie odroczone w t.j. {source} ({hid})",
+                       source_text=f"{source}: {addr} – wejdzie w życie z dniem {date}", parser="tj-future")
+        out.setdefault(date, []).append(op)
+    return sorted(out.items())
+
+
+def strip_obwieszczenie(lines: list[str]) -> list[str]:
+    """W PDF t.j. treść ustawy zaczyna się po 'Załącznik do obwieszczenia …' i tytule."""
+    for i, l in enumerate(lines):
+        if "Załącznik do obwieszczenia" in l:
+            rest = lines[i + 1:]
+            for j, l2 in enumerate(rest):
+                if l2.startswith(("Art. 1.", "Rozdział", "DZIAŁ", "Dział", "KSIĘGA", "Księga", "TYTUŁ")):
+                    return rest[j:]
+    return lines
+
+
+LOOKBACK_DAYS = 730   # nowelizacje ogłoszone do 2 lat przed bazą mogą mieć późniejsze daty częściowe
+
+
+def collect_events(act_eli: str, start: str, until: str) -> tuple[dict, list[Event]]:
+    meta = eli.act(act_eli)
+    tjs = []
+    for r in eli.refs(meta, "Inf. o tekście jednolitym"):
+        m = eli.act(r["id"])
+        tjs.append((m["announcementDate"], r["id"], m))
+    tjs.sort()
+    base = [t for t in tjs if t[0] <= start]
+    base = base[-1] if base else None
+    events: list[Event] = []
+    if base is None:
+        raise LookupError(f"{act_eli}: brak tekstu jednolitego przed {start}")
+    events.append(Event(base[0], "base", base[1], base[2]["title"], [act_eli], base[0]))
+    for d, tid, m in tjs:
+        if d > base[0] and d <= until:
+            events.append(Event(d, "checkpoint", tid, m["title"], [act_eli], d))
+    horizon = (dt.date.fromisoformat(base[0]) - dt.timedelta(days=LOOKBACK_DAYS)).isoformat()
+    for r in eli.refs(meta, "Akty zmieniające"):
+        d = r.get("date") or ""
+        if not r["id"].startswith("DU/") or not d or d > until:
+            continue
+        m = eli.act(r["id"])
+        prom = m.get("promulgation") or m.get("announcementDate") or ""
+        if d > base[0] or (prom and prom >= horizon):
+            ev = Event(d, "amend-candidate", r["id"], m["title"], [act_eli], m.get("announcementDate", ""))
+            ev.promulgation = prom  # type: ignore[attr-defined]
+            events.append(ev)
+    return meta, events
+
+
+# ------------------------------------------------------------------ build
+
+def amend_ops(amend_eli: str, parser_cache: dict):
+    if amend_eli in parser_cache:
+        return parser_cache[amend_eli]
+    meta = eli.act(amend_eli)
+    kind, data = eli.act_text(amend_eli, meta)
+    lines = text_to_lines(kind, data)
+    p = AmendmentParser()
+    act = p.parse("\n".join(lines), meta["title"])
+    rules = parse_entry(lines, meta.get("promulgation") or meta.get("announcementDate"))
+    parser_cache[amend_eli] = (act, p.unparsed, kind, rules)
+    return parser_cache[amend_eli]
+
+
+def ops_for(act, sig: str):
+    out = []
+    keys = []
+    for key, ops in act.targets.items():
+        if sig in norm_title(key):
+            out += ops
+            keys.append(key)
+    return out, keys
+
+
+def unit_errors(ours: Unit, official: Unit) -> tuple[int, int, list]:
+    a = Version("x", None, ours, "reconstructed")
+    b = Version("x", None, official, "consolidated")
+    mm = verify(a, b)
+    total = len(set(_keys(ours)) | set(_keys(official)))
+    return len(mm), total, mm
+
+
+def _keys(u: Unit, prefix=""):
+    for c in u.children:
+        k = f"{prefix}/{c.seg.type.value}-{c.seg.num}"
+        yield k
+        yield from _keys(c, k)
+
+
+def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_path: Optional[pathlib.Path] = None,
+          log=print) -> dict:
+    repo.mkdir(parents=True, exist_ok=True)
+    git = Git(repo)
+    if not (repo / ".git").exists():
+        git.run("init", "-q", "-b", "prawo")
+    (repo / "lewo.cls").write_text(latex.LEWO_CLS, encoding="utf-8")
+    (repo / "README.md").write_text(README, encoding="utf-8")
+
+    states: dict[str, ActState] = {}
+    all_events: list[Event] = []
+    metas = {}
+    states_sig = {}
+    for a in acts:
+        meta, evs = collect_events(a, start, until)
+        metas[a] = meta
+        states_sig[a] = signature(meta["title"])
+        all_events += evs
+    # scalanie: jedna nowelizacja = jedno zdarzenie dla wielu aktów
+    merged: dict[tuple, Event] = {}
+    for e in all_events:
+        k = (e.date, e.kind, e.eli)
+        if k in merged:
+            merged[k].acts = sorted(set(merged[k].acts + e.acts))
+        else:
+            merged[k] = copy.deepcopy(e)
+    base_date = {a: next(e.date for e in all_events if e.kind == "base" and a in e.acts) for a in acts}
+    parser_cache: dict = {}
+    events = [e for e in merged.values() if e.kind != "amend-candidate"]
+    for cand in [e for e in merged.values() if e.kind == "amend-candidate"]:
+        try:
+            act_obj, unparsed, kind, rules = amend_ops(cand.eli, parser_cache)
+        except Exception as ex:  # noqa: BLE001
+            log(f"  ! {cand.eli}: {ex}")
+            if cand.date > min(base_date[a] for a in cand.acts):
+                ev = copy.deepcopy(cand); ev.kind = "amend"; ev.ops_by_act = {}  # type: ignore[attr-defined]
+                ev.error = f"{type(ex).__name__}: {ex}"  # type: ignore[attr-defined]
+                events.append(ev)
+            continue
+        groups: dict[str, dict[str, list]] = {}
+        for a in cand.acts:
+            ops, _ = ops_for(act_obj, states_sig[a])
+            for op in ops:
+                d, why = rules.date_for(op.source_ref)
+                if d is None:
+                    d, why = cand.date, "data z ELI (brak daty w przepisie o wejściu w życie)"
+                op.effective_from = d
+                if d <= base_date[a] or d > until:
+                    continue
+                groups.setdefault(d, {}).setdefault(a, []).append(op)
+            if not ops and cand.date > base_date[a]:
+                groups.setdefault(cand.date, {}).setdefault(a, [])
+        dates = sorted(groups)
+        for d in dates:
+            ev = copy.deepcopy(cand)
+            ev.kind, ev.date = "amend", d
+            ev.ops_by_act = groups[d]  # type: ignore[attr-defined]
+            ev.acts = sorted(groups[d])
+            ev.part = (len(dates) > 1, dates.index(d) + 1, len(dates))  # type: ignore[attr-defined]
+            ev.rules_main = rules.main  # type: ignore[attr-defined]
+            events.append(ev)
+    events = sorted(events, key=lambda e: (e.date, {"base": 0, "checkpoint": 1, "amend": 3}[e.kind], e.eli))
+
+    applied_log: dict[str, list[tuple[str, str]]] = {a: [] for a in acts}   # (eli, announced)
+    applied_ops: dict[str, dict[str, list]] = {a: {} for a in acts}
+    report = {"parser": PARSER_VERSION, "start": start, "until": until, "acts": {}, "commits": []}
+    kad_sha = None
+    order = {"base": 0, "checkpoint": 1, "future": 2, "amend": 3}
+    queue = list(events)
+
+    def schedule_futures(a: str, futures: list, source: str, after: str):
+        nonlocal queue
+        queue = [e for e in queue if not (e.kind == "future" and a in e.acts)]
+        for date, ops in future_ops(futures, source):
+            if after < date <= until:
+                ev = Event(date, "future", source, f"Brzmienia odroczone z tekstu jednolitego {display(source)}",
+                           [a], "")
+                ev.ops = ops  # type: ignore[attr-defined]
+                queue.append(ev)
+        queue.sort(key=lambda e: (e.date, order[e.kind], e.eli))
+
+    while queue:
+        ev = queue.pop(0)
+        note = {"parser": PARSER_VERSION, "kind": ev.kind, "eli": ev.eli, "acts": {}}
+        if ev.kind == "base":
+            for a in ev.acts:
+                futures: list = []
+                root = load_tj_tree(ev.eli, futures)
+                m = metas[a]
+                states[a] = ActState(a, m["title"].rstrip("."), signature(m["title"]), act_file(a), root, ev.eli)
+                _write(repo, states[a])
+                note["acts"][a] = {"units": sum(1 for _ in _keys(root)), "deferred_versions": len(futures)}
+                report["acts"].setdefault(a, {"title": m["title"], "base": ev.eli, "checkpoints": [], "amendments": []})
+                schedule_futures(a, futures, ev.eli, ev.date)
+            msg = (f"Baza: tekst jednolity {display(ev.eli)}\n\n{ev.title}\n\n"
+                   f"ELI: {ev.eli}\nTyp: tekst-jednolity\nAkty: {', '.join(ev.acts)}\n")
+        elif ev.kind == "checkpoint":
+            for a in ev.acts:
+                if a not in states:
+                    continue
+                futures = []
+                official = load_tj_tree(ev.eli, futures)
+                n_bad, n_all, mm = unit_errors(states[a].root, official)
+                score = 1 - n_bad / max(n_all, 1)
+                log(f"  checkpoint {ev.eli} {a}: zgodność {score:.1%} ({n_bad}/{n_all} jednostek różnych)")
+                note["acts"][a] = {"mismatch_units": n_bad, "units": n_all, "score": round(score, 4),
+                                   "sample": [dataclasses.asdict(x) for x in mm[:40]]}
+                report["acts"][a]["checkpoints"].append({"tj": ev.eli, "date": ev.date, "mismatch": n_bad,
+                                                         "units": n_all, "score": round(score, 4)})
+                states[a].root = official
+                redo = [x for x, ann in applied_log[a] if ann and ann >= ev.date]
+                for x in redo:
+                    for ops in applied_ops[a].get(x, []):
+                        states[a].root, _ = apply_all(states[a].root, ops)
+                note["acts"][a]["reapplied"] = redo
+                _write(repo, states[a])
+                schedule_futures(a, futures, ev.eli, ev.date)
+            msg = (f"Tekst jednolity: {display(ev.eli)} (punkt kontrolny)\n\n{ev.title}\n\n"
+                   f"Diff tego commita = różnica między rekonstrukcją Lewo a tekstem urzędowym.\n\n"
+                   f"ELI: {ev.eli}\nTyp: tekst-jednolity\nAkty: {', '.join(ev.acts)}\n")
+        elif ev.kind == "future":
+            for a in ev.acts:
+                st = states[a]
+                st.root, results = apply_all(st.root, ev.ops)  # type: ignore[attr-defined]
+                summ = {"ok": 0, "fuzzy": 0, "conflict": 0, "skip": 0}
+                for r in results:
+                    summ[r.status] += 1
+                note["acts"][a] = {"source": "tj-future", "ops": len(results), **summ,
+                                   "results": [{"ref": r.op.source_ref, "kind": r.op.kind.value,
+                                                "target": str(r.op.target), "status": r.status,
+                                                "message": r.message} for r in results]}
+                _write(repo, st)
+                log(f"  {ev.date} odroczone z {ev.eli} -> {a}: {summ}")
+            msg = (f"Wejście w życie brzmień odroczonych z t.j. {display(ev.eli)}\n\n"
+                   f"Jednostki, które tekst jednolity {display(ev.eli)} podaje w dwóch brzmieniach;\n"
+                   f"brzmienie nowe obowiązuje od {ev.date}.\n\n"
+                   f"ELI: {ev.eli}\nTyp: brzmienie-odroczone\nWchodzi-w-zycie: {ev.date}\nAkty: {', '.join(ev.acts)}\n")
+        else:
+            act_obj, unparsed, kind, rules = (None, [], "?", None)
+            if getattr(ev, "error", None):
+                note["error"] = ev.error
+            else:
+                act_obj, unparsed, kind, rules = amend_ops(ev.eli, parser_cache)
+            for a in ev.acts:
+                if a not in states:
+                    continue
+                st = states[a]
+                res_summary = {"ok": 0, "fuzzy": 0, "conflict": 0, "skip": 0}
+                ops = ev.ops_by_act.get(a, [])
+                if ops:
+                    st.root, results = apply_all(st.root, ops)
+                    for r in results:
+                        res_summary[r.status] += 1
+                    note["acts"][a] = {"source": kind, "ops": len(ops), **res_summary,
+                                       "results": [{"ref": r.op.source_ref, "kind": r.op.kind.value,
+                                                    "target": str(r.op.target), "status": r.status,
+                                                    "message": r.message, "effective": r.op.effective_from,
+                                                    "source_text": (r.op.source_text or "")[:400]}
+                                                   for r in results]}
+                else:
+                    note["acts"][a] = {"source": kind, "ops": 0,
+                                       "unparsed": [u.__dict__ for u in unparsed][:20],
+                                       "warning": "nie znaleziono przepisów zmieniających ten akt"}
+                applied_log[a].append((ev.eli, ev.announced))
+                applied_ops[a].setdefault(ev.eli, []).append(ops)
+                report["acts"][a]["amendments"].append({"eli": ev.eli, "date": ev.date, "ops": len(ops),
+                                                        **res_summary, "source": kind})
+                _write(repo, st)
+                log(f"  {ev.date} {ev.eli} -> {a}: {len(ops)} op. {res_summary}")
+            part = getattr(ev, "part", (False, 1, 1))
+            part_txt = f" (część {part[1]}/{part[2]})" if part[0] else ""
+            msg = (f"{display(ev.eli)}{part_txt}: {short_title(ev.title)}\n\n{ev.title}\n\n"
+                   + (f"Ta część obejmuje przepisy wchodzące w życie {ev.date}; ustawa ma {part[2]} terminy wejścia w życie.\n\n"
+                      if part[0] else "")
+                   + f"ELI: {ev.eli}\nTyp: nowelizacja\nWchodzi-w-zycie: {ev.date}\n"
+                   f"Ogloszono: {ev.announced}\nAkty: {', '.join(ev.acts)}\n")
+        sha = git.commit(msg, ev.date, "Dziennik Ustaw RP")
+        git.note(sha, note)
+        if ev.kind == "checkpoint":
+            git.tag("tj/" + ev.eli, sha)
+        if ev.date <= start:
+            kad_sha = sha
+        report["commits"].append({"sha": sha, "date": ev.date, "kind": ev.kind, "eli": ev.eli,
+                                  "title": ev.title, "acts": ev.acts})
+    if kad_sha:
+        git.tag("x-kadencja", kad_sha)
+    if report_path:
+        report_path.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
+    return report
+
+
+def _write(repo: pathlib.Path, st: ActState) -> None:
+    p = repo / st.path
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(latex.render(st.root, st.eli, st.title), encoding="utf-8")
+
+
+def display(e: str) -> str:
+    pub, y, p = e.split("/")
+    return f"{'Dz.U.' if pub == 'DU' else 'M.P.'} {y} poz. {p}"
+
+
+def short_title(t: str) -> str:
+    t = re.sub(r"^Ustawa z dnia [^o]*?r\. ", "", t).rstrip(".")
+    return t if len(t) <= 90 else t[:87] + "…"
+
+
+README = """# Prawo – historia tekstów aktów (generowana)
+
+Ta gałąź jest WYNIKIEM builda (`lewo build`) i jest przebudowywana od zera.
+Nie edytuj jej ręcznie – zmiany w gałęzi `main` (parser, konfiguracja, poprawki).
+
+* jeden plik `.tex` na akt, ścieżka = ELI aktu pierwotnego (np. `DU/1991/350.tex`),
+* jeden commit = jedna nowelizacja w dniu wejścia w życie (data commita),
+* commity „Tekst jednolity … (punkt kontrolny)” podmieniają tekst na urzędowy;
+  ich diff pokazuje błąd rekonstrukcji,
+* tag `x-kadencja` – stan na 13.11.2023 (początek X kadencji Sejmu),
+* metadane builda w `git notes --ref=lewo` (`git log --notes=lewo`).
+
+Tekst nieurzędowy. Urzędowy tekst aktów publikuje Dziennik Ustaw (dziennikustaw.gov.pl).
+"""
+
+
+def main(argv=None):
+    import argparse
+    ap = argparse.ArgumentParser(description="Lewo: budowa historii prawa")
+    ap.add_argument("--acts", nargs="+", required=True)
+    ap.add_argument("--start", default="2023-11-13")
+    ap.add_argument("--until", default=dt.date.today().isoformat())
+    ap.add_argument("--repo", default="build/prawo")
+    ap.add_argument("--report", default="build/report.json")
+    a = ap.parse_args(argv)
+    build(a.acts, a.start, a.until, pathlib.Path(a.repo), pathlib.Path(a.report))
+
+
+if __name__ == "__main__":
+    main()

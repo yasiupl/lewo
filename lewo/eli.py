@@ -23,7 +23,7 @@ def _path(api_path: str) -> pathlib.Path:
     return CACHE / safe
 
 
-def get(api_path: str, binary: bool = False, force: bool = False, retries: int = 4):
+def get(api_path: str, binary: bool = False, force: bool = False, retries: int = 7):
     p = _path(api_path)
     if p.exists() and not force:
         data = p.read_bytes()
@@ -39,9 +39,13 @@ def get(api_path: str, binary: bool = False, force: bool = False, retries: int =
                 if e.code == 404:
                     raise
                 last = e
+                if e.code == 429:
+                    ra = e.headers.get("Retry-After")
+                    time.sleep(min(int(ra) if ra and ra.isdigit() else 2 ** (i + 2), 120))
+                    continue
             except Exception as e:  # noqa: BLE001 - sieć
                 last = e
-            time.sleep(2 ** i)
+            time.sleep(min(2 ** i, 30))
         else:
             raise RuntimeError(f"GET {api_path}: {last}")
         p.parent.mkdir(parents=True, exist_ok=True)

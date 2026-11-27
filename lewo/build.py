@@ -190,7 +190,11 @@ def collect_events(act_eli: str, start: str, until: str) -> tuple[dict, list[Eve
         d = r.get("date") or ""
         if not r["id"].startswith("DU/") or not d or d > until:
             continue
-        m = eli.act(r["id"])
+        try:
+            m = eli.act(r["id"])
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! {r['id']}: nie pobrano metadanych ({e}) – pomijam")
+            continue
         prom = m.get("promulgation") or m.get("announcementDate") or ""
         if d > base[0] or (prom and prom >= horizon):
             ev = Event(d, "amend-candidate", r["id"], m["title"], [act_eli], m.get("announcementDate", ""))

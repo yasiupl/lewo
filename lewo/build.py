@@ -333,7 +333,14 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                 if a not in states:
                     continue
                 futures = []
-                official = load_tj_tree(ev.eli, futures)
+                try:
+                    official = load_tj_tree(ev.eli, futures)
+                    if sum(1 for _ in _keys(official)) < 0.5 * sum(1 for _ in _keys(states[a].root)):
+                        raise ValueError("tekst jednolity wczytany niekompletnie (za mało jednostek)")
+                except Exception as e:  # noqa: BLE001
+                    log(f"  ! checkpoint {ev.eli} {a}: {e}")
+                    note["acts"][a] = {"error": f"{type(e).__name__}: {e}"}
+                    continue
                 n_bad, n_all, mm = unit_errors(states[a].root, official)
                 score = 1 - n_bad / max(n_all, 1)
                 log(f"  checkpoint {ev.eli} {a}: zgodność {score:.1%} ({n_bad}/{n_all} jednostek różnych)")
@@ -354,6 +361,8 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                    f"ELI: {ev.eli}\nTyp: tekst-jednolity\nAkty: {', '.join(ev.acts)}\n")
         elif ev.kind == "future":
             for a in ev.acts:
+                if a not in states:
+                    continue
                 st = states[a]
                 st.root, results = apply_all(st.root, ev.ops)  # type: ignore[attr-defined]
                 summ = {"ok": 0, "fuzzy": 0, "conflict": 0, "skip": 0}

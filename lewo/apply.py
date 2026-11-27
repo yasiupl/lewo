@@ -224,6 +224,8 @@ def apply_op(root: Unit, op: Operation) -> Result:
 
     if op.kind == OpKind.INSERT_UNIT:
         new_units = parse_units((op.new or "").splitlines())
+        if not new_units:
+            return Result(op, "conflict", "brak treści dodawanych jednostek (nie rozpoznano cytatu)")
         got = [u.seg for u in new_units]
         status, msg = "ok", f"dodano {', '.join(str(s) for s in got)}"
         if op.new_units and got != op.new_units:
@@ -349,10 +351,17 @@ def apply_op(root: Unit, op: Operation) -> Result:
     return Result(op, "conflict", f"operacja {op.kind} nieobsługiwana")
 
 
+def _safe_apply(root: Unit, op: Operation) -> Result:
+    try:
+        return apply_op(root, op)
+    except Exception as e:  # noqa: BLE001 – jeden przepis nie może zatrzymać builda
+        return Result(op, "conflict", f"błąd aplikatora: {type(e).__name__}: {e}")
+
+
 def apply_all(root: Unit, ops: list[Operation]) -> tuple[Unit, list[Result]]:
     """Nie modyfikuje wejścia. Operacje w kolejności z ustawy zmieniającej."""
     new = copy.deepcopy(root)
-    return new, [apply_op(new, op) for op in ops]
+    return new, [_safe_apply(new, op) for op in ops]
 
 
 def unified_diff(before: Unit, after: Unit, name: str, a_label: str, b_label: str) -> str:

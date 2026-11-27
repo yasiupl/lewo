@@ -220,3 +220,18 @@ def test_never_wipe_whole_act():
     root = parse_act("Art. 1. Tekst.\n")
     new, res = apply_all(root, [Operation(OpKind.REPEAL_UNIT, target=Address())])
     assert res[0].status == "conflict" and "Tekst." in render(new)
+
+
+def test_html_parts_and_annexes():
+    html = """<div class="part" id="_001"><h2 class="part">Treść obwieszczenia</h2><div class="block">
+        <div class="unit unit_pass" data-id="pass_1"><h3>1.</h3><div class="unit-inner"><div data-template="xText">Obwieszczenie.</div></div></div></div></div>
+      <div class="part" id="_002"><h2 class="part">Załącznik - Tekst jednolity ustawy</h2><div class="block">
+        <div class="unit unit_arti" data-id="arti_1"><h3>Art. 1.</h3><div class="unit-inner"><div data-template="xText">Treść.</div></div></div></div></div>
+      <div class="part" id="_003"><h2 class="part"><span>Załącznik nr 1</span> - Wykaz wyrobów</h2><div class="block">
+        <div data-template="xText">Część I.</div></div></div>"""
+    root = Unit(seg=None)
+    root.children = parse_units(html_to_lines(html, obwieszczenie=True))
+    assert [str(c.seg) for c in root.children] == ["art. 1", "załącznik nr 1"]
+    assert root.children[1].text.startswith("Wykaz wyrobów")
+    tex = latex.render(root, "DU/1/1", "T")
+    assert r"\zalacznik{1}" in tex and render(latex.parse(tex)[0]) == render(root)

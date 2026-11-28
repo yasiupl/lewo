@@ -289,7 +289,7 @@ FORMULAS = [
         rf"^użyt\w*\s+(?P<where>.+?)(?P<infl>,?\s+w\s+różn\w+\s+(?:liczbie\s+i\s+)?przypadku,?)?\s+{WORD}\s+{Q}\s+"
         rf"zastępuje\s+się\s+.*?{WORD_INSTR}\s+{Q}$")),
     ("zastapienie_wyrazow", re.compile(
-        rf"^{WORD}\s+{Q}\s+zastępuje\s+się\s+{WORD_INSTR}\s+{Q}"
+        rf"^(?:(?:dwu|trzy|cztero|pięcio|kilka)krotnie\s+użyt\w*\s+)?{WORD}\s+{Q}\s+zastępuje\s+się\s+{WORD_INSTR}\s+{Q}"
         rf"(?P<more>(?:\s*,\s*a\s+{WORD}\s+{Q}\s*[–-]\s*{WORD_INSTR}\s+{Q})*)$")),
     ("skreslenie_wyrazow", re.compile(rf"^(?:skreśla\s+się\s+{WORD}\s+{Q}|{WORD}\s+{Q}\s+skreśla\s+się)$")),
     ("dodanie_wyrazow_po", re.compile(
@@ -311,12 +311,12 @@ FORMULAS = [
         r"^(?:w\s+(?:dziale|rozdziale|księdze|tytule)\s+\S+\s+)?(?:(?:po|przed)\s+(?:rozdziałem|rozdziale|oddziałem|"
         r"oddziale|działem|dziale|art\.)\s+\S+\s+)?dodaje\s+się\s+(?:rozdział|rozdziały|oddział|oddziały|dział|działy)\s+"
         r"(?P<num>.+?)\s+w\s+brzmieniu\s*:?$")),
-    ("dodanie_jednostki", re.compile(r"^dodaje\s+się\s+(?P<what>.+?)\s+w\s+brzmieniu\s*:?\s*(?:\x00(?P<inl>\d+)\x00)?$")),
+    ("dodanie_jednostki", re.compile(r"^dodaje\s+(?:się\s+)?(?P<what>.+?)\s+w\s+brzmieniu\s*:?\s*(?:\x00(?P<inl>\d+)\x00)?$")),
     ("przenumerowanie", re.compile(r"^dotychczasową\s+treść\s+oznacza\s+się\s+jako\s+(?P<what>.+)$")),
     ("kontekst", re.compile(r"^(?:wprowadza\s+się\s+następujące\s+zmiany)?\s*(?:\bw\s*)?:?$")),
 ]
 
-RX_SPLIT = re.compile(r"(?<!lit\.)\s*,?\s+(?:i|oraz)\s+(?=(?:dodaje\s+się|uchyla\s+się|po\s+(?:art\.|§|ust\.|pkt|lit\.)|"
+RX_SPLIT = re.compile(r"(?<!lit\.)\s*,?\s+(?:i|oraz)\s+(?=(?:dodaje\s+się|dodaje\s+(?:art\.|§|ust\.|pkt|lit\.|tiret)|uchyla\s+się|po\s+(?:art\.|§|ust\.|pkt|lit\.)|"
                       r"(?:kropkę|średnik|przecinek)\s+zastępuje|dodaje\s+się\s+część))")
 
 

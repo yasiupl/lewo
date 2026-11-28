@@ -90,6 +90,11 @@ katalog wyjściowy `.`. `vercel.json` w `main` wyłącza wdrożenia pozostałych
   inny układ, więc metryka zgodności je pomija; zmiany załączników („załącznik nr 3 otrzymuje brzmienie
   określone w załączniku do niniejszej ustawy”) nie są jeszcze nakładane.
 * Data wejścia w życie „określona w komunikacie” nie jest znana z tekstu – używana jest data z ELI.
-* Nie są jeszcze uwzględniane wyroki TK, sprostowania, zmiany tytułów rozdziałów i wzory w tabelach.
+* Nowelizacja nowelizacji (np. Dz.U. 2025 poz. 1203 art. 2 zmienia ustawę o KSeF z 2023 r., zanim ta
+  weszła w życie) jest wykrywana i oznaczana na stronie zmiany, ale nie jest nakładana. Brzmienia
+  odroczone mogą być wtedy nieaktualne do następnego tekstu jednolitego.
+* Rozdziały nie są jednostkami drzewa: nagłówek trafia do pierwszego artykułu rozdziału. Dodanie
+  rozdziału jest obsługiwane, zmiana tytułu rozdziału jeszcze nie.
+* Nie są jeszcze uwzględniane wyroki TK, sprostowania i wzory w tabelach.
 * Formuły nierozpoznane przez reguły trafiają do raportu (`unparsed`), nie do tekstu; interfejs
   `lewo/llm_fallback.py` (schemat JSON + bramki walidacji) jest przygotowany, ale nie podłączony.

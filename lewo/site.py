@@ -20,6 +20,7 @@ from typing import Optional
 import yaml
 
 from . import eli, latex
+from .build import TZ
 from .model import Unit
 from .pr import build_pr_branch, merged_pr
 
@@ -91,7 +92,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     out.mkdir(parents=True, exist_ok=True)
     (out / "data" / "akty").mkdir(parents=True, exist_ok=True)
     (out / "data" / "pr").mkdir(parents=True, exist_ok=True)
-    today = dt.date.today().isoformat()
+    today = dt.datetime.now(TZ).date().isoformat()
 
     # ---- commity gałęzi prawo
     raw = git(repo, "log", "--reverse", "--format=%H%x1f%ad%x1f%B%x1e", "--date=short", "prawo")

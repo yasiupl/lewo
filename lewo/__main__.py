@@ -6,7 +6,7 @@ import sys
 
 import yaml
 
-from .build import build
+from .build import TZ, build
 from .site import build_site
 
 
@@ -23,7 +23,7 @@ def main(argv=None):
     if a.acts:
         cfg["akty"] = [{"eli": x} for x in a.acts]
     acts = [x["eli"] for x in cfg["akty"]]
-    until = str(cfg.get("until") or dt.date.today().isoformat())
+    until = str(cfg.get("until") or dt.datetime.now(TZ).date().isoformat())
     if a.cmd in ("build", "all"):
         build(acts, str(cfg["start"]), until, pathlib.Path(a.repo), pathlib.Path(a.report))
     if a.cmd in ("site", "all"):

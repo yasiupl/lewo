@@ -22,7 +22,7 @@ import yaml
 
 from . import eli, latex
 from .apply import apply_all
-from .build import Git, norm_title, signature, display
+from .build import TZ, Git, norm_title, signature, display
 from .parser import AmendmentParser
 from .textify import pdf_to_lines
 
@@ -179,7 +179,10 @@ def build_pr_branch(repo: pathlib.Path, term: int, number: str, acts: list[str],
     git = Git(repo)
     view = process_view(term, number)
     start = view["documentDate"]
-    base = git.run("rev-list", "-1", f"--before={start}T23:59:59", "prawo")
+    # koniec dnia wpłynięcia projektu w czasie warszawskim, z jawnym przesunięciem: git czyta „--before”
+    # w strefie maszyny, a CI działa w UTC – bez tego gałąź druku miałaby inną bazę lokalnie i w CI
+    cutoff = dt.datetime.fromisoformat(f"{start}T23:59:59").replace(tzinfo=TZ).isoformat()
+    base = git.run("rev-list", "-1", f"--before={cutoff}", "prawo")
     if not base:
         return None
     texts = stage_texts(term, number, view)

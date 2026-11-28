@@ -147,11 +147,13 @@ def segment(text: str) -> list[tuple[Item, dict]]:
 
 # --------------------------------------------------------------- adresy
 
+# słowa porządkowe przed literami: inaczej „tiret drugim” daje literę „dru”
+ORD = "(?:" + "|".join(sorted(ORDINALS, key=len, reverse=True)) + ")"
 RX_ADDR_TOKEN = re.compile(
     rf"^(?P<po>po\s+)?(?:w\s+)?(?P<t>art\.|§|ust\.|pkt|lit\.|tiret)\s*"
-    rf"(?P<n>(?:{NUM}|{LETTER}|pierwsze|drugie|trzecie|czwarte|piąte|szóste|pierwszym|drugim|trzecim|czwartym|piątym|szóstym|siódmym|ósmym))"
+    rf"(?P<n>(?:{ORD}(?![\wąćęłńóśźż])|{NUM}|{LETTER}))"
     rf"(?P<range>\s*[–-]\s*(?:{NUM}|{LETTER}))?"
-    rf"(?P<list>(?:\s*(?:,|\bi\b|\boraz\b)\s*(?:(?:art\.|§|ust\.|pkt|lit\.)\s*)?(?:{NUM}|{LETTER})(?=[\s,;:]|$))*)"
+    rf"(?P<list>(?:\s*(?:,|\bi\b|\boraz\b)\s*(?:(?:art\.|§|ust\.|pkt|lit\.)\s*)?(?!w\s+(?:art\.|§|ust\.|pkt|lit\.|tiret|zdani|wprowadz|częś|różn|odpowiedn|brzmieni))(?:{NUM}|{LETTER})(?=[\s,;:]|$))*)"
     rf"\s*")
 RX_SCOPE = re.compile(
     r"^(?:we?\s+)?(?P<s>zdani(?:u|e)\s+(?:pierwsz|drug|trzeci|czwart|piąt|ostatni)\w*|"
@@ -191,7 +193,10 @@ def parse_address(s: str) -> AddrMatch:
                     nums = [n] + cleaned.split()
                     multi = [Address(tuple(segs[:-1]) + (Seg(t, x),)) for x in nums]
                 if m.group("range"):
-                    multi = []  # zakres traktujemy jako new_units w dodawaniu
+                    # „pkt 2–4 otrzymują brzmienie”, „w ust. 1-3 wyrazy …”: tyle celów, ile jednostek w zakresie
+                    hi = re.sub(r"^\s*[–-]\s*", "", m.group("range"))
+                    units = expand_range(f"{n}-{hi}", t)
+                    multi = [Address(tuple(segs[:-1]) + (u,)) for u in units] if len(units) > 1 else []
                     segs[-1] = Seg(t, n)
             s = s[m.end():]
             continue

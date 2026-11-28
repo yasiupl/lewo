@@ -23,8 +23,8 @@ from .model import Seg, Unit, UnitType
 
 NUM = r"\d+[a-ząćęłńóśźż]{0,3}(?:\[\d+[a-z]?\])?"
 
-RX_ART = re.compile(rf"^Art\.\s*({NUM})\.\s*(.*)$")
-RX_PAR = re.compile(rf"^§\s*({NUM})\.\s*(.*)$")
+RX_ART = re.compile(rf"^Art\.\s*({NUM})\s?\.\s*(.*)$")
+RX_PAR = re.compile(rf"^§\s*({NUM})\s?\.\s*(.*)$")
 RX_UST = re.compile(rf"^({NUM})\.\s+(.*)$")
 RX_PKT = re.compile(rf"^({NUM})\)\s*(.*)$")
 RX_LIT = re.compile(r"^([a-z]{1,3}(?:\[\d+\])?)\)\s*(.*)$")

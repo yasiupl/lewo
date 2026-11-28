@@ -42,14 +42,40 @@ MONTHS = {"stycznia": 1, "lutego": 2, "marca": 3, "kwietnia": 4, "maja": 5, "cze
 RX_FUT = re.compile(r"(?:wejdzie|wchodzi)\s+w\s+życie\s+z\s+dniem\s+(\d{1,2})\s+(\w+)\s+(\d{4})")
 
 
+RX_GLOSS_REF = re.compile(r"o\s+której\s+mowa\s+w\s+odnośniku\s+(\d+)")
+
+
+def _bold_text(u: Tag) -> bool:
+    """Tekst jednostki złożony pogrubieniem – w t.j. z ELI tak wyróżnia się brzmienie, które wejdzie w życie."""
+    t = u.select_one('div[data-template="xText"]')
+    if t is None:
+        return False
+    b = t.find("b", class_="b")
+    return b is not None and clean(b.get_text(" ")) == clean(t.get_text(" ")) and len(clean(t.get_text(" "))) > 0
+
+
 def _annotate_future(root: Tag) -> None:
-    """Jednostka w brzmieniu odroczonym: odnośnik w nagłówku mówi 'wejdzie w życie z dniem …'."""
+    """Jednostka w brzmieniu odroczonym (§ 106a ZTP): odnośnik w nagłówku mówi „wejdzie w życie z dniem …”
+    albo odsyła do odnośnika, który to mówi („Dodany przez art. 1 pkt 12 ustawy, o której mowa w odnośniku 6”),
+    a tekst jest pogrubiony. data-lewo-kind: „dodana” albo „zmieniona” – według początku odnośnika."""
+    notes: dict[str, str] = {}
+    for a in root.select("a.gloss-link"):
+        sup = a.find("sup")
+        inner = a.select_one(".pro-gloss-inner")
+        if sup is not None and inner is not None:
+            notes.setdefault(sup.get_text("").strip().rstrip(")"), NBSP.sub(" ", inner.get_text(" ")))
     for u in root.select("div.unit"):
         own = [g for g in u.select(".pro-gloss-inner") if g.find_parent("div", class_="unit") is u]
-        txt = " ".join(g.get_text(" ") for g in own)
-        m = RX_FUT.search(NBSP.sub(" ", txt))
+        txt = NBSP.sub(" ", " ".join(g.get_text(" ") for g in own))
+        m = RX_FUT.search(txt)
+        if not m:
+            ref = RX_GLOSS_REF.search(txt)
+            if ref and ref.group(1) in notes and _bold_text(u):
+                m = RX_FUT.search(notes[ref.group(1)])
         if m and m.group(2) in MONTHS:
             u["data-lewo-from"] = f"{int(m.group(3)):04d}-{MONTHS[m.group(2)]:02d}-{int(m.group(1)):02d}"
+            head = txt.strip().lower()
+            u["data-lewo-kind"] = "dodana" if head.startswith("dodan") else "zmieniona"
 
 
 def _strip_glosses(root: Tag) -> None:
@@ -114,15 +140,24 @@ def _render_unit(unit: Tag, out: list[str], seen: set) -> None:
         return
     # duplikaty jednostek w t.j. (to samo oznaczenie w dwóch brzmieniach: obecnym i przyszłym)
     key = (id(unit.parent), unit.get("data-id"))
-    if key in seen or (unit.get("data-lewo-from") and FUTURES is not None and _has_sibling_twin(unit)):
+    fut_from = unit.get("data-lewo-from") or ""
+    if key in seen or (fut_from and FUTURES is not None and _has_sibling_twin(unit)):
         fut: list[str] = []
         seen2 = set()
-        unit_copy_from = unit.get("data-lewo-from") or ""
         _render_unit_plain(unit, fut, seen2)
         if FUTURES is not None:
-            FUTURES.append((unit_copy_from, unit.get("id") or "", fut))
-        out.append(f"@dup {unit.get('id')} {unit_copy_from}")
+            FUTURES.append((fut_from, unit.get("id") or "", fut, "brzmienie"))
+        out.append(f"@dup {unit.get('id')} {fut_from}")
         return
+    if fut_from and FUTURES is not None and ASOF and fut_from > ASOF:
+        fut = []
+        _render_unit_plain(unit, fut, set())
+        if unit.get("data-lewo-kind") == "dodana":
+            # jednostka dodana przepisem, który wejdzie w życie później: nie należy do stanu w dniu t.j.
+            FUTURES.append((fut_from, unit.get("id") or "", fut, "nowa"))
+            return
+        # brzmienie przyszłe bez obecnego obok: zostaje w tekście, build podmienia je na obecne z rekonstrukcji
+        FUTURES.append((fut_from, unit.get("id") or "", fut, "zmieniona"))
     seen.add(key)
 
     inner = unit.find(class_="unit-inner", recursive=False)
@@ -186,6 +221,7 @@ def _render_unit(unit: Tag, out: list[str], seen: set) -> None:
 
 FUTURES: list | None = None
 MODE_TJ = False
+ASOF: str | None = None     # data tekstu jednolitego: jednostki „wejdzie w życie” po niej są przyszłe (§ 106a ZTP)
 
 
 def _enum_lines(ul: Tag, level: int, seen: set) -> list[str]:
@@ -270,9 +306,12 @@ def _cite_lines(box: Tag, seen: set) -> list[str]:
     return lines
 
 
-def html_to_lines(html: bytes | str, obwieszczenie: bool = False, futures: list | None = None) -> list[str]:
-    """futures: jeśli podana, dostaje (data, id-HTML, linie) dla brzmień odroczonych (duplikatów w t.j.)."""
-    global FUTURES, MODE_TJ
+def html_to_lines(html: bytes | str, obwieszczenie: bool = False, futures: list | None = None,
+                  asof: str | None = None) -> list[str]:
+    """futures: jeśli podana, dostaje (data, id-HTML, linie, rodzaj) dla brzmień odroczonych (duplikatów w t.j.,
+    rodzaj „brzmienie”) i jednostek dodanych z późniejszą datą wejścia w życie niż `asof` (rodzaj „nowa”)."""
+    global FUTURES, MODE_TJ, ASOF
+    ASOF = asof
     soup = BeautifulSoup(html, "lxml")
     _annotate_future(soup)
     _strip_glosses(soup)
@@ -397,7 +436,8 @@ def pdf_to_lines(pdf: bytes, min_size: float = 9.5) -> list[str]:
     return out
 
 
-def text_to_lines(kind: str, data: bytes, obwieszczenie: bool = False, futures: list | None = None) -> list[str]:
+def text_to_lines(kind: str, data: bytes, obwieszczenie: bool = False, futures: list | None = None,
+                  asof: str | None = None) -> list[str]:
     if kind == "html":
-        return html_to_lines(data, obwieszczenie=obwieszczenie, futures=futures)
+        return html_to_lines(data, obwieszczenie=obwieszczenie, futures=futures, asof=asof)
     return pdf_to_lines(data)

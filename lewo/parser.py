@@ -227,18 +227,21 @@ def resolve(ctx: Address, rel: Address) -> Address:
     return Address(base + rel.segs)
 
 
+RX_MORE_PLACES = re.compile(r"^(?:we?\s+\S+.*?)?(?:,|\bi\b|\boraz\b)\s+w\s+(?:art\.|§|ust\.|pkt|lit\.).*zastępuje\s+się")
+
+
 def where_list(where: str, ctx: Address) -> list[Address]:
     """'w art. 11 w ust. 2 w pkt 4, w art. 12a w ust. 1 i 2, w art. 26 w ust. 1-3' -> adresy."""
     out: list[Address] = []
     cur = ctx
-    for chunk in re.split(r",\s*(?=w\s+(?:art|§|ust|pkt|lit))|\s+i\s+(?=w\s+(?:art|§|ust|pkt|lit))", where):
+    for chunk in re.split(r",\s*(?=w\s+(?:art|§|ust|pkt|lit))|\s+(?:i|oraz)\s+(?=w\s+(?:art|§|ust|pkt|lit))", where):
         chunk = chunk.strip()
         if not chunk:
             continue
         am = parse_address(chunk)
+        # kolejne miejsce bez artykułu odnosi się do poprzedniego miejsca („… w lit. c i w pkt 3 w lit. a”)
         base = resolve(cur if am.addr.segs and am.addr.segs[0].type.depth > 0 else ctx, am.addr)
-        if am.addr.segs and am.addr.segs[0].type == UnitType.ART:
-            cur = Address(base.segs[:1])
+        cur = base
         rng = re.search(r"(\d+[a-z]*)\s*[–-]\s*(\d+[a-z]*)\s*$", chunk)
         if rng and am.addr.last:
             out += [base.parent().child(sg) for sg in expand_range(f"{rng.group(1)}-{rng.group(2)}", am.addr.last.type)]
@@ -381,6 +384,11 @@ class AmendmentParser:
         content_txt = _strip_content(content)
         for ci, cl in enumerate(clauses):
             am = parse_address(cl.strip())
+            # „w art. 52zo w ust. 1 … i w ust. 2 oraz w art. 52zp–52zr wyrazy „A” zastępuje się wyrazami „B””:
+            # kilka miejsc bez słowa „użyte” – czytamy jak formułę „użyte w …”
+            if (cl.strip().startswith("w ") and RX_MORE_PLACES.match(am.rest)
+                    and not any(rx.match(am.rest) for _, rx in FORMULAS)):
+                am = parse_address("użyte " + cl.strip())
             target = resolve(ctx, am.addr)
             am.multi = [resolve(ctx, x) for x in am.multi]
             rest = am.rest

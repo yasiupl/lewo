@@ -265,3 +265,14 @@ def test_insert_chapter_in_order():
     assert [r.status for r in res] == ["ok"]
     assert [str(c.seg) for c in root.children] == ["art. 145k", "art. 145ka", "art. 145l", "załącznik nr 1"]
     assert root.children[1].heading and root.children[1].heading[0].startswith("Rozdział 1ca")
+
+
+def test_glued_article_inside_paragraph_and_adjacent_labels():
+    """CIT Dz.U. 2022 poz. 2587: art. 26 sklejony z ust. 1 art. 25a; etykiety '1. 2.' tuż obok siebie."""
+    root = parse_act("Art. 25a. 1. Tekst o art. 22 ust. 1. 2. Przepis ust. 1 stosuje się. Art. 26. 1. Osoby prawne.\n"
+                     "1a. Dalej.\n")
+    split_glued(root)
+    assert [str(c.seg) for c in root.children] == ["art. 25a", "art. 26"]
+    assert [str(c.seg) for c in root.children[0].children] == ["ust. 1", "ust. 2"]
+    assert root.children[0].children[0].text == "Tekst o art. 22 ust. 1."
+    assert [str(c.seg) for c in root.children[1].children] == ["ust. 1", "ust. 1a"]

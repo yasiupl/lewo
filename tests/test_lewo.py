@@ -326,3 +326,12 @@ def test_replace_in_many_places_without_uzyte():
     assert not unp
     assert [str(o.target) for o in ops] == ["art. 52zo ust. 1", "art. 52zo ust. 2", "art. 52zp", "art. 52zq", "art. 52zr",
                                             "art. 10 ust. 1 pkt 2 lit. c", "art. 10 ust. 1 pkt 3 lit. a"]
+
+
+def test_shared_sie_and_repeated_words():
+    ops, unp = ops_of("1) w art. 5 w ust. 6a w pkt 2 kropkę zastępuje się średnikiem i dodaje pkt 3 w brzmieniu:\n„3) c.”;\n"
+                      "2) w art. 227a w ust. 1 w pkt 9 dwukrotnie użyte wyrazy „A” zastępuje się wyrazami „B”;\n")
+    assert not unp
+    assert [(o.kind.value, str(o.target)) for o in ops] == [
+        ("replace_punct", "art. 5 ust. 6a pkt 2"), ("insert_unit", "art. 5 ust. 6a"),
+        ("replace_text", "art. 227a ust. 1 pkt 9")]

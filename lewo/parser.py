@@ -261,6 +261,8 @@ PUNCT = {"kropkę": ".", "kropka": ".", "średnik": ";", "średnikiem": ";",
          "dwukropkiem": ":"}
 
 # Katalog formuł (kolejność ma znaczenie). Każda: (nazwa, regex na resztę klauzuli).
+RX_ART_IN_CONTENT = re.compile(r"(?m)^„?Art\.\s+(\d+[a-ząćęłńóśźż]{0,3})\.")
+
 FORMULAS = [
     ("nadanie_brzmienia", re.compile(r"^otrzymuj[eą]\s+brzmienie\s*:?$")),
     ("zastapienie_wszystkie_formy", re.compile(
@@ -286,6 +288,10 @@ FORMULAS = [
     ("uchylenie_postpos", re.compile(r"^(?:uchyla|skreśla)\s+się$")),
     ("dodanie_zdania", re.compile(r"^dodaje\s+się\s+zdani[ea]\s+(?P<which>\w+)(?:\s+i\s+\w+)?\s+w\s+brzmieniu\s*:?\s*(?:\x00(?P<inlz>\d+)\x00)?$")),
     ("skreslenie_zdania", re.compile(r"^(?:uchyla|skreśla)\s+się\s+zdanie\s+(?P<which>\w+)$")),
+    ("dodanie_rozdzialu", re.compile(
+        r"^(?:w\s+(?:dziale|rozdziale|księdze|tytule)\s+\S+\s+)?(?:(?:po|przed)\s+(?:rozdziałem|rozdziale|oddziałem|"
+        r"oddziale|działem|dziale|art\.)\s+\S+\s+)?dodaje\s+się\s+(?:rozdział|rozdziały|oddział|oddziały|dział|działy)\s+"
+        r"(?P<num>.+?)\s+w\s+brzmieniu\s*:?$")),
     ("dodanie_jednostki", re.compile(r"^dodaje\s+się\s+(?P<what>.+?)\s+w\s+brzmieniu\s*:?\s*(?:\x00(?P<inl>\d+)\x00)?$")),
     ("przenumerowanie", re.compile(r"^dotychczasową\s+treść\s+oznacza\s+się\s+jako\s+(?P<what>.+)$")),
     ("kontekst", re.compile(r"^(?:wprowadza\s+się\s+następujące\s+zmiany)?\s*:?$")),
@@ -434,6 +440,15 @@ class AmendmentParser:
                 elif name == "skreslenie_zdania":
                     ops.append(Operation(OpKind.DELETE_TEXT, **{**base, "scope": "zdanie " + m.group("which")},
                                          old="*"))
+                elif name == "dodanie_rozdzialu":
+                    # Rozdziały nie są jednostkami drzewa: nagłówek „Rozdział N | tytuł” trafia do
+                    # pierwszego artykułu, a artykuły wstawiamy w korzeniu aktu w porządku numeracji.
+                    arts = [Seg(UnitType.ART, n) for n in RX_ART_IN_CONTENT.findall(content_txt)]
+                    if not arts:
+                        matched = False
+                        continue
+                    ops.append(Operation(OpKind.INSERT_UNIT, **{**base, "target": Address()}, after=None,
+                                         new_units=arts, new=content_txt))
                 elif name == "dodanie_jednostki":
                     what = m.group("what")
                     wm = re.match(r"^(art\.|§|ust\.|pkt|lit\.)\s*(.+)$", what)

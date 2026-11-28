@@ -518,7 +518,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Lewo: budowa historii prawa")
     ap.add_argument("--acts", nargs="+", required=True)
     ap.add_argument("--start", default="2023-11-13")
-    ap.add_argument("--until", default=dt.date.today().isoformat())
+    ap.add_argument("--until", default=dt.datetime.now(TZ).date().isoformat())
     ap.add_argument("--repo", default="build/prawo")
     ap.add_argument("--report", default="build/report.json")
     a = ap.parse_args(argv)

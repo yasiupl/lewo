@@ -182,13 +182,22 @@ def act_graph(act: str, versions: list, pos: dict, commits: list, prs: dict, tod
             nid = f"p{key}-{j}"
             extra[nid] = G.Node(nid, x["date"], key, x["label"], x["href"], kind=x["kind"])
             ids.append(nid)
-        merge = None
+        merge, broken = None, False
         if not p.get("branch"):
-            merge = f"m{[v for v in versions if v.get('pr') == key][0]['sha'][:12]}"
+            mv = [v for v in versions if v.get("pr") == key][0]
+            merge = f"m{mv['sha'][:12]}"
+            last = extra[ids[-1]]
+            if (dt.date.fromisoformat(mv["date"]) - dt.date.fromisoformat(last.date)).days > 365:
+                broken = True
+                verb = "wchodzi" if mv["date"] > today else "weszła"
+                last.label += f" · {verb} w życie {R.fmt(mv['date'])} ({R.duration(last.date, mv['date'])} później)"
+                last.chips.append(("fut", f"w życie od {R.fmt(mv['date'])}", f"#g-{merge}"))
+                mnode = next(n for n in main if n.id == merge)
+                mnode.chips.insert(0, ("fut", f"podpisana {R.fmt(last.date)}", f"#g-{ids[-1]}"))
         base = base_for(bpos) if bpos is not None else None
         if base == merge:
             base = None
-        lanes.append(G.Lane(key, p["state"], p["title"], ids, base, merge))
+        lanes.append(G.Lane(key, p["state"], p["title"], ids, base, merge, broken=broken))
         info.append({"key": key, "state": p["state"], "title": p["title"], "first": ids[-1]})
     return G.build(main, lanes, extra, today), info
 
@@ -236,7 +245,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                       for a, v in (c["note"].get("acts") or {}).items()}
 
     # ---- PR scalone (proces z ELI 'prints')
-    pr_index, pr_data = [], {}
+    pr_index, pr_data, stage_flats = [], {}, {}
     for c in commits:
         if c["kind"] != "nowelizacja" or not c["eli"]:
             continue
@@ -274,10 +283,13 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                 path = f"{t['act']}.tex"
                 b, _ = latex.parse(git(repo, "show", f"{view['base']}:{path}"))
                 n, _ = latex.parse(git(repo, "show", f"{c['sha']}:{path}"))
-                fb, fn = dict(flatten(b)), dict(flatten(n))
+                lb, ln_ = flatten(b), flatten(n)
+                fb, fn = dict(lb), dict(ln_)
                 changes = [{"k": k, "a": fb.get(k), "b": fn.get(k)}
-                           for k in [k for k, _ in flatten(n)] + [k for k in fb if k not in fn] if fb.get(k) != fn.get(k)]
+                           for k in [k for k, _ in ln_] + [k for k in fb if k not in fn] if fb.get(k) != fn.get(k)]
                 per_act.append({"act": t["act"], "changes": changes, "results": t["results"]})
+                stage_flats.setdefault(f"{term}-{num}", {}).setdefault(c["sha"], []).append(
+                    (t["act"], fb, [k for k, _ in lb], fn, [k for k, _ in ln_], t["results"]))
             stage_diffs.append({"sha": c["sha"], "date": c["date"], "label": c["label"], "acts": per_act})
         view["stage_diffs"] = stage_diffs
         key = f"{term}-{num}"
@@ -292,6 +304,8 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
 
     # ---- akty: wersje, delty, strony tekstu i sekcje zmian
     acts_index, sections, graphs, tex_sample = [], {}, {}, ""
+    fdiffs: dict = {}
+    act_versions: dict = {}
     cfg_acts = [x["eli"] for x in cfg["akty"]]
     for a in cfg_acts:
         path = f"{a}.tex"
@@ -303,6 +317,19 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         cur_flat, cur_i, planned_flats = None, None, {}
         meta_act = {"eli": a, "slug": slug_of(a)}
         pending = []
+
+        def emit(item, title, last=False):
+            pv, pb, pbo, pa, pao = item
+            j = versions.index(pv)
+            am = {**meta_act, "title": title}
+            if pb is None:
+                fd = (f'<p class="note">Stan wyjściowy – tekst, od którego zaczyna się historia tej ustawy. '
+                      f'<a href="/akt/{am["slug"]}">Tekst obowiązujący →</a></p>')
+            else:
+                fd = R.file_diff(am, pb, pbo, pa, pao, j)
+                fdiffs[(pv["sha"], a)] = fd
+            sections.setdefault(pv["sha"], []).append(
+                R.commit_section(am, pv, fd, versions[j - 1] if j else None, None if last else versions[j + 1]))
         for i, sha in enumerate(shas):
             src = git(repo, "show", f"{sha}:{path}")
             root, meta = latex.parse(src)
@@ -324,7 +351,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                  "mismatch": res.get("mismatch_units"), "units": res.get("units"),
                  "warning": res.get("warning"), "unparsed": res.get("unparsed"), "nested": res.get("nested")}
             versions.append(v)
-            pending.append((v, dict(prev) if prev else None, dict(flat), [k for k, _ in flat]))
+            pending.append((v, dict(prev) if prev else None, [k for k, _ in prev] if prev else [], dict(flat), [k for k, _ in flat]))
             if c["date"] <= today:
                 cur_flat, cur_i = flat, i
             else:
@@ -334,14 +361,10 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
             prev = flat
             # sekcje zmian renderujemy partiami, bo potrzebują następnej wersji (link „→”)
             while len(pending) > 1:
-                pv, pb, pa, po = pending.pop(0)
-                j = versions.index(pv)
-                sections.setdefault(pv["sha"], []).append(R.commit_section(
-                    {**meta_act, "title": title}, pv, pb, pa, po, versions[j - 1] if j else None, versions[j + 1]))
-        for pv, pb, pa, po in pending:
-            j = versions.index(pv)
-            sections.setdefault(pv["sha"], []).append(R.commit_section(
-                {**meta_act, "title": title}, pv, pb, pa, po, versions[j - 1] if j else None, None))
+                emit(pending.pop(0), title)
+        for item in pending:
+            emit(item, title, last=True)
+        act_versions[a] = versions
         s = slug_of(a)
         data = {"eli": a, "title": title, "base": base, "versions": versions, "history": history}
         (out / "data" / "akty" / f"{s}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -382,12 +405,26 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
             hit = next((x for x in info if x["key"] == key), None)
             if hit:
                 links.append((R.short_name(acts_map[a]["title"]), f"/akt/{slug_of(a)}/historia#g-{hit['first']}"))
-        write(f"pr/{key}.html", R.page_pr(site, p, key, acts_map, links))
+        stage_views, merge_views = [], []
+        if p.get("branch"):
+            bpos = pos.get(p.get("base"))
+            for st in p.get("stage_diffs") or []:
+                diffs = []
+                for a, fb, bo, fn, no, results in stage_flats.get(key, {}).get(st["sha"], []):
+                    vers = act_versions.get(a) or []
+                    bi = max([i for i, v in enumerate(vers) if bpos is not None and pos[v["sha"]] <= bpos], default=0)
+                    diffs.append(R.file_diff(acts_map[a], fb, bo, fn, no, bi) + R.ops_details(results, "Jak parser odczytał przepisy projektu"))
+                stage_views.append((st, diffs))
+        else:
+            for m in p.get("merge_commits") or []:
+                mc = next(c for c in commits if c["sha"] == m["sha"])
+                diffs = [fdiffs[(m["sha"], a)] for a in cfg_acts if (m["sha"], a) in fdiffs]
+                merge_views.append((mc, diffs))
+        write(f"pr/{key}.html", R.page_pr(site, p, key, acts_map, links, stage_views, merge_views, R.entry_info(p, today)))
     write("pr.html", R.page_prs(site, pr_index))
     write("historia.html", R.page_history(site, commits, acts_map))
     write("ustawy.html", R.page_acts(site, acts_index))
     write("jakosc.html", R.page_quality(site, acts_index, commits))
-    write("o-projekcie.html", R.page_about(site, str(cfg.get("start"))))
     write("404.html", R.page_404(site))
     # ---- strona główna: graf ustawy z najnowszym niescalonym procesem
     hero_eli = next((a for a, (g, info) in graphs.items() if any(x["state"] != "merged" for x in info)), cfg_acts[0])
@@ -398,7 +435,8 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     k = next((i for i, l in enumerate(lines) if l.startswith("\\art{27}")), 0)
     tex = "\n".join(l if len(l) <= 92 else l[:91] + "…" for l in lines[k:k + 4])
     ex = {"start": str(cfg.get("start")), "commit": ex_commit, "asof": f"{today[:4]}-01-01", "qmin": min(scores, default=None), "qmax": max(scores, default=None)}
-    write("index.html", R.page_home(site, acts_index, commits, pr_index, graphs[hero_eli][0], hero_act, ex, tex))
+    write("index.html", R.page_home(site, acts_index, commits, pr_index, graphs[hero_eli][0], hero_act, ex))
+    write("o-projekcie.html", R.page_about(site, str(cfg.get("start")), tex))
 
     index = {
         "generated": generated, "today": today, "start": str(cfg.get("start")), "acts": acts_index,

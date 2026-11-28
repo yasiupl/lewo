@@ -35,6 +35,8 @@ class Lane:
     base: Optional[str]          # id węzła prawo, od którego tor odchodzi
     merge: Optional[str]         # id węzła prawo, w który tor wchodzi
     col: int = 0
+    broken: bool = False         # długie oczekiwanie na wejście w życie: tor przerwany, wraca krótkim odcinkiem
+    col2: int = 0                # kolumna odcinka scalenia (dla toru przerwanego)
 
 
 def build(main: list[Node], lanes: list[Lane], extra: dict[str, Node], today: str) -> dict:
@@ -89,19 +91,23 @@ def build(main: list[Node], lanes: list[Lane], extra: dict[str, Node], today: st
     spans = []
     for ln in lanes:
         r = [row[x] for x in ln.nodes]
-        top = row[ln.merge] if ln.merge else min(r)
+        top = row[ln.merge] if ln.merge and not ln.broken else min(r)
         bottom = row[ln.base] if ln.base else max(r)
-        spans.append((top, bottom, ln))
-    for top, bottom, ln in sorted(spans, key=lambda s: (s[0], s[1])):
+        spans.append((top, bottom, ln, "col"))
+        if ln.merge and ln.broken:
+            spans.append((row[ln.merge], row[ln.merge] + 1, ln, "col2"))
+
+    def place(top, bottom):
         c = 1
         while True:
             if c >= len(cols):
                 cols.append([])
             if all(bottom <= t or top >= b for t, b in cols[c]):
                 cols[c].append((top, bottom))
-                ln.col = c
-                break
+                return c
             c += 1
+    for top, bottom, ln, attr in sorted(spans, key=lambda s: (s[0], s[1])):
+        setattr(ln, attr, place(top, bottom))
     return {"rows": rows, "row": row, "lanes": lanes, "ncols": max(1, len(cols))}
 
 
@@ -143,7 +149,15 @@ def svg(g: dict, H: int = 34, W: int = 14, start: int = 0, end: Optional[int] = 
         top = min(rs)
         d.append(f"M{x(c)} {y(first)}V{y(top)}")
         out.append(f'<path d="{"".join(d)}" stroke="{col}" stroke-width="2" fill="none"/>')
-        if ln.merge:
+        if ln.merge and ln.broken:
+            # przerwa: krótki odcinek w górę ze strzałką, a przy wejściu w życie krótki odcinek do gałęzi prawo
+            t = y(top)
+            out.append(f'<path d="M{x(c)} {t}V{t - H * .55}M{x(c) - 3.5} {t - H * .35}L{x(c)} {t - H * .6}L{x(c) + 3.5} {t - H * .35}" '
+                       f'stroke="{col}" stroke-width="2" fill="none" stroke-dasharray="3 3" stroke-linecap="round"/>')
+            m, c2 = row[ln.merge], ln.col2
+            out.append(f'<path d="M{x(c2)} {y(m) + H * 1.0}V{y(m) + H * .8}C{x(c2)} {y(m) + H * .4} {x(0)} {y(m) + H * .6} {x(0)} {y(m)}" '
+                       f'stroke="{col}" stroke-width="2" fill="none" stroke-dasharray="4 3"/>')
+        elif ln.merge:
             m = row[ln.merge]
             out.append(f'<path d="M{x(c)} {y(top)}V{y(m) + H}C{x(c)} {y(m) + H * .4} {x(0)} {y(m) + H * .6} {x(0)} {y(m)}" '
                        f'stroke="{col}" stroke-width="2" fill="none" stroke-dasharray="4 3"/>')

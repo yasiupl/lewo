@@ -138,10 +138,15 @@ def process_view(term: int, number: str) -> dict:
 
 RX_PRINT_FOOT = re.compile(r"\s*Liczba stron\s*:\s*\d+\s*Data\s*:\s*[\d-]+\s*Nazwa pliku\s*:\s*\S+(?:\s+\d+)?")
 RX_PRINT_HEAD = re.compile(r"\s*\b[IVXL]+\s+kadencja/druk(?:\s+nr)?\s*[\d]+(?:-[A-Z])?")
+# przypis o tekście jednolitym wklejony w linię tekstu (z numerem strony za nim) i numery stron „– 2 –”
+RX_PRINT_NOTE = re.compile(r"\s*(?:\d+\)\s*)?Zmiany tekstu jednolitego (?:wymienion\w+ |tej )?ustaw\w* zostały ogłoszone w Dz\.\s?U\."
+                           r"(?:\s*z \d{4} r\.)?\s*poz\.\s*[\d ,i]+(?:\s*(?:oraz|i)(?: z \d{4} r\.)?\s*poz\.\s*[\d ,i]+)*\.(?:\s\d{1,3}\b)?")
+RX_PAGE_NO = re.compile(r"^[–-]\s*\d{1,3}\s*[–-]$")
 
 
 def bill_lines(pdf: bytes) -> list[str]:
-    lines = [RX_PRINT_HEAD.sub("", RX_PRINT_FOOT.sub("", l)).strip() for l in pdf_to_lines(pdf)]
+    lines = [RX_PRINT_NOTE.sub("", RX_PRINT_HEAD.sub("", RX_PRINT_FOOT.sub("", l))).strip() for l in pdf_to_lines(pdf)]
+    lines = [l for l in lines if not RX_PAGE_NO.match(l)]
     out = []
     for l in lines:
         if not l:

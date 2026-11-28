@@ -353,3 +353,11 @@ def test_branch_graph_order_and_lanes():
     assert {ln.col for ln in g["lanes"]} == {1, 2}
     svg, width = G.svg(g)
     assert svg.startswith("<svg") and width > 0
+
+
+def test_print_footnote_and_page_numbers_removed():
+    from lewo.pr import RX_PRINT_NOTE, RX_PAGE_NO
+    s = ("ogłaszanego przez Narodowy Bank Polski na Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. "
+         "z 2026 r. poz. 779, 846, 912, 1123, 1287 i 1371. 4 ostatni dzień roboczy")
+    assert RX_PRINT_NOTE.sub("", s) == "ogłaszanego przez Narodowy Bank Polski na ostatni dzień roboczy"
+    assert RX_PAGE_NO.match("– 2 –") and not RX_PAGE_NO.match("2) za miesiące")

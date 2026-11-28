@@ -24,9 +24,9 @@ LBL = {"zal": "Załącznik nr {}", "art": "Art. {}.", "par": "§ {}.", "ust": "{
 KEYW = {"zal": "załącznik nr", "art": "art.", "par": "§", "ust": "ust.", "pkt": "pkt", "lit": "lit.",
         "tir": "tiret", "tir2": "tiret"}
 ST = {"ok": "zastosowano", "fuzzy": "do przeglądu", "conflict": "konflikt", "skip": "już w tekście"}
-PRST = {"merged": "scalony – ogłoszony w Dz.U.", "changes_requested": "weto – zmiany wymagane",
-        "approved": "uchwalony, czeka na podpis", "open": "w toku", "closed": "zamknięty",
-        "superseded": "zastąpiony innym projektem"}
+PRST = {"merged": "ogłoszona w Dzienniku Ustaw", "changes_requested": "zawetowana przez Prezydenta",
+        "approved": "uchwalona, czeka na podpis", "open": "w Sejmie", "closed": "odrzucona",
+        "superseded": "zastąpiona innym projektem"}
 REV = {"opened": "wniósł projekt", "assign": "skierował", "comment": "rozpatrzył", "review": "zrecenzował",
        "approve": "zatwierdził", "request_changes": "zażądał zmian", "ready": "przekazał do podpisu",
        "check": "sprawdza", "close": "odrzucił", "end": ""}
@@ -87,6 +87,22 @@ def key_label(k: str) -> str:
     return re.sub(r"\[([0-9a-z]+)\]", r"^\1", " ".join(out))
 
 
+def duration(d1: str, d2: str) -> str:
+    """Czas między datami po polsku: „4 lata”, „1 rok i 4 miesiące”, „8 miesięcy”."""
+    y1, m1, _ = map(int, d1[:10].split("-"))
+    y2, m2, _ = map(int, d2[:10].split("-"))
+    months = (y2 - y1) * 12 + (m2 - m1)
+    y, m = divmod(max(months, 0), 12)
+    def pl(n, one, few, many):
+        return one if n == 1 else few if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else many
+    parts = []
+    if y:
+        parts.append(f"{y} {pl(y, 'rok', 'lata', 'lat')}")
+    if m:
+        parts.append(f"{m} {pl(m, 'miesiąc', 'miesiące', 'miesięcy')}")
+    return " i ".join(parts) or "kilka dni"
+
+
 def chip(cls: str, text: str, href: Optional[str] = None) -> str:
     if href:
         return f'<a class="chip {esc(cls)}" href="{esc(href)}">{esc(text)}</a>'
@@ -99,7 +115,7 @@ def pct(x) -> str:
 
 # ------------------------------------------------------------------ układ strony
 NAV = [("/ustawy", "Ustawy", "ustawy"), ("/historia", "Historia zmian", "historia"),
-       ("/pr", "Procesy w Sejmie", "pr"), ("/jakosc", "Jakość", "jakosc"), ("/o-projekcie", "O projekcie", "o-projekcie")]
+       ("/pr", "Projekty w Sejmie", "pr"), ("/jakosc", "Jakość", "jakosc"), ("/o-projekcie", "O projekcie", "o-projekcie")]
 
 THEME_ICON = ('<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2'
               'm13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 7a5 5 0 1 0 0 10a5 5 0 0 0 0-10Z" '
@@ -143,7 +159,7 @@ class Site:
 </div></header>
 <main class="{'wide' if wide else 'wrap'}">{body}</main>
 <footer class="foot"><div class="wrap">Tekst nieurzędowy, odtworzony automatycznie z Dziennika Ustaw i API Sejmu (api.sejm.gov.pl).
-Wiążący jest tekst ogłoszony w Dzienniku Ustaw. Stan danych: {fmt_long(self.today)} · <a href="{GITHUB}">kod na GitHubie</a></div></footer>
+Wiążący jest tekst ogłoszony w Dzienniku Ustaw. Stan danych: {fmt_long(self.today)} · <a href="/o-projekcie">o projekcie</a></div></footer>
 </body>
 </html>
 """
@@ -218,6 +234,80 @@ def change_block(k: str, a: Optional[dict], b: Optional[dict], anchor: bool = Tr
     idattr = f' id="u-{esc(k)}"' if anchor else ""
     return (f'<div class="hunk"{idattr}><div class="hd"><b>{esc(key_label(k))}</b><span>{what}{extra}</span></div>'
             f'<div class="dl">{body}</div></div>')
+
+
+# ------------------------------------------------------------------ diff całej ustawy (jak w GitHubie)
+def unified_order(before_order: list, after_order: list) -> list:
+    """Kolejność jednostek dla widoku pliku: kolejność po zmianie, a usunięte tuż po ostatniej zachowanej poprzedniczce."""
+    aset = set(after_order)
+    dels: dict = {}
+    last = None
+    for k in before_order:
+        if k in aset:
+            last = k
+        else:
+            dels.setdefault(last, []).append(k)
+    out = list(dels.get(None, []))
+    for k in after_order:
+        out.append(k)
+        out.extend(dels.get(k, []))
+    return out
+
+
+def _fr(cls: str, k: str, body: str, uid: str = "") -> str:
+    sign = {"m": "−", "p": "+"}.get(cls, "")
+    return (f'<div class="fr {cls}"{uid}><span class="fs" aria-hidden="true">{sign}</span>'
+            f'<span class="fk">{esc(key_label(k))}</span><span class="fx">{body}</span></div>')
+
+
+def file_diff(act: dict, before: dict, before_order: list, after: dict, after_order: list, v_idx: int,
+              title: str = "", ctx: int = 1, cap: int = 600) -> str:
+    """Zmienione przepisy + `ctx` sąsiadów; pozostałe zwinięte. Zwinięte przepisy są niezmienione, więc przeglądarka
+    dociąga je z /data/akty/<akt>.json w wersji `v_idx` (tam mają to samo brzmienie)."""
+    order = unified_order(before_order, after_order)
+    changed = [before.get(k) != after.get(k) for k in order]
+    n_changed = sum(changed)
+    show = [False] * len(order)
+    for i, c in enumerate(changed):
+        if c:
+            for j in range(max(0, i - ctx), min(len(order), i + ctx + 1)):
+                show[j] = True
+    s = act["slug"]
+    rows, i, shown_changed = [], 0, 0
+    while i < len(order):
+        if not show[i] or (shown_changed >= cap and not changed[i]):
+            j = i
+            while j < len(order) and not (show[j] and (shown_changed < cap or changed[j])):
+                j += 1
+            n = j - i
+            rows.append(f'<button type="button" class="fold" data-from="{esc(order[i])}" data-to="{esc(order[j - 1])}">'
+                        f'⋯ {n} {"przepis" if n == 1 else "przepisy" if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else "przepisów"} '
+                        f'bez zmian <span>pokaż</span></button>')
+            i = j
+            continue
+        k = order[i]
+        a, b = before.get(k), after.get(k)
+        uid = f' id="u-{s}-{esc(k)}"'
+        if not changed[i]:
+            rows.append(_fr("c", k, sup(flat_text(b))))
+        elif a and b:
+            w = wdiff(flat_text(a), flat_text(b))
+            m, p = w.split('</div><div class="p">', 1)
+            rows.append(_fr("m", k, m.removeprefix('<div class="m">'), uid))
+            rows.append(_fr("p", k, p.removesuffix("</div>")))
+            shown_changed += 1
+        elif b:
+            rows.append(_fr("p", k, esc(flat_text(b)), uid))
+            shown_changed += 1
+        else:
+            rows.append(_fr("m", k, esc(flat_text(a)), uid))
+            shown_changed += 1
+        i += 1
+    head = (f'<div class="fh"><b>{esc(title or act["title"])}</b><span class="note">{n_changed} '
+            f'{"zmieniony przepis" if n_changed == 1 else "zmienione przepisy" if 2 <= n_changed % 10 <= 4 and not 12 <= n_changed % 100 <= 14 else "zmienionych przepisów"}'
+            f' · {len(order)} w całej ustawie</span><button type="button" class="unfold-all">Rozwiń całą ustawę</button></div>')
+    return (f'<div class="fd" data-src="/data/akty/{s}.json" data-v="{v_idx}" data-slug="{s}">{head}'
+            f'<div class="fb">{"".join(rows)}</div></div>')
 
 
 # ------------------------------------------------------------------ elementy wspólne
@@ -355,15 +445,12 @@ def page_act_asof(site: Site, act: dict) -> str:
 # ------------------------------------------------------------------ zmiana (commit)
 def op_row(r: dict) -> str:
     src = f'<br><span class="note">{esc(r["source_text"])}</span>' if r.get("source_text") else ""
-    return (f'<tr><td><b>{esc(r["ref"])}</b>{src}</td><td><code>{esc(r["kind"])}</code> → {esc(r["target"])}</td>'
+    kind = f'<code>{esc(r["kind"])}</code> → ' if r.get("kind") else ""
+    return (f'<tr><td><b>{esc(r["ref"])}</b>{src}</td><td>{kind}{esc(r.get("target"))}</td>'
             f'<td>{chip(r["status"], ST.get(r["status"], r["status"]))}<br><span class="note">{esc(r["message"])}</span></td></tr>')
 
 
-def commit_section(act: dict, v: dict, before: Optional[dict], after: dict, order: list, prev: Optional[dict],
-                   nxt: Optional[dict]) -> str:
-    keys = list(dict.fromkeys(list((v.get("delta") or {}).get("set", {})) + list((v.get("delta") or {}).get("del", []))))
-    pos = {k: i for i, k in enumerate(order)}
-    keys.sort(key=lambda k: pos.get(k, 10 ** 9))
+def commit_section(act: dict, v: dict, fdiff: str, prev: Optional[dict], nxt: Optional[dict]) -> str:
     res = v.get("results") or []
     ops = ""
     if res:
@@ -393,10 +480,7 @@ def commit_section(act: dict, v: dict, before: Optional[dict], after: dict, orde
           + (f'<a href="/zmiana/{prev["sha"][:12]}">← {fmt(prev["date"])}</a>' if prev else "<span></span>")
           + f'<a href="/akt/{s}/historia#g-m{v["sha"][:12]}">na grafie</a>'
           + (f'<a href="/zmiana/{nxt["sha"][:12]}">{fmt(nxt["date"])} →</a>' if nxt else "<span></span>") + "</nav>")
-    hunks = "".join(change_block(k, (before or {}).get(k), after.get(k)) for k in keys[:400])
-    more = f'<p class="note">… i {len(keys) - 400} kolejnych jednostek.</p>' if len(keys) > 400 else ""
-    return (f'<section class="cs"><h2><a href="/akt/{s}">{esc(act["title"])}</a></h2>{pn}{cp}{nested}'
-            f'<h3>{len(keys)} {"zmieniona jednostka" if len(keys) == 1 else "zmienionych jednostek"}</h3>{hunks}{more}{ops}{unp}</section>')
+    return (f'<section class="cs"><h2><a href="/akt/{s}">{esc(act["title"])}</a></h2>{pn}{cp}{nested}{fdiff}{ops}{unp}</section>')
 
 
 def note_section(act: dict, res: dict) -> str:
@@ -439,7 +523,34 @@ def vote_html(v: Optional[dict]) -> str:
             f'<span>nie głos. <b>{v.get("notParticipating", "–")}</b></span></div>')
 
 
-def page_pr(site: Site, p: dict, key: str, acts: dict, graph_links: list) -> str:
+def ops_details(results: list, title: str) -> str:
+    if not results:
+        return ""
+    bad = sum(1 for r in results if r["status"] not in ("ok", "skip"))
+    return (f'<details class="ops-d"><summary>{esc(title)}: {len(results)} operacji'
+            f'{f", {bad} do przeglądu" if bad else ""}</summary><div class="scroll"><table class="ops"><thead><tr><th>Przepis</th>'
+            '<th>Operacja</th><th>Wynik</th></tr></thead><tbody>' + "".join(op_row(r) for r in results) + "</tbody></table></div></details>")
+
+
+def entry_info(p: dict, today: str) -> str:
+    """Wejście w życie ustawy ogłoszonej: data(y) i czas od podpisu Prezydenta."""
+    merges = sorted({m["date"] for m in p.get("merge_commits") or []})
+    sig = next((s["date"] for s in p.get("stages") or [] if s.get("kind") == "PresidentSignature"), None)
+    if not merges:
+        return ""
+    first = merges[0]
+    verb = "wchodzi" if first > today else "weszła"
+    after = f" – {duration(sig, first)} po podpisaniu przez Prezydenta ({fmt_long(sig)})" if sig else ""
+    more = ""
+    if len(merges) > 1:
+        more = " Kolejne przepisy: " + ", ".join(fmt_long(d) for d in merges[1:]) + "."
+    long_wait = sig and (int(first[:4]) * 12 + int(first[5:7])) - (int(sig[:4]) * 12 + int(sig[5:7])) > 12
+    cls = "banner" if long_wait else "meta"
+    return f'<p class="{cls}"><b>{verb.capitalize()} w życie {fmt_long(first)}</b>{esc(after)}.{esc(more)}</p>'
+
+
+def page_pr(site: Site, p: dict, key: str, acts: dict, graph_links: list, stage_views: list = (), merge_views: list = (),
+            entry: str = "") -> str:
     stages = p.get("stages") or []
     tl = "".join(
         f'<div class="ev {esc(s.get("review"))}" id="e-{i}"><span class="dot" aria-hidden="true"></span><div><b>{esc(s.get("actor") or s.get("name"))}</b> '
@@ -450,30 +561,26 @@ def page_pr(site: Site, p: dict, key: str, acts: dict, graph_links: list) -> str
         for i, s in enumerate(stages))
     num = p.get("number") or key.split("-")[1]
     changes = ""
-    if p.get("stage_diffs"):
-        sd = p["stage_diffs"]
+    if stage_views:
         parts = []
-        for i, st in enumerate(sd):
-            inner = []
-            for a in st["acts"]:
-                meta = acts.get(a["act"])
-                bad = [r for r in a.get("results") or [] if r["status"] not in ("ok", "skip")]
-                inner.append(f'<h4>{esc(meta["title"] if meta else a["act"])}</h4><p class="note">{len(a["changes"])} zmienionych jednostek względem '
-                             f'prawa z dnia wniesienia projektu.{f" {len(bad)} operacji wymaga przeglądu." if bad else ""}</p>'
-                             + "".join(change_block(ch["k"], ch.get("a"), ch.get("b"), anchor=False) for ch in a["changes"]))
-            open_ = " open" if i == len(sd) - 1 else ""
+        for n, (st, diffs) in enumerate(stage_views):
+            open_ = " open" if n == len(stage_views) - 1 else ""
+            inner = "".join(diffs) or '<p class="empty">Ta wersja nie zmienia ustaw, które śledzimy.</p>'
             parts.append(f'<details class="stage" id="v-{st["sha"][:12]}"{open_}><summary><b>{esc(st["label"])}</b> '
-                         f'<span class="note">{fmt(st["date"])} · commit <code>{st["sha"][:12]}</code></span></summary>'
-                         f'{"".join(inner) or "<p class=empty>Ta wersja nie zmienia aktów objętych repozytorium.</p>"}</details>')
-        changes = (f'<h2>Wersje tekstu na gałęzi <code>{esc(p.get("branch"))}</code></h2>'
-                   '<p class="note">Każda wersja porównana z prawem obowiązującym w dniu wniesienia projektu. Najnowsza jest rozwinięta.</p>' + "".join(parts))
-    elif p.get("merge_commits"):
-        changes = ('<h2>Scalono jako</h2><ul class="log">' + "".join(
-            f'<li><span class="d">{fmt(m["date"])}</span><span class="t"><a href="/zmiana/{m["sha"][:12]}">{esc(m["subject"])}</a></span>'
-            f'<span class="cx">{chip("merged", "scalono")}</span></li>' for m in p["merge_commits"]) + "</ul>")
+                         f'<span class="note">{fmt(st["date"])}</span></summary>{inner}</details>')
+        changes = ('<h2>Co projekt zmienia w ustawach</h2><p class="note">Każda wersja projektu na tle całej ustawy w brzmieniu z dnia '
+                   'wniesienia projektu. Przepisy bez zmian są zwinięte – kliknij „pokaż”, aby je rozwinąć. Najnowsza wersja jest otwarta.</p>'
+                   + "".join(parts))
+    elif merge_views:
+        parts = []
+        for c, diffs in merge_views:
+            parts.append(f'<h3><a href="/zmiana/{c["sha"][:12]}">{esc(c["subject"])}</a> <span class="note">'
+                         f'{"wchodzi" if c["date"] > site.today else "weszło"} w życie {fmt_long(c["date"])}</span></h3>' + "".join(diffs))
+        changes = ('<h2>Co ustawa zmieniła</h2><p class="note">Zmiany na tle całej ustawy. Przepisy bez zmian są zwinięte – '
+                   'kliknij „pokaż”, aby je rozwinąć.</p>' + "".join(parts))
     veto = ""
     if p.get("state") == "changes_requested":
-        veto = ('<div class="banner"><b>Scalenie zablokowane.</b> Prezydent odmówił podpisania ustawy. Aby trafiła do gałęzi głównej, Sejm musi '
+        veto = ('<div class="banner"><b>Ustawa zatrzymana.</b> Prezydent odmówił jej podpisania. Aby weszła w życie, Sejm musi '
                 'odrzucić weto większością 3/5 głosów w obecności co najmniej połowy posłów (art. 122 ust. 5 Konstytucji).</div>')
     sup_ = ""
     if p.get("superseded_by"):
@@ -482,22 +589,22 @@ def page_pr(site: Site, p: dict, key: str, acts: dict, graph_links: list) -> str
     gl = ""
     if graph_links:
         gl = '<p class="meta">Na grafie: ' + ", ".join(f'<a href="{esc(h)}">{esc(t)}</a>' for t, h in graph_links) + "</p>"
-    body = (f'<p class="crumb"><a href="/pr">Procesy w Sejmie</a> / druk {esc(num)}</p>'
+    body = (f'<p class="crumb"><a href="/pr">Projekty w Sejmie</a> / druk {esc(num)}</p>'
             f'<h1 class="long">{esc(p.get("titleFinal") or p.get("title"))} <span class="num">#{esc(num)}</span></h1>'
             f'<p>{chip(p.get("state", ""), PRST.get(p.get("state"), p.get("state", "")))} <span class="note">wniesiony {fmt(p.get("documentDate"))}'
             f'{" · gałąź <code>" + esc(p["branch"]) + "</code>" if p.get("branch") else ""} · <a href="{esc(p.get("url"))}">przebieg na sejm.gov.pl</a></span></p>'
-            f'{gl}{veto}{sup_}<h2>Przebieg (review)</h2><div class="tl">{tl}</div>{changes}')
+            f'{gl}{entry}{veto}{sup_}<h2>Przebieg prac</h2><div class="tl">{tl}</div>{changes}')
     return site.page(f"Druk {num}: {p.get('titleFinal') or p.get('title')} – Lewo", body, cur="pr")
 
 
 def page_prs(site: Site, prs: list) -> str:
     open_ = [p for p in prs if p["state"] != "merged"]
     merged = [p for p in prs if p["state"] == "merged"]
-    body = ('<h1>Procesy w Sejmie</h1><p class="lead">Każdy projekt ustawy to gałąź robocza, czyli pull request. Scalony – gdy ustawę ogłoszono '
-            'w Dzienniku Ustaw. Weto Prezydenta to „zmiany wymagane”: blokuje scalenie, dopóki Sejm go nie odrzuci.</p>'
-            f'<h2>Niescalone ({len(open_)})</h2><ul class="log">{"".join(map(pr_row, open_)) or "<li class=empty>Brak</li>"}</ul>'
-            f'<h2>Scalone ({len(merged)})</h2><ul class="log">{"".join(map(pr_row, merged))}</ul>')
-    return site.page("Procesy w Sejmie – Lewo", body, cur="pr")
+    body = ('<h1>Projekty w Sejmie</h1><p class="lead">Projekty ustaw, które zmieniają śledzone ustawy: te w toku, zawetowane i zastąpione, '
+            'a niżej te, które ogłoszono w Dzienniku Ustaw. Przy każdym widać przebieg prac i to, co zmienia w tekście ustaw.</p>'
+            f'<h2>W toku, zawetowane i zastąpione ({len(open_)})</h2><ul class="log">{"".join(map(pr_row, open_)) or "<li class=empty>Brak</li>"}</ul>'
+            f'<h2>Ogłoszone w Dzienniku Ustaw ({len(merged)})</h2><ul class="log">{"".join(map(pr_row, merged))}</ul>')
+    return site.page("Projekty w Sejmie – Lewo", body, cur="pr")
 
 
 # ------------------------------------------------------------------ listy i strony ogólne
@@ -530,7 +637,7 @@ def act_rows(site: Site, acts: list) -> str:
                    f'<div class="note">{esc(dzu(a["eli"]))} · {a["versions"]} wersji · ostatnia zmiana {fmt(a["last"])}{fut}</div></div>'
                    f'<div class="aq"><span class="note">zgodność</span> <b>{score}</b>'
                    f'<div class="meter" aria-hidden="true"><i style="width:{width:.1f}%"></i></div></div>'
-                   f'<div class="al"><a href="/akt/{a["slug"]}">Tekst</a><a href="/akt/{a["slug"]}/historia">Gałęzie</a></div></li>')
+                   f'<div class="al"><a href="/akt/{a["slug"]}">Tekst</a><a href="/akt/{a["slug"]}/historia">Historia</a></div></li>')
     return f'<ul class="acts">{"".join(out)}</ul>'
 
 
@@ -574,58 +681,68 @@ def page_404(site: Site) -> str:
 
 # ------------------------------------------------------------------ strona główna i „O projekcie”
 STEPS = [
-    ("Projekt", "gałąź robocza", "druk/10/3293",
-     "Projekt ustawy wpływa do Sejmu. Odchodzi od prawa obowiązującego w tym dniu – jak gałąź od głównej linii."),
-    ("Sejm i Senat", "przegląd zmian", "review",
-     "Komisje, trzy czytania i Senat poprawiają tekst. Każda nowa wersja tekstu to kolejny commit na gałęzi."),
-    ("Prezydent", "zatwierdzenie albo weto", "approve · request changes",
-     "Podpis zatwierdza zmiany. Weto blokuje scalenie, dopóki Sejm go nie odrzuci większością 3/5 głosów."),
-    ("Dziennik Ustaw", "scalenie", "merge",
-     "Ogłoszona ustawa wraca do głównej linii prawa. Od teraz jest częścią historii każdej ustawy, którą zmienia."),
-    ("Wejście w życie", "commit z datą", "prawo @ data",
-     "Zmiana trafia do tekstu w dniu, w którym zaczyna obowiązywać. Ustawa z kilkoma terminami daje kilka commitów."),
+    ("Projekt", "Rząd, posłowie, Senat, Prezydent albo obywatele składają projekt ustawy. Lewo pokazuje go na tle prawa, "
+                "które obowiązuje w tym dniu."),
+    ("Sejm", "Komisje i trzy czytania. Każda poprawka zmienia tekst projektu – widać, co dokładnie zmieniło się między wersjami."),
+    ("Senat", "Senat przyjmuje ustawę bez poprawek, wprowadza poprawki albo ją odrzuca. O poprawkach decyduje potem Sejm."),
+    ("Prezydent", "Podpisuje ustawę albo ją wetuje. Weto zatrzymuje ustawę, chyba że Sejm odrzuci je większością 3/5 głosów."),
+    ("Wejście w życie", "Ustawa ogłoszona w Dzienniku Ustaw zaczyna obowiązywać w wyznaczonym dniu – czasem dopiero po kilku latach. "
+                        "Wtedy zmienia się tekst ustaw, które poprawia."),
 ]
 
+HERO_LEGEND = ('<ul class="legend mini" aria-label="Legenda">'
+               '<li><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="var(--ink)"/></svg>zmiana weszła w życie</li>'
+               '<li><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="2" stroke-dasharray="2.5 2"/></svg>wejdzie w życie</li>'
+               '<li><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="var(--bg)" stroke="var(--lane)" stroke-width="2"/></svg>etap prac nad projektem</li>'
+               '<li><svg width="14" height="14" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="var(--red)" stroke-width="2.5" stroke-linecap="round"/></svg>weto</li></ul>')
 
-def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero_act: dict, ex: dict, tex: str) -> str:
+
+def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero_act: dict, ex: dict) -> str:
     open_prs = [p for p in prs if p["state"] != "merged"]
     lead_pr = open_prs[0] if open_prs else None
-    n_prs = len(prs)
-    stats = (f'<ul class="stats"><li><b>{len(acts)}</b> ustaw podatkowych</li><li><b>{len(commits)}</b> wersji w historii</li>'
-             f'<li><b>{n_prs}</b> procesów w Sejmie</li><li>punkt startowy: <b>{fmt_long(ex.get("start"))}</b></li></ul>')
-    cta2 = (f'<a class="btn ghost" href="/pr/{esc(lead_pr["key"])}">{esc(PRST.get(lead_pr["state"], "").split(" – ")[0].capitalize())}: '
-            f'druk {esc(lead_pr["key"].split("-")[1])} →</a>') if lead_pr else ""
+    stats = (f'<ul class="stats"><li><b>{len(acts)}</b> ustaw podatkowych</li><li><b>{len(commits)}</b> wersji tekstu</li>'
+             f'<li><b>{len(prs)}</b> projektów ustaw</li><li>śledzimy od <b>{fmt_long(ex.get("start"))}</b></li></ul>')
+    cta2 = ""
+    if lead_pr:
+        num = lead_pr["key"].split("-")[1]
+        what = "Zawetowany projekt" if lead_pr["state"] == "changes_requested" else "Projekt w Sejmie"
+        cta2 = f'<a class="btn ghost" href="/pr/{esc(lead_pr["key"])}">{what}: druk {esc(num)} →</a>'
     ti = next((i for i, nd in enumerate(hero["rows"]) if nd.kind == "today"), 0)
     hs = max(0, ti - 2)
     hero_card = (f'<figure class="hero-graph"><figcaption><a href="/akt/{hero_act["slug"]}/historia">{esc(hero_act["title"])}</a>'
-                 f'<span class="note">ostatnie zmiany i projekty – graf na żywo</span></figcaption>{graph_html(hero, start=hs, end=hs + 12, H=32)}'
-                 f'<a class="more" href="/akt/{hero_act["slug"]}/historia">Cały graf ustawy →</a></figure>')
-    steps = "".join(f'<li><span class="n">{i + 1}</span><b>{esc(a)}</b><span class="git">{esc(b)} <code>{esc(c)}</code></span><p>{esc(d)}</p></li>'
-                    for i, (a, b, c, d) in enumerate(STEPS))
+                 f'<span class="note">ostatnie zmiany i projekty, od najnowszych</span></figcaption>{graph_html(hero, start=hs, end=hs + 12, H=32)}'
+                 f'{HERO_LEGEND}<a class="more" href="/akt/{hero_act["slug"]}/historia">Cała historia tej ustawy →</a></figure>')
+    steps = "".join(f'<li><span class="n">{i + 1}</span><b>{esc(a)}</b><p>{esc(d)}</p></li>' for i, (a, d) in enumerate(STEPS))
     qa = []
     if ex.get("commit"):
         c = ex["commit"]
-        qa.append(("Co dokładnie zmieniła nowelizacja?", f"/zmiana/{c['sha'][:12]}",
+        qa.append(("Co dokładnie zmieniła nowa ustawa?", f"/zmiana/{c['sha'][:12]}",
                    f"Przepis po przepisie, słowo po słowie – na przykład {c['subject']}."))
-    qa.append(("Jak brzmiał przepis w danym dniu?", f"/akt/{hero_act['slug']}/stan?d={ex.get('asof', '')}",
+    qa.append(("Jak brzmiał przepis w wybranym dniu?", f"/akt/{hero_act['slug']}/stan?d={ex.get('asof', '')}",
                f"Tekst ustawy na dowolny dzień od {fmt_long(hero_act['first'])}, z historią każdego przepisu."))
     if lead_pr:
         qa.append(("Na jakim etapie jest projekt?", f"/pr/{lead_pr['key']}",
-                   f"Druk {lead_pr['key'].split('-')[1]}: {lead_pr['title']} – głosowania, poprawki i to, co zmieniłby w tekście."))
+                   f"Druk {lead_pr['key'].split('-')[1]}: {lead_pr['title']} – głosowania, poprawki i to, co zmieniłby w ustawach."))
     if ex.get("qmin") is not None:
         rng = pct(ex["qmin"]) if ex["qmin"] == ex["qmax"] else f'{pct(ex["qmin"]).rstrip("%")}–{pct(ex["qmax"])}'
         qa.append(("Czy można temu ufać?", "/jakosc",
-                   f"Każdy kolejny tekst jednolity jest testem. W ostatnich testach odtworzony tekst zgadza się z urzędowym w {rng} przepisów."))
+                   f"Lewo porównuje swoje teksty z każdym oficjalnym tekstem jednolitym. W ostatnich porównaniach zgadza się w {rng} przepisów."))
     qa_html = "".join(f'<li><a href="{esc(h)}"><b>{esc(q)}</b><span>{esc(t)}</span></a></li>' for q, h, t in qa)
     recent = [c for c in commits if c["kind"] == "nowelizacja" and c["date"] <= site.today][-6:][::-1]
     acts_map = {a["eli"]: a for a in acts}
+    soon = sorted([c for c in commits if c["date"] > site.today], key=lambda c: c["date"])[:6]
+    soon_html = ""
+    if soon:
+        soon_html = ('<h2 class="sec">Wkrótce wchodzi w życie</h2><ul class="log">'
+                     + "".join(log_row(c, site.today, acts_map) for c in soon) + "</ul>")
     body = f"""
 <section class="hero band"><div class="wrap hero-in">
   <div class="hero-t">
-    <p class="kicker">Lewo · prawo jak kod</p>
-    <h1 class="big">Każda ustawa ma historię zmian. Lewo pokazuje ją jak kod.</h1>
-    <p class="lead">Sejm zmienia ustawy podatkowe kilkanaście razy w roku. Lewo odtwarza z Dziennika Ustaw każdą wersję i pokazuje,
-    co dokładnie się zmieniło, od kiedy obowiązuje i jaką drogę przeszedł projekt – także ten, który nie wszedł w życie.</p>
+    <p class="kicker">Lewo · historia zmian w prawie</p>
+    <h1 class="big">Każda ustawa ma swoją historię. Zobacz, kto, kiedy i co w niej zmienił.</h1>
+    <p class="lead">Ustawy podatkowe zmieniają się kilkanaście razy w roku. Lewo zbiera w jednym miejscu zmiany z Dziennika Ustaw
+    i prace Sejmu: pokazuje, co dokładnie się zmieniło, od kiedy obowiązuje i jaką drogę przeszedł każdy projekt – także ten,
+    który nie wszedł w życie.</p>
     <p class="cta"><a class="btn" href="/ustawy">Przeglądaj ustawy</a>{cta2}</p>
     {stats}
   </div>
@@ -633,9 +750,9 @@ def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero
 </div></section>
 
 <section class="band"><div class="wrap">
-  <h2 class="sec">Od projektu do Dziennika Ustaw – w pięciu krokach</h2>
-  <p class="lead">Proces legislacyjny ma tę samą budowę co praca nad kodem: gałąź z propozycją zmian, przegląd, zatwierdzenie i scalenie.
-  Dlatego da się go pokazać tymi samymi narzędziami.</p>
+  <h2 class="sec">Jak powstaje ustawa – w pięciu krokach</h2>
+  <p class="lead">Na każdym etapie tekst może się zmienić, a projekt może utknąć. Lewo pokazuje wszystkie wersje i to,
+  co każda z nich zmieniłaby w obowiązującym prawie.</p>
   <ol class="steps">{steps}</ol>
 </div></section>
 
@@ -645,40 +762,29 @@ def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero
 </div></section>
 
 <section class="band" id="ustawy"><div class="wrap">
-  <h2 class="sec">Ustawy w repozytorium</h2>
+  <h2 class="sec">Ustawy, które śledzimy</h2>
   {act_rows(site, acts)}
   {"<h2 class='sec'>Teraz w Sejmie</h2><ul class='log'>" + "".join(map(pr_row, open_prs)) + "</ul>" if open_prs else ""}
+  {soon_html}
   <h2 class="sec">Ostatnie zmiany w prawie</h2>
   <ul class="log">{"".join(log_row(c, site.today, acts_map) for c in recent)}</ul>
-  <p><a href="/historia">Cała historia zmian →</a></p>
+  <p><a href="/historia">Wszystkie zmiany →</a></p>
 </div></section>
 
-<section class="band ink"><div class="wrap tech">
-  <div>
-    <h2 class="sec">Dla prawników i programistów</h2>
-    <p>Źródłem prawdy jest repozytorium Git. Teksty ustaw są w LaTeX-u, po jednym przepisie w linii, więc zwykły <code>git diff</code>
-    pokazuje zmianę przepisu, a <code>git log</code> – jego historię.</p>
-    <p>Historia jest wynikiem builda, nie ręcznej pracy. Parser zamienia przepisy zmieniające („w art. 27 ust. 1 otrzymuje brzmienie…”)
-    na operacje na drzewie jednostek. Lepszy parser oznacza nowy build; commity, których zmiana nie dotyczy, zachowują swoje SHA,
-    a <code>git range-diff</code> pokazuje, które nowelizacje wyszły inaczej.</p>
-    <p><a href="/o-projekcie">Jak to działa →</a> · <a href="{GITHUB}">Kod i dane na GitHubie →</a></p>
-  </div>
-  <div>
-    <pre class="code" aria-label="Układ repozytorium"><span class="c">github.com/yasiupl/lewo</span>
-├─ <b>main</b>          kod parsera i tej strony
-├─ <b>prawo</b>         teksty ustaw; commit = wejście w życie zmiany
-├─ <b>druk/10/3293</b>  projekt w Sejmie jako gałąź robocza
-├─ <b>www</b>           ta strona, budowana w CI
-└─ tagi         tj/* teksty jednolite · weto/* · x-kadencja</pre>
-    <pre class="code tex" aria-label="Fragment źródła ustawy">{esc(tex)}</pre>
-  </div>
+<section class="band ink"><div class="wrap civic">
+  <h2 class="sec">Skąd pochodzą te informacje</h2>
+  <p>Wszystko pochodzi z oficjalnych źródeł: Dziennika Ustaw i serwisu Sejmu. Lewo nie zmienia prawa ani go nie interpretuje –
+  układa zmiany w czasie, żeby było widać, co, kiedy i dlaczego się zmieniło.</p>
+  <p>To tekst nieurzędowy, odtwarzany automatycznie. W razie wątpliwości wiążący jest tekst ogłoszony w Dzienniku Ustaw.</p>
+  <p><a href="/jakosc">Jak sprawdzamy poprawność →</a> · <a href="/o-projekcie">Jak to działa →</a></p>
 </div></section>
 """
-    return site.page("Lewo – prawo jak kod", body, cur="", wide=True,
-                     desc="Historia zmian polskich ustaw podatkowych jak w Gicie: każda nowelizacja jako commit, każdy projekt w Sejmie jako gałąź.")
+    return site.page("Lewo – historia zmian w polskim prawie", body, cur="", wide=True,
+                     desc="Zobacz, co, kiedy i jak zmieniło się w ustawach podatkowych – i jaką drogę przeszedł każdy projekt w Sejmie.")
 
 
-def page_about(site: Site, start: str) -> str:
+def page_about(site: Site, start: str, tex: str = "") -> str:
+    texblock = f'<h2>Fragment źródła ustawy (LaTeX)</h2><pre class="code">{esc(tex)}</pre>' if tex else ""
     body = f"""<h1>O projekcie</h1>
 <div class="prose">
 <p class="lead">Lewo traktuje polskie prawo jak kod źródłowy. Teksty ustaw są przechowywane w Gicie jako LaTeX, po jednej jednostce redakcyjnej
@@ -691,6 +797,15 @@ na linię. Gałąź <code>prawo</code> jest generowana automatycznie z Dziennika
 <li>Tagi <code>tj/*</code> (teksty jednolite – punkty kontrolne), <code>weto/*</code>, <code>x-kadencja</code>; notatki <code>refs/notes/lewo</code> z wynikiem każdej operacji parsera.</li>
 <li><code>www</code> – ta strona, prerenderowana w CI.</li>
 </ul>
+<pre class="code"><span class="c">github.com/yasiupl/lewo</span>
+├─ <b>main</b>          kod parsera i strony
+├─ <b>prawo</b>         teksty ustaw; commit = wejście w życie zmiany
+├─ <b>druk/10/3293</b>  projekt w Sejmie jako gałąź robocza
+├─ <b>www</b>           ta strona, budowana w CI
+└─ tagi         tj/* teksty jednolite · weto/* · x-kadencja</pre>
+<p>Proces legislacyjny ma budowę pracy nad kodem: projekt to gałąź robocza (pull request), prace w Sejmie i Senacie to przegląd zmian,
+podpis Prezydenta to zatwierdzenie, weto to „zmiany wymagane”, ogłoszenie w Dzienniku Ustaw to scalenie, a wejście w życie to commit
+z datą na gałęzi <code>prawo</code>.</p>
 <pre class="code">git clone https://github.com/yasiupl/lewo && cd lewo
 git log --graph --oneline prawo -- DU/1991/350.tex      # historia ustawy o PIT
 git log --oneline prawo..druk/10/3293                     # co wnosi zawetowany projekt
@@ -711,6 +826,7 @@ każda operacja dostaje datę wejścia w życie z przepisu końcowego ustawy.</l
 <li>Nie są jeszcze uwzględniane wyroki Trybunału Konstytucyjnego, obwieszczenia o sprostowaniu błędów ani zmiany treści załączników.</li>
 <li>Przepisy, których parser nie rozpoznał, trafiają do raportu przy zmianie, a nie do tekstu.</li>
 </ul>
+{texblock}
 <p><a href="{GITHUB}">Kod na GitHubie →</a></p>
 </div>"""
     return site.page("O projekcie – Lewo", body, cur="o-projekcie")

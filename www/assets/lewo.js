@@ -6,7 +6,54 @@
   const fmt = d => d ? `${+d.slice(8, 10)} ${MON[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}` : '';
   const KW = {zal: 'załącznik nr', art: 'art.', par: '§', ust: 'ust.', pkt: 'pkt', lit: 'lit.', tir: 'tiret', tir2: 'tiret'};
   const keyLabel = k => k.split('/').map(s => { const i = s.indexOf('-'); return (KW[s.slice(0, i)] || s.slice(0, i)) + ' ' + s.slice(i + 1); }).join(' ').replace(/\[([0-9a-z]+)\]/g, '^$1');
-  window.Lewo = {esc, fmt, keyLabel};
+  const sup = s => esc(s).replace(/\[([0-9a-z]+)\]/g, '<sup>$1</sup>');
+  const flatText = r => r ? (r.r ? '(uchylony)' : (r.x || '')) + (r.c ? ' – ' + r.c : '') : '';
+
+  // pełna historia aktu (baza + delty) – wczytywana raz, na żądanie
+  const acts = {}, states = {};
+  const loadAct = src => acts[src] || (acts[src] = fetch(src).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }));
+  const stateAt = (data, idx, src) => {
+    const key = (src || '') + '@' + idx;
+    if (states[key]) return states[key];
+    let keys = data.base.map(([k]) => k);
+    const map = new Map(data.base);
+    for (let i = 1; i <= idx; i++) {
+      const d = data.versions[i].delta; if (!d) continue;
+      if (d.del.length) { const del = new Set(d.del); keys = keys.filter(k => !del.has(k)); d.del.forEach(k => map.delete(k)); }
+      for (const [after, ks] of d.ins) {
+        const set = new Set(ks); keys = keys.filter(k => !set.has(k));
+        let p = after === null ? 0 : keys.indexOf(after) + 1;
+        if (p === 0 && after !== null) p = keys.length;
+        keys.splice(p, 0, ...ks);
+      }
+      for (const [k, r] of Object.entries(d.set)) map.set(k, r);
+    }
+    return (states[key] = {keys, map});
+  };
+  window.Lewo = {esc, fmt, keyLabel, sup, flatText, loadAct, stateAt};
+
+  // diff całej ustawy: rozwijanie zwiniętych przepisów (są niezmienione, więc bierzemy je z wersji data-v)
+  const row = (k, r) => `<div class="fr c"><span class="fs" aria-hidden="true"></span><span class="fk">${esc(keyLabel(k))}</span><span class="fx">${sup(flatText(r))}</span></div>`;
+  const expand = btn => {
+    const fd = btn.closest('.fd'), lab = btn.querySelector('span');
+    btn.disabled = true; lab.textContent = 'wczytywanie…';
+    return loadAct(fd.dataset.src).then(data => {
+      const st = stateAt(data, +fd.dataset.v, fd.dataset.src);
+      const i = st.keys.indexOf(btn.dataset.from), j = st.keys.indexOf(btn.dataset.to);
+      if (i < 0 || j < i) throw new Error('nie znaleziono przepisów');
+      btn.insertAdjacentHTML('afterend', st.keys.slice(i, j + 1).map(k => row(k, st.map.get(k))).join(''));
+      btn.remove();
+    }).catch(e => { btn.disabled = false; lab.textContent = `nie udało się wczytać (${e.message}) – spróbuj ponownie`; });
+  };
+  document.addEventListener('click', e => {
+    const f = e.target.closest('button.fold');
+    if (f) { expand(f); return; }
+    const all = e.target.closest('button.unfold-all');
+    if (all) {
+      all.disabled = true; all.textContent = 'wczytywanie…';
+      Promise.all([...all.closest('.fd').querySelectorAll('button.fold')].map(expand)).then(() => all.remove());
+    }
+  });
 
   // motyw: domyślnie jak w systemie; wybór zapamiętany w przeglądarce
   const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
@@ -42,7 +89,7 @@
       const items = h.slice().reverse().map(i => {
         const [sha, date, subject] = V[i];
         const what = i === 0 ? 'brzmienie wyjściowe' : esc(subject);
-        return `<li><a href="/zmiana/${sha}${i ? '#u-' + encodeURIComponent(k) : ''}"><span class="d">${fmt(date)}</span>${what}</a></li>`;
+        return `<li><a href="/zmiana/${sha}${i ? `#u-${law.dataset.slug}-${encodeURIComponent(k)}` : ''}"><span class="d">${fmt(date)}</span>${what}</a></li>`;
       }).join('');
       const n = h.filter(i => i > 0).length;
       panel.innerHTML = `<div class="panel unitp"><h3>Historia: ${esc(keyLabel(k))}</h3>

@@ -116,7 +116,8 @@ def _expand(a: str, b: str) -> list[str]:
 def parse_specs(s: str) -> list[Spec]:
     """'art. 1 pkt 59, pkt 67 lit. i, pkt 77 i 78, art. 2 pkt 51, 58 i 64 oraz art. 85–87' -> specy."""
     s = re.sub(r"\bw zakresie [^,;]*?(?=,|\s+(?:i|oraz)\s+(?:art|pkt)|$)", "", s)   # zawężenia pomijamy
-    toks = re.findall(r"art\.|pkt|lit\.|tiret|\d+[a-z]*|[a-z]{1,2}\b|pierwsze|drugie|trzecie|czwarte|[–-]|,|\bi\b|\boraz\b", s)
+    toks = re.findall(r"art\.|§|ust\.|zdani[ea]|pkt|lit\.|tiret|\d+[a-z]*|[a-z]{1,2}\b|pierwsze|drugie|trzecie|czwarte|"
+                      r"[–-]|,|\bi\b|\boraz\b", s)
     out: list[Spec] = []
     cur = [None, None, None, None]
     level = None
@@ -125,6 +126,9 @@ def parse_specs(s: str) -> list[Spec]:
     for t in toks:
         if t in LV:
             level = LV[t]
+            continue
+        if t in ("§", "ust.", "zdanie", "zdania"):
+            level = None        # jednostki aktu zmienianego („art. 20zw § 2”) – nie wyznaczają przepisu
             continue
         if t in (",", "i", "oraz"):
             continue
@@ -173,6 +177,14 @@ def parse_entry(lines: list[str], promulgated: Optional[str]) -> EntryRules:
     rules = EntryRules()
     if idx is None:
         return rules
+    # artykuły samej ustawy zmieniającej: odesłania „w zakresie art. 20zw …” wskazują akt zmieniany
+    own_arts, bal = set(), 0
+    for l in lines:
+        if bal <= 0 and (m := re.match(r"^Art\.\s*(\d+[a-z]*)\.", l)):
+            own_arts.add(m.group(1))
+        bal = max(0, bal + l.count("„") - l.count("”"))
+    if "1" not in own_arts:     # niepełny tekst (np. sam przepis końcowy) – nie filtrujemy
+        own_arts = set()
     head = lines[idx]
     main_part = head.split(", z wyjątkiem")[0]
     rules.main = parse_date(main_part, promulgated)
@@ -191,7 +203,7 @@ def parse_entry(lines: list[str], promulgated: Optional[str]) -> EntryRules:
         mk = re.search(r",?\s*(?:które|który|która)\s+(?:wchodz\w+|wejd\w+)\s+w\s+życie\s+(.*)$", t)
         if not mk:
             continue
-        specs = parse_specs(t[:mk.start()])
+        specs = [sp for sp in parse_specs(t[:mk.start()]) if not own_arts or sp[0] in own_arts]
         date = parse_date(mk.group(1), promulgated)
         for sp in specs:
             rules.exceptions.append((sp, date, mk.group(1).strip(" ;.")))

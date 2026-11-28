@@ -286,3 +286,14 @@ def test_address_range_ordinal_and_preposition():
     a = parse_address("w lit. d w tiret pierwszym, w ust. 15 wyrazy")
     assert str(a.addr) == "lit. d tiret 1" and not a.multi
     assert [str(x) for x in parse_address("w art. 5 lit. u i w otrzymują").multi] == ["art. 5 lit. u", "art. 5 lit. w"]
+
+
+def test_entry_scope_refers_to_amended_act():
+    """Polski Ład (Dz.U. 2021 poz. 2105) art. 89 pkt 5: „§ 2” i „w zakresie art. 20zw” to jednostki Ordynacji."""
+    r = parse_entry(["Art. 1. W ustawie … wprowadza się następujące zmiany:", "1) po art. 20zu dodaje się art. 20zw w brzmieniu:",
+                     "„Art. 20zw. Treść.", "Art. 20zx. Treść.”;", "Art. 2. W ustawie …", "Art. 7. W ustawie …",
+                     "Art. 89. Ustawa wchodzi w życie z dniem 1 stycznia 2022 r., z wyjątkiem:",
+                     "5) art. 7 pkt 7 w zakresie art. 20zu § 4, art. 20zw § 2 zdanie drugie i art. 20zx § 2, "
+                     "które wchodzą w życie z dniem 1 stycznia 2024 r."], "2021-11-23")
+    assert r.date_for("Art. 2 pkt 54")[0] == "2022-01-01"
+    assert r.date_for("Art. 7 pkt 7")[0] == "2024-01-01"

@@ -276,3 +276,13 @@ def test_glued_article_inside_paragraph_and_adjacent_labels():
     assert [str(c.seg) for c in root.children[0].children] == ["ust. 1", "ust. 2"]
     assert root.children[0].children[0].text == "Tekst o art. 22 ust. 1."
     assert [str(c.seg) for c in root.children[1].children] == ["ust. 1", "ust. 1a"]
+
+
+def test_address_range_ordinal_and_preposition():
+    ops, _ = ops_of("1) w art. 15 w ust. 1h pkt 2-4 otrzymują brzmienie:\n„2) a;\n3) b;\n4) c;”;\n"
+                    "2) w art. 12 w ust. 4 w pkt 15 w lit. c w tiret drugim skreśla się wyraz „sekurytyzowanych”;\n")
+    assert [str(o.target) for o in ops] == ["art. 15 ust. 1h pkt 2", "art. 15 ust. 1h pkt 3", "art. 15 ust. 1h pkt 4",
+                                            "art. 12 ust. 4 pkt 15 lit. c tiret 2"]
+    a = parse_address("w lit. d w tiret pierwszym, w ust. 15 wyrazy")
+    assert str(a.addr) == "lit. d tiret 1" and not a.multi
+    assert [str(x) for x in parse_address("w art. 5 lit. u i w otrzymują").multi] == ["art. 5 lit. u", "art. 5 lit. w"]

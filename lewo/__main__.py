@@ -1,4 +1,4 @@
-"""python -m lewo {build,site,all} --config config/akty.yaml"""
+"""python -m lewo {build,site,all,reguly} --config config/akty.yaml"""
 import argparse
 import datetime as dt
 import pathlib
@@ -12,7 +12,7 @@ from .site import build_site
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="lewo", description="Lewo – git dla prawa")
-    ap.add_argument("cmd", choices=["build", "site", "all"])
+    ap.add_argument("cmd", choices=["build", "site", "all", "reguly", "odwolania"])
     ap.add_argument("--config", default="config/akty.yaml")
     ap.add_argument("--repo", default="build/prawo")
     ap.add_argument("--www", default="build/www")
@@ -26,6 +26,15 @@ def main(argv=None):
     until = str(cfg.get("until") or dt.datetime.now(TZ).date().isoformat())
     if a.cmd in ("build", "all"):
         build(acts, str(cfg["start"]), until, pathlib.Path(a.repo), pathlib.Path(a.report))
+    if a.cmd == "reguly":
+        from .rules import markdown, usage
+        print(markdown(usage(pathlib.Path(a.repo))))
+        return 0
+    if a.cmd == "odwolania":
+        from .refs import co_amended
+        for eli, title, n, amending in co_amended(acts, str(cfg["start"]), until):
+            print(f"{n:4d}  {eli:14s} {title[:100]}")
+        return 0
     if a.cmd in ("site", "all"):
         build_site(pathlib.Path(a.repo), pathlib.Path(a.www), cfg)
 

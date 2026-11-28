@@ -72,8 +72,14 @@ def slug(eli: str) -> str:
 
 def short_name(title: str) -> str:
     t = title.lower()
-    for k, v in (("osób fizycznych", "PIT"), ("osób prawnych", "CIT"), ("ordynacja", "Ordynacja"),
-                 ("zryczałtowanym", "Ryczałt"), ("towarów i usług", "VAT")):
+    for k, v in (("o zmianie", None), ("osób fizycznych", "PIT"), ("osób prawnych", "CIT"), ("ordynacja", "Ordynacja"),
+                 ("zryczałtowanym", "Ryczałt"), ("towarów i usług", "VAT"), ("krajowej administracji skarbowej", "KAS"),
+                 ("postępowaniu egzekucyjnym", "Egzekucja"), ("karny skarbowy", "KKS"), ("opłacie skarbowej", "Opłata skarbowa"),
+                 ("podatku akcyzowym", "Akcyza"), ("ewidencji i identyfikacji", "NIP")):
+        if v is None:
+            if t.startswith(k) or f" {k} " in t[:40]:
+                break
+            continue
         if k in t:
             return v
     return title[:24]
@@ -466,9 +472,17 @@ def commit_section(act: dict, v: dict, fdiff: str, prev: Optional[dict], nxt: Op
               f'({v.get("mismatch")} z {v.get("units")} jednostek różnych). Poniższe zmiany to dokładnie te różnice; od tej wersji bazą jest tekst urzędowy.</div>')
     nested = ""
     if v.get("nested"):
-        nested = ('<div class="banner warn"><b>Nowelizacja nowelizacji.</b> Ta ustawa zmienia też ustawę zmieniającą ten akt, której przepisy jeszcze nie weszły w życie: '
-                  + "; ".join(f'{esc(", ".join(n["refs"]))} → {esc(n["target"])} ({n["ops"]} op.)' for n in v["nested"])
-                  + '. Lewo nie nakłada jeszcze takich zmian, więc brzmienia odroczone mogą być nieaktualne do następnego tekstu jednolitego.</div>')
+        applied = all(n.get("applied") for n in v["nested"])
+        nested = ('<div class="banner' + ('' if applied else ' warn') + '"><b>Nowelizacja nowelizacji.</b> Ta ustawa zmienia też ustawę zmieniającą ten akt, zanim weszła ona w życie: '
+                  + "; ".join(f'{esc(", ".join(n["refs"]))} → {esc(n["target"])} ({n["ops"]} zm.)' for n in v["nested"])
+                  + ('. Lewo nanosi te zmiany na tekst tamtej ustawy, dlatego jej przepisy wchodzą tu w życie w brzmieniu już zmienionym.</div>'
+                     if applied else '. Lewo nie nakłada jeszcze takich zmian.</div>'))
+    if v.get("patched_by"):
+        pb = [x for x in v["patched_by"] if x.get("eli")]
+        if pb:
+            nested += ('<div class="banner"><b>Brzmienie zmienione przed wejściem w życie.</b> Tekst tej ustawy uwzględnia zmiany wprowadzone przez: '
+                       + ", ".join(f'{esc(dzu(x["eli"]))} ({x.get("ok", 0)}/{x.get("ops", 0)})' for x in pb)
+                       + '. Liczby w nawiasach: zmiany naniesione / wszystkie zmiany tej ustawy.</div>')
     unp = ""
     if v.get("unparsed"):
         n = len(v["unparsed"])
@@ -668,10 +682,53 @@ def page_quality(site: Site, acts: list, commits: list) -> str:
         parts.append(f'<h2>{esc(a["title"])}</h2>' + (
             f'<div class="scroll"><table class="ops"><thead><tr><th>Tekst jednolity</th><th>Data</th><th>Zgodność</th><th class="num">Jednostki różne</th></tr></thead>'
             f'<tbody>{rows}</tbody></table></div>' if rows else '<p class="note">Brak późniejszych tekstów jednolitych do porównania.</p>') + gl)
-    body = ('<h1>Jakość rekonstrukcji</h1><p class="lead">Każdy kolejny tekst jednolity to test. Porównujemy z nim tekst odtworzony z nowelizacji, '
+    body = ('<h1>Jakość rekonstrukcji</h1><p class="note"><a href="/jakosc/reguly">Reguły parsera i ich zastosowania →</a></p>'
+            '<p class="lead">Każdy kolejny tekst jednolity to test. Porównujemy z nim tekst odtworzony z nowelizacji, '
             'jednostka po jednostce, z pominięciem różnic czysto redakcyjnych (odesłania do Dz.U., odstępy, myślniki, indeksy górne gubione w PDF) '
             'i bez załączników, których tabele w HTML i PDF mają inny układ. Potem tekst urzędowy staje się nową bazą.</p>' + "".join(parts))
     return site.page("Jakość rekonstrukcji – Lewo", body, cur="jakosc")
+
+
+KIND_PL = {"replace_unit": "nowe brzmienie", "replace_text": "zastąpienie", "insert_text": "dodanie wyrazów",
+           "delete_text": "skreślenie", "replace_punct": "znak na końcu", "insert_unit": "dodanie jednostki",
+           "repeal_unit": "uchylenie", "renumber": "przenumerowanie"}
+
+
+def page_rules(site: Site, u: dict) -> str:
+    """Katalog reguł parsera z liczbą zastosowań w historii (Jakość → Reguły)."""
+    fam_rows: dict[str, list[str]] = {}
+    for r in u["rules"]:
+        st = r.get("statuses") or {}
+        ok = st.get("ok", 0) + st.get("fuzzy", 0) + st.get("skip", 0)
+        flag = ('<span class="chip warn">brak zastosowań</span>' if r["acts"] == 0 else
+                '<span class="chip warn">jedno zastosowanie</span>' if r["acts"] == 1 else "")
+        ex = r.get("example")
+        exh = (f'<details><summary>przykład</summary><p class="note">{esc(dzu(ex["eli"]))}, {esc(ex["ref"])}</p>'
+               f'<blockquote>{esc(ex["text"][:300])}</blockquote></details>') if ex else ""
+        kinds = ", ".join(f'{KIND_PL.get(k, k)} {n}' for k, n in sorted((r.get("kinds") or {}).items(), key=lambda x: -x[1]))
+        fam_rows.setdefault(r.get("family", "inne"), []).append(
+            f'<tr><td><code>{esc(r["name"])}</code> {flag}<div class="note">{esc(r.get("effect", ""))}</div>'
+            f'<div class="note"><i>{esc(r.get("pattern", ""))}</i></div>{exh}</td>'
+            f'<td>{esc(r.get("ztp", ""))}</td><td class="num">{r["ops"]}<div class="note">{esc(kinds)}</div></td>'
+            f'<td class="num">{r["acts"]}</td><td class="num">{pct(ok / r["ops"]) if r["ops"] else "–"}</td></tr>')
+    fam_title = {"adres": "Adres zmiany", "brzmienie": "Nowe brzmienie", "fragment": "Zmiana fragmentu tekstu",
+                 "wiele miejsc": "To samo określenie w wielu przepisach", "dodanie": "Dodanie jednostek", "uchylenie": "Uchylenie"}
+    parts = "".join(
+        f'<h2>{esc(fam_title.get(f, f))}</h2><div class="scroll"><table class="ops"><thead><tr><th>Reguła</th><th>Podstawa (ZTP)</th>'
+        f'<th class="num">Operacje</th><th class="num">Ustawy zmieniające</th><th class="num">Bez konfliktu</th></tr></thead>'
+        f'<tbody>{"".join(rows)}</tbody></table></div>' for f, rows in fam_rows.items())
+    single = ", ".join(f"<code>{esc(x)}</code>" for x in u["single"]) or "brak"
+    unused = ", ".join(f"<code>{esc(x)}</code>" for x in u["unused"]) or "brak"
+    body = ('<h1>Reguły parsera</h1><p class="lead">Ustawy zmieniające pisze się według <a href="https://api.sejm.gov.pl/eli/acts/DU/2002/908">'
+            '„Zasad techniki prawodawczej”</a> (rozporządzenie Prezesa Rady Ministrów z 20 czerwca 2002 r.). Dział II tego rozporządzenia '
+            'podaje gotowe zwroty: „otrzymuje brzmienie”, „wyrazy „…” zastępuje się wyrazami „…””, „po art. X dodaje się art. Xa”. '
+            'Lewo ma jedną regułę na każdy taki zwrot i liczy, ile razy każda reguła zadziałała w historii zmian.</p>'
+            f'<div class="banner"><b>Jedno zastosowanie</b> (jedna ustawa zmieniająca): {single}. <b>Brak zastosowań</b>: {unused}. '
+            'Takie reguły to kandydaci do uogólnienia albo usunięcia.</div>'
+            f'<p class="note">Operacje razem: {u["total_ops"]}. Nowelizacja nowelizacji (§ 91 ZTP) nie ma osobnych reguł: '
+            'zmiany ustawy zmieniającej nanosimy na jej tekst tymi samymi regułami, a potem czytamy ten tekst jak każdą inną nowelizację.</p>'
+            + parts)
+    return site.page("Reguły parsera – Lewo", body, cur="jakosc")
 
 
 def page_404(site: Site) -> str:

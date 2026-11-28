@@ -8,7 +8,18 @@ akty:
   - eli: DU/1998/930   # ustawa o zryczałtowanym podatku dochodowym
   - eli: DU/1997/926   # Ordynacja podatkowa
   - eli: DU/2004/535   # ustawa o podatku od towarów i usług
-# Projekty (PR) bez publikacji w Dz.U. – gałęzie druk/<kadencja>/<nr>
+  # akty najczęściej zmieniane razem z powyższymi (python -m lewo odwolania)
+  - eli: DU/2016/1947  # ustawa o Krajowej Administracji Skarbowej
+  - eli: DU/1966/151   # ustawa o postępowaniu egzekucyjnym w administracji
+  - eli: DU/1999/930   # Kodeks karny skarbowy
+  - eli: DU/2006/1635  # ustawa o opłacie skarbowej
+  - eli: DU/2009/11    # ustawa o podatku akcyzowym
+  - eli: DU/1995/702   # ustawa o zasadach ewidencji i identyfikacji podatników i płatników
+# Projekty (PR) bez publikacji w Dz.U. – gałęzie druk/<kadencja>/<nr>.
+# projekty_auto: także projekty bieżącej kadencji wyszukane w API Sejmu po tytułach śledzonych aktów
+# (nieogłoszone; w toku – tylko z aktywnością w ostatnich projekty_aktywne_dni dniach).
+projekty_auto: true
+projekty_aktywne_dni: 150
 projekty:
   - {kadencja: 10, druk: 3293}   # PIT/CIT/ryczałt – weto 27.11.2026
   - {kadencja: 10, druk: 3147}   # pierwsza wersja tej samej reformy – zastąpiona przez 3293

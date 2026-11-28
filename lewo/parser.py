@@ -153,11 +153,15 @@ RX_ADDR_TOKEN = re.compile(
     rf"^(?P<po>po\s+)?(?:w\s+)?(?P<t>art\.|§|ust\.|pkt|lit\.|tiret)\s*"
     rf"(?P<n>(?:{ORD}(?![\wąćęłńóśźż])|{NUM}|{LETTER}))"
     rf"(?P<range>\s*[–-]\s*(?:{NUM}|{LETTER}))?"
-    rf"(?P<list>(?:\s*(?:,|\bi\b|\boraz\b)\s*(?:(?:art\.|§|ust\.|pkt|lit\.)\s*)?(?!w\s+(?:art\.|§|ust\.|pkt|lit\.|tiret|zdani|wprowadz|częś|różn|odpowiedn|brzmieni))(?:{NUM}|{LETTER})(?=[\s,;:]|$))*)"
+    rf"(?P<list>(?:\s*(?:,|\bi\b|\boraz\b)\s*(?:(?P=t)\s*)?(?!w\s+(?:art\.|§|ust\.|pkt|lit\.|tiret|zdani|wprowadz|częś|różn|odpowiedn|brzmieni))(?:{NUM}|{LETTER})(?=[\s,;:]|$))*)"
     rf"\s*")
 RX_SCOPE = re.compile(
     r"^(?:we?\s+)?(?P<s>zdani(?:u|e)\s+(?:pierwsz|drug|trzeci|czwart|piąt|ostatni)\w*|"
-    r"wprowadzeni(?:u|e)\s+do\s+wyliczenia|częś(?:ci|ć)\s+wspóln\w+)\s*")
+    r"wprowadzeni(?:u|e)\s+do\s+wyliczeni[ea]|częś(?:ci|ć)\s+wspóln\w+|polecenie\s+nowelizacyjne|"
+    r"tytu(?:le|ł)\s+(?:rozdziału|oddziału|działu)\s+[0-9IVXLC]+[a-z]*)\s*")
+# „w dziale II”, „w rozdziale 3” przed adresem: jednostki systematyzacyjne nie są węzłami drzewa
+RX_SYST = re.compile(r"^w\s+(?:dziale|rozdziale|oddziale|księdze)\s+[0-9IVXLC]+[a-z]*\s+(?=\S)")
+SYST_LABEL = {"rozdziału": "Rozdział", "oddziału": "Oddział", "działu": "DZIAŁ"}
 
 
 @dataclass
@@ -167,6 +171,45 @@ class AddrMatch:
     multi: list[Address]
     scope: Optional[str]
     rest: str
+
+
+# Nowelizacja nowelizacji (§ 91 ZTP): adres „w art. 1 w pkt 34 w art. 145l ust. 1” łączy jednostki ustawy
+# zmieniającej (art. 1 pkt 34) z jednostkami aktu, który ten punkt zmienia (art. 145l ust. 1). Granica to pierwszy
+# art./§ po punkcie, literze albo tiret. Tryb włącza parser dla artykułów zmieniających ustawę „o zmianie …”.
+NESTED = False
+POINT_TYPES = (UnitType.PKT, UnitType.LIT, UnitType.TIR, UnitType.TIR2)
+
+
+IN = Seg(UnitType.IN, "")
+
+
+def boundary(segs) -> Optional[int]:
+    """Indeks pierwszej jednostki „wewnętrznej” w adresie zagnieżdżonym (po znaczniku IN) albo None."""
+    for i, sg in enumerate(segs):
+        if sg.type is UnitType.IN:
+            return i + 1
+    return None
+
+
+def _opens_inner(segs, t: UnitType) -> bool:
+    """Adres wewnętrzny zaczyna się od art./§ po punkcie, literze albo tiret ustawy zmieniającej
+    („w pkt 34 w art. 145l”) albo od jednostki nie głębszej niż ostatni punkt („w lit. e: – ust. 5a …”)."""
+    if not NESTED or boundary(segs) is not None or not segs:
+        return False
+    if t in (UnitType.ART, UnitType.PAR):
+        return any(x.type in POINT_TYPES for x in segs)
+    last = segs[-1].type
+    return last in POINT_TYPES and t not in (UnitType.TIR, UnitType.TIR2) and t.depth <= last.depth
+
+
+def _push(segs: list, t: UnitType) -> None:
+    """Zdejmuje ze stosu jednostki co najmniej tak głębokie jak t (z uwzględnieniem granicy zagnieżdżenia)."""
+    if _opens_inner(segs, t):
+        segs.append(IN)
+        return
+    floor = boundary(segs) or 0
+    while len(segs) > floor and segs[-1].type.depth >= t.depth:
+        segs.pop()
 
 
 RX_REPEAT_TYPE = re.compile(rf"\b(art\.|§|ust\.|pkt|lit\.)\s*({NUM}|{LETTER})(\s*,|\s+i|\s+oraz)\s+w\s+\1\s*(?=\d|[a-z])")
@@ -187,8 +230,7 @@ def parse_address(s: str) -> AddrMatch:
             t = TYPE_TOKENS[m.group("t")]
             n = ORDINALS.get(m.group("n"), m.group("n"))
             # pkt 3 lit. a -> gdy kolejny typ jest płytszy niż ostatni, to adres "rodzeństwa"
-            while segs and segs[-1].type.depth >= t.depth:
-                segs.pop()
+            _push(segs, t)
             seg = Seg(t, n)
             if m.group("po"):
                 after = Address(tuple(segs) + (seg,))
@@ -206,9 +248,16 @@ def parse_address(s: str) -> AddrMatch:
                     segs[-1] = Seg(t, n)
             s = s[m.end():]
             continue
+        m = RX_SYST.match(s)
+        if m and not segs:
+            s = s[m.end():]
+            continue
         m = RX_SCOPE.match(s)
         if m:
             scope = re.sub(r"^we?\s+", "", m.group("s"))
+            mt = re.match(r"^tytu(?:le|ł)\s+(\w+)\s+(\S+)$", scope)
+            if mt:
+                scope = f"tytuł {SYST_LABEL[mt.group(1)]} {mt.group(2)}"
             scope = re.sub(r"^zdaniu", "zdanie", scope)
             scope = re.sub(r"^wprowadzeniu", "wprowadzenie", scope)
             scope = re.sub(r"^części", "część", scope)
@@ -223,6 +272,15 @@ def resolve(ctx: Address, rel: Address) -> Address:
     if not rel.segs:
         return ctx
     d = rel.segs[0].type.depth
+    if rel.segs[0].type in (UnitType.ART, UnitType.PAR) and boundary(rel.segs) is not None:
+        return rel                              # pełny adres zagnieżdżony
+    if NESTED:
+        b = boundary(ctx.segs)
+        if b is None and _opens_inner(ctx.segs, rel.segs[0].type):
+            return Address(ctx.segs + (IN,) + rel.segs)
+        if b is not None:
+            base = ctx.segs[:b] + tuple(s for s in ctx.segs[b:] if s.type.depth < d)
+            return Address(base + rel.segs)
     base = tuple(s for s in ctx.segs if s.type.depth < d)
     return Address(base + rel.segs)
 
@@ -239,6 +297,18 @@ def where_list(where: str, ctx: Address) -> list[Address]:
         if not chunk:
             continue
         am = parse_address(chunk)
+        if NESTED and out and am.addr.segs and _opens_inner(out[-1].segs, am.addr.segs[0].type):
+            # „użyte w pkt 2, w art. 29a w ust. 13b i 15c” – miejsca wewnątrz treści punktu 2
+            outer = out.pop()
+            cur = Address(outer.segs + (IN,))
+            base = Address(cur.segs + am.addr.segs)
+            if am.multi:
+                out += [Address(cur.segs + x.segs) for x in am.multi]
+            else:
+                out.append(base)
+            continue
+        if not am.addr.segs:
+            continue          # „w dziale XIII w tytule rozdziału 2” – miejsce poza drzewem jednostek
         # kolejne miejsce bez artykułu odnosi się do poprzedniego miejsca („… w lit. c i w pkt 3 w lit. a”)
         base = resolve(cur if am.addr.segs and am.addr.segs[0].type.depth > 0 else ctx, am.addr)
         cur = base
@@ -277,44 +347,114 @@ PUNCT = {"kropkę": ".", "kropka": ".", "średnik": ";", "średnikiem": ";",
 # Katalog formuł (kolejność ma znaczenie). Każda: (nazwa, regex na resztę klauzuli).
 RX_ART_IN_CONTENT = re.compile(r"(?m)^„?Art\.\s+(\d+[a-ząćęłńóśźż]{0,3})\.")
 
+WORD_LOC = r"(?:wyrazie|wyrazach|liczbie|znaku|znakach|symbolu|cyfrze|kwocie|oznaczeniu)"
+PN_ACC = r"(?:kropkę|średniki|średnik|przecinki|przecinek|dwukropek)"
+PN_INS = r"(?:kropką|średnikiem|średnikami|przecinkiem|przecinkami|dwukropkiem)"
+FRAG_ACC = rf"(?:{WORD}\s+{Q}|{PN_ACC}(?:\s+(?:i|oraz)\s+{WORD}\s+{Q})?)"
+FRAG_INS = rf"(?:{WORD_INSTR}\s*:?\s*{Q}|{PN_INS}(?:\s+(?:i|oraz)\s+{WORD_INSTR}\s+{Q})?)"
+PUNCT.update({"średniki": ";", "przecinki": ",", "średnikami": ";", "przecinkami": ","})
+
 FORMULAS = [
-    ("tytul_rozdzialu", re.compile(
-        r"^(?:w\s+(?:dziale|rozdziale)\s+\S+\s+)?(?:w\s+)?tytu[łl]\w*\s+(?P<kind>rozdziału|oddziału|działu)\s+(?P<num>\S+)\s+"
-        r"otrzymuje\s+brzmienie\s*:?\s*(?:\x00(?P<inlt>\d+)\x00)?$")),
-    ("nadanie_brzmienia", re.compile(r"^otrzymuj[eą]\s+brzmienie\s*:?\s*(?:\x00(?P<inlb>\d+)\x00)?$")),
-    ("zastapienie_wszystkie_formy", re.compile(
-        rf"^użyte\s+w\s+różnej\s+liczbie\s+i\s+przypadku\s+{WORD}\s+{Q}\s+zastępuje\s+się\s+"
-        rf"użyt\w+\s+w\s+odpowiedniej\s+liczbie\s+i\s+przypadku\s+{WORD_INSTR}\s+{Q}$")),
-    ("zastapienie_wielu_miejsc", re.compile(
-        rf"^użyt\w*\s+(?P<where>.+?)(?P<infl>,?\s+w\s+różn\w+\s+(?:liczbie\s+i\s+)?przypadku,?)?\s+{WORD}\s+{Q}\s+"
-        rf"zastępuje\s+się\s+.*?{WORD_INSTR}\s+{Q}$")),
-    ("zastapienie_wyrazow", re.compile(
-        rf"^(?:(?:dwu|trzy|cztero|pięcio|kilka)krotnie\s+użyt\w*\s+)?{WORD}\s+{Q}\s+zastępuje\s+się\s+{WORD_INSTR}\s+{Q}"
-        rf"(?P<more>(?:\s*,\s*a\s+{WORD}\s+{Q}\s*[–-]\s*{WORD_INSTR}\s+{Q})*)$")),
-    ("skreslenie_wyrazow", re.compile(rf"^(?:skreśla\s+się\s+{WORD}\s+{Q}|{WORD}\s+{Q}\s+skreśla\s+się)$")),
-    ("dodanie_wyrazow_po", re.compile(
-        rf"^po\s+(?:wyrazie|wyrazach|liczbie|znaku)\s+{Q}\s+dodaje\s+się\s+(?:przecinek\s+i\s+)?{WORD}\s+{Q}$")),
-    ("skreslenie_po_wyrazach", re.compile(
-        rf"^po\s+(?:wyrazie|wyrazach|liczbie|znaku)\s+{Q}\s+skreśla\s+się\s+{WORD}\s+{Q}$")),
-    ("dodanie_wyrazow_przed", re.compile(
-        rf"^przed\s+(?:wyrazem|wyrazami)\s+{Q}\s+dodaje\s+się\s+{WORD}\s+{Q}$")),
-    ("dodanie_na_koncu", re.compile(rf"^(?:na\s+końcu\s+)?dodaje\s+się\s+{WORD}\s+{Q}$")),
-    ("koniec_interpunkcja", re.compile(r"^(?:na\s+końcu\s+)?(?:dodaje\s+się\s+(?P<add>przecinek|średnik)|skreśla\s+się\s+(?P<rm>kropkę|średnik|przecinek))$")),
-    ("dodanie_czesci_wspolnej", re.compile(r"^dodaje\s+się\s+część\s+wspólną\s+w\s+brzmieniu\s*:?\s*(?:\x00(?P<inlc>\d+)\x00)?$")),
-    ("zmiana_interpunkcji", re.compile(
-        r"^(kropkę|średnik|przecinek|dwukropek)\s+zastępuje\s+się\s+(średnikiem|kropką|przecinkiem|dwukropkiem)$")),
+    ("nadanie_brzmienia", re.compile(r"^otrzymuj[eą]\s+brzmienie\s*[:;]?\s*(?:\x00(?P<inlb>\d+)\x00)?$")),
+    # § 88: jedno określenie w wielu przepisach (albo w całej ustawie) – zastąpienie albo skreślenie
+    ("zmiana_wielu_miejsc", re.compile(
+        rf"^(?P<del>skreśla\s+się\s+)?użyt\w*\s+(?P<where>we?\s+(?!różn).+?)?(?P<infl>,?\s*w\s+różn\w+\s+"
+        rf"(?:liczbie\s+i\s+(?:różnym\s+)?)?przypadku,?)?\s*{WORD}\s+{Q}"
+        rf"(?:\s+zastępuje\s+się\s+.*?{WORD_INSTR}\s*:?\s+{Q})?$")),
+    # § 87 ust. 3: zastąpienie, dodanie albo skreślenie wyrazów, liczb lub znaków w jednym przepisie
+    ("zmiana_fragmentu", re.compile(
+        rf"^(?:(?:(?:dwu|trzy|cztero|pięcio|kilka)krotnie\s+użyt\w*\s+)?(?P<r_old>{FRAG_ACC})\s+zastępuje\s+się\s+"
+        rf"(?P<r_new>{FRAG_INS})(?P<more>(?:\s*,\s*a\s+{WORD}\s+{Q}\s*[–-]\s*{WORD_INSTR}\s+{Q})*)"
+        rf"|(?:(?P<a_pos>po|przed)\s+(?:{WORD_LOC}|{WORD_INSTR})\s+(?P<a_anc>{Q})\s+|(?P<a_end>na\s+końcu)\s+)?"
+        rf"dodaje\s+się\s+(?P<a_new>{FRAG_ACC})"
+        rf"|(?:po\s+{WORD_LOC}\s+(?P<d_anc>{Q})\s+|(?P<d_end>na\s+końcu)\s+)?skreśla\s+się\s+(?P<d_old>{FRAG_ACC})"
+        rf"|(?P<d_old2>{WORD}\s+{Q})\s+skreśla\s+się)$")),
+    ("zmiana_zdania", re.compile(
+        r"^(?:(?P<add>dodaje)|uchyla|skreśla)\s+się\s+zdani[ea]\s+(?P<which>\w+)(?:\s+i\s+(?P<which2>\w+))?"
+        r"(?:\s+w\s+brzmieniu\s*:?\s*(?:\x00(?P<inlz>\d+)\x00)?)?$")),
     ("uchylenie", re.compile(r"^(?:uchyla|skreśla)\s+się\s*(?P<what>.*)$")),
-    ("uchylenie_postpos", re.compile(r"^(?:uchyla|skreśla)\s+się$")),
-    ("dodanie_zdania", re.compile(r"^dodaje\s+się\s+zdani[ea]\s+(?P<which>\w+)(?:\s+i\s+\w+)?\s+w\s+brzmieniu\s*:?\s*(?:\x00(?P<inlz>\d+)\x00)?$")),
-    ("skreslenie_zdania", re.compile(r"^(?:uchyla|skreśla)\s+się\s+zdanie\s+(?P<which>\w+)$")),
     ("dodanie_rozdzialu", re.compile(
         r"^(?:w\s+(?:dziale|rozdziale|księdze|tytule)\s+\S+\s+)?(?:(?:po|przed)\s+(?:rozdziałem|rozdziale|oddziałem|"
         r"oddziale|działem|dziale|art\.)\s+\S+\s+)?dodaje\s+się\s+(?:rozdział|rozdziały|oddział|oddziały|dział|działy)\s+"
         r"(?P<num>.+?)\s+w\s+brzmieniu\s*:?$")),
-    ("dodanie_jednostki", re.compile(r"^dodaje\s+(?:się\s+)?(?P<what>.+?)\s+w\s+brzmieniu\s*:?\s*(?:\x00(?P<inl>\d+)\x00)?$")),
+    ("dodanie_jednostki", re.compile(r"^dodaje\s+(?:się\s+|sią\s+)?(?P<what>.+?)\s+w\s+brzmieniu\s*:?\s*(?:\x00(?P<inl>\d+)\x00)?$")),
     ("przenumerowanie", re.compile(r"^dotychczasową\s+treść\s+oznacza\s+się\s+jako\s+(?P<what>.+)$")),
     ("kontekst", re.compile(r"^(?:wprowadza\s+się\s+następujące\s+zmiany)?\s*(?:\bw\s*)?:?$")),
 ]
+
+
+RX_VERB = re.compile(r"\b(?:zastępuje\s+się|dodaje\s+się|skreśla\s+się|uchyla\s+się|otrzymuj[eą]\s+brzmienie)\b")
+RX_COMMA_CLAUSE = re.compile(r",\s+(?=we?\s+(?:art\.|§|ust\.|pkt|lit\.|zdaniu|wprowadzeniu)[^\x00]*?\b"
+                             r"(?:zastępuje|dodaje|skreśla|uchyla|otrzymuj)\w*\s)")
+
+
+def split_comma(clause: str) -> list[str]:
+    """„… średniki zastępuje się przecinkami, w pkt 2 skreśla się kropkę” -> dwie klauzule (§ 94 ust. 2 ZTP:
+    zmiany kolejnych jednostek w jednej pozycji). Dzielimy tylko, gdy lewa część ma już orzeczenie."""
+    out = []
+    while True:
+        for m in RX_COMMA_CLAUSE.finditer(clause):
+            if RX_VERB.search(clause[:m.start()]):
+                out.append(clause[:m.start()])
+                clause = clause[m.end():]
+                break
+        else:
+            out.append(clause)
+            return out
+
+
+def frag_text(frag: str, quotes: list[str]) -> tuple[str, bool]:
+    """'przecinek i wyraz \x000\x00' -> (', lub', True); 'kropkę' -> ('.', True); 'wyrazy \x001\x00' -> ('…', False).
+    Drugi element: czy fragment zaczyna się znakiem interpunkcyjnym."""
+    qs = [quotes[int(x)] for x in re.findall(r"\x00(\d+)\x00", frag)]
+    first = frag.split()[0]
+    if first in PUNCT:
+        p = PUNCT[first]
+        return (p + (" " + qs[0].strip() if qs else "")), True
+    return (qs[0] if qs else ""), False
+
+# Opis reguł: rodzina, podstawa w „Zasadach techniki prawodawczej” (rozporządzenie PRM z 20 czerwca 2002 r.,
+# Dz.U. 2016 poz. 283 z późn. zm.), wzorcowy zwrot i działanie. Reguły bez podstawy w ZTP opisują praktykę redakcyjną.
+RULE_DOCS: dict[str, dict] = {
+    "kontekst": dict(family="adres", ztp="§ 85 ust. 2 i 5",
+        pattern="W ustawie … wprowadza się następujące zmiany: / w art. … :",
+        effect="Ustawia jednostkę, do której odnoszą się kolejne punkty, litery i tiret."),
+    "nadanie_brzmienia": dict(family="brzmienie", ztp="§ 85 ust. 4, § 87 ust. 1–2, § 94 ust. 3",
+        pattern="art. … (ust. …, pkt …, zdanie …, wprowadzenie do wyliczenia, tytuł rozdziału …) otrzymuje brzmienie: „…”",
+        effect="Zastępuje jednostkę, kilka kolejnych jednostek albo wskazaną część jednostki nowym tekstem."),
+    "zmiana_fragmentu": dict(family="fragment", ztp="§ 87 ust. 3 pkt 1–3",
+        pattern="wyrazy (kropkę) „…” zastępuje się wyrazami (średnikiem) „…” / po wyrazach „…” (przed wyrazami, na końcu) "
+                "dodaje się wyrazy (przecinek i wyrazy) „…” / skreśla się wyrazy (kropkę) „…”",
+        effect="Zmienia fragment tekstu jednostki: zastępuje, wstawia albo usuwa wyrazy, liczby lub znaki; "
+               "nazwa znaku interpunkcyjnego bez wyrazów dotyczy końca jednostki."),
+    "zmiana_wielu_miejsc": dict(family="wiele miejsc", ztp="§ 88 ust. 1",
+        pattern="użyte w art. …, w różnej liczbie i różnym przypadku, wyrazy „…” zastępuje się …wyrazami „…” / "
+                "skreśla się użyte w art. … wyrazy „…”",
+        effect="Zastępuje albo skreśla określenie w każdym z wymienionych przepisów; bez listy przepisów – w całej "
+               "ustawie; z klauzulą fleksyjną także w odmianach (dopasowanie przybliżone)."),
+    "dodanie_jednostki": dict(family="dodanie", ztp="§ 56 ust. 1, § 85 ust. 3, § 89 ust. 1–6, § 89a, § 94 ust. 3",
+        pattern="po art. X dodaje się art. Xa w brzmieniu: „…” / w ust. … dodaje się pkt … w brzmieniu: / "
+                "dodaje się część wspólną w brzmieniu:",
+        effect="Wstawia nowe jednostki redakcyjne po wskazanej jednostce albo na końcu (lub początku) jednostki "
+               "nadrzędnej; wstawia część wspólną wyliczenia."),
+    "dodanie_rozdzialu": dict(family="dodanie", ztp="§ 89 ust. 1, § 89a",
+        pattern="po rozdziale … dodaje się rozdział …a w brzmieniu:",
+        effect="Wstawia jednostkę systematyzacyjną wraz z jej artykułami."),
+    "zmiana_zdania": dict(family="fragment", ztp="§ 87 ust. 2",
+        pattern="dodaje się zdanie drugie w brzmieniu: „…” / skreśla się zdanie pierwsze i drugie",
+        effect="Dopisuje zdanie na końcu jednostki albo usuwa wskazane zdania."),
+    "uchylenie": dict(family="uchylenie", ztp="§ 85 ust. 3, § 94 ust. 3",
+        pattern="uchyla się art. … / art. … uchyla się / skreśla się pkt … / w dziale II uchyla się rozdział 3a",
+        effect="Oznacza jednostkę (lub zakres jednostek) jako uchyloną; numeracja pozostaje. Uchylenie rozdziału, "
+               "oddziału albo działu uchyla jego artykuły."),
+    "przenumerowanie": dict(family="dodanie", ztp="— (praktyka redakcyjna)",
+        pattern="dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:",
+        effect="Zmienia jednostkę bez podziału w jednostkę podzieloną (treść staje się ust. 1 lub pkt 1)."),
+    "brzmienie_odroczone": dict(family="brzmienie", ztp="§ 106a (tekst jednolity)",
+        pattern="[Obowiązuje do wejścia w życie …] w tekście jednolitym",
+        effect="Brzmienie przyszłe odczytane z tekstu jednolitego, gdy zmiana wchodzi w życie później."),
+}
+
 
 RX_SPLIT = re.compile(r"(?<!lit\.)\s*,?\s+(?:i|oraz)\s+(?=(?:dodaje\s+się|dodaje\s+(?:art\.|§|ust\.|pkt|lit\.|tiret)|uchyla\s+się|po\s+(?:art\.|§|ust\.|pkt|lit\.)|"
                       r"(?:kropkę|średnik|przecinek)\s+zastępuje|dodaje\s+się\s+część))")
@@ -347,9 +487,12 @@ class AmendmentParser:
     def parse(self, text: str, title: str = "") -> AmendingAct:
         act = AmendingAct(title=title)
         ENTRY.clear()
+        text = text.replace("−", "–")            # znak minus z PDF jako myślnik (tiret, zakres „2−4”)
         segs = segment(text)
         act.entry_into_force = ENTRY[0] if ENTRY else None
+        global NESTED
         for root, meta in segs:
+            NESTED = bool(re.search(r"\bo\s+zmianie\b|\bzmieniając", meta["title"]))
             key = f"{meta['title']} ({meta['citation']})"
             ops = act.targets.setdefault(key, [])
             act.target_refs.setdefault(key, []).append(root.ref)
@@ -360,6 +503,7 @@ class AmendmentParser:
             ctx = ctx_out[0] if ctx_out else ctx
             for ch in root.children:
                 ops += self._walk(ch, ctx)
+        NESTED = False
         return act
 
     # ---- rekurencja po wyliczeniu
@@ -378,21 +522,38 @@ class AmendmentParser:
         raw = text.strip()
         t = re.sub(r"[;,.]\s*$", "", raw).strip()
         masked, quotes = _mask(t)
-        clauses = RX_SPLIT.split(masked)
+        clauses, cont = [], set()
+        for c in RX_SPLIT.split(masked):
+            parts = split_comma(c)
+            cont.update(range(len(clauses) + 1, len(clauses) + len(parts)))
+            clauses += parts
+        clause_base: Optional[Address] = None
         ops: list[Operation] = []
         prev: Optional[Operation] = None
         content_txt = _strip_content(content)
         for ci, cl in enumerate(clauses):
             am = parse_address(cl.strip())
+            if NESTED and am.addr.segs and re.match(r"^,\s*(?:we?\s+)?(?:art\.|§|ust\.|pkt|lit\.)", am.rest):
+                # „w pkt 5, w art. 106l ust. 1 otrzymuje brzmienie”, „w lit. e, ust. 15c otrzymuje brzmienie”:
+                # adres wewnątrz treści punktu ustawy zmieniającej
+                outer = resolve(ctx, am.addr)
+                am2 = parse_address(am.rest.lstrip(", "))
+                join = lambda a: Address(outer.segs + (IN,) + a.segs)
+                am = AddrMatch(Address(), join(am2.after) if am2.after else None,
+                               [join(x) for x in am2.multi], am2.scope or am.scope, am2.rest)
+                am.addr = join(am2.addr)
             # „w art. 52zo w ust. 1 … i w ust. 2 oraz w art. 52zp–52zr wyrazy „A” zastępuje się wyrazami „B””:
             # kilka miejsc bez słowa „użyte” – czytamy jak formułę „użyte w …”
             if (cl.strip().startswith("w ") and RX_MORE_PLACES.match(am.rest)
                     and not any(rx.match(am.rest) for _, rx in FORMULAS)):
                 am = parse_address("użyte " + cl.strip())
-            target = resolve(ctx, am.addr)
+            # „…, w pkt 2 skreśla się kropkę” – adres względem miejsca poprzedniej klauzuli
+            target = resolve(clause_base if ci in cont and clause_base is not None else ctx, am.addr)
+            clause_base = target
             am.multi = [resolve(ctx, x) for x in am.multi]
             rest = am.rest
             matched = False
+            n0 = len(ops)
             for name, rx in FORMULAS:
                 m = rx.match(rest)
                 if not m:
@@ -406,77 +567,106 @@ class AmendmentParser:
                 elif name == "nadanie_brzmienia":
                     targets = am.multi or [target]
                     txt = quotes[int(m.group("inlb"))] if m.group("inlb") else content_txt
-                    for tg in targets:
-                        ops.append(Operation(OpKind.REPLACE_UNIT, **{**base, "target": tg}, new=txt))
-                elif name == "tytul_rozdzialu":
-                    txt = quotes[int(m.group("inlt"))] if m.group("inlt") else content_txt
-                    label = {"rozdziału": "Rozdział", "oddziału": "Oddział", "działu": "DZIAŁ"}[m.group("kind")]
-                    ops.append(Operation(OpKind.REPLACE_TEXT, **{**base, "target": Address(),
-                                         "scope": f"tytuł {label} {m.group('num')}"}, old="*",
-                                         new=re.sub(r"\s+", " ", txt).strip()))
-                elif name == "zastapienie_wszystkie_formy":
-                    ops.append(Operation(OpKind.REPLACE_TEXT, **base, old=q(1), new=q(2), all_forms=True,
-                                         confidence=0.6))
-                elif name == "zastapienie_wielu_miejsc":
-                    a_, b_ = [quotes[int(x)] for x in re.findall(r"\x00(\d+)\x00", rest)[-2:]]
-                    infl = bool(m.group("infl"))
-                    for tg in where_list(m.group("where"), ctx):
-                        ops.append(Operation(OpKind.REPLACE_TEXT, **{**base, "target": tg}, old=a_, new=b_,
-                                             all_forms=infl, confidence=0.8 if infl else 1.0))
-                elif name == "zastapienie_wyrazow":
-                    pairs = [(q(1), q(2))]
-                    more = m.group("more") or ""
-                    for a, b in re.findall(Q + r".*?" + Q, more):
-                        pairs.append((quotes[int(a)], quotes[int(b)]))
-                    for tg in (am.multi or [target]):
-                        for a, b in pairs:
-                            ops.append(Operation(OpKind.REPLACE_TEXT, **{**base, "target": tg}, old=a, new=b))
-                elif name == "skreslenie_po_wyrazach":
-                    a_, b_ = q(1), q(2)
-                    sep = "" if b_[:1] in ",;.)" else " "
-                    for tg in (am.multi or [target]):
-                        ops.append(Operation(OpKind.REPLACE_TEXT, **{**base, "target": tg}, old=a_ + sep + b_, new=a_))
-                elif name == "skreslenie_wyrazow":
-                    g = [x for x in m.groups() if x is not None][0]
-                    ops.append(Operation(OpKind.DELETE_TEXT, **base, old=quotes[int(g)]))
-                elif name == "dodanie_wyrazow_po":
-                    ops.append(Operation(OpKind.INSERT_TEXT, **base, old=q(1), new=q(2)))
-                elif name == "dodanie_wyrazow_przed":
-                    ops.append(Operation(OpKind.INSERT_TEXT, **{**base, "scope": "przed"}, old=q(1), new=q(2)))
-                elif name == "dodanie_na_koncu":
-                    ops.append(Operation(OpKind.INSERT_TEXT, **{**base, "scope": "na końcu"}, old=None, new=q(1)))
-                elif name == "koniec_interpunkcja":
-                    if m.group("add"):
-                        ops.append(Operation(OpKind.REPLACE_PUNCT, **base, old="", new=PUNCT.get(m.group("add"), ",")))
+                    if am.scope and am.scope.startswith("tytuł "):
+                        # „tytuł rozdziału 5 otrzymuje brzmienie” – nagłówek jednostki systematyzacyjnej
+                        ops.append(Operation(OpKind.REPLACE_TEXT, **{**base, "target": Address()}, old="*",
+                                             new=re.sub(r"\s+", " ", txt).strip()))
                     else:
-                        ops.append(Operation(OpKind.REPLACE_PUNCT, **base, old=PUNCT[m.group("rm")], new=""))
-                elif name == "dodanie_czesci_wspolnej":
-                    txt = quotes[int(m.group("inlc"))] if m.group("inlc") else content_txt
-                    src = target if am.addr.segs or prev is None else prev.target
-                    tg = src.parent() if src.last and src.last.type in (UnitType.PKT, UnitType.LIT, UnitType.TIR) else src
-                    ops.append(Operation(OpKind.REPLACE_UNIT, **{**base, "target": tg, "scope": "część wspólna"}, new=txt))
-                elif name == "zmiana_interpunkcji":
-                    ops.append(Operation(OpKind.REPLACE_PUNCT, **base, old=PUNCT[m.group(1)], new=PUNCT[m.group(2)]))
-                elif name in ("uchylenie", "uchylenie_postpos"):
+                        for tg in targets:
+                            ops.append(Operation(OpKind.REPLACE_UNIT, **{**base, "target": tg}, new=txt))
+                elif name == "zmiana_wielu_miejsc":
+                    qs = [quotes[int(x)] for x in re.findall(r"\x00(\d+)\x00", rest)]
+                    infl = bool(m.group("infl"))
+                    where = m.group("where")
+                    places = where_list(where, ctx) if where else [Address()]
+                    for tg in places:
+                        if m.group("del"):
+                            ops.append(Operation(OpKind.DELETE_TEXT, **{**base, "target": tg}, old=qs[-1],
+                                                 all_forms=infl, confidence=0.8 if infl else 1.0))
+                        elif len(qs) >= 2:
+                            ops.append(Operation(OpKind.REPLACE_TEXT, **{**base, "target": tg}, old=qs[-2], new=qs[-1],
+                                                 all_forms=infl or not where,
+                                                 confidence=0.6 if not where else (0.8 if infl else 1.0)))
+                    if not places or (len(qs) < 2 and not m.group("del")):
+                        matched = False
+                        continue
+                elif name == "zmiana_fragmentu":
+                    targets = am.multi or [target]
+                    g = m.groupdict()
+                    if g["r_old"]:
+                        old_t, old_p = frag_text(g["r_old"], quotes)
+                        new_t, new_p = frag_text(g["r_new"], quotes)
+                        pairs = [(old_t, new_t)]
+                        for a_, b_ in re.findall(Q + r".*?" + Q, g["more"] or ""):
+                            pairs.append((quotes[int(a_)], quotes[int(b_)]))
+                        for tg in targets:
+                            if old_p and g["r_old"].split()[0] in PUNCT and not re.search(Q, g["r_old"]):
+                                # znak interpunkcyjny na końcu jednostki („kropkę zastępuje się średnikiem”)
+                                plural = g["r_old"].split()[0] in ("średniki", "przecinki")
+                                ops.append(Operation(OpKind.REPLACE_PUNCT, **{**base, "target": tg}, old=old_t, new=new_t,
+                                                     all_forms=plural))
+                            else:
+                                for a_, b_ in pairs:
+                                    ops.append(Operation(OpKind.REPLACE_TEXT, **{**base, "target": tg}, old=a_, new=b_))
+                    elif g["a_new"]:
+                        new_t, new_p = frag_text(g["a_new"], quotes)
+                        for tg in targets:
+                            if g["a_pos"]:
+                                sc = {"scope": "przed"} if g["a_pos"] == "przed" else {}
+                                ops.append(Operation(OpKind.INSERT_TEXT, **{**base, "target": tg, **sc},
+                                                     old=quotes[int(g["a_anc"].strip("\x00"))], new=new_t))
+                            elif new_p and len(new_t) == 1:
+                                ops.append(Operation(OpKind.REPLACE_PUNCT, **{**base, "target": tg}, old="", new=new_t))
+                            else:
+                                ops.append(Operation(OpKind.INSERT_TEXT, **{**base, "target": tg, "scope": "na końcu"},
+                                                     old=None, new=new_t))
+                    else:
+                        frag = g["d_old"] or g["d_old2"]
+                        old_t, old_p = frag_text(frag, quotes)
+                        for tg in targets:
+                            if g["d_anc"]:
+                                anc = quotes[int(g["d_anc"].strip("\x00"))]
+                                sep = "" if old_p or old_t[:1] in ",;.)" else " "
+                                ops.append(Operation(OpKind.REPLACE_TEXT, **{**base, "target": tg},
+                                                     old=anc + sep + old_t, new=anc))
+                            elif old_p and len(old_t) == 1:
+                                ops.append(Operation(OpKind.REPLACE_PUNCT, **{**base, "target": tg}, old=old_t, new=""))
+                            else:
+                                ops.append(Operation(OpKind.DELETE_TEXT, **{**base, "target": tg}, old=old_t))
+                elif name == "zmiana_zdania":
+                    which = [w for w in (m.group("which"), m.group("which2")) if w]
+                    if m.group("add"):
+                        inline = quotes[int(m.group("inlz"))] if m.group("inlz") else content_txt
+                        ops.append(Operation(OpKind.INSERT_TEXT, **{**base, "scope": "na końcu"}, old=None,
+                                             new=re.sub(r"\s+", " ", inline).strip()))
+                    else:
+                        # od ostatniego: po skreśleniu zdania pierwszego drugie staje się pierwszym
+                        for w in reversed(which):
+                            ops.append(Operation(OpKind.DELETE_TEXT, **{**base, "scope": "zdanie " + w}, old="*"))
+                elif name == "uchylenie":
                     what = m.groupdict().get("what") or ""
+                    ms = re.match(r"^(rozdział|rozdziały|oddział|oddziały|dział|działy)\s+(.+?)[;,.]?$", what)
+                    if ms:
+                        # uchylenie jednostki systematyzacyjnej; kontekst „w dziale II” z początku klauzuli
+                        lab = {"r": "Rozdział", "o": "Oddział", "d": "DZIAŁ"}[ms.group(1)[0]]
+                        within = "".join(f"DZIAŁ {x}/" for x in re.findall(r"\bw\s+dziale\s+([IVXLC]+[a-z]*)", cl))
+                        within += "".join(f"Rozdział {x}/" for x in re.findall(r"\bw\s+rozdziale\s+(\d+[a-z]*)", cl))
+                        for num in re.split(r"\s*(?:,|\bi\b|\boraz\b)\s*", ms.group(2)):
+                            if num:
+                                ops.append(Operation(OpKind.REPEAL_UNIT, **{**base, "target": Address(),
+                                                     "scope": f"{within}{lab} {num}"}))
+                        break
                     if what:
                         wm = parse_address(what)
                         if not wm.addr.segs or wm.rest.strip(" ,;."):
-                            matched = False     # np. „uchyla się poz. 10” (załącznik) – nie zgadujemy;
-                            continue            # „skreśla się zdanie drugie” – kolejna formuła
+                            matched = False     # np. „uchyla się poz. 10” (załącznik) – nie zgadujemy
+                            continue
                         anchor = target if am.addr.segs else ctx
                         targets = [resolve(anchor, x) for x in wm.multi] or [resolve(anchor, wm.addr)]
                     else:
                         targets = am.multi or [target]
                     for tg in targets:
                         ops.append(Operation(OpKind.REPEAL_UNIT, **{**base, "target": tg}))
-                elif name == "dodanie_zdania":
-                    inline = quotes[int(m.group("inlz"))] if m.group("inlz") else content_txt
-                    ops.append(Operation(OpKind.INSERT_TEXT, **{**base, "scope": "na końcu"}, old=None,
-                                         new=re.sub(r"\s+", " ", inline).strip()))
-                elif name == "skreslenie_zdania":
-                    ops.append(Operation(OpKind.DELETE_TEXT, **{**base, "scope": "zdanie " + m.group("which")},
-                                         old="*"))
                 elif name == "dodanie_rozdzialu":
                     # Rozdziały nie są jednostkami drzewa: nagłówek „Rozdział N | tytuł” trafia do
                     # pierwszego artykułu, a artykuły wstawiamy w korzeniu aktu w porządku numeracji.
@@ -488,6 +678,13 @@ class AmendmentParser:
                                          new_units=arts, new=content_txt))
                 elif name == "dodanie_jednostki":
                     what = m.group("what")
+                    if re.match(r"^część\s+wspólną$", what):
+                        # część wspólna wyliczenia (§ 56 ust. 1 ZTP) – po ostatnim punkcie
+                        txt = quotes[int(m.group("inl"))] if m.group("inl") else content_txt
+                        src = target if am.addr.segs or prev is None else prev.target
+                        tg = src.parent() if src.last and src.last.type in (UnitType.PKT, UnitType.LIT, UnitType.TIR) else src
+                        ops.append(Operation(OpKind.REPLACE_UNIT, **{**base, "target": tg, "scope": "część wspólna"}, new=txt))
+                        break
                     wm = re.match(r"^(art\.|§|ust\.|pkt|lit\.)\s*(.+)$", what)
                     if not wm:
                         matched = False
@@ -516,6 +713,9 @@ class AmendmentParser:
                     what = re.sub(r"\s+i\s*$", "", m.group("what")).strip()
                     ops.append(Operation(OpKind.RENUMBER, **base, new=what))
                 break
+            if matched:
+                for o in ops[n0:]:
+                    o.rule = o.rule or name
             if not matched:
                 self.unparsed.append(Unparsed(ref, raw, str(ctx), f"brak formuły dla: {rest!r}"))
             if ops:

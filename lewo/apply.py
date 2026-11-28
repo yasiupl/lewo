@@ -190,7 +190,15 @@ def _retitle(root: Unit, op: Operation) -> Result:
         for i, h in enumerate(u.heading or []):
             m = rx.match(h)
             if m:
-                new = f"{m.group(1)} {num} | {op.new}"
+                title = h.split("|", 1)[1].strip() if "|" in h else ""
+                if op.old and op.old != "*":
+                    # „w tytule rozdziału 2 wyrazy „…” zastępuje się wyrazami „…””
+                    if op.old not in title:
+                        return Result(op, "conflict", f"nie znaleziono „{op.old}” w tytule: {label} {num}")
+                    new_title = title.replace(op.old, op.new or "")
+                else:
+                    new_title = op.new
+                new = f"{m.group(1)} {num} | {new_title}"
                 if h == new:
                     return Result(op, "skip", "tytuł już w tym brzmieniu")
                 u.heading[i] = new
@@ -198,9 +206,59 @@ def _retitle(root: Unit, op: Operation) -> Result:
     return Result(op, "conflict", f"nie znaleziono nagłówka: {label} {num}")
 
 
+def append_at_end(text: str, new: str) -> str:
+    """„na końcu dodaje się wyrazy „…””: po przecinku (albo bez znaku) dopisujemy na końcu; przed kropką,
+    średnikiem i dwukropkiem wstawiamy przed znakiem, chyba że nowy fragment sam kończy się znakiem."""
+    piece = new.strip()
+    text = text.rstrip()
+    sep = "" if piece[:1] in ",;.)" else " "
+    m = re.search(r"[.;:]$", text)
+    if not m:
+        return text + sep + piece
+    core = text[:-1].rstrip()
+    return core + sep + piece + ("" if re.search(r"[.;:,]$", piece) else m.group(0))
+
+
+SYST_ORDER = {"KSIĘGA": 0, "TYTUŁ": 1, "DZIAŁ": 2, "Rozdział": 3, "Oddział": 4}
+
+
+def _repeal_syst(root: Unit, op: Operation) -> Result:
+    """„w dziale II uchyla się rozdział 3a”: artykuły od nagłówka do następnego nagłówka tego samego
+    lub wyższego stopnia stają się uchylone, nagłówek dostaje tytuł „(uchylony)”."""
+    path = [p.split(" ", 1) for p in op.scope.split("/")]
+    label, num = path[-1]
+    within = path[:-1]
+    lvl = SYST_ORDER.get(label, 9)
+    cur: dict[str, str] = {}
+    hit, n = False, 0
+    for u in root.children:
+        for i, h in enumerate(u.heading or []):
+            m = re.match(r"^(KSIĘGA|TYTUŁ|DZIAŁ|Dział|Rozdział|Oddział)\s+(\S+)", h)
+            if not m:
+                continue
+            lab = "DZIAŁ" if m.group(1) == "Dział" else m.group(1)
+            cur[lab] = m.group(2)
+            for k in [k for k in cur if SYST_ORDER.get(k, 9) > SYST_ORDER.get(lab, 9)]:
+                cur.pop(k)
+            if hit and SYST_ORDER.get(lab, 9) <= lvl:
+                hit = False
+            if lab == label and m.group(2) == num and all(cur.get(l2) == n2 for l2, n2 in within):
+                hit = True
+                u.heading[i] = f"{m.group(1)} {num} | (uchylony)"
+        if hit and u.seg is not None and u.seg.type is UnitType.ART:
+            if not u.repealed:
+                u.repealed, u.text, u.children, u.tail = True, "", [], ""
+                n += 1
+    if n == 0:
+        return Result(op, "conflict", f"nie znaleziono jednostki: {op.scope.replace('/', ' ')}")
+    return Result(op, "ok", f"uchylono {label.lower()} {num} ({n} art.)")
+
+
 def apply_op(root: Unit, op: Operation) -> Result:
-    if op.kind == OpKind.REPLACE_TEXT and op.scope and op.scope.startswith("tytuł "):
+    if op.kind in (OpKind.REPLACE_TEXT, OpKind.DELETE_TEXT) and op.scope and op.scope.startswith("tytuł "):
         return _retitle(root, op)
+    if op.kind == OpKind.REPEAL_UNIT and op.scope and re.match(r"^(?:\S+ \S+/)*(?:KSIĘGA|TYTUŁ|DZIAŁ|Rozdział|Oddział) ", op.scope):
+        return _repeal_syst(root, op)
     if not op.target.segs and op.kind != OpKind.INSERT_UNIT:
         return Result(op, "conflict", "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję")
     try:
@@ -346,7 +404,7 @@ def apply_op(root: Unit, op: Operation) -> Result:
             if op.new and op.new[:1].isupper():   # nowe zdanie: dopisujemy po kropce
                 u.text = (u.text.rstrip() + " " + op.new).strip()
             else:
-                u.text = re.sub(r"[.;,]?$", "", u.text) + " " + (op.new or "")
+                u.text = append_at_end(u.text, op.new or "")
             return Result(op, "ok", "dopisano na końcu", before, "\n".join(render_unit(tgt)))
         repl = (op.new + " " + op.old) if op.scope == "przed" else (op.old + " " + op.new)
         if op.new and op.new[0] in ",;.":
@@ -356,6 +414,17 @@ def apply_op(root: Unit, op: Operation) -> Result:
             return Result(op, "conflict", f"nie znaleziono kotwicy „{op.old}”")
         return Result(op, "fuzzy" if (fuzzy or n > 1) else "ok", f"wstawiono {n}×", before,
                       "\n".join(render_unit(tgt)))
+
+    if op.kind == OpKind.REPLACE_PUNCT and op.all_forms and op.old:
+        # „średniki zastępuje się przecinkami” – koniec każdej podjednostki
+        n = 0
+        for u in _iter_units(tgt):
+            if u is not tgt and u.text.rstrip().endswith(op.old):
+                u.text = u.text.rstrip()[: -len(op.old)] + op.new
+                n += 1
+        if n == 0:
+            return Result(op, "conflict", f"żadna podjednostka nie kończy się znakiem „{op.old}”")
+        return Result(op, "ok", f"„{op.old}” → „{op.new}” ({n}×)", before, "\n".join(render_unit(tgt)))
 
     if op.kind == OpKind.REPLACE_PUNCT:
         u = _last_text_unit(tgt)

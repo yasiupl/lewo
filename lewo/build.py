@@ -29,7 +29,7 @@ import traceback
 from typing import Optional
 from zoneinfo import ZoneInfo
 
-from . import eli, latex
+from . import eli, latex, nested
 from .apply import apply_all
 from .model import Unit
 from .parser import AmendmentParser
@@ -218,8 +218,14 @@ def amend_ops(amend_eli: str, parser_cache: dict):
     meta = eli.act(amend_eli)
     kind, data = eli.act_text(amend_eli, meta)
     lines = text_to_lines(kind, data)
+    try:
+        # nowelizacja nowelizacji (§ 91 ZTP): tekst ustawy zmieniającej w brzmieniu nadanym późniejszymi ustawami
+        lines, patched_by = nested.patch(amend_eli, lines)
+    except Exception as e:  # noqa: BLE001
+        patched_by = [{"error": f"{type(e).__name__}: {e}"}]
     p = AmendmentParser()
     act = p.parse("\n".join(lines), meta["title"])
+    act.patched_by = patched_by
     rules = parse_entry(lines, meta.get("promulgation") or meta.get("announcementDate"))
     parser_cache[amend_eli] = (act, p.unparsed, kind, rules)
     return parser_cache[amend_eli]
@@ -251,7 +257,7 @@ def act_findings(act, unparsed, sig: str, subj: str) -> dict:
     for k, ops in act.targets.items():
         t = norm_title(k)
         if sig not in t and "o zmianie ustaw" in t and subj and subj in t:
-            nested.append({"target": k, "refs": act.target_refs.get(k, []), "ops": len(ops)})
+            nested.append({"target": k, "refs": act.target_refs.get(k, []), "ops": len(ops), "applied": True})
     out = {}
     if own:
         out["unparsed"] = own[:30]
@@ -278,6 +284,7 @@ def _keys(u: Unit, prefix=""):
 def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_path: Optional[pathlib.Path] = None,
           log=print) -> dict:
     repo.mkdir(parents=True, exist_ok=True)
+    eli.TRACKED.update(acts)        # metadane śledzonych aktów odświeżane w CI (lista aktów zmieniających)
     git = Git(repo)
     if not (repo / ".git").exists():
         git.run("init", "-q", "-b", "prawo")
@@ -414,7 +421,7 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                 for r in results:
                     summ[r.status] += 1
                 note["acts"][a] = {"source": "tj-future", "ops": len(results), **summ,
-                                   "results": [{"ref": r.op.source_ref, "kind": r.op.kind.value,
+                                   "results": [{"ref": r.op.source_ref, "kind": r.op.kind.value, "rule": "brzmienie_odroczone",
                                                 "target": str(r.op.target), "status": r.status,
                                                 "message": r.message} for r in results]}
                 _write(repo, st)
@@ -442,15 +449,17 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                     for r in results:
                         res_summary[r.status] += 1
                     note["acts"][a] = {"source": kind, "ops": len(ops), **res_summary,
-                                       "results": [{"ref": r.op.source_ref, "kind": r.op.kind.value,
+                                       "results": [{"ref": r.op.source_ref, "kind": r.op.kind.value, "rule": r.op.rule,
                                                     "target": str(r.op.target), "status": r.status,
                                                     "message": r.message, "effective": r.op.effective_from,
                                                     "source_text": (r.op.source_text or "")[:400]}
                                                    for r in results], **found}
+                    if act_obj is not None and act_obj.patched_by:
+                        note["acts"][a]["patched_by"] = act_obj.patched_by
                 else:
                     note["acts"][a] = {"source": kind, "ops": 0, "unparsed": [u.__dict__ for u in unparsed][:20],
                                        **{k: v for k, v in found.items() if k != "unparsed"},
-                                       "warning": "nie znaleziono przepisów zmieniających ten akt"}
+                                       "warning": None if found.get("nested") else "nie znaleziono przepisów zmieniających ten akt"}
                 applied_log[a].append((ev.eli, ev.announced))
                 applied_ops[a].setdefault(ev.eli, []).append(ops)
                 report["acts"][a]["amendments"].append({"eli": ev.eli, "date": ev.date, "ops": len(ops),

@@ -317,3 +317,12 @@ def test_more_formulas():
     assert [r.status for r in res] == ["ok", "ok", "ok"], [r.message for r in res]
     assert root.children[0].children[0].text == "Według ust. 1 pkt 1 stosuje się."
     assert root.children[0].heading == ["Rozdział 5 | Nowy tytuł"]
+
+
+def test_replace_in_many_places_without_uzyte():
+    ops, unp = ops_of("1) w art. 52zo w ust. 1 we wprowadzeniu do wyliczenia i w ust. 2 oraz w art. 52zp–52zr wyrazy "
+                      "„2025 r.” zastępuje się wyrazami „2026 r.”;\n"
+                      "2) w art. 10 w ust. 1 w pkt 2 w lit. c i w pkt 3 w lit. a wyrazy „A” zastępuje się wyrazami „B”;\n")
+    assert not unp
+    assert [str(o.target) for o in ops] == ["art. 52zo ust. 1", "art. 52zo ust. 2", "art. 52zp", "art. 52zq", "art. 52zr",
+                                            "art. 10 ust. 1 pkt 2 lit. c", "art. 10 ust. 1 pkt 3 lit. a"]

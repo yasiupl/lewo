@@ -240,9 +240,20 @@ def mask_pending(official: Unit, ours: Unit, ops: list) -> int:
     return n
 
 
-def _related(a: Address, b: Address) -> bool:
-    n = min(len(a.segs), len(b.segs))
-    return n > 0 and a.segs[:n] == b.segs[:n]
+def _op_addresses(op: Operation) -> list[Address]:
+    """Jednostki, których dotyczy operacja; przy dodaniu – adresy dodawanych jednostek."""
+    if op.kind is OpKind.INSERT_UNIT and op.new_units:
+        return [op.target.child(s) for s in op.new_units]
+    return [op.target]
+
+
+def _related(a: Operation, b: Operation) -> bool:
+    for x in _op_addresses(a):
+        for y in _op_addresses(b):
+            n = min(len(x.segs), len(y.segs))
+            if n > 0 and x.segs[:n] == y.segs[:n]:
+                return True
+    return False
 
 
 def strip_obwieszczenie(lines: list[str]) -> list[str]:
@@ -460,8 +471,7 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
         by_date: dict[str, list] = {}
         for date, ops in future_ops(futures, source):
             for op in ops:
-                cands = [e.date for e in pending if any(_related(op.target, o.target)
-                                                         for o in getattr(e, "ops_by_act", {}).get(a, []))]
+                cands = [e.date for e in pending if any(_related(op, o) for o in getattr(e, "ops_by_act", {}).get(a, []))]
                 d = min(cands, key=lambda x: abs(dt.date.fromisoformat(x) - dt.date.fromisoformat(date))) if cands else date
                 if d != date:
                     op.source_text += f" (termin wg nowelizacji: {d})"

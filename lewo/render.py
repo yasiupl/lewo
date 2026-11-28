@@ -714,9 +714,19 @@ def page_rules(site: Site, u: dict) -> str:
     fam_title = {"adres": "Adres zmiany", "brzmienie": "Nowe brzmienie", "fragment": "Zmiana fragmentu tekstu",
                  "wiele miejsc": "To samo określenie w wielu przepisach", "dodanie": "Dodanie jednostek", "uchylenie": "Uchylenie"}
     parts = "".join(
-        f'<h2>{esc(fam_title.get(f, f))}</h2><div class="scroll"><table class="ops"><thead><tr><th>Reguła</th><th>Podstawa (ZTP)</th>'
+        f'<h2>{esc(fam_title.get(f, f))}</h2><div class="scroll"><table class="ops rules"><colgroup><col class="c-rule"><col class="c-ztp">'
+        f'<col class="c-n"><col class="c-a"><col class="c-ok"></colgroup><thead><tr><th>Reguła</th><th>Podstawa (ZTP)</th>'
         f'<th class="num">Operacje</th><th class="num">Ustawy zmieniające</th><th class="num">Bez konfliktu</th></tr></thead>'
         f'<tbody>{"".join(rows)}</tbody></table></div>' for f, rows in fam_rows.items())
+    merged = ('<h2>Reguły połączone</h2><p class="note">Wcześniej osobne reguły z jednym zastosowaniem albo bez zastosowań, '
+              'teraz warianty reguł ogólnych: <code>dodanie_na_koncu</code>, <code>skreslenie_po_wyrazach</code>, '
+              '<code>dodanie_wyrazow_przed</code>, <code>koniec_interpunkcja</code>, <code>zmiana_interpunkcji</code>, '
+              '<code>zastapienie_wyrazow</code>, <code>skreslenie_wyrazow</code>, <code>dodanie_wyrazow_po</code> → '
+              '<code>zmiana_fragmentu</code> (§ 87 ust. 3); <code>zastapienie_wszystkie_formy</code> → '
+              '<code>zmiana_wielu_miejsc</code> (§ 88); <code>dodanie_zdania</code>, <code>skreslenie_zdania</code> → '
+              '<code>zmiana_zdania</code>; <code>dodanie_czesci_wspolnej</code> → <code>dodanie_jednostki</code>; '
+              '<code>tytul_rozdzialu</code> → zakres „tytuł rozdziału” w każdej regule; <code>uchylenie_postpos</code> '
+              '(zasłonięta przez <code>uchylenie</code>) – usunięta.</p>')
     single = ", ".join(f"<code>{esc(x)}</code>" for x in u["single"]) or "brak"
     unused = ", ".join(f"<code>{esc(x)}</code>" for x in u["unused"]) or "brak"
     body = ('<h1>Reguły parsera</h1><p class="lead">Ustawy zmieniające pisze się według <a href="https://api.sejm.gov.pl/eli/acts/DU/2002/908">'
@@ -727,7 +737,7 @@ def page_rules(site: Site, u: dict) -> str:
             'Takie reguły to kandydaci do uogólnienia albo usunięcia.</div>'
             f'<p class="note">Operacje razem: {u["total_ops"]}. Nowelizacja nowelizacji (§ 91 ZTP) nie ma osobnych reguł: '
             'zmiany ustawy zmieniającej nanosimy na jej tekst tymi samymi regułami, a potem czytamy ten tekst jak każdą inną nowelizację.</p>'
-            + parts)
+            + parts + merged)
     return site.page("Reguły parsera – Lewo", body, cur="jakosc")
 
 

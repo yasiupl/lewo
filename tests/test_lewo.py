@@ -235,3 +235,22 @@ def test_html_parts_and_annexes():
     assert root.children[1].text.startswith("Wykaz wyrobów")
     tex = latex.render(root, "DU/1/1", "T")
     assert r"\zalacznik{1}" in tex and render(latex.parse(tex)[0]) == render(root)
+
+
+def test_git_without_identity(tmp_path, monkeypatch):
+    """Commit i notatka działają na czystej maszynie (CI) bez user.name/user.email."""
+    import subprocess
+    from lewo.build import Git
+    monkeypatch.setenv("HOME", str(tmp_path))
+    monkeypatch.setenv("GIT_CONFIG_NOSYSTEM", "1")
+    monkeypatch.setenv("GIT_CONFIG_GLOBAL", "/dev/null")
+    for k in ("GIT_AUTHOR_NAME", "GIT_AUTHOR_EMAIL", "GIT_COMMITTER_NAME", "GIT_COMMITTER_EMAIL", "EMAIL"):
+        monkeypatch.delenv(k, raising=False)
+    repo = tmp_path / "r"
+    subprocess.run(["git", "init", "-q", str(repo)], check=True)
+    g = Git(repo)
+    (repo / "a.tex").write_text("x\n")
+    sha = g.commit("m", "2024-01-01", "Sejm")
+    g.note(sha, {"k": 1})
+    assert '"k": 1' in g.run("notes", "--ref=lewo", "show", sha)
+    assert g.run("log", "-1", "--format=%cI", "refs/notes/lewo").startswith("2024-01-01")

@@ -108,8 +108,15 @@ class Git:
         self.run(*args, env=env, input=message)
         return self.run("rev-parse", "HEAD")
 
+    BOT = {"GIT_AUTHOR_NAME": "lewo-bot", "GIT_AUTHOR_EMAIL": "bot@lewo.invalid",
+           "GIT_COMMITTER_NAME": "lewo-bot", "GIT_COMMITTER_EMAIL": "bot@lewo.invalid"}
+
     def note(self, sha: str, data: dict) -> None:
-        self.run("notes", "--ref=lewo", "add", "-f", "-F", "-", sha,
+        # Notatka dostaje tożsamość bota i datę commitu, który opisuje: ref notes jest wtedy
+        # deterministyczny tak jak historia i nie zależy od konfiguracji git na maszynie.
+        stamp = self.run("show", "-s", "--format=%cI", sha)
+        env = {**self.BOT, "GIT_AUTHOR_DATE": stamp, "GIT_COMMITTER_DATE": stamp}
+        self.run("notes", "--ref=lewo", "add", "-f", "-F", "-", sha, env=env,
                  input=json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True))
 
     def tag(self, name: str, sha: str) -> None:

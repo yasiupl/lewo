@@ -34,10 +34,10 @@ from .apply import apply_all
 from .model import Unit
 from .parser import AmendmentParser
 from .textify import text_to_lines
-from .tree import parse_units, render as render_txt, split_glued
+from .tree import parse_units, render as render_txt, render_unit, split_glued
 from .textify import html_id_to_address
 from .parser import parse_address
-from .model import Operation, OpKind
+from .model import Address, Operation, OpKind, UnitType
 from .versions import verify, Version
 from .entry import parse_entry
 
@@ -132,33 +132,128 @@ def act_file(eli_id: str) -> str:
 def load_tj_tree(tj_eli: str, futures: list | None = None) -> Unit:
     meta = eli.act(tj_eli)
     kind, data = eli.act_text(tj_eli, meta)
-    lines = text_to_lines(kind, data, obwieszczenie=True, futures=futures)
+    lines = text_to_lines(kind, data, obwieszczenie=True, futures=futures, asof=meta.get("announcementDate"))
     if kind == "pdf":
         lines = strip_obwieszczenie(lines)
     root = Unit(seg=None)
     root.children = parse_units(lines)
     split_glued(root)
+    if kind == "pdf":
+        drop_future_twins(root)
     return root
+
+
+def drop_future_twins(u: Unit) -> int:
+    """PDF tekstu jednolitego podaje brzmienie przyszłe tuż po obecnym, pod tym samym oznaczeniem (§ 106a ZTP).
+    Zostawiamy pierwsze (obowiązujące w dniu t.j.); zmiany przyszłe przychodzą z ustaw zmieniających."""
+    n, seen, kept = 0, set(), []
+    for c in u.children:
+        if c.seg is not None and c.seg.type not in (UnitType.TIR, UnitType.TIR2) and c.seg in seen:
+            n += 1
+            continue
+        if c.seg is not None:
+            seen.add(c.seg)
+        kept.append(c)
+    u.children = kept
+    return n + sum(drop_future_twins(c) for c in u.children)
 
 
 def future_ops(futures: list, source: str) -> list[tuple[str, list[Operation]]]:
     """Brzmienia odroczone z t.j. -> operacje 'nadaj brzmienie' w dniu wejścia w życie."""
     out: dict[str, list[Operation]] = {}
-    for date, hid, lines in futures:
+    for date, hid, lines, *rest in futures:
         if not date:
             continue
         addr = parse_address(html_id_to_address(hid)).addr
-        op = Operation(OpKind.REPLACE_UNIT, target=addr, new="\n".join(lines),
-                       source_ref=f"brzmienie odroczone w t.j. {source} ({hid})",
-                       source_text=f"{source}: {addr} – wejdzie w życie z dniem {date}", parser="tj-future")
+        if not addr.segs:
+            continue
+        if rest and rest[0] == "nowa":
+            op = Operation(OpKind.INSERT_UNIT, target=addr.parent(), new="\n".join(lines), new_units=[addr.last],
+                           source_ref=f"jednostka dodana w t.j. {source} ({hid})",
+                           source_text=f"{source}: {addr} – wejdzie w życie z dniem {date}", parser="tj-future")
+        else:
+            op = Operation(OpKind.REPLACE_UNIT, target=addr, new="\n".join(lines),
+                           source_ref=f"brzmienie odroczone w t.j. {source} ({hid})",
+                           source_text=f"{source}: {addr} – wejdzie w życie z dniem {date}", parser="tj-future")
+        op.rule = "brzmienie_odroczone"
         out.setdefault(date, []).append(op)
     return sorted(out.items())
+
+
+def graft_current(official: Unit, ours: Unit, futures: list) -> int:
+    """Jednostki, które t.j. podaje tylko w brzmieniu przyszłym (§ 106a ZTP), bierzemy z rekonstrukcji:
+    w dniu t.j. obowiązuje jeszcze brzmienie dotychczasowe."""
+    from .apply import TargetNotFound, locate
+    n = 0
+    for date, hid, lines, *kind in futures:
+        if not kind or kind[0] != "zmieniona":
+            continue
+        addr = parse_address(html_id_to_address(hid)).addr
+        if not addr.segs:
+            continue
+        try:
+            mine = locate(ours, addr)
+            parent = locate(official, addr.parent()) if len(addr.segs) > 1 else official
+        except TargetNotFound:
+            continue
+        i = parent.index_of(addr.last)
+        if i >= 0:
+            heading = parent.children[i].heading
+            parent.children[i] = copy.deepcopy(mine)
+            parent.children[i].heading = heading
+            n += 1
+    return n
+
+
+def mask_pending(official: Unit, ours: Unit, ops: list) -> int:
+    """Tekst jednolity zawiera już zmiany, które wejdą w życie po jego dniu (§ 106a ZTP). Dla jednostek, których
+    dotyczą takie zmiany z kolejki, porównujemy i przyjmujemy brzmienie obowiązujące: jednostkę dodaną
+    usuwamy z t.j., jednostkę zmienioną bierzemy z rekonstrukcji."""
+    from .apply import TargetNotFound, locate
+
+    def find(root: Unit, addr: Address):
+        try:
+            return locate(root, addr)
+        except TargetNotFound:
+            return None
+    n = 0
+    for op in ops:
+        if op.kind is OpKind.INSERT_UNIT:
+            for seg in op.new_units:
+                addr = op.target.child(seg)
+                parent = find(official, op.target) if op.target.segs else official
+                if parent is not None and parent.find(seg) is not None and find(ours, addr) is None:
+                    parent.children = [c for c in parent.children if c.seg != seg]
+                    n += 1
+        elif op.target.segs and op.kind in (OpKind.REPLACE_UNIT, OpKind.REPLACE_TEXT, OpKind.DELETE_TEXT,
+                                            OpKind.INSERT_TEXT, OpKind.REPLACE_PUNCT, OpKind.REPEAL_UNIT):
+            mine = find(ours, op.target)
+            parent = find(official, op.target.parent()) if len(op.target.segs) > 1 else official
+            if mine is None or parent is None:
+                continue
+            i = parent.index_of(op.target.last)
+            if i >= 0 and render_unit(parent.children[i]) != render_unit(mine):
+                heading = parent.children[i].heading
+                parent.children[i] = copy.deepcopy(mine)
+                parent.children[i].heading = heading
+                n += 1
+    return n
+
+
+def _related(a: Address, b: Address) -> bool:
+    n = min(len(a.segs), len(b.segs))
+    return n > 0 and a.segs[:n] == b.segs[:n]
 
 
 def strip_obwieszczenie(lines: list[str]) -> list[str]:
     """W PDF t.j. treść ustawy zaczyna się po obwieszczeniu (§ 1 i § 2 z cytatami przepisów).
     Początek = pierwszy 'Art. 1.' / 'DZIAŁ I' / 'Rozdział 1' po 'nie obejmuje', przed którym
     wszystkie cytaty „…” obwieszczenia są zamknięte."""
+    # podpis obwieszczenia („Marszałek Sejmu: …”) kończy obwieszczenie także wtedy, gdy cudzysłowy cytowanych
+    # przepisów w PDF są przestawione i bilans „…” zawodzi
+    sig = next((i for i, l in enumerate(lines[: max(len(lines) // 2, 1)]) if "Marszałek Sejmu" in l), None)
+    if sig is not None:
+        return lines[sig + 1:]
     rx = re.compile(r"^(Art\.\s*1\.|DZIAŁ\s+I\b|Dział\s+I\b|Rozdział\s+1\b|KSIĘGA\s+PIERWSZA|TYTUŁ\s+I\b)")
     k = next((i for i, l in enumerate(lines) if "nie obejmuje" in l), 0)
     bal = 0
@@ -327,7 +422,7 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
         for a in cand.acts:
             ops, _ = ops_for(act_obj, states_sig[a])
             for op in ops:
-                d, why = rules.date_for(op.source_ref)
+                d, why = rules.date_for(op.source_ref, op.target)
                 if d is None:
                     d, why = cand.date, "data z ELI (brak daty w przepisie o wejściu w życie)"
                 op.effective_from = d
@@ -355,9 +450,23 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
     queue = list(events)
 
     def schedule_futures(a: str, futures: list, source: str, after: str):
+        """Brzmienia odroczone z t.j. w dniu wejścia w życie. Data z odnośnika t.j. bywa nieaktualna (termin
+        przesunięty później ustawą zmieniającą ustawę zmieniającą), więc gdy w kolejce jest nowelizacja ogłoszona
+        przed t.j., która zmienia tę samą jednostkę, bierzemy jej datę."""
         nonlocal queue
         queue = [e for e in queue if not (e.kind == "future" and a in e.acts)]
+        pending = [e for e in queue if e.kind == "amend" and a in e.acts and e.date > after
+                   and (e.announced or "") <= after]
+        by_date: dict[str, list] = {}
         for date, ops in future_ops(futures, source):
+            for op in ops:
+                cands = [e.date for e in pending if any(_related(op.target, o.target)
+                                                         for o in getattr(e, "ops_by_act", {}).get(a, []))]
+                d = min(cands, key=lambda x: abs(dt.date.fromisoformat(x) - dt.date.fromisoformat(date))) if cands else date
+                if d != date:
+                    op.source_text += f" (termin wg nowelizacji: {d})"
+                by_date.setdefault(d, []).append(op)
+        for date, ops in sorted(by_date.items()):
             if after < date <= until:
                 ev = Event(date, "future", source, f"Brzmienia odroczone z tekstu jednolitego {display(source)}",
                            [a], "")
@@ -393,11 +502,18 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                     log(f"  ! checkpoint {ev.eli} {a}: {e}")
                     note["acts"][a] = {"error": f"{type(e).__name__}: {e}"}
                     continue
+                grafted = graft_current(official, states[a].root, futures)
+                # § 106a ZTP także bez odnośników (PDF): zmiany ogłoszone przed t.j., które wejdą w życie później
+                pend = [o for e in queue if e.kind == "amend" and a in e.acts and e.date > ev.date
+                        and (e.announced or "") <= ev.date for o in getattr(e, "ops_by_act", {}).get(a, [])]
+                grafted += mask_pending(official, states[a].root, pend)
                 n_bad, n_all, mm = unit_errors(states[a].root, official)
                 score = 1 - n_bad / max(n_all, 1)
                 log(f"  checkpoint {ev.eli} {a}: zgodność {score:.1%} ({n_bad}/{n_all} jednostek różnych)")
                 note["acts"][a] = {"mismatch_units": n_bad, "units": n_all, "score": round(score, 4),
-                                   "sample": [dataclasses.asdict(x) for x in mm[:40]]}
+                                   "sample": [dataclasses.asdict(x) for x in mm[:40]],
+                                   "future_units": sum(1 for f in futures if f[3:] and f[3] != "brzmienie"),
+                                   "grafted": grafted}
                 report["acts"][a]["checkpoints"].append({"tj": ev.eli, "date": ev.date, "mismatch": n_bad,
                                                          "units": n_all, "score": round(score, 4)})
                 states[a].root = official

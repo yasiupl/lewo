@@ -444,3 +444,35 @@ def test_repeal_chapter_within_division():
     assert res[0].status == "ok"
     txt = render(out)
     assert "Art. 1. Jeden." in txt and "Art. 2. (uchylony)" in txt and "Art. 3. Trzy." in txt
+
+
+def test_entry_exception_limited_to_scope():
+    """„art. 2 w zakresie art. 16j ust. 12” – wyjątek obejmuje tylko zmiany art. 16j ust. 12 aktu zmienianego."""
+    from lewo.model import Address, Seg, UnitType
+    r = parse_entry(["Art. 1. W ustawie …", "Art. 2. W ustawie …",
+                     "Art. 4. Ustawa wchodzi w życie z dniem 1 stycznia 2024 r., z wyjątkiem art. 1 w zakresie art. 22j ust. 12 "
+                     "i art. 2 w zakresie art. 16j ust. 12, które wchodzą w życie z dniem następującym po dniu ogłoszenia."],
+                    "2023-09-04")
+    a = lambda *p: Address(tuple(Seg(t, n) for t, n in p))
+    assert r.date_for("Art. 2 pkt 3", a((UnitType.ART, "16j"), (UnitType.UST, "7")))[0] == "2024-01-01"
+    assert r.date_for("Art. 2 pkt 3", a((UnitType.ART, "16j"), (UnitType.UST, "12")))[0] == "2023-09-05"
+
+
+def test_renumber_keeps_enumeration():
+    from lewo.apply import apply_all
+    from lewo.tree import parse_act, render
+    ops, unp = _ops("1) w art. 117 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu:\n„2. Drugi.”;")
+    assert not unp
+    root = parse_act("Art. 117. Kto:\n1) jeden,\n2) dwa\n– podlega karze.")
+    out, res = apply_all(root, ops)
+    assert [x.status for x in res] == ["ok", "ok"]
+    txt = render(out)
+    assert "Art. 117. 1. Kto:" in txt and "2. Drugi." in txt and "1) jeden," in txt
+
+
+def test_obwieszczenie_cut_at_signature():
+    from lewo.build import strip_obwieszczenie
+    lines = ["OBWIESZCZENIE", "2. … nie obejmuje:", "1) art. 15 ustawy …, który stanowi:",
+             "Art. 15. Ustawa wchodzi w życie … „”", "Marszałek Sejmu: X USTAWA z dnia 1 stycznia 2000 r. o testach",
+             "DZIAŁ I Przepisy ogólne", "Art. 1. Treść."]
+    assert strip_obwieszczenie(lines)[0] == "DZIAŁ I Przepisy ogólne"

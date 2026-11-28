@@ -182,23 +182,48 @@ def _slot(parent: Unit, seg: Seg) -> int:
 
 # ---------------------------------------------------------------- apply
 
-def _retitle(root: Unit, op: Operation) -> Result:
-    """„tytuł rozdziału 5 otrzymuje brzmienie” – nagłówek trzyma pierwszy artykuł rozdziału."""
-    _, label, num = op.scope.split(" ", 2)
-    rx = re.compile(rf"^({label})\s+{re.escape(num)}(?=\s|\||$)", re.I)
+SYST_ORDER = {"KSIĘGA": 0, "TYTUŁ": 1, "DZIAŁ": 2, "Rozdział": 3, "Oddział": 4}
+
+
+def _headings(root: Unit):
+    """(artykuł, indeks nagłówka, etykieta, numer, kontekst {etykieta: numer}) w kolejności tekstu."""
+    cur: dict[str, str] = {}
     for u in root.children:
         for i, h in enumerate(u.heading or []):
-            m = rx.match(h)
-            if m:
+            m = re.match(r"^(KSIĘGA|TYTUŁ|DZIAŁ|Dział|Rozdział|Oddział)\s+([^\s|]+)", h)
+            if not m:
+                continue
+            lab = "DZIAŁ" if m.group(1) == "Dział" else m.group(1)
+            for k in [k for k in cur if SYST_ORDER.get(k, 9) >= SYST_ORDER.get(lab, 9)]:
+                cur.pop(k)
+            cur[lab] = m.group(2)
+            yield u, i, m.group(1), m.group(2), dict(cur)
+
+
+def _retitle(root: Unit, op: Operation) -> Result:
+    """„tytuł rozdziału 5 otrzymuje brzmienie” – nagłówek trzyma pierwszy artykuł rozdziału.
+    Zakres: „tytuł Rozdział 5” albo „tytuł DZIAŁ IV/Rozdział 3” (z kontekstem „w dziale IV”)."""
+    path = [p.split(" ", 1) for p in op.scope[len("tytuł "):].split("/")]
+    label, num = path[-1]
+    for u, i, lab, n, ctx in _headings(root):
+        if lab.lower() == label.lower() and n == num and all(ctx.get(l2) == n2 for l2, n2 in path[:-1]):
+            h = u.heading[i]
+            if True:
                 title = h.split("|", 1)[1].strip() if "|" in h else ""
-                if op.old and op.old != "*":
+                if op.kind == OpKind.INSERT_TEXT:
+                    if not op.old or op.old not in title:
+                        return Result(op, "conflict", f"nie znaleziono kotwicy „{op.old}” w tytule: {label} {num}")
+                    sep = "" if (op.new or "")[:1] in ",;.)" else " "
+                    new_title = title.replace(op.old, op.old + sep + (op.new or "").strip(), 1)
+                elif op.old and op.old != "*":
                     # „w tytule rozdziału 2 wyrazy „…” zastępuje się wyrazami „…””
                     if op.old not in title:
                         return Result(op, "conflict", f"nie znaleziono „{op.old}” w tytule: {label} {num}")
-                    new_title = title.replace(op.old, op.new or "")
+                    new_title = re.sub(r"\s+([,;.])", r"\1", title.replace(op.old, (op.new or "").strip() if (op.new or "").strip()[:1] in ",;." else (op.new or "")))
+                    new_title = re.sub(r"\s{2,}", " ", new_title).strip()
                 else:
                     new_title = op.new
-                new = f"{m.group(1)} {num} | {new_title}"
+                new = f"{lab} {num} | {new_title}"
                 if h == new:
                     return Result(op, "skip", "tytuł już w tym brzmieniu")
                 u.heading[i] = new
@@ -217,9 +242,6 @@ def append_at_end(text: str, new: str) -> str:
         return text + sep + piece
     core = text[:-1].rstrip()
     return core + sep + piece + ("" if re.search(r"[.;:,]$", piece) else m.group(0))
-
-
-SYST_ORDER = {"KSIĘGA": 0, "TYTUŁ": 1, "DZIAŁ": 2, "Rozdział": 3, "Oddział": 4}
 
 
 def _repeal_syst(root: Unit, op: Operation) -> Result:
@@ -255,7 +277,7 @@ def _repeal_syst(root: Unit, op: Operation) -> Result:
 
 
 def apply_op(root: Unit, op: Operation) -> Result:
-    if op.kind in (OpKind.REPLACE_TEXT, OpKind.DELETE_TEXT) and op.scope and op.scope.startswith("tytuł "):
+    if op.kind in (OpKind.REPLACE_TEXT, OpKind.DELETE_TEXT, OpKind.INSERT_TEXT) and op.scope and op.scope.startswith("tytuł "):
         return _retitle(root, op)
     if op.kind == OpKind.REPEAL_UNIT and op.scope and re.match(r"^(?:\S+ \S+/)*(?:KSIĘGA|TYTUŁ|DZIAŁ|Rozdział|Oddział) ", op.scope):
         return _repeal_syst(root, op)
@@ -419,7 +441,7 @@ def apply_op(root: Unit, op: Operation) -> Result:
         # „średniki zastępuje się przecinkami” – koniec każdej podjednostki
         n = 0
         for u in _iter_units(tgt):
-            if u is not tgt and u.text.rstrip().endswith(op.old):
+            if not u.children and u.text.rstrip().endswith(op.old):
                 u.text = u.text.rstrip()[: -len(op.old)] + op.new
                 n += 1
         if n == 0:
@@ -447,11 +469,13 @@ def apply_op(root: Unit, op: Operation) -> Result:
         types = {"art.": UnitType.ART, "§": UnitType.PAR, "ust.": UnitType.UST, "pkt": UnitType.PKT, "lit.": UnitType.LIT}
         if not m:
             return Result(op, "conflict", f"nie rozpoznano oznaczenia: {op.new}")
-        if tgt.children:
-            return Result(op, "conflict", "jednostka ma już podział – nie można oznaczyć treści")
         from .model import Seg
-        tgt.children = [Unit(seg=Seg(types[m.group(1)], m.group(2).rstrip(".,;")), text=tgt.text)]
-        tgt.text = ""
+        nt = types[m.group(1)]
+        if tgt.children and any(c.seg.type.depth <= nt.depth for c in tgt.children):
+            return Result(op, "conflict", "jednostka ma już podział na jednostki tego stopnia")
+        # treść wraz z wyliczeniem (pkt, lit.) i częścią wspólną staje się pierwszą jednostką nowego stopnia
+        tgt.children = [Unit(seg=Seg(nt, m.group(2).rstrip(".,;")), text=tgt.text, children=tgt.children, tail=tgt.tail)]
+        tgt.text, tgt.tail = "", ""
         return Result(op, "ok", f"dotychczasową treść oznaczono jako {op.new}", before, "\n".join(render_unit(tgt)))
 
     return Result(op, "conflict", f"operacja {op.kind} nieobsługiwana")

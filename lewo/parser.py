@@ -153,7 +153,7 @@ RX_ADDR_TOKEN = re.compile(
     rf"^(?P<po>po\s+)?(?:w\s+)?(?P<t>art\.|§|ust\.|pkt|lit\.|tiret)\s*"
     rf"(?P<n>(?:{ORD}(?![\wąćęłńóśźż])|{NUM}|{LETTER}))"
     rf"(?P<range>\s*[–-]\s*(?:{NUM}|{LETTER}))?"
-    rf"(?P<list>(?:\s*(?:,|\bi\b|\boraz\b)\s*(?:(?P=t)\s*)?(?!w\s+(?:art\.|§|ust\.|pkt|lit\.|tiret|zdani|wprowadz|częś|różn|odpowiedn|brzmieni))(?:{NUM}|{LETTER})(?=[\s,;:]|$))*)"
+    rf"(?P<list>(?:\s*(?:,|\bi\b|\boraz\b)\s*(?:(?P=t)\s*)?(?!w\s+(?:art\.|§|ust\.|pkt|lit\.|tiret|zdani|wprowadz|częś|różn|odpowiedn|brzmieni|dzia|rozdzia|oddzia|tytu|księ))(?:{NUM}|{LETTER})(?=[\s,;:]|$))*)"
     rf"\s*")
 RX_SCOPE = re.compile(
     r"^(?:we?\s+)?(?P<s>zdani(?:u|e)\s+(?:pierwsz|drug|trzeci|czwart|piąt|ostatni)\w*|"
@@ -162,6 +162,7 @@ RX_SCOPE = re.compile(
 # „w dziale II”, „w rozdziale 3” przed adresem: jednostki systematyzacyjne nie są węzłami drzewa
 RX_SYST = re.compile(r"^w\s+(?:dziale|rozdziale|oddziale|księdze)\s+[0-9IVXLC]+[a-z]*\s+(?=\S)")
 SYST_LABEL = {"rozdziału": "Rozdział", "oddziału": "Oddział", "działu": "DZIAŁ"}
+SYST_LOC = {"dziale": "DZIAŁ", "rozdziale": "Rozdział", "oddziale": "Oddział", "księdze": "KSIĘGA"}
 
 
 @dataclass
@@ -224,6 +225,7 @@ def parse_address(s: str) -> AddrMatch:
     after: Optional[Address] = None
     multi: list[Address] = []
     scope = None
+    syst: list[str] = []
     while True:
         m = RX_ADDR_TOKEN.match(s)
         if m:
@@ -250,6 +252,8 @@ def parse_address(s: str) -> AddrMatch:
             continue
         m = RX_SYST.match(s)
         if m and not segs:
+            w = m.group(0).split()
+            syst.append(f"{SYST_LOC[w[1]]} {w[2]}")
             s = s[m.end():]
             continue
         m = RX_SCOPE.match(s)
@@ -257,7 +261,7 @@ def parse_address(s: str) -> AddrMatch:
             scope = re.sub(r"^we?\s+", "", m.group("s"))
             mt = re.match(r"^tytu(?:le|ł)\s+(\w+)\s+(\S+)$", scope)
             if mt:
-                scope = f"tytuł {SYST_LABEL[mt.group(1)]} {mt.group(2)}"
+                scope = "tytuł " + "/".join(syst + [f"{SYST_LABEL[mt.group(1)]} {mt.group(2)}"])
             scope = re.sub(r"^zdaniu", "zdanie", scope)
             scope = re.sub(r"^wprowadzeniu", "wprowadzenie", scope)
             scope = re.sub(r"^części", "część", scope)
@@ -288,11 +292,13 @@ def resolve(ctx: Address, rel: Address) -> Address:
 RX_MORE_PLACES = re.compile(r"^(?:we?\s+\S+.*?)?(?:,|\bi\b|\boraz\b)\s+w\s+(?:art\.|§|ust\.|pkt|lit\.).*zastępuje\s+się")
 
 
-def where_list(where: str, ctx: Address) -> list[Address]:
-    """'w art. 11 w ust. 2 w pkt 4, w art. 12a w ust. 1 i 2, w art. 26 w ust. 1-3' -> adresy."""
+def where_list(where: str, ctx: Address, titles: Optional[list] = None) -> list[Address]:
+    """'w art. 11 w ust. 2 w pkt 4, w art. 12a w ust. 1 i 2, w art. 26 w ust. 1-3' -> adresy.
+    titles: jeśli podana, dostaje zakresy „tytuł …” miejsc w tytułach jednostek systematyzacyjnych."""
     out: list[Address] = []
     cur = ctx
-    for chunk in re.split(r",\s*(?=w\s+(?:art|§|ust|pkt|lit))|\s+(?:i|oraz)\s+(?=w\s+(?:art|§|ust|pkt|lit))", where):
+    for chunk in re.split(r",\s*(?=w\s+(?:art|§|ust|pkt|lit|dzia|rozdzia|oddzia|tytu))|"
+                          r"\s+(?:i|oraz)\s+(?=w\s+(?:art|§|ust|pkt|lit|dzia|rozdzia|oddzia|tytu))", where):
         chunk = chunk.strip()
         if not chunk:
             continue
@@ -308,7 +314,10 @@ def where_list(where: str, ctx: Address) -> list[Address]:
                 out.append(base)
             continue
         if not am.addr.segs:
-            continue          # „w dziale XIII w tytule rozdziału 2” – miejsce poza drzewem jednostek
+            # „w dziale XIII w tytule rozdziału 1c” – tytuł jednostki systematyzacyjnej
+            if titles is not None and am.scope and am.scope.startswith("tytuł "):
+                titles.append(am.scope)
+            continue
         # kolejne miejsce bez artykułu odnosi się do poprzedniego miejsca („… w lit. c i w pkt 3 w lit. a”)
         base = resolve(cur if am.addr.segs and am.addr.segs[0].type.depth > 0 else ctx, am.addr)
         cur = base
@@ -578,7 +587,14 @@ class AmendmentParser:
                     qs = [quotes[int(x)] for x in re.findall(r"\x00(\d+)\x00", rest)]
                     infl = bool(m.group("infl"))
                     where = m.group("where")
-                    places = where_list(where, ctx) if where else [Address()]
+                    titles: list[str] = []
+                    places = where_list(where, ctx, titles) if where else [Address()]
+                    for sc in titles:
+                        if m.group("del"):
+                            ops.append(Operation(OpKind.DELETE_TEXT, **{**base, "target": Address(), "scope": sc}, old=qs[-1]))
+                        elif len(qs) >= 2:
+                            ops.append(Operation(OpKind.REPLACE_TEXT, **{**base, "target": Address(), "scope": sc},
+                                                 old=qs[-2], new=qs[-1]))
                     for tg in places:
                         if m.group("del"):
                             ops.append(Operation(OpKind.DELETE_TEXT, **{**base, "target": tg}, old=qs[-1],
@@ -587,7 +603,7 @@ class AmendmentParser:
                             ops.append(Operation(OpKind.REPLACE_TEXT, **{**base, "target": tg}, old=qs[-2], new=qs[-1],
                                                  all_forms=infl or not where,
                                                  confidence=0.6 if not where else (0.8 if infl else 1.0)))
-                    if not places or (len(qs) < 2 and not m.group("del")):
+                    if not (places or titles) or (len(qs) < 2 and not m.group("del")):
                         matched = False
                         continue
                 elif name == "zmiana_fragmentu":

@@ -169,8 +169,14 @@ class AddrMatch:
     rest: str
 
 
+RX_REPEAT_TYPE = re.compile(rf"\b(art\.|§|ust\.|pkt|lit\.)\s*({NUM}|{LETTER})(\s*,|\s+i|\s+oraz)\s+w\s+\1\s*(?=\d|[a-z])")
+
+
 def parse_address(s: str) -> AddrMatch:
     """Zjada adres z początku klauzuli. Zwraca adres i resztę tekstu."""
+    # „w ust. 1 i w ust. 3” -> „w ust. 1 i 3” (ten sam typ jednostki)
+    while (n := RX_REPEAT_TYPE.sub(r"\1 \2\3 ", s, count=1)) != s:
+        s = n
     segs: list[Seg] = []
     after: Optional[Address] = None
     multi: list[Address] = []
@@ -269,7 +275,10 @@ PUNCT = {"kropkę": ".", "kropka": ".", "średnik": ";", "średnikiem": ";",
 RX_ART_IN_CONTENT = re.compile(r"(?m)^„?Art\.\s+(\d+[a-ząćęłńóśźż]{0,3})\.")
 
 FORMULAS = [
-    ("nadanie_brzmienia", re.compile(r"^otrzymuj[eą]\s+brzmienie\s*:?$")),
+    ("tytul_rozdzialu", re.compile(
+        r"^(?:w\s+(?:dziale|rozdziale)\s+\S+\s+)?(?:w\s+)?tytu[łl]\w*\s+(?P<kind>rozdziału|oddziału|działu)\s+(?P<num>\S+)\s+"
+        r"otrzymuje\s+brzmienie\s*:?\s*(?:\x00(?P<inlt>\d+)\x00)?$")),
+    ("nadanie_brzmienia", re.compile(r"^otrzymuj[eą]\s+brzmienie\s*:?\s*(?:\x00(?P<inlb>\d+)\x00)?$")),
     ("zastapienie_wszystkie_formy", re.compile(
         rf"^użyte\s+w\s+różnej\s+liczbie\s+i\s+przypadku\s+{WORD}\s+{Q}\s+zastępuje\s+się\s+"
         rf"użyt\w+\s+w\s+odpowiedniej\s+liczbie\s+i\s+przypadku\s+{WORD_INSTR}\s+{Q}$")),
@@ -282,6 +291,8 @@ FORMULAS = [
     ("skreslenie_wyrazow", re.compile(rf"^(?:skreśla\s+się\s+{WORD}\s+{Q}|{WORD}\s+{Q}\s+skreśla\s+się)$")),
     ("dodanie_wyrazow_po", re.compile(
         rf"^po\s+(?:wyrazie|wyrazach|liczbie|znaku)\s+{Q}\s+dodaje\s+się\s+(?:przecinek\s+i\s+)?{WORD}\s+{Q}$")),
+    ("skreslenie_po_wyrazach", re.compile(
+        rf"^po\s+(?:wyrazie|wyrazach|liczbie|znaku)\s+{Q}\s+skreśla\s+się\s+{WORD}\s+{Q}$")),
     ("dodanie_wyrazow_przed", re.compile(
         rf"^przed\s+(?:wyrazem|wyrazami)\s+{Q}\s+dodaje\s+się\s+{WORD}\s+{Q}$")),
     ("dodanie_na_koncu", re.compile(rf"^(?:na\s+końcu\s+)?dodaje\s+się\s+{WORD}\s+{Q}$")),
@@ -299,7 +310,7 @@ FORMULAS = [
         r"(?P<num>.+?)\s+w\s+brzmieniu\s*:?$")),
     ("dodanie_jednostki", re.compile(r"^dodaje\s+się\s+(?P<what>.+?)\s+w\s+brzmieniu\s*:?\s*(?:\x00(?P<inl>\d+)\x00)?$")),
     ("przenumerowanie", re.compile(r"^dotychczasową\s+treść\s+oznacza\s+się\s+jako\s+(?P<what>.+)$")),
-    ("kontekst", re.compile(r"^(?:wprowadza\s+się\s+następujące\s+zmiany)?\s*:?$")),
+    ("kontekst", re.compile(r"^(?:wprowadza\s+się\s+następujące\s+zmiany)?\s*(?:\bw\s*)?:?$")),
 ]
 
 RX_SPLIT = re.compile(r"(?<!lit\.)\s*,?\s+(?:i|oraz)\s+(?=(?:dodaje\s+się|uchyla\s+się|po\s+(?:art\.|§|ust\.|pkt|lit\.)|"
@@ -386,8 +397,15 @@ class AmendmentParser:
                         ctx_out.append(target)
                 elif name == "nadanie_brzmienia":
                     targets = am.multi or [target]
+                    txt = quotes[int(m.group("inlb"))] if m.group("inlb") else content_txt
                     for tg in targets:
-                        ops.append(Operation(OpKind.REPLACE_UNIT, **{**base, "target": tg}, new=content_txt))
+                        ops.append(Operation(OpKind.REPLACE_UNIT, **{**base, "target": tg}, new=txt))
+                elif name == "tytul_rozdzialu":
+                    txt = quotes[int(m.group("inlt"))] if m.group("inlt") else content_txt
+                    label = {"rozdziału": "Rozdział", "oddziału": "Oddział", "działu": "DZIAŁ"}[m.group("kind")]
+                    ops.append(Operation(OpKind.REPLACE_TEXT, **{**base, "target": Address(),
+                                         "scope": f"tytuł {label} {m.group('num')}"}, old="*",
+                                         new=re.sub(r"\s+", " ", txt).strip()))
                 elif name == "zastapienie_wszystkie_formy":
                     ops.append(Operation(OpKind.REPLACE_TEXT, **base, old=q(1), new=q(2), all_forms=True,
                                          confidence=0.6))
@@ -405,6 +423,11 @@ class AmendmentParser:
                     for tg in (am.multi or [target]):
                         for a, b in pairs:
                             ops.append(Operation(OpKind.REPLACE_TEXT, **{**base, "target": tg}, old=a, new=b))
+                elif name == "skreslenie_po_wyrazach":
+                    a_, b_ = q(1), q(2)
+                    sep = "" if b_[:1] in ",;.)" else " "
+                    for tg in (am.multi or [target]):
+                        ops.append(Operation(OpKind.REPLACE_TEXT, **{**base, "target": tg}, old=a_ + sep + b_, new=a_))
                 elif name == "skreslenie_wyrazow":
                     g = [x for x in m.groups() if x is not None][0]
                     ops.append(Operation(OpKind.DELETE_TEXT, **base, old=quotes[int(g)]))
@@ -431,8 +454,8 @@ class AmendmentParser:
                     if what:
                         wm = parse_address(what)
                         if not wm.addr.segs or wm.rest.strip(" ,;."):
-                            matched = False     # np. „uchyla się poz. 10” (załącznik) – nie zgadujemy
-                            break
+                            matched = False     # np. „uchyla się poz. 10” (załącznik) – nie zgadujemy;
+                            continue            # „skreśla się zdanie drugie” – kolejna formuła
                         anchor = target if am.addr.segs else ctx
                         targets = [resolve(anchor, x) for x in wm.multi] or [resolve(anchor, wm.addr)]
                     else:

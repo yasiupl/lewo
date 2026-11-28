@@ -297,3 +297,23 @@ def test_entry_scope_refers_to_amended_act():
                      "które wchodzą w życie z dniem 1 stycznia 2024 r."], "2021-11-23")
     assert r.date_for("Art. 2 pkt 54")[0] == "2022-01-01"
     assert r.date_for("Art. 7 pkt 7")[0] == "2024-01-01"
+
+
+def test_more_formulas():
+    ops, unp = ops_of("1) w art. 5 w ust. 3 skreśla się zdanie drugie,\n"
+                      "2) w art. 5 w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie: „Jeżeli:”,\n"
+                      "3) w art. 63 w ust. 1 i w ust. 3 wyrazy „A” zastępuje się wyrazami „B”;\n"
+                      "4) w art. 61 w:\na) ust. 1 po wyrazach „ust. 1 pkt 1” skreśla się wyrazy „i 2”,\nb) ust. 2 uchyla się;\n"
+                      "5) tytuł rozdziału 5 otrzymuje brzmienie:\n„Nowy tytuł”;\n")
+    assert not unp
+    assert [(o.kind.value, str(o.target), o.scope) for o in ops] == [
+        ("delete_text", "art. 5 ust. 3", "zdanie drugie"),
+        ("replace_unit", "art. 5 ust. 2", "wprowadzenie do wyliczenia"),
+        ("replace_text", "art. 63 ust. 1", None), ("replace_text", "art. 63 ust. 3", None),
+        ("replace_text", "art. 61 ust. 1", None), ("repeal_unit", "art. 61 ust. 2", None),
+        ("replace_text", "(akt)", "tytuł Rozdział 5")]
+    root = parse_act("Rozdział 5\nStary tytuł\nArt. 61. 1. Według ust. 1 pkt 1 i 2 stosuje się.\n2. B.\n")
+    root, res = apply_all(root, ops[4:])
+    assert [r.status for r in res] == ["ok", "ok", "ok"], [r.message for r in res]
+    assert root.children[0].children[0].text == "Według ust. 1 pkt 1 stosuje się."
+    assert root.children[0].heading == ["Rozdział 5 | Nowy tytuł"]

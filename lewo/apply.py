@@ -182,7 +182,25 @@ def _slot(parent: Unit, seg: Seg) -> int:
 
 # ---------------------------------------------------------------- apply
 
+def _retitle(root: Unit, op: Operation) -> Result:
+    """„tytuł rozdziału 5 otrzymuje brzmienie” – nagłówek trzyma pierwszy artykuł rozdziału."""
+    _, label, num = op.scope.split(" ", 2)
+    rx = re.compile(rf"^({label})\s+{re.escape(num)}(?=\s|\||$)", re.I)
+    for u in root.children:
+        for i, h in enumerate(u.heading or []):
+            m = rx.match(h)
+            if m:
+                new = f"{m.group(1)} {num} | {op.new}"
+                if h == new:
+                    return Result(op, "skip", "tytuł już w tym brzmieniu")
+                u.heading[i] = new
+                return Result(op, "ok", f"zmieniono tytuł: {label.lower()} {num}", h, new)
+    return Result(op, "conflict", f"nie znaleziono nagłówka: {label} {num}")
+
+
 def apply_op(root: Unit, op: Operation) -> Result:
+    if op.kind == OpKind.REPLACE_TEXT and op.scope and op.scope.startswith("tytuł "):
+        return _retitle(root, op)
     if not op.target.segs and op.kind != OpKind.INSERT_UNIT:
         return Result(op, "conflict", "operacja wskazuje cały akt – adres nierozpoznany, nie stosuję")
     try:

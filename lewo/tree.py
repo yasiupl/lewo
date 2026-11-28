@@ -80,11 +80,12 @@ RX_GLUED_ART = re.compile(r"(?<=[.)])\s*(?=Art\.\s*\d+[a-z]*(?:\[\d+\])?\.\s)")
 
 
 def _presplit(lines: Iterable[str]) -> list[str]:
-    """Rozdziela artykuły sklejone w źródle: '… (uchylony)Art. 37. (uchylony) Art. 38. 1. …'."""
+    """Rozdziela artykuły sklejone w źródle: '… (uchylony)Art. 37. (uchylony) Art. 38. 1. …' albo
+    '1. … ustawy. Art. 26. 1. Osoby prawne …' (CIT, Dz.U. 2022 poz. 2587). Nie dotyczy cytatów („…)."""
     out = []
     for raw in lines:
         line = raw.strip()
-        if line.startswith("Art.") and RX_GLUED_ART.search(line[4:]):
+        if not line.startswith("„") and RX_GLUED_ART.search(line, 1):
             parts = RX_GLUED_ART.split(line)
             out += [p.strip() for p in parts if p.strip()]
         else:
@@ -244,7 +245,7 @@ def split_glued(root: Unit) -> int:
         while i < len(parent.children):
             u = parent.children[i]
             if u.seg.type in (UnitType.UST, UnitType.PKT) and not u.children and u.text:
-                sep = r"\.\s" if u.seg.type == UnitType.UST else r"\)\s"
+                sep = r"\.(?=\s)" if u.seg.type == UnitType.UST else r"\)(?=\s)"
                 rx = re.compile(r"(?<=[.;:])\s+(\d+[a-z]{0,3})" + sep)
                 pieces, last, cur_num = [], 0, u.seg.num
                 for m in rx.finditer(u.text):
@@ -254,7 +255,7 @@ def split_glued(root: Unit) -> int:
                         continue
                     if (int(b[0]), b[1]) <= (int(a[0]), a[1]) or int(b[0]) > int(a[0]) + 1:
                         continue
-                    nxt = u.text[m.end():m.end() + 1]
+                    nxt = u.text[m.end():].lstrip()[:1]
                     if not (nxt.isupper() or u.seg.type == UnitType.PKT):
                         continue
                     pieces.append((m.start(), m.end(), num))

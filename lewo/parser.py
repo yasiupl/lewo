@@ -333,6 +333,7 @@ class AmendmentParser:
         for root, meta in segs:
             key = f"{meta['title']} ({meta['citation']})"
             ops = act.targets.setdefault(key, [])
+            act.target_refs.setdefault(key, []).append(root.ref)
             ctx = Address()
             head = root.text.strip()
             # „W ustawie … w art. 6 wprowadza się następujące zmiany:” albo pojedyncza zmiana

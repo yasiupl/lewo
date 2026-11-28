@@ -91,6 +91,8 @@ label.sw{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px}
 .vy{background:var(--ok)}.vn{background:var(--red)}.va{background:var(--warn)}
 .vl{font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:2px 12px}
 .banner{border:1px solid var(--red);border-radius:8px;padding:12px 16px;margin:14px 0}
+.banner.warn{border-color:var(--warn);background:var(--hl)}
+details.unp{margin:10px 0}details.unp summary{cursor:pointer;color:var(--mute)}
 .empty{color:var(--mute);padding:30px 0}
 .scroll{overflow-x:auto}
 code{font-family:"IBM Plex Mono",monospace;font-size:.9em;overflow-wrap:anywhere}
@@ -284,7 +286,9 @@ async function viewCommit(sha) {
     const res = v.results || [];
     const opsTable = res.length ? `<div class="scroll"><table class="ops"><thead><tr><th>Przepis zmieniający</th><th>Operacja</th><th>Wynik</th></tr></thead><tbody>${res.map(r => `<tr><td><b>${esc(r.ref)}</b>${r.source_text ? `<br><span class="note">${esc(r.source_text)}</span>` : ''}</td><td><code>${esc(r.kind)}</code> → ${esc(r.target)}</td><td><span class="chip ${esc(r.status)}">${esc(ST[r.status] || r.status)}</span><br><span class="note">${esc(r.message)}</span></td></tr>`).join('')}</tbody></table></div>` : (v.warning ? `<p class="note">${esc(v.warning)}</p>` : '');
     const cp = v.score != null ? `<div class="banner">Punkt kontrolny: zgodność rekonstrukcji z tekstem urzędowym <b>${score(v)}</b> (${v.mismatch} z ${v.units} jednostek różnych). Poniższy diff to dokładnie te różnice.</div>` : '';
-    parts += `<h2><a href="#akt-${meta.slug}-${c.sha.slice(0, 12)}">${esc(data.title)}</a></h2>${cp}${opsTable}
+    const nested = (v.nested || []).length ? `<div class="banner warn"><b>Nowelizacja nowelizacji.</b> Ta ustawa zmienia też ustawę zmieniającą ten akt, której przepisy jeszcze nie weszły w życie: ${v.nested.map(n => `${esc(n.refs.join(', '))} → ${esc(n.target)} (${n.ops} op.)`).join('; ')}. Lewo nie nakłada jeszcze takich zmian, więc brzmienia odroczone mogą tu być nieaktualne do następnego tekstu jednolitego.</div>` : '';
+    const unp = (v.unparsed || []).length ? `<details class="unp"><summary>${v.unparsed.length} ${v.unparsed.length === 1 ? 'przepis nierozpoznany' : 'przepisy nierozpoznane'} przez parser (nie zmieniają tekstu)</summary><table class="ops"><tbody>${v.unparsed.map(u => `<tr><td><b>${esc(u.ref)}</b></td><td>${esc(u.text)}</td></tr>`).join('')}</tbody></table></details>` : '';
+    parts += `<h2><a href="#akt-${meta.slug}-${c.sha.slice(0, 12)}">${esc(data.title)}</a></h2>${cp}${nested}${opsTable}${unp}
       <h3>${keys.length} zmienionych jednostek</h3>${keys.slice(0, 400).map(k => changeBlock(k, before?.map.get(k), after.map.get(k))).join('')}${keys.length > 400 ? `<p class="note">… i ${keys.length - 400} kolejnych.</p>` : ''}`;
   }
   return `<p class="note"><a href="#historia">Historia zmian</a> / ${fmt(c.date)}</p><h1>${esc(c.subject)}</h1>
@@ -326,9 +330,14 @@ function viewPRs() {
   <h2>Niescalone (${open.length})</h2><ul class="log">${open.map(prRow).join('') || '<li class="empty">Brak</li>'}</ul>
   <h2>Scalone (${merged.length})</h2><ul class="log">${merged.map(prRow).join('')}</ul>`;
 }
+function gaps(eli) {
+  const cs = IDX.commits.filter(c => c.stats?.[eli] && (c.stats[eli].unparsed || c.stats[eli].nested || c.stats[eli].conflict));
+  if (!cs.length) return '';
+  return `<details class="unp"><summary>Nowelizacje z lukami: ${cs.length} (konflikty, przepisy nierozpoznane, nowelizacje nowelizacji)</summary><table class="ops"><tbody>${cs.map(c => { const s = c.stats[eli]; return `<tr><td><a href="#zmiana-${c.sha.slice(0, 12)}">${esc(c.subject)}</a></td><td>${fmt(c.date)}</td><td>${[s.conflict ? `${s.conflict} konfl.` : '', s.unparsed ? `${s.unparsed} nierozpozn.` : '', s.nested ? 'nowelizacja nowelizacji' : ''].filter(Boolean).join(', ')}</td></tr>`; }).join('')}</tbody></table></details>`;
+}
 function viewQuality() {
   nav('jakosc');
-  const rows = IDX.acts.map(a => `<h3>${esc(a.title)}</h3>${a.checkpoints.length ? `<div class="scroll"><table class="ops"><thead><tr><th>Tekst jednolity</th><th>Data</th><th>Zgodność</th><th>Jednostki różne</th></tr></thead><tbody>${a.checkpoints.map(c => `<tr><td><a href="#zmiana-${IDX.commits.find(x => x.eli === c.eli)?.sha.slice(0, 12)}">${esc(dzu(c.eli))}</a></td><td>${fmt(c.date)}</td><td><b>${score(c)}</b><div class="meter"><i style="width:${c.score * 100}%"></i></div></td><td style="text-align:right">${c.mismatch} / ${c.units}</td></tr>`).join('')}</tbody></table></div>` : '<p class="note">Brak późniejszych tekstów jednolitych do porównania.</p>'}`).join('');
+  const rows = IDX.acts.map(a => `<h3>${esc(a.title)}</h3>${a.checkpoints.length ? `<div class="scroll"><table class="ops"><thead><tr><th>Tekst jednolity</th><th>Data</th><th>Zgodność</th><th>Jednostki różne</th></tr></thead><tbody>${a.checkpoints.map(c => `<tr><td><a href="#zmiana-${IDX.commits.find(x => x.eli === c.eli)?.sha.slice(0, 12)}">${esc(dzu(c.eli))}</a></td><td>${fmt(c.date)}</td><td><b>${score(c)}</b><div class="meter"><i style="width:${c.score * 100}%"></i></div></td><td style="text-align:right">${c.mismatch} / ${c.units}</td></tr>`).join('')}</tbody></table></div>` : '<p class="note">Brak późniejszych tekstów jednolitych do porównania.</p>'}${gaps(a.eli)}`).join('');
   return `<h1>Jakość rekonstrukcji</h1><p class="lead">Każdy kolejny tekst jednolity to test: porównujemy z nim tekst odtworzony z nowelizacji, jednostka po jednostce, z pominięciem różnic czysto redakcyjnych (aktualizacja odesłań do Dz.U., odstępy, myślniki, indeksy górne gubione w PDF) i bez załączników, których tabele HTML i PDF zapisują w innym układzie. Potem tekst urzędowy staje się nową bazą.</p>${rows}`;
 }
 function viewAbout() {

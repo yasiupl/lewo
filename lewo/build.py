@@ -235,6 +235,31 @@ def ops_for(act, sig: str):
     return out, keys
 
 
+def subject(title: str) -> str:
+    """Przedmiot ustawy bez daty: 'o podatku od towarów i usług'."""
+    t = re.sub(r"\(.*", "", signature(title))
+    m = re.search(r"\br\.\s+(.*)$", t)
+    return (m.group(1) if m else t).strip()
+
+
+def act_findings(act, unparsed, sig: str, subj: str) -> dict:
+    """Dla jednego zmienianego aktu: przepisy nierozpoznane przez parser oraz zmiany ustaw zmieniających
+    ten akt, które jeszcze nie weszły w życie (nowelizacja nowelizacji) – tych build nie nakłada."""
+    refs = [r for k, rs in act.target_refs.items() if sig in norm_title(k) for r in rs]
+    own = [u.__dict__ for u in unparsed if any(u.ref == r or u.ref.startswith(r + " ") for r in refs)]
+    nested = []
+    for k, ops in act.targets.items():
+        t = norm_title(k)
+        if sig not in t and "o zmianie ustaw" in t and subj and subj in t:
+            nested.append({"target": k, "refs": act.target_refs.get(k, []), "ops": len(ops)})
+    out = {}
+    if own:
+        out["unparsed"] = own[:30]
+    if nested:
+        out["nested"] = nested
+    return out
+
+
 def unit_errors(ours: Unit, official: Unit) -> tuple[int, int, list]:
     a = Version("x", None, ours, "reconstructed")
     b = Version("x", None, official, "consolidated")
@@ -263,10 +288,12 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
     all_events: list[Event] = []
     metas = {}
     states_sig = {}
+    subjects = {}
     for a in acts:
         meta, evs = collect_events(a, start, until)
         metas[a] = meta
         states_sig[a] = signature(meta["title"])
+        subjects[a] = subject(meta["title"])
         all_events += evs
     # scalanie: jedna nowelizacja = jedno zdarzenie dla wielu aktów
     merged: dict[tuple, Event] = {}
@@ -408,6 +435,8 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                 st = states[a]
                 res_summary = {"ok": 0, "fuzzy": 0, "conflict": 0, "skip": 0}
                 ops = ev.ops_by_act.get(a, [])
+                first_part = getattr(ev, "part", (False, 1, 1))[1] == 1
+                found = act_findings(act_obj, unparsed, states_sig[a], subjects[a]) if act_obj and first_part else {}
                 if ops:
                     st.root, results = apply_all(st.root, ops)
                     for r in results:
@@ -417,15 +446,17 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                                                     "target": str(r.op.target), "status": r.status,
                                                     "message": r.message, "effective": r.op.effective_from,
                                                     "source_text": (r.op.source_text or "")[:400]}
-                                                   for r in results]}
+                                                   for r in results], **found}
                 else:
-                    note["acts"][a] = {"source": kind, "ops": 0,
-                                       "unparsed": [u.__dict__ for u in unparsed][:20],
+                    note["acts"][a] = {"source": kind, "ops": 0, "unparsed": [u.__dict__ for u in unparsed][:20],
+                                       **{k: v for k, v in found.items() if k != "unparsed"},
                                        "warning": "nie znaleziono przepisów zmieniających ten akt"}
                 applied_log[a].append((ev.eli, ev.announced))
                 applied_ops[a].setdefault(ev.eli, []).append(ops)
                 report["acts"][a]["amendments"].append({"eli": ev.eli, "date": ev.date, "ops": len(ops),
-                                                        **res_summary, "source": kind})
+                                                        **res_summary, "source": kind,
+                                                        "unparsed": len(found.get("unparsed", [])),
+                                                        "nested": len(found.get("nested", []))})
                 _write(repo, st)
                 log(f"  {ev.date} {ev.eli} -> {a}: {len(ops)} op. {res_summary}")
             part = getattr(ev, "part", (False, 1, 1))

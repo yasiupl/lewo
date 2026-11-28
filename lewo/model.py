@@ -166,6 +166,7 @@ class AmendingAct:
     title: str
     targets: dict[str, list[Operation]] = field(default_factory=dict)  # klucz: cytat Dz.U.
     entry_into_force: Optional[str] = None
+    target_refs: dict[str, list[str]] = field(default_factory=dict)    # klucz -> ["Art. 1", …]
 
 
 # ---------------------------------------------------------------- PR / proces

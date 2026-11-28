@@ -178,7 +178,8 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                              "eli": c["eli"], "pr": c.get("pr"), "tags": c["tags"], "delta": d,
                              "results": res.get("results"), "score": res.get("score"),
                              "mismatch": res.get("mismatch_units"), "units": res.get("units"),
-                             "warning": res.get("warning")})
+                             "warning": res.get("warning"), "unparsed": res.get("unparsed"),
+                             "nested": res.get("nested")})
             prev = flat
         slug = a.replace("/", "-")
         data = {"eli": a, "title": title, "base": base, "versions": versions, "history": history}
@@ -231,7 +232,8 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         "today": today, "start": str(cfg.get("start")), "acts": acts_index,
         "commits": [{"sha": c["sha"], "date": c["date"], "subject": c["subject"], "kind": c["kind"], "eli": c["eli"],
                      "acts": c["acts"], "pr": c.get("pr"), "tags": c["tags"],
-                     "stats": {a: {k: v.get(k) for k in ("ops", "ok", "fuzzy", "conflict", "skip", "score")}
+                     "stats": {a: {**{k: v.get(k) for k in ("ops", "ok", "fuzzy", "conflict", "skip", "score")},
+                                   "unparsed": len(v.get("unparsed") or []), "nested": len(v.get("nested") or [])}
                                for a, v in (c["note"].get("acts") or {}).items()}} for c in commits],
         "prs": sorted(pr_index, key=lambda p: p["date"] or "", reverse=True),
     }

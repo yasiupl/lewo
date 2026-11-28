@@ -19,6 +19,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 180
+    env:
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      VERCEL_ORG_ID: team_uqvC2kBJ7KxmjSFQU0A0WEOZ
+      VERCEL_PROJECT_ID: prj_8LCLlljcrd7woX9aEbI9uOBnfXYr
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
@@ -34,6 +38,8 @@ jobs:
       - name: Testy
         run: python -m pytest -q tests
       - name: Build historii i strony
+        env:
+          LEWO_TTL_HOURS: "20"      # metadane aktów i przebiegi procesów odświeżane raz na dobę
         run: |
           set +e
           python -u -m lewo all --config config/akty.yaml --repo build/prawo --www build/www 2>&1 | tee build.log
@@ -73,3 +79,6 @@ jobs:
           git init -q -b www && git add -A
           git -c user.name=lewo-bot -c user.email=bot@lewo.invalid commit -q -m "Strona: build ${{ github.run_number }}"
           git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" www:www
+      - name: Wdróż stronę na produkcję Vercel (tylko z sekretem VERCEL_TOKEN)
+        if: ${{ env.VERCEL_TOKEN != '' }}
+        run: npx --yes vercel@latest deploy build/www --prod --yes --token "$VERCEL_TOKEN"

@@ -22,9 +22,9 @@ import yaml
 from . import eli, latex
 from . import graph as G
 from . import render as R
-from .build import TZ
+from .build import TZ, subject
 from .model import Unit
-from .pr import build_pr_branch, merged_pr
+from .pr import discover_projects, build_pr_branch, merged_pr
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
@@ -241,7 +241,8 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     for c in commits:
         c["tags"] = sorted(set(tags.get(c["sha"], [])))
         c["stats"] = {a: {**{k: v.get(k) for k in ("ops", "ok", "fuzzy", "conflict", "skip", "score")},
-                          "unparsed": len(v.get("unparsed") or []), "nested": len(v.get("nested") or [])}
+                          "unparsed": len(v.get("unparsed") or []),
+                          "nested": len([n for n in (v.get("nested") or []) if not n.get("applied")])}
                       for a, v in (c["note"].get("acts") or {}).items()}
 
     # ---- PR scalone (proces z ELI 'prints')
@@ -267,7 +268,18 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
             pr_data[c["pr"]].setdefault("merge_commits", []).append({"sha": c["sha"], "date": c["date"], "subject": c["subject"]})
 
     # ---- PR-y otwarte / zamknięte (gałęzie druk/*)
-    for pcfg in cfg.get("projekty", []) if branch_prs else []:
+    eli.TRACKED.update(x["eli"] for x in cfg["akty"])
+    projects = list(cfg.get("projekty", []))
+    if branch_prs and cfg.get("projekty_auto", True):
+        try:
+            subjects = [subject(eli.act(x["eli"])["title"]) for x in cfg["akty"]]
+            known = {str(x["druk"]) for x in projects}
+            extra = [x for x in discover_projects(subjects, today, int(cfg.get("projekty_aktywne_dni", 150))) if x["druk"] not in known]
+            projects += extra
+            log(f"  projekty: {len(projects)} (w tym {len(extra)} wykrytych automatycznie)")
+        except Exception as e:  # noqa: BLE001
+            log(f"  ! wykrywanie projektów: {e}")
+    for pcfg in projects if branch_prs else []:
         term, num = int(pcfg["kadencja"]), str(pcfg["druk"])
         try:
             view = build_pr_branch(repo, term, num, [x["eli"] for x in cfg["akty"]], log=log)
@@ -349,7 +361,8 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                  "eli": c["eli"], "pr": c.get("pr"), "tags": c["tags"], "delta": d,
                  "results": res.get("results"), "score": res.get("score"),
                  "mismatch": res.get("mismatch_units"), "units": res.get("units"),
-                 "warning": res.get("warning"), "unparsed": res.get("unparsed"), "nested": res.get("nested")}
+                 "warning": res.get("warning"), "unparsed": res.get("unparsed"), "nested": res.get("nested"),
+                 "patched_by": res.get("patched_by")}
             versions.append(v)
             pending.append((v, dict(prev) if prev else None, [k for k, _ in prev] if prev else [], dict(flat), [k for k, _ in flat]))
             if c["date"] <= today:
@@ -424,7 +437,12 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     write("pr.html", R.page_prs(site, pr_index))
     write("historia.html", R.page_history(site, commits, acts_map))
     write("ustawy.html", R.page_acts(site, acts_index))
-    write("jakosc.html", R.page_quality(site, acts_index, commits))
+    write("jakosc/index.html", R.page_quality(site, acts_index, commits))   # obok katalogu jakosc/
+    try:
+        from .rules import usage
+        write("jakosc/reguly.html", R.page_rules(site, usage(repo)))
+    except Exception as e:  # noqa: BLE001
+        log(f"  ! reguły parsera: {e}")
     write("404.html", R.page_404(site))
     # ---- strona główna: graf ustawy z najnowszym niescalonym procesem
     hero_eli = next((a for a, (g, info) in graphs.items() if any(x["state"] != "merged" for x in info)), cfg_acts[0])

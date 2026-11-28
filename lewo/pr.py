@@ -246,3 +246,26 @@ def merged_pr(amend_eli: str) -> Optional[dict]:
     v["state"] = "merged"
     v["merged_as"] = amend_eli
     return v
+
+
+def discover_projects(subjects: list[str], today: str, active_days: int = 150, term: Optional[int] = None) -> list[dict]:
+    """Projekty ustaw kadencji, które zmieniają śledzone akty i nie są jeszcze ogłoszone w Dz.U.:
+    zawetowane lub czekające na podpis albo ogłoszenie (passed, bez ELI) oraz te w toku, z aktywnością
+    w ostatnich `active_days` dniach. Ogłoszone ustawy trafiają do historii jako scalone procesy."""
+    term = term or eli.TERM
+    found: dict[str, dict] = {}
+    t0 = dt.date.fromisoformat(today)
+    for subj in subjects:
+        key = re.sub(r"\s+", " ", subj).strip(" -–.").strip()
+        if not key:
+            continue
+        for p in eli.processes(term, key):
+            title = re.sub(r"\s+", " ", (p.get("title") or "").replace("\xa0", " "))
+            if p.get("ELI") or p.get("documentType") != "projekt ustawy" or key.lower() not in title.lower():
+                continue
+            if not p.get("passed"):
+                last = (p.get("changeDate") or p.get("documentDate") or "1900-01-01")[:10]
+                if (t0 - dt.date.fromisoformat(last)).days > active_days:
+                    continue
+            found[str(p["number"])] = {"kadencja": term, "druk": str(p["number"]), "auto": True, "title": title}
+    return sorted(found.values(), key=lambda x: int(re.sub(r"\D", "", x["druk"]) or 0))

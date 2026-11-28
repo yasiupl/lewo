@@ -349,7 +349,8 @@ def pdf_to_lines(pdf: bytes, min_size: float = 9.5) -> list[str]:
     import pdfplumber
 
     raw: list[tuple[float, str]] = []
-    rx_zal = re.compile(r"^Załącznik\s+nr\s+(\d+[a-z]*)$")
+    # „Załącznik nr 3” albo jedyny załącznik: „Załącznik do ustawy z dnia …” (nie: „… do obwieszczenia”)
+    rx_zal = re.compile(r"^Załącznik\s+(?:nr\s+(\d+[a-z]*)$|do\s+ustawy\s+z\s+dnia\b)")
     with pdfplumber.open(io.BytesIO(pdf)) as doc:
         for page in doc.pages:
             p = page.filter(lambda o: o.get("object_type") != "char" or o.get("size", 10) >= min_size)
@@ -360,7 +361,7 @@ def pdf_to_lines(pdf: bytes, min_size: float = 9.5) -> list[str]:
                 for ln in page.extract_text_lines(layout=False, strip=True):
                     m = rx_zal.match(NBSP.sub(" ", ln["text"]).strip())
                     if m:
-                        lines.append((ln["top"], 0.0, f"@zal {m.group(1)} |"))
+                        lines.append((ln["top"], 0.0, f"@zal {m.group(1) or '1'} |"))
             for top, x0, t in sorted(lines, key=lambda z: (round(z[0], 1), z[1])):
                 if not t or RX_PAGE_HEAD.match(t):
                     continue

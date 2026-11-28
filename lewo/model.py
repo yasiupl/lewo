@@ -30,10 +30,11 @@ class UnitType(str, Enum):
     TIR = "tir"        # tiret
     TIR2 = "tir2"      # podwójne tiret
     ZAL = "zal"        # załącznik do ustawy (poziom artykułu)
+    IN = "in"          # granica adresu zagnieżdżonego: dalej jednostki treści punktu ustawy zmieniającej (§ 91 ZTP)
 
     @property
     def depth(self) -> int:
-        if self is UnitType.ZAL:
+        if self in (UnitType.ZAL, UnitType.IN):
             return 0
         return list(UnitType).index(self)
 
@@ -41,7 +42,7 @@ class UnitType(str, Enum):
 UNIT_LABEL = {
     UnitType.ART: "art.", UnitType.PAR: "§", UnitType.UST: "ust.",
     UnitType.PKT: "pkt", UnitType.LIT: "lit.", UnitType.TIR: "tiret",
-    UnitType.TIR2: "podwójne tiret", UnitType.ZAL: "załącznik nr",
+    UnitType.TIR2: "podwójne tiret", UnitType.ZAL: "załącznik nr", UnitType.IN: "→",
 }
 
 
@@ -149,6 +150,7 @@ class Operation:
     source_text: str = ""              # dosłowna formuła (do audytu)
     confidence: float = 1.0            # 1.0 reguła; <1.0 LLM
     parser: str = "rules"              # rules | llm
+    rule: str = ""                     # nazwa reguły parsera, która wytworzyła operację (docs/reguly.md)
     effective_from: Optional[str] = None
 
     def to_json(self) -> dict:
@@ -167,6 +169,7 @@ class AmendingAct:
     targets: dict[str, list[Operation]] = field(default_factory=dict)  # klucz: cytat Dz.U.
     entry_into_force: Optional[str] = None
     target_refs: dict[str, list[str]] = field(default_factory=dict)    # klucz -> ["Art. 1", …]
+    patched_by: list[dict] = field(default_factory=list)  # ustawy, które zmieniły tę ustawę przed jej wejściem w życie
 
 
 # ---------------------------------------------------------------- PR / proces

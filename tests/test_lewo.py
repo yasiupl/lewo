@@ -361,3 +361,86 @@ def test_print_footnote_and_page_numbers_removed():
          "z 2026 r. poz. 779, 846, 912, 1123, 1287 i 1371. 4 ostatni dzień roboczy")
     assert RX_PRINT_NOTE.sub("", s) == "ogłaszanego przez Narodowy Bank Polski na ostatni dzień roboczy"
     assert RX_PAGE_NO.match("– 2 –") and not RX_PAGE_NO.match("2) za miesiące")
+
+
+# ---------------------------------------------------------------- reguły ogólne (§ 87 ust. 3, § 88, § 91 ZTP)
+
+def _ops(body):
+    from lewo.parser import AmendmentParser
+    text = ("Art. 1. W ustawie z dnia 1 stycznia 2000 r. o testach (Dz. U. z 2024 r. poz. 1) wprowadza się "
+            "następujące zmiany:\n" + body + "\nArt. 2. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.\n")
+    p = AmendmentParser()
+    act = p.parse(text, "t")
+    return [o for ops in act.targets.values() for o in ops], p.unparsed
+
+
+def test_fragment_rule_variants():
+    ops, unp = _ops("1) w art. 4 po wyrazach „X” dodaje się przecinek;\n"
+                    "2) w art. 5 w pkt 3 na końcu dodaje się przecinek i wyraz „lub” oraz dodaje się pkt 4 w brzmieniu:\n„4) czwarty”;\n"
+                    "3) w art. 7 w ust. 1 średniki zastępuje się przecinkami, w pkt 2 skreśla się kropkę;\n"
+                    "4) w art. 13 wyrazy „X” zastępuje się wyrazami: „Y”;\n"
+                    "5) w art. 12 po wyrazach „P” skreśla się wyrazy „Q”;")
+    assert not unp
+    got = [(o.rule, o.kind.value, str(o.target), o.old, o.new) for o in ops]
+    assert ("zmiana_fragmentu", "insert_text", "art. 4", "X", ",") in got
+    assert ("zmiana_fragmentu", "insert_text", "art. 5 pkt 3", None, ", lub") in got
+    assert ("zmiana_fragmentu", "replace_punct", "art. 7 ust. 1 pkt 2", ".", "") in got
+    assert ("zmiana_fragmentu", "replace_text", "art. 13", "X", "Y") in got
+    assert ("zmiana_fragmentu", "replace_text", "art. 12", "P Q", "P") in got
+
+
+def test_many_places_delete_and_title_scope():
+    ops, unp = _ops("1) skreśla się użyte w art. 9 w ust. 1 i 2 oraz w art. 10 wyrazy „stare”;\n"
+                    "2) tytuł rozdziału 3 otrzymuje brzmienie: „Nowy tytuł”;\n"
+                    "3) w art. 8 ust. 1 skreśla się zdanie pierwsze i drugie;")
+    assert not unp
+    dels = [str(o.target) for o in ops if o.rule == "zmiana_wielu_miejsc"]
+    assert dels == ["art. 9 ust. 1", "art. 9 ust. 2", "art. 10"]
+    assert any(o.scope == "tytuł Rozdział 3" and o.new == "Nowy tytuł" for o in ops)
+    assert [o.scope for o in ops if o.rule == "zmiana_zdania"] == ["zdanie drugie", "zdanie pierwsze"]
+
+
+def test_append_at_end():
+    from lewo.apply import append_at_end
+    assert append_at_end("podatku.", ", z zastrzeżeniem ust. 2") == "podatku, z zastrzeżeniem ust. 2."
+    assert append_at_end("ust. 1", ", lub") == "ust. 1, lub"
+    assert append_at_end("ust. 1,", "lub") == "ust. 1, lub"
+
+
+def test_nested_amendment_patch():
+    """§ 91 ZTP: ustawa B zmienia punkt ustawy A, zanim A weszła w życie."""
+    from lewo import nested
+    from lewo.parser import AmendmentParser
+    a_lines = ["Art. 1. W ustawie z dnia 1 stycznia 2000 r. o testach (Dz. U. z 2024 r. poz. 1) wprowadza się następujące zmiany:",
+               "1) po art. 5 dodaje się art. 5a w brzmieniu:",
+               "„Art. 5a. 1. Stary tekst.",
+               "2. Drugi ustęp.”;",
+               "2) w art. 6 wyrazy „a” zastępuje się wyrazami „b”.",
+               "Art. 2. Ustawa wchodzi w życie z dniem 1 lipca 2024 r."]
+    b_text = ("Art. 1. W ustawie z dnia 2 lutego 2023 r. o zmianie ustawy o testach (Dz. U. poz. 77) wprowadza się następujące zmiany:\n"
+              "1) w art. 1:\n"
+              "a) w pkt 1, w art. 5a ust. 1 otrzymuje brzmienie:\n„1. Nowy tekst.”,\n"
+              "b) uchyla się pkt 2;\n"
+              "2) w art. 2 wyrazy „1 lipca 2024 r.” zastępuje się wyrazami „1 lutego 2026 r.”.\n"
+              "Art. 2. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia.\n")
+    act = AmendmentParser().parse(b_text, "t")
+    ops = [o for k, os_ in act.targets.items() if nested._targets_act(k, "DU/2023/77", "2024") for o in os_]
+    assert len(ops) == 3
+    out, done, failed = nested.apply_ops(a_lines, ops)
+    assert done == 3 and not failed
+    text = "\n".join(out)
+    assert "1. Nowy tekst." in text and "Drugi ustęp" in text and "Stary" not in text
+    assert "w art. 6" not in text and "1 lutego 2026 r." in text
+
+
+def test_repeal_chapter_within_division():
+    from lewo.apply import apply_all
+    from lewo.tree import parse_act, render
+    ops, unp = _ops("1) w dziale II uchyla się rozdział 3a;")
+    assert not unp and ops[0].scope == "DZIAŁ II/Rozdział 3a"
+    root = parse_act("DZIAŁ I | A\nRozdział 3a | X\nArt. 1. Jeden.\nDZIAŁ II | B\nRozdział 3a | Y\nArt. 2. Dwa.\n"
+                     "Rozdział 4 | Z\nArt. 3. Trzy.")
+    out, res = apply_all(root, ops)
+    assert res[0].status == "ok"
+    txt = render(out)
+    assert "Art. 1. Jeden." in txt and "Art. 2. (uchylony)" in txt and "Art. 3. Trzy." in txt

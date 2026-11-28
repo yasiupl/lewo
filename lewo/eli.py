@@ -9,13 +9,32 @@ from __future__ import annotations
 import json
 import os
 import pathlib
+import re
 import time
+import urllib.parse
 import urllib.error
 import urllib.request
 
 API = "https://api.sejm.gov.pl"
 CACHE = pathlib.Path(os.environ.get("LEWO_CACHE", pathlib.Path(__file__).resolve().parents[1] / "data" / "cache"))
 UA = "lewo/0.2 (+https://github.com/yasiupl/lewo)"
+
+
+# Teksty aktów i druków się nie zmieniają, więc cache jest trwały. Zmieniają się metadane aktów (lista aktów
+# zmieniających, teksty jednolite) i przebiegi procesów; w CI odświeżamy je co LEWO_TTL_HOURS godzin.
+TTL = float(os.environ.get("LEWO_TTL_HOURS", "0")) * 3600
+TERM = int(os.environ.get("LEWO_TERM", "10"))
+TRACKED: set[str] = set()          # akty śledzone (rejestruje build)
+RX_META = re.compile(r"^/eli/acts/(?P<eli>(?:DU|MP)/(?P<y>\d{4})/\d+)$")
+RX_PROC = re.compile(r"^/sejm/term(?P<t>\d+)/processes(?:/[\w-]+|\?.*)?$")
+
+
+def volatile(api_path: str) -> bool:
+    m = RX_META.match(api_path)
+    if m:
+        return m.group("eli") in TRACKED or int(m.group("y")) >= time.gmtime().tm_year - 3
+    m = RX_PROC.match(api_path)
+    return bool(m) and int(m.group("t")) >= TERM
 
 
 def _path(api_path: str) -> pathlib.Path:
@@ -25,7 +44,8 @@ def _path(api_path: str) -> pathlib.Path:
 
 def get(api_path: str, binary: bool = False, force: bool = False, retries: int = 7):
     p = _path(api_path)
-    if p.exists() and not force:
+    stale = TTL > 0 and p.exists() and volatile(api_path) and time.time() - p.stat().st_mtime > TTL
+    if p.exists() and not force and not stale:
         data = p.read_bytes()
     else:
         last = None
@@ -86,3 +106,9 @@ def process_attachment(term: int, number: str, name: str) -> bytes:
 
 def print_attachment(term: int, number: str, name: str) -> bytes:
     return get(f"/sejm/term{term}/prints/{number}/{name}", binary=True)
+
+
+def processes(term: int, title: str, limit: int = 500) -> list:
+    """Procesy legislacyjne kadencji, których tytuł zawiera `title` (lista z API Sejmu)."""
+    q = urllib.parse.urlencode({"title": title, "limit": limit})
+    return get(f"/sejm/term{term}/processes?{q}")

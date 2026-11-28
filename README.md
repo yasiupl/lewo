@@ -47,9 +47,13 @@ api.sejm.gov.pl (ELI) ──► textify (HTML z ELI / PDF Dz.U.) ──► wspó
 * `lewo/textify.py` – HTML (cytaty `cite-box`, tirety `ul.enum`, części wspólne, indeks górny `[1]`,
   brzmienia odroczone z odnośników) i PDF (filtr przypisów po rozmiarze czcionki, części wspólne po wcięciu),
 * `lewo/tree.py` – drzewo jednostek (art., §, ust., pkt, lit., tiret), rozdzielanie jednostek sklejonych w źródle,
-* `lewo/parser.py` – formuły „Zasad techniki prawodawczej” (Dz. U. z 2026 r. poz. 300): nadanie brzmienia,
-  zastąpienie/skreślenie/dodanie wyrazów (także „w różnym przypadku”, w wielu miejscach), dodanie
-  i uchylenie jednostek, zdania, wprowadzenie do wyliczenia, część wspólna, interpunkcja, oznaczenie treści,
+* `lewo/parser.py` – reguły z „Zasad techniki prawodawczej” (Dz. U. z 2026 r. poz. 300), jedna na każdy zwrot
+  z Działu II: nadanie brzmienia, zmiana fragmentu (§ 87 ust. 3), to samo określenie w wielu miejscach (§ 88),
+  dodanie i uchylenie jednostek, zdania; zakresy: zdanie, wprowadzenie do wyliczenia, część wspólna, tytuł
+  rozdziału. Opis: [docs/reguly.md](docs/reguly.md), zastosowania: `python -m lewo reguly` i strona `/jakosc/reguly`,
+* `lewo/nested.py` – nowelizacja nowelizacji (§ 91 ZTP): zmiany ustawy zmieniającej nanoszone na jej tekst
+  przed parsowaniem (termin wejścia w życie, uchylone i zmienione punkty, zmieniony tekst wprowadzany do ustawy),
+* `lewo/refs.py` – akty zmieniane razem ze śledzonymi (`python -m lewo odwolania`): kandydaci do `config/akty.yaml`,
 * `lewo/apply.py` – nakładanie operacji z raportem `ok / fuzzy / conflict / skip` (zmiana już w tekście),
 * `lewo/entry.py` – częściowe daty wejścia w życie („z wyjątkiem art. 1 pkt 39 lit. b, który wchodzi…”),
 * `lewo/latex.py` – zapis źródłowy (makra `\art`, `\ust`, `\pkt`, `\lit`, `\tir`, `\cw`, `\tabela`; klasa `lewo.cls`),
@@ -79,8 +83,18 @@ w `config/zdarzenia.yaml` – zawsze ze źródłem.
 buduje historię i stronę, wypycha `prawo`, `druk/*`, tagi, notatki i `www`, a w podsumowaniu joba
 zapisuje zgodność z tekstami jednolitymi i `range-diff` względem poprzedniego builda.
 
-Vercel: nowy projekt z tego repozytorium, gałąź produkcyjna `www`, bez komendy builda,
-katalog wyjściowy `.`. `vercel.json` w `main` wyłącza wdrożenia pozostałych gałęzi.
+Nowe dane w codziennym buildzie:
+
+* Teksty aktów i druków się nie zmieniają, więc cache API (`data/cache`) jest trwały. Metadane aktów
+  (lista aktów zmieniających, teksty jednolite) i przebiegi procesów zmieniają się; build w CI
+  pobiera je ponownie, gdy są starsze niż `LEWO_TTL_HOURS` godzin.
+* Projekty ustaw: oprócz listy `projekty` w `config/akty.yaml` build wyszukuje w API Sejmu projekty
+  bieżącej kadencji, które zmieniają śledzone akty i nie są jeszcze ogłoszone (`projekty_auto`,
+  `projekty_aktywne_dni`).
+
+Vercel: projekt z tego repozytorium, gałąź produkcyjna `www`, bez komendy builda, katalog wyjściowy `.`.
+`vercel.json` w `main` wyłącza wdrożenia pozostałych gałęzi. Gdy repozytorium ma sekret `VERCEL_TOKEN`,
+ostatni krok workflow wdraża `build/www` na produkcję przez Vercel CLI, niezależnie od gałęzi produkcyjnej.
 
 ## Stan i ograniczenia
 
@@ -93,11 +107,10 @@ katalog wyjściowy `.`. `vercel.json` w `main` wyłącza wdrożenia pozostałych
   inny układ, więc metryka zgodności je pomija; zmiany załączników („załącznik nr 3 otrzymuje brzmienie
   określone w załączniku do niniejszej ustawy”) nie są jeszcze nakładane.
 * Data wejścia w życie „określona w komunikacie” nie jest znana z tekstu – używana jest data z ELI.
-* Nowelizacja nowelizacji (np. Dz.U. 2025 poz. 1203 art. 2 zmienia ustawę o KSeF z 2023 r., zanim ta
-  weszła w życie) jest wykrywana i oznaczana na stronie zmiany, ale nie jest nakładana. Brzmienia
-  odroczone mogą być wtedy nieaktualne do następnego tekstu jednolitego.
+* Nowelizacja nowelizacji jest nakładana na tekst ustawy zmieniającej. Zmiana, której adresu w tekście
+  ustawy zmieniającej nie da się znaleźć, jest pomijana i wymieniona na stronie zmiany.
 * Rozdziały nie są jednostkami drzewa: nagłówek trafia do pierwszego artykułu rozdziału. Dodanie
-  rozdziału jest obsługiwane, zmiana tytułu rozdziału jeszcze nie.
+  rozdziału, zmiana jego tytułu i uchylenie rozdziału są obsługiwane.
 * Nie są jeszcze uwzględniane wyroki TK, sprostowania i wzory w tabelach.
 * Formuły nierozpoznane przez reguły trafiają do raportu (`unparsed`), nie do tekstu; interfejs
   `lewo/llm_fallback.py` (schemat JSON + bramki walidacji) jest przygotowany, ale nie podłączony.

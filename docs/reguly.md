@@ -107,11 +107,28 @@ Moduł `entry.py` czyta artykuł o wejściu w życie (`Ustawa wchodzi w życie �
 wchodzi w życie z dniem …`). Każda operacja dostaje datę wejścia w życie swojego przepisu. Ustawa
 z kilkoma terminami daje kilka commitów („część 1/3”, „część 2/3”…).
 
+Wyjątek może być zawężony: `art. 1 pkt 13 w zakresie art. 106h ust. 2 i 4`. Wtedy obejmuje tylko te
+operacje przepisu, które dotyczą wskazanych jednostek ustawy zmienianej. Odesłania po „w zakresie” do
+artykułów, których nie ma w ustawie zmieniającej, należą do zawężenia (`w zakresie art. 20zu § 4, art. 20zw § 2`).
+
 ## Tekst jednolity (Dział III ZTP)
 
 Tekst jednolity to punkt kontrolny. Lewo porównuje z nim tekst odtworzony, jednostka po jednostce, i potem
-przyjmuje tekst urzędowy jako nową bazę. Tekst jednolity zawiera też zmiany, które wejdą w życie później
-(§ 106a). Takie brzmienia Lewo zapisuje jako zmiany odroczone (reguła `brzmienie_odroczone`).
+przyjmuje tekst urzędowy jako nową bazę.
+
+Tekst jednolity zawiera też zmiany, które wejdą w życie po dniu obwieszczenia (§ 106a). W dniu obwieszczenia
+obowiązuje jeszcze brzmienie dotychczasowe, dlatego przed porównaniem i przed przyjęciem nowej bazy Lewo:
+
+| Przypadek | Rozpoznanie | Działanie |
+|---|---|---|
+| jednostka w dwóch brzmieniach (obecnym i przyszłym) | dwie jednostki o tym samym oznaczeniu; w HTML odnośnik „wejdzie w życie z dniem …” | zostaje brzmienie obecne; przyszłe – zmiana odroczona |
+| jednostka dodana z późniejszą datą | odnośnik „Dodany przez …” z datą po dniu obwieszczenia (także przez „o której mowa w odnośniku N”) | jednostka nie wchodzi do bazy; dodaje ją ustawa zmieniająca |
+| jednostka tylko w brzmieniu przyszłym | odnośnik z datą po dniu obwieszczenia, bez brzmienia obecnego | jednostka z rekonstrukcji |
+| zmiana bez odnośnika (PDF) | w kolejce jest ustawa ogłoszona przed obwieszczeniem, która zmienia tę jednostkę później | jednostka z rekonstrukcji albo bez jednostki dodanej |
+
+Zmiany odroczone z tekstu jednolitego (reguła `brzmienie_odroczone`) mają datę z odnośnika. Ta data bywa
+nieaktualna, gdy późniejsza ustawa przesunęła termin. Dlatego gdy w kolejce jest ustawa zmieniająca tę samą
+jednostkę, zmiana odroczona dostaje datę tej ustawy.
 
 ## Reguły ekstrakcji tekstu
 
@@ -120,6 +137,8 @@ Te reguły nie należą do ZTP. Usuwają różnice między HTML, PDF i drukami s
 | Reguła | Moduł | Zakres |
 |---|---|---|
 | nagłówek załącznika (`Załącznik nr N`, `Załącznik do ustawy z dnia …`) → `@zal` | `textify.py` | PDF Dziennika Ustaw |
+| koniec obwieszczenia: podpis „Marszałek Sejmu: …” | `build.py` | PDF tekstu jednolitego |
+| znak minus (U+2212) jako myślnik | `parser.py` | PDF ustaw zmieniających |
 | część wspólna rozpoznana po wcięciu | `textify.py` | PDF Dziennika Ustaw |
 | przypis o zmianach tekstu jednolitego i numer strony w druku | `pr.py` | druki sejmowe |
 | artykuł sklejony z poprzednim ustępem (`… ustawy. Art. 26. 1. …`) | `tree.py` | PDF Dziennika Ustaw |

@@ -16,11 +16,16 @@ from .parser import FORMULAS, RULE_DOCS
 FAMILIES = ["adres", "brzmienie", "fragment", "wiele miejsc", "dodanie", "uchylenie"]
 
 
-def _notes(repo: pathlib.Path) -> list[dict]:
+def _notes(repo: pathlib.Path, branch: str = "prawo") -> list[dict]:
+    """Notatki commitów gałęzi `branch` (bez wersji roboczych projektów z gałęzi druk/*)."""
     out = subprocess.run(["git", "-C", str(repo), "notes", "--ref=lewo", "list"], capture_output=True, text=True)
+    on_branch = set(subprocess.run(["git", "-C", str(repo), "rev-list", branch], capture_output=True,
+                                   text=True).stdout.split())
     notes = []
     for line in out.stdout.splitlines():
-        blob, _sha = line.split()
+        blob, sha = line.split()
+        if on_branch and sha not in on_branch:
+            continue
         raw = subprocess.run(["git", "-C", str(repo), "cat-file", "-p", blob], capture_output=True, text=True).stdout
         try:
             notes.append(json.loads(raw))
@@ -37,7 +42,10 @@ def usage(repo: pathlib.Path, report: dict | None = None) -> dict:
     kinds: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
     example: dict[str, dict] = {}
     for n in _notes(repo):
-        for a, d in (n.get("acts") or {}).items():
+        n_acts = n.get("acts")
+        if not isinstance(n_acts, dict):
+            continue
+        for a, d in n_acts.items():
             for r in d.get("results") or []:
                 name = r.get("rule") or "?"
                 ops[name] += 1

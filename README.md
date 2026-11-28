@@ -55,7 +55,10 @@ api.sejm.gov.pl (ELI) ──► textify (HTML z ELI / PDF Dz.U.) ──► wspó
 * `lewo/latex.py` – zapis źródłowy (makra `\art`, `\ust`, `\pkt`, `\lit`, `\tir`, `\cw`, `\tabela`; klasa `lewo.cls`),
 * `lewo/build.py` – oś zdarzeń, deterministyczne commity, punkty kontrolne, metryka zgodności,
 * `lewo/pr.py` – procesy z API Sejmu jako PR-y; gałęzie `druk/*` z każdą wersją tekstu projektu,
-* `lewo/site.py` + `www/index.html` – strona: tekst na dowolny dzień, historia każdej jednostki, diff zmian, PR-y.
+* `lewo/site.py`, `lewo/render.py`, `lewo/graph.py` – strona prerenderowana w buildzie: jeden plik HTML na ustawę, zmianę
+  i proces (`/akt/<ELI>`, `/akt/<ELI>/historia`, `/zmiana/<sha>`, `/pr/<kadencja>-<druk>`), graf gałęzi każdej ustawy
+  jak `git log --graph`. Tylko widok „stan na dzień” składa tekst w przeglądarce z `data/akty/*.json`.
+  Style i skrypty: `www/assets/`.
 
 ## Uruchomienie
 

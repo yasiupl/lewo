@@ -335,3 +335,21 @@ def test_shared_sie_and_repeated_words():
     assert [(o.kind.value, str(o.target)) for o in ops] == [
         ("replace_punct", "art. 5 ust. 6a pkt 2"), ("insert_unit", "art. 5 ust. 6a"),
         ("replace_text", "art. 227a ust. 1 pkt 9")]
+
+
+def test_branch_graph_order_and_lanes():
+    """Tor procesu: etapy nad wersją bazową (nawet z tą samą datą), scalenie nad ostatnim etapem; dwa tory nakładające się w czasie w osobnych kolumnach."""
+    from lewo import graph as G
+    main = [G.Node(f"m{i}", d, None, f"v{i}", "") for i, d in enumerate(["2026-01-01", "2026-03-01", "2026-06-01", "2027-01-01"])]
+    extra = {"a0": G.Node("a0", "2026-03-01", "A", "projekt", "", kind="stage"),
+             "a1": G.Node("a1", "2026-04-01", "A", "podpis", "", kind="stage"),
+             "b0": G.Node("b0", "2026-03-15", "B", "projekt", "", kind="stage"),
+             "b1": G.Node("b1", "2026-05-01", "B", "weto", "", kind="veto")}
+    lanes = [G.Lane("A", "merged", "A", ["a0", "a1"], "m1", "m2"), G.Lane("B", "changes_requested", "B", ["b0", "b1"], "m1", None)]
+    g = G.build(main, lanes, extra, today="2026-11-28")
+    r = g["row"]
+    assert r["m2"] < r["a1"] < r["a0"] < r["m1"] and r["b1"] < r["b0"] < r["m1"]
+    assert r["m3"] < r["today"] < r["m2"]
+    assert {ln.col for ln in g["lanes"]} == {1, 2}
+    svg, width = G.svg(g)
+    assert svg.startswith("<svg") and width > 0

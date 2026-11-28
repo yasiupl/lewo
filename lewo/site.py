@@ -1,4 +1,4 @@
-"""Generator strony (statyczny) z repo `prawo`: www/index.html + www/data/*.json.
+"""Generator strony statycznej z repo `prawo`: prerenderowane strony HTML + www/data/*.json.
 
 Dane aktu = baza (pełna lista jednostek) + delty kolejnych wersji na poziomie jednostek:
     {"set": {klucz: rekord}, "del": [klucz], "ins": [[klucz_po, [klucze]]]}
@@ -20,6 +20,8 @@ from typing import Optional
 import yaml
 
 from . import eli, latex
+from . import graph as G
+from . import render as R
 from .build import TZ
 from .model import Unit
 from .pr import build_pr_branch, merged_pr
@@ -88,11 +90,125 @@ def trailers(msg: str) -> dict:
     return out
 
 
+def _lane_nodes_merged(key: str, pr: dict) -> list[dict]:
+    """Etapy procesu scalonego pokazywane na grafie: wniesienie, uchwalenie, Senat, Prezydent."""
+    num = key.split("-")[1]
+    out = []
+    for i, s in enumerate(pr.get("stages") or []):
+        k, rev = s.get("kind"), s.get("review")
+        if k == "Start":
+            lab = "projekt wpłynął do Sejmu"
+        elif k == "SejmReading" and rev == "approve":
+            lab = "Sejm uchwalił ustawę"
+        elif k == "SenatePosition":
+            lab = "Senat: " + (s.get("decision") or "stanowisko")
+        elif k == "PresidentSignature":
+            lab = "Prezydent podpisał"
+        elif k == "Veto":
+            lab = "Prezydent: weto"
+        else:
+            continue
+        out.append({"date": s["date"], "label": f"druk {num} · {lab}", "href": f"/pr/{key}#e-{i}",
+                    "kind": "veto" if k == "Veto" else "stage"})
+    return out
+
+
+def _lane_nodes_branch(key: str, view: dict, act: str) -> list[dict]:
+    """Proces z gałęzią druk/*: commity wersji tekstu dotykające aktu + Senat i koniec (weto, zastąpienie)."""
+    num = key.split("-")[1]
+    out = [{"date": c["date"], "label": f"druk {num} · {c['label']}", "href": f"/pr/{key}#v-{c['sha'][:12]}", "kind": "stage"}
+           for c in view.get("commits") or [] if any(t["act"] == act for t in c["acts"])]
+    if not out:
+        return []
+    last = out[-1]["date"]
+    for i, s in enumerate(view.get("stages") or []):
+        if s["date"] < last:
+            continue
+        if s.get("kind") == "SenatePosition":
+            out.append({"date": s["date"], "label": f"druk {num} · Senat: {s.get('decision') or 'stanowisko'}",
+                        "href": f"/pr/{key}#e-{i}", "kind": "stage"})
+        elif s.get("kind") == "Veto":
+            out.append({"date": s["date"], "label": f"druk {num} · Prezydent: weto", "href": f"/pr/{key}#e-{i}", "kind": "veto"})
+        elif s.get("kind") == "PresidentSignature":
+            out.append({"date": s["date"], "label": f"druk {num} · Prezydent podpisał", "href": f"/pr/{key}#e-{i}", "kind": "stage"})
+    if view.get("state") == "superseded":
+        end = (view.get("stages") or [{}])[-1].get("date") or out[-1]["date"]
+        sb = view.get("superseded_by")
+        out.append({"date": end, "label": f"druk {num} · zastąpiony" + (f" przez druk {sb}" if sb else ""),
+                    "href": f"/pr/{key}", "kind": "superseded"})
+    return out
+
+
+def act_graph(act: str, versions: list, pos: dict, commits: list, prs: dict, today: str) -> tuple[dict, list]:
+    """Graf gałęzi jednego aktu. prs: klucz -> {"state", "title", "data", "branch"}."""
+    main = []
+    for v in versions:
+        sh = v["sha"][:12]
+        kind = "planned" if v["date"] > today else ("tj" if v["kind"] == "tekst-jednolity" else "commit")
+        chips = []
+        if v["kind"] == "tekst-jednolity":
+            chips.append(("tj", "tekst jednolity", None))
+        if v["date"] > today:
+            chips.append(("fut", "zaplanowana", None))
+        if v.get("pr"):
+            chips.append(("druk", f"druk {v['pr'].split('-')[1]}", f"/pr/{v['pr']}"))
+        main.append(G.Node(f"m{sh}", v["date"], None, v["subject"], f"/zmiana/{sh}", kind=kind, chips=chips))
+    vpos = [(pos[v["sha"]], f"m{v['sha'][:12]}") for v in versions]
+
+    def base_for(p: int):
+        b = None
+        for q, nid in vpos:
+            if q <= p:
+                b = nid
+        return b
+    by_date = [(c["date"], pos[c["sha"]]) for c in commits]
+    lanes, extra, info = [], {}, []
+    for key, p in prs.items():
+        if p.get("branch"):
+            pts = _lane_nodes_branch(key, p["data"], act)
+            bpos = pos.get(p["data"].get("base"))
+        else:
+            merges = [v for v in versions if v.get("pr") == key]
+            if not merges:
+                continue
+            pts = _lane_nodes_merged(key, p["data"])
+            doc = p["data"].get("documentDate") or (pts[0]["date"] if pts else None)
+            bpos = max([q for d, q in by_date if doc and d <= doc], default=None)
+        if not pts:
+            continue
+        pts.sort(key=lambda x: x["date"])
+        ids = []
+        for j, x in enumerate(pts):
+            nid = f"p{key}-{j}"
+            extra[nid] = G.Node(nid, x["date"], key, x["label"], x["href"], kind=x["kind"])
+            ids.append(nid)
+        merge = None
+        if not p.get("branch"):
+            merge = f"m{[v for v in versions if v.get('pr') == key][0]['sha'][:12]}"
+        base = base_for(bpos) if bpos is not None else None
+        if base == merge:
+            base = None
+        lanes.append(G.Lane(key, p["state"], p["title"], ids, base, merge))
+        info.append({"key": key, "state": p["state"], "title": p["title"], "first": ids[-1]})
+    return G.build(main, lanes, extra, today), info
+
+
 def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, branch_prs: bool = True) -> dict:
-    out.mkdir(parents=True, exist_ok=True)
-    (out / "data" / "akty").mkdir(parents=True, exist_ok=True)
-    (out / "data" / "pr").mkdir(parents=True, exist_ok=True)
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    (out / "data" / "akty").mkdir(parents=True)
+    (out / "data" / "pr").mkdir(parents=True)
     today = dt.datetime.now(TZ).date().isoformat()
+    generated = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    assets = ROOT / "www" / "assets"
+    site = R.Site((assets / "lewo.css").read_text(encoding="utf-8"),
+                  "".join((assets / f).read_text(encoding="utf-8") for f in ("lewo.js", "stan.js")), today, generated)
+
+    def write(rel: str, text: str):
+        p = out / rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(text, encoding="utf-8")
 
     # ---- commity gałęzi prawo
     raw = git(repo, "log", "--reverse", "--format=%H%x1f%ad%x1f%B%x1e", "--date=short", "prawo")
@@ -107,6 +223,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         commits.append({"sha": sha, "date": date, "subject": body.splitlines()[0], "body": body,
                         "eli": t.get("ELI"), "kind": t.get("Typ", ""), "acts": [a.strip() for a in t.get("Akty", "").split(",") if a.strip()],
                         "note": n})
+    pos = {c["sha"]: i for i, c in enumerate(commits)}
     tags = {}
     for line in git(repo, "show-ref", "--tags", "-d").splitlines():
         sha, ref = line.split()
@@ -114,14 +231,15 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         tags.setdefault(sha, []).append(name)
     for c in commits:
         c["tags"] = sorted(set(tags.get(c["sha"], [])))
+        c["stats"] = {a: {**{k: v.get(k) for k in ("ops", "ok", "fuzzy", "conflict", "skip", "score")},
+                          "unparsed": len(v.get("unparsed") or []), "nested": len(v.get("nested") or [])}
+                      for a, v in (c["note"].get("acts") or {}).items()}
 
     # ---- PR scalone (proces z ELI 'prints')
-    pr_index = []
-    seen_pr = set()
+    pr_index, pr_data = [], {}
     for c in commits:
         if c["kind"] != "nowelizacja" or not c["eli"]:
             continue
-        pr = None
         try:
             prints = eli.act(c["eli"]).get("prints") or []
         except Exception:  # noqa: BLE001
@@ -129,71 +247,15 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         if prints:
             key = f"{prints[0]['term']}-{prints[0]['number']}"
             c["pr"] = key
-            if key not in seen_pr:
-                seen_pr.add(key)
+            if key not in pr_data:
                 pr = merged_pr(c["eli"])
                 if pr:
-                    pr["merge_commits"] = []
-                    (out / "data" / "pr" / f"{key}.json").write_text(json.dumps(pr, ensure_ascii=False), encoding="utf-8")
+                    pr_data[key] = pr
                     pr_index.append({"key": key, "title": pr.get("titleFinal") or pr.get("title"), "state": "merged",
                                      "eli": c["eli"], "date": c["date"], "documentDate": pr.get("documentDate")})
-    merge_map: dict[str, list] = {}
     for c in commits:
-        if c.get("pr"):
-            merge_map.setdefault(c["pr"], []).append({"sha": c["sha"], "date": c["date"], "subject": c["subject"]})
-    for key, mcs in merge_map.items():
-        p = out / "data" / "pr" / f"{key}.json"
-        if p.exists():
-            d = json.loads(p.read_text(encoding="utf-8"))
-            d["merge_commits"] = mcs
-            p.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
-
-    # ---- akty: wersje i delty
-    acts_index = []
-    for a in [x["eli"] for x in cfg["akty"]]:
-        path = f"{a}.tex"
-        shas = git(repo, "log", "--reverse", "--format=%H", "prawo", "--", path).split()
-        if not shas:
-            continue
-        versions = []
-        prev = None
-        history: dict[str, list[int]] = {}
-        base = None
-        title = ""
-        for i, sha in enumerate(shas):
-            root, meta = latex.parse(git(repo, "show", f"{sha}:{path}"))
-            title = meta.get("title", title)
-            flat = flatten(root)
-            c = next(x for x in commits if x["sha"] == sha)
-            if prev is None:
-                base = flat
-                d = None
-                for k, _ in flat:
-                    history[k] = [0]
-            else:
-                d = delta(prev, flat)
-                for k in list(d["set"]) + d["del"]:
-                    history.setdefault(k, []).append(i)
-            res = (c["note"].get("acts") or {}).get(a, {})
-            versions.append({"sha": c["sha"], "date": c["date"], "subject": c["subject"], "kind": c["kind"],
-                             "eli": c["eli"], "pr": c.get("pr"), "tags": c["tags"], "delta": d,
-                             "results": res.get("results"), "score": res.get("score"),
-                             "mismatch": res.get("mismatch_units"), "units": res.get("units"),
-                             "warning": res.get("warning"), "unparsed": res.get("unparsed"),
-                             "nested": res.get("nested")})
-            prev = flat
-        slug = a.replace("/", "-")
-        data = {"eli": a, "title": title, "base": base, "versions": versions, "history": history}
-        (out / "data" / "akty" / f"{slug}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")),
-                                                         encoding="utf-8")
-        current = [v for v in versions if v["date"] <= today]
-        checkpoints = [{"date": v["date"], "eli": v["eli"], "score": v["score"], "mismatch": v["mismatch"], "units": v["units"]}
-                       for v in versions if v["kind"] == "tekst-jednolity" and v["score"] is not None]
-        acts_index.append({"eli": a, "slug": slug, "title": title, "versions": len(versions),
-                           "last": current[-1]["date"] if current else None,
-                           "future": len(versions) - len(current), "checkpoints": checkpoints,
-                           "units": len(prev or [])})
-        log(f"  strona: {a} – {len(versions)} wersji")
+        if c.get("pr") in pr_data:
+            pr_data[c["pr"]].setdefault("merge_commits", []).append({"sha": c["sha"], "date": c["date"], "subject": c["subject"]})
 
     # ---- PR-y otwarte / zamknięte (gałęzie druk/*)
     for pcfg in cfg.get("projekty", []) if branch_prs else []:
@@ -205,7 +267,6 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
             continue
         if not view:
             continue
-        # diff każdego etapu względem bazy, per akt
         stage_diffs = []
         for c in view["commits"]:
             per_act = []
@@ -214,34 +275,145 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                 b, _ = latex.parse(git(repo, "show", f"{view['base']}:{path}"))
                 n, _ = latex.parse(git(repo, "show", f"{c['sha']}:{path}"))
                 fb, fn = dict(flatten(b)), dict(flatten(n))
-                changes = []
-                for k in [k for k, _ in flatten(n)] + [k for k in fb if k not in fn]:
-                    if fb.get(k) != fn.get(k):
-                        changes.append({"k": k, "a": fb.get(k), "b": fn.get(k)})
+                changes = [{"k": k, "a": fb.get(k), "b": fn.get(k)}
+                           for k in [k for k, _ in flatten(n)] + [k for k in fb if k not in fn] if fb.get(k) != fn.get(k)]
                 per_act.append({"act": t["act"], "changes": changes, "results": t["results"]})
             stage_diffs.append({"sha": c["sha"], "date": c["date"], "label": c["label"], "acts": per_act})
         view["stage_diffs"] = stage_diffs
         key = f"{term}-{num}"
-        (out / "data" / "pr" / f"{key}.json").write_text(json.dumps(view, ensure_ascii=False), encoding="utf-8")
+        pr_data[key] = view
         pr_index.append({"key": key, "title": view.get("titleFinal") or view.get("title"), "state": view["state"],
                          "date": view["stages"][-1]["date"] if view["stages"] else view["documentDate"],
                          "documentDate": view["documentDate"], "branch": view["branch"]})
         log(f"  PR {key}: {view['state']}, {len(view['commits'])} wersji tekstu")
+    pr_index.sort(key=lambda p: p["date"] or "", reverse=True)
+    for key, p in pr_data.items():
+        (out / "data" / "pr" / f"{key}.json").write_text(json.dumps(p, ensure_ascii=False), encoding="utf-8")
+
+    # ---- akty: wersje, delty, strony tekstu i sekcje zmian
+    acts_index, sections, graphs, tex_sample = [], {}, {}, ""
+    cfg_acts = [x["eli"] for x in cfg["akty"]]
+    for a in cfg_acts:
+        path = f"{a}.tex"
+        shas = git(repo, "log", "--reverse", "--format=%H", "prawo", "--", path).split()
+        if not shas:
+            continue
+        versions, prev, base, title = [], None, None, ""
+        history: dict[str, list[int]] = {}
+        cur_flat, cur_i, planned_flats = None, None, {}
+        meta_act = {"eli": a, "slug": slug_of(a)}
+        pending = []
+        for i, sha in enumerate(shas):
+            src = git(repo, "show", f"{sha}:{path}")
+            root, meta = latex.parse(src)
+            title = meta.get("title", title)
+            flat = flatten(root)
+            c = next(x for x in commits if x["sha"] == sha)
+            if prev is None:
+                base, d = flat, None
+                for k, _ in flat:
+                    history[k] = [0]
+            else:
+                d = delta(prev, flat)
+                for k in list(d["set"]) + d["del"]:
+                    history.setdefault(k, []).append(i)
+            res = (c["note"].get("acts") or {}).get(a, {})
+            v = {"sha": c["sha"], "date": c["date"], "subject": c["subject"], "kind": c["kind"],
+                 "eli": c["eli"], "pr": c.get("pr"), "tags": c["tags"], "delta": d,
+                 "results": res.get("results"), "score": res.get("score"),
+                 "mismatch": res.get("mismatch_units"), "units": res.get("units"),
+                 "warning": res.get("warning"), "unparsed": res.get("unparsed"), "nested": res.get("nested")}
+            versions.append(v)
+            pending.append((v, dict(prev) if prev else None, dict(flat), [k for k, _ in flat]))
+            if c["date"] <= today:
+                cur_flat, cur_i = flat, i
+            else:
+                planned_flats[i] = flat
+            if a == cfg_acts[0] and c["date"] <= today:
+                tex_sample = src
+            prev = flat
+            # sekcje zmian renderujemy partiami, bo potrzebują następnej wersji (link „→”)
+            while len(pending) > 1:
+                pv, pb, pa, po = pending.pop(0)
+                j = versions.index(pv)
+                sections.setdefault(pv["sha"], []).append(R.commit_section(
+                    {**meta_act, "title": title}, pv, pb, pa, po, versions[j - 1] if j else None, versions[j + 1]))
+        for pv, pb, pa, po in pending:
+            j = versions.index(pv)
+            sections.setdefault(pv["sha"], []).append(R.commit_section(
+                {**meta_act, "title": title}, pv, pb, pa, po, versions[j - 1] if j else None, None))
+        s = slug_of(a)
+        data = {"eli": a, "title": title, "base": base, "versions": versions, "history": history}
+        (out / "data" / "akty" / f"{s}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        current = [v for v in versions if v["date"] <= today]
+        checkpoints = [{"date": v["date"], "eli": v["eli"], "score": v["score"], "mismatch": v["mismatch"], "units": v["units"]}
+                       for v in versions if v["kind"] == "tekst-jednolity" and v["score"] is not None]
+        act = {"eli": a, "slug": s, "title": title, "versions": len(versions), "first": versions[0]["date"],
+               "last": current[-1]["date"] if current else None, "future": len(versions) - len(current),
+               "checkpoints": checkpoints, "units": len(prev or [])}
+        acts_index.append(act)
+        # strony tekstu: obowiązujący i zaplanowane
+        planned = [versions[i] for i in sorted(planned_flats)]
+        if cur_flat is not None:
+            write(f"akt/{s}/index.html", R.page_act_text(site, act, cur_flat, history, versions, versions[cur_i], planned))
+        for i, fl in planned_flats.items():
+            pv = {**versions[i], "changed": list((versions[i]["delta"] or {}).get("set", {}))}
+            write(f"akt/{s}/{versions[i]['sha'][:12]}.html", R.page_act_text(site, act, fl, history, versions, pv, planned, is_planned=True))
+        write(f"akt/{s}/stan.html", R.page_act_asof(site, act))
+        # graf gałęzi
+        prs_for = {p["key"]: {"state": p["state"], "title": p["title"], "branch": p.get("branch"), "data": pr_data[p["key"]]}
+                   for p in pr_index if p["key"] in pr_data}
+        g, info = act_graph(a, versions, pos, commits, prs_for, today)
+        graphs[a] = (g, info)
+        write(f"akt/{s}/historia.html", R.page_act_graph(site, act, g, info))
+        log(f"  strona: {a} – {len(versions)} wersji, {len(g['lanes'])} torów, {g['ncols']} kolumn")
+
+    acts_map = {x["eli"]: x for x in acts_index}
+    # ---- strony zmian
+    for c in commits:
+        secs = sections.get(c["sha"], [])
+        if not secs:
+            secs = [R.note_section(acts_map[a], res) for a, res in (c["note"].get("acts") or {}).items() if a in acts_map]
+        write(f"zmiana/{c['sha'][:12]}.html", R.page_commit(site, c, secs, pr_data.get(c.get("pr"))))
+    # ---- strony procesów
+    for key, p in pr_data.items():
+        links = []
+        for a, (g, info) in graphs.items():
+            hit = next((x for x in info if x["key"] == key), None)
+            if hit:
+                links.append((R.short_name(acts_map[a]["title"]), f"/akt/{slug_of(a)}/historia#g-{hit['first']}"))
+        write(f"pr/{key}.html", R.page_pr(site, p, key, acts_map, links))
+    write("pr.html", R.page_prs(site, pr_index))
+    write("historia.html", R.page_history(site, commits, acts_map))
+    write("ustawy.html", R.page_acts(site, acts_index))
+    write("jakosc.html", R.page_quality(site, acts_index, commits))
+    write("o-projekcie.html", R.page_about(site, str(cfg.get("start"))))
+    write("404.html", R.page_404(site))
+    # ---- strona główna: graf ustawy z najnowszym niescalonym procesem
+    hero_eli = next((a for a, (g, info) in graphs.items() if any(x["state"] != "merged" for x in info)), cfg_acts[0])
+    hero_act = acts_map[hero_eli]
+    ex_commit = next((c for c in reversed(commits) if c["kind"] == "nowelizacja" and hero_eli in c["acts"] and c["date"] <= today), None)
+    scores = [a["checkpoints"][-1]["score"] for a in acts_index if a["checkpoints"]]
+    lines = tex_sample.splitlines()
+    k = next((i for i, l in enumerate(lines) if l.startswith("\\art{27}")), 0)
+    tex = "\n".join(l if len(l) <= 92 else l[:91] + "…" for l in lines[k:k + 4])
+    ex = {"start": str(cfg.get("start")), "commit": ex_commit, "asof": f"{today[:4]}-01-01", "qmin": min(scores, default=None), "qmax": max(scores, default=None)}
+    write("index.html", R.page_home(site, acts_index, commits, pr_index, graphs[hero_eli][0], hero_act, ex, tex))
 
     index = {
-        "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-        "today": today, "start": str(cfg.get("start")), "acts": acts_index,
+        "generated": generated, "today": today, "start": str(cfg.get("start")), "acts": acts_index,
         "commits": [{"sha": c["sha"], "date": c["date"], "subject": c["subject"], "kind": c["kind"], "eli": c["eli"],
-                     "acts": c["acts"], "pr": c.get("pr"), "tags": c["tags"],
-                     "stats": {a: {**{k: v.get(k) for k in ("ops", "ok", "fuzzy", "conflict", "skip", "score")},
-                                   "unparsed": len(v.get("unparsed") or []), "nested": len(v.get("nested") or [])}
-                               for a, v in (c["note"].get("acts") or {}).items()}} for c in commits],
-        "prs": sorted(pr_index, key=lambda p: p["date"] or "", reverse=True),
+                     "acts": c["acts"], "pr": c.get("pr"), "tags": c["tags"], "stats": c["stats"]} for c in commits],
+        "prs": pr_index,
     }
     (out / "data" / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
-    for f in ("index.html", "vercel.json"):
-        shutil.copy(ROOT / "www" / f, out / f)
+    shutil.copytree(assets, out / "assets")
+    shutil.copy(ROOT / "www" / "vercel.json", out / "vercel.json")
     return index
+
+
+def slug_of(eli_: str) -> str:
+    return eli_.replace("/", "-")
 
 
 def main(argv=None):

@@ -254,3 +254,14 @@ def test_git_without_identity(tmp_path, monkeypatch):
     g.note(sha, {"k": 1})
     assert '"k": 1' in g.run("notes", "--ref=lewo", "show", sha)
     assert g.run("log", "-1", "--format=%cI", "refs/notes/lewo").startswith("2024-01-01")
+
+
+def test_insert_chapter_in_order():
+    ops, unp = ops_of("1) w dziale XIII po rozdziale 1c dodaje się rozdział 1ca w brzmieniu:\n"
+                      "„Rozdział 1ca\nPrzepisy epizodyczne\nArt. 145ka. Treść.”.\n")
+    assert not unp and [str(s) for s in ops[0].new_units] == ["art. 145ka"]
+    root = parse_act("Art. 145k. A.\nArt. 145l. B.\n@zal 1 | Wykaz\n")
+    root, res = apply_all(root, ops)
+    assert [r.status for r in res] == ["ok"]
+    assert [str(c.seg) for c in root.children] == ["art. 145k", "art. 145ka", "art. 145l", "załącznik nr 1"]
+    assert root.children[1].heading and root.children[1].heading[0].startswith("Rozdział 1ca")

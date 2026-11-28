@@ -16,7 +16,7 @@ import unicodedata
 from dataclasses import dataclass
 from typing import Optional
 
-from .model import Address, Operation, OpKind, Unit, UnitType
+from .model import Address, Operation, OpKind, Seg, Unit, UnitType
 from .tree import parse_units, render, render_unit
 
 
@@ -167,6 +167,19 @@ def _sort_key(num: str):
     return (int(n), tuple(PL_ORDER.find(c) for c in suf), int(sup or 0))
 
 
+def _slot(parent: Unit, seg: Seg) -> int:
+    """Miejsce nowej jednostki bez kotwicy: przed pierwszym rodzeństwem tego samego typu o wyższym
+    numerze, a w przeciwnym razie zaraz po ostatnim rodzeństwie tego typu (np. przed załącznikami)."""
+    key, last = _sort_key(seg.num), -1
+    for i, c in enumerate(parent.children):
+        if c.seg.type != seg.type:
+            continue
+        if seg.type not in (UnitType.TIR, UnitType.TIR2) and _sort_key(c.seg.num) > key:
+            return i
+        last = i
+    return last + 1 if last >= 0 else len(parent.children)
+
+
 # ---------------------------------------------------------------- apply
 
 def apply_op(root: Unit, op: Operation) -> Result:
@@ -255,7 +268,7 @@ def apply_op(root: Unit, op: Operation) -> Result:
                 return Result(op, "conflict", f"brak jednostki kotwicy {op.after}")
             tgt.children[idx + 1: idx + 1] = new_units
         else:
-            tgt.children.extend(new_units)
+            tgt.children[_slot(tgt, new_units[0].seg):_slot(tgt, new_units[0].seg)] = new_units
         # walidacja porządku numeracji (§ 89 ZTP: 3a po 3, przed 4)
         nums = [_sort_key(c.seg.num) for c in tgt.children if c.seg.type == new_units[0].seg.type
                 and c.seg.type not in (UnitType.TIR, UnitType.TIR2)]

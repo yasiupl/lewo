@@ -9,6 +9,7 @@ import difflib
 import hashlib
 import html
 import json
+import pathlib
 import re
 from typing import Optional
 
@@ -120,6 +121,10 @@ def pct(x) -> str:
 
 
 # ------------------------------------------------------------------ układ strony
+SITE_URL = "https://lewo-smoky.vercel.app"
+DEFAULT_DESC = ("Git dla polskiego prawa: każda nowelizacja od 1991 r. jako commit, każdy projekt w Sejmie jak pull request, "
+                "głosowania posłów, zamrażarka i weta prezydentów.")
+
 NAV = [("/ustawy", "Ustawy", "ustawy"), ("/historia", "Historia zmian", "historia"),
        ("/pr", "Projekty w Sejmie", "pr"), ("/proces", "Proces ustawodawczy", "proces"), ("/jakosc", "Jakość", "jakosc"),
        ("/o-projekcie", "O projekcie", "o-projekcie")]
@@ -134,17 +139,22 @@ THEME_ICON = ('<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true
 class Site:
     """Wspólny kontekst stron: wersje zasobów (do cache-bustingu), data builda."""
 
-    def __init__(self, css: str, js: str, today: str, generated: str, start: str = ""):
+    def __init__(self, css: str, js: str, today: str, generated: str, start: str = "", base: str = SITE_URL):
         self.start = start
+        self.base = base.rstrip("/")
         self.v_css = hashlib.sha1(css.encode()).hexdigest()[:8]
         self.v_js = hashlib.sha1(js.encode()).hexdigest()[:8]
+        og = pathlib.Path(__file__).resolve().parent.parent / "www" / "assets" / "og.png"
+        self.v_og = hashlib.sha1(og.read_bytes()).hexdigest()[:8] if og.exists() else "0"
         self.today, self.generated = today, generated
 
     def page(self, title: str, body: str, cur: str = "", desc: str = "", scripts: tuple = (), wide: bool = False) -> str:
         cur_attr = ' aria-current="page"'
         nav = "".join(f'<a href="{h}"{cur_attr if k == cur else ""}>{t}</a>' for h, t, k in NAV)
         extra = "".join(f'<script src="/assets/{s}?v={self.v_js}" defer></script>' for s in scripts)
-        d = esc(desc or "Lewo – polskie prawo jako repozytorium: każda nowelizacja jako commit, każdy proces w Sejmie jako gałąź.")
+        d = esc(desc or DEFAULT_DESC)
+        og_title = esc(title.removesuffix(" – Lewo") if title != "Lewo" else title)
+        img = f"{self.base}/assets/og.png?v={self.v_og}"
         return f"""<!DOCTYPE html>
 <html lang="pl">
 <head>
@@ -152,6 +162,13 @@ class Site:
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{d}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Lewo"><meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="{og_title}"><meta property="og:description" content="{d}"><meta property="og:url" content="{self.base}__OG_PATH__">
+<meta property="og:image" content="{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lewo – git dla polskiego prawa: historia zmian ustawy jak git log --graph">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{og_title}">
+<meta name="twitter:description" content="{d}"><meta name="twitter:image" content="{img}">
+<link rel="canonical" href="{self.base}__OG_PATH__">
 <script>try{{var t=localStorage.getItem('lewo-theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -988,8 +1005,9 @@ def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero
   <p><a href="/jakosc">Jak sprawdzamy poprawność →</a> · <a href="/o-projekcie">Jak to działa →</a></p>
 </div></section>
 """
-    return site.page("Lewo – historia zmian w polskim prawie", body, cur="", wide=True,
-                     desc="Zobacz, co, kiedy i jak zmieniło się w ustawach podatkowych – i jaką drogę przeszedł każdy projekt w Sejmie.")
+    return site.page("Lewo – git dla polskiego prawa", body, cur="", wide=True,
+                     desc="Każda nowelizacja ustaw podatkowych od 1991 r. jako commit, każdy projekt w Sejmie jak pull request. "
+                          "Do tego głosowania posłów, zamrażarka, marszałkowie i weta prezydentów.")
 
 
 def page_about(site: Site, start: str, tex: str = "") -> str:

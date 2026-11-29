@@ -213,12 +213,14 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     assets = ROOT / "www" / "assets"
     site = R.Site((assets / "lewo.css").read_text(encoding="utf-8"),
                   "".join((assets / f).read_text(encoding="utf-8") for f in ("lewo.js", "stan.js")), today, generated,
-                  str(cfg.get("start") or ""))
+                  str(cfg.get("start") or ""), str(cfg.get("adres") or R.SITE_URL))
 
     def write(rel: str, text: str):
         p = out / rel
         p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(text, encoding="utf-8")
+        path = "/" + rel.removesuffix(".html")
+        path = path.removesuffix("/index") or "/"
+        p.write_text(text.replace("__OG_PATH__", "" if path == "/" and rel == "index.html" else path), encoding="utf-8")
 
     # ---- commity gałęzi prawo
     raw = git(repo, "log", "--reverse", "--format=%H%x1f%ad%x1f%B%x1e", "--date=short", "prawo")

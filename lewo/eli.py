@@ -10,6 +10,7 @@ import json
 import os
 import pathlib
 import re
+import ssl
 import time
 import urllib.parse
 import urllib.error
@@ -30,6 +31,25 @@ RX_PROC = re.compile(r"^/sejm/term(?P<t>\d+)/processes(?:/[\w-]+|\?.*)?$")
 
 
 RX_SEJM = re.compile(r"^/sejm/term(?P<t>\d+)/(?:votings/\d+|committees(?:/\w+/sittings)?|MP)$")
+
+
+def _ssl_context() -> ssl.SSLContext:
+    """Domyślne zaufane CA oraz pakiety CA wskazane w środowisku i systemowe. Python spoza dystrybucji (np. z uv)
+    nie zna systemowego pakietu NixOS (NIX_SSL_CERT_FILE) ani CA serwera proxy; weryfikacja TLS zostaje włączona."""
+    ctx = ssl.create_default_context()
+    seen = set()
+    for f in [os.environ.get(v) for v in ("SSL_CERT_FILE", "NIX_SSL_CERT_FILE", "REQUESTS_CA_BUNDLE", "CURL_CA_BUNDLE")] + [
+            "/etc/ssl/certs/ca-certificates.crt", "/etc/pki/tls/certs/ca-bundle.crt", "/etc/ssl/cert.pem"]:
+        if f and f not in seen and os.path.isfile(f):
+            seen.add(f)
+            try:
+                ctx.load_verify_locations(cafile=f)
+            except (ssl.SSLError, OSError):
+                pass
+    return ctx
+
+
+SSL_CTX = _ssl_context()
 
 
 def volatile(api_path: str) -> bool:
@@ -60,7 +80,7 @@ def get(api_path: str, binary: bool = False, force: bool = False, retries: int =
         for i in range(retries):
             try:
                 req = urllib.request.Request(API + api_path, headers={"User-Agent": UA})
-                with urllib.request.urlopen(req, timeout=120) as r:
+                with urllib.request.urlopen(req, timeout=120, context=SSL_CTX) as r:
                     data = r.read()
                 break
             except urllib.error.HTTPError as e:

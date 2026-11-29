@@ -45,6 +45,11 @@ jobs:
           restore-keys: api-
       - name: Testy
         run: python -m pytest -q tests
+      - name: Diagnostyka sieci (pakiety CA i proxy; same nazwy zmiennych)
+        run: |
+          env | grep -oE '^(SSL_CERT_FILE|SSL_CERT_DIR|NIX_SSL_CERT_FILE|REQUESTS_CA_BUNDLE|CURL_CA_BUNDLE|HTTPS?_PROXY|https?_proxy|NO_PROXY)=' || true
+          python -c "import ssl; print(ssl.get_default_verify_paths())"
+          python -c "from lewo import eli; print('api.sejm.gov.pl:', eli.get('/sejm/term', force=True)[-1]['num'])"
       - name: Build historii i strony
         env:
           LEWO_TTL_HOURS: "20"      # metadane aktów i przebiegi procesów odświeżane raz na dobę

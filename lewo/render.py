@@ -121,7 +121,8 @@ def pct(x) -> str:
 
 # ------------------------------------------------------------------ układ strony
 NAV = [("/ustawy", "Ustawy", "ustawy"), ("/historia", "Historia zmian", "historia"),
-       ("/pr", "Projekty w Sejmie", "pr"), ("/jakosc", "Jakość", "jakosc"), ("/o-projekcie", "O projekcie", "o-projekcie")]
+       ("/pr", "Projekty w Sejmie", "pr"), ("/sejm", "Sejm", "sejm"), ("/jakosc", "Jakość", "jakosc"),
+       ("/o-projekcie", "O projekcie", "o-projekcie")]
 
 THEME_ICON = ('<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2'
               'm13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 7a5 5 0 1 0 0 10a5 5 0 0 0 0-10Z" '
@@ -526,15 +527,134 @@ def page_commit(site: Site, c: dict, sections: list, pr: Optional[dict]) -> str:
 
 
 # ------------------------------------------------------------------ procesy (PR)
-def vote_html(v: Optional[dict]) -> str:
+VOTE_PL = {"YES": "za", "NO": "przeciw", "ABSTAIN": "wstrzymał się", "ABSENT": "nie głosował", "PRESENT": "obecny",
+           "LIST": "głos na liście", "VOTE_VALID": "głos na liście", "VOTE_INVALID": "głos nieważny"}
+VOTE_CLS = {"YES": "vy", "NO": "vn", "ABSTAIN": "va"}
+MAJ_PL = {"SIMPLE_MAJORITY": "zwykła większość", "ABSOLUTE_MAJORITY": "bezwzględna większość",
+          "STATUTORY_MAJORITY": "większość ustawowa", "MAJORITY_THREE_FIFTHS": "3/5 głosów",
+          "MAJORITY_TWO_THIRDS": "2/3 głosów"}
+
+
+STATIC_VOTES: dict = {}      # (kadencja, posiedzenie, nr) -> wynik imienny; dla nich powstają strony statyczne
+
+
+def voting_href(term, sitting, num) -> str:
+    k = (int(term), int(sitting), int(num))
+    if k in STATIC_VOTES:
+        return f"/glosowanie/{term}/{sitting}/{num}"
+    return f"/glosowania#{term}/{sitting}/{num}"
+
+
+def voting_result(v: dict) -> str:
+    """„przyjęto” / „odrzucono” według liczby głosów i wymaganej większości."""
+    yes, no = v.get("yes") or 0, v.get("no") or 0
+    if v.get("kind") == "ON_LIST" or v.get("yes") is None:
+        return ""
+    need = v.get("majorityVotes")
+    ok = yes > no if v.get("majorityType") in (None, "SIMPLE_MAJORITY") else (need is not None and yes >= need)
+    return "przyjęto" if ok else "odrzucono"
+
+
+def votings_list(vs: list[dict]) -> str:
+    """Głosowania nad projektem: poprawki, wnioski mniejszości, całość – z wynikiem i linkiem do wyników imiennych."""
+    if not vs:
+        return ""
+    rows = []
+    for v in vs:
+        res = voting_result(v)
+        what = v.get("topic") or v.get("description") or v.get("title") or ""
+        rows.append(f'<tr><td class="d">{fmt(str(v.get("date") or "")[:10])}</td><td><a href="{voting_href(v["term"], v["sitting"], v["num"])}">'
+                    f'{esc(what[:160])}</a><div class="note">posiedzenie {v["sitting"]}, głosowanie nr {v["num"]}</div></td>'
+                    f'<td class="num">{v.get("yes", "–")} / {v.get("no", "–")} / {v.get("abstain", "–")}</td>'
+                    f'<td>{f"<span class=chip>{res}</span>" if res else ""}</td></tr>')
+    return ('<h2 id="glosowania">Głosowania w Sejmie</h2><p class="note">Wszystkie głosowania nad tym projektem na posiedzeniach '
+            'Sejmu: wnioski o odrzucenie, poprawki, wnioski mniejszości i całość. Kliknij, aby zobaczyć, kto jak głosował.</p>'
+            '<div class="scroll"><table class="ops"><thead><tr><th>Data</th><th>Przedmiot</th><th class="num">za / przeciw / wstrz.</th>'
+            f'<th>Wynik</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
+
+
+def page_voting(site: "Site", v: dict, procs: list[tuple[str, str]], clubs: list) -> str:
+    """Wyniki imienne jednego głosowania: kluby i posłowie (filtr po nazwisku, klubie i głosie)."""
+    t, s_, n = v.get("term"), v.get("sitting"), v.get("votingNumber")
+    res = voting_result(v)
+    topic = (v.get("topic") or v.get("description") or "Głosowanie").strip().rstrip(".")
+    sejm_url = (f"https://www.sejm.gov.pl/Sejm{t}.nsf/agent.xsp?symbol=glosowania&amp;NrKadencji={t}"
+                f"&amp;NrPosiedzenia={s_}&amp;NrGlosowania={n}")
+    head = (f'<p class="crumbs"><a href="/sejm">Sejm</a> › <a href="/glosowania#{t}/{s_}">posiedzenie {s_}</a> › głosowanie {n}</p>'
+            f'<h1 class="long">{esc(topic[:1].upper() + topic[1:])}</h1>'
+            f'<p class="lead">{esc(v.get("title") or "")}</p>'
+            f'<p class="note">{fmt_long(str(v.get("date") or "")[:10])}, {str(v.get("date") or "")[11:16]} · {t}. kadencja, '
+            f'posiedzenie {s_}, głosowanie nr {n} · {esc(MAJ_PL.get(v.get("majorityType"), v.get("majorityType") or ""))}'
+            f'{f" (wymagane {v["majorityVotes"]})" if v.get("majorityVotes") and v.get("majorityType") != "SIMPLE_MAJORITY" else ""}'
+            f'{f" · <b>{res}</b>" if res else ""} · <a href="{sejm_url}">wynik na sejm.gov.pl</a></p>' + vote_html(v, link=False))
+    if procs:
+        head += '<p class="note">Projekt: ' + ", ".join(f'<a href="{h}">{esc(tl)}</a>' for h, tl in procs) + "</p>"
+    keys = ["YES", "NO", "ABSTAIN", "ABSENT"]
+    if any(any(k not in keys for k in c) for _, c in clubs):
+        keys += sorted({k for _, c in clubs for k in c if k not in keys})
+    ctab = ('<h2>Kluby i koła</h2><div class="scroll"><table class="ops"><thead><tr><th>Klub</th>'
+            + "".join(f'<th class="num">{VOTE_PL.get(k, k)}</th>' for k in keys) + '</tr></thead><tbody>'
+            + "".join(f'<tr><td>{esc(c)}</td>' + "".join(f'<td class="num">{d.get(k, 0) or ""}</td>' for k in keys) + "</tr>"
+                      for c, d in clubs) + "</tbody></table></div>")
+    votes = sorted(v.get("votes") or [], key=lambda x: (x.get("lastName") or "", x.get("firstName") or ""))
+    rows = "".join(
+        f'<tr data-v="{esc(x.get("vote") or "")}"><td>{esc((x.get("lastName") or "") + " " + (x.get("firstName") or ""))}</td>'
+        f'<td>{esc(x.get("club") or "")}</td><td><span class="vt {VOTE_CLS.get(x.get("vote"), "")}">'
+        f'{esc(VOTE_PL.get(x.get("vote"), x.get("vote") or ""))}</span>'
+        + (" " + esc(", ".join(f"{k}: {VOTE_PL.get(val, val)}" for k, val in (x.get("listVotes") or {}).items())) if x.get("listVotes") else "")
+        + "</td></tr>" for x in votes)
+    btns = "".join(f'<button type="button" data-f="{k}">{VOTE_PL[k]}</button>' for k in ("YES", "NO", "ABSTAIN", "ABSENT"))
+    mp = ('<h2>Posłowie</h2><div class="filt"><input type="search" placeholder="nazwisko albo klub" data-filter="#mp" aria-label="Szukaj posła">'
+          f'<span class="vf" data-for="#mp"><button type="button" data-f="" aria-pressed="true">wszyscy</button>{btns}</span></div>'
+          f'<div class="scroll"><table class="ops" id="mp"><thead><tr><th>Poseł</th><th>Klub</th><th>Głos</th></tr></thead>'
+          f'<tbody>{rows}</tbody></table></div>' if votes else
+          '<p class="note">Brak wyników imiennych w API (głosowanie bez rejestracji imiennej).</p>')
+    return site.page(f"Głosowanie {s_}/{n} ({t}. kadencja) – Lewo", head + ctab + mp, cur="sejm")
+
+
+def page_committee(site: "Site", term: int, c: dict, sittings: list[dict], procs_by_print: dict) -> str:
+    members = sorted(c.get("members") or [], key=lambda m: (0 if m.get("function") else 1, m.get("lastName") or ""))
+    rows = "".join(f'<tr><td>{esc(m.get("lastFirstName") or "")}</td><td>{esc(m.get("club") or "")}</td>'
+                   f'<td>{esc(m.get("function") or "")}</td></tr>' for m in members)
+    sit = []
+    for x in sittings:
+        agenda = re.sub(r"<[^>]+>", " ", x.get("agenda") or "")
+        agenda = re.sub(r"\s+", " ", agenda).strip()
+        links = []
+        from .sejm import _prints_in
+        for pr in sorted(_prints_in(agenda) & set(procs_by_print)):
+            links += procs_by_print[pr]
+        if not links:
+            continue
+        vid = next((vv.get("playerLink") for vv in (x.get("video") or []) if vv.get("playerLink")), None)
+        sit.append(f'<tr><td class="d">{fmt(x.get("date") or "")}</td><td>{esc(agenda[:400])}'
+                   f'<div class="note">{" · ".join(f"<a href={h}>{esc(tl)}</a>" for h, tl in dict.fromkeys(links))}'
+                   f'{f" · <a href={esc(vid)}>transmisja</a>" if vid else ""}</div></td></tr>')
+    body = (f'<p class="crumbs"><a href="/sejm">Sejm</a> › komisja</p><h1>{esc(c.get("name") or c.get("code"))}</h1>'
+            f'<p class="lead">{esc(c.get("scope") or "")}</p><p class="note">{term}. kadencja · kod {esc(c.get("code"))}'
+            f' · skład z dnia {fmt(c.get("compositionDate") or "")} · '
+            f'<a href="https://www.sejm.gov.pl/Sejm{term}.nsf/agent.xsp?symbol=KOMISJAST&amp;NrKadencji={term}&amp;KodKom={esc(c.get("code"))}">strona komisji w Sejmie</a></p>'
+            '<p class="note">API Sejmu nie podaje imiennych wyników głosowań w komisjach. Zmiany, które komisja wprowadziła do projektu, '
+            'widać na stronie procesu jako różnicę między projektem a sprawozdaniem komisji.</p>'
+            + (f'<h2>Posiedzenia nad projektami z Lewo</h2><div class="scroll"><table class="ops"><thead><tr><th>Data</th><th>Porządek</th></tr>'
+               f'</thead><tbody>{"".join(sit)}</tbody></table></div>' if sit else "")
+            + f'<h2>Skład ({len(members)})</h2><div class="scroll"><table class="ops"><thead><tr><th>Poseł</th><th>Klub</th><th>Funkcja</th></tr>'
+            f'</thead><tbody>{rows}</tbody></table></div>')
+    return site.page(f"{c.get('name') or c.get('code')} – Lewo", body, cur="sejm")
+
+
+def vote_html(v: Optional[dict], link: bool = True) -> str:
     if not v or v.get("yes") is None:
         return ""
+    more = ""
+    if link and v.get("term") and v.get("sitting") and v.get("votingNumber"):
+        more = f'<span><a href="{voting_href(v["term"], v["sitting"], v["votingNumber"])}">kto jak głosował</a></span>'
     T = sum((v.get(k) or 0) for k in ("yes", "no", "abstain", "notParticipating")) or 1
     p = lambda x: f"{100 * (x or 0) / T:.2f}%"  # noqa: E731
     return (f'<div class="vote" role="img" aria-label="Za {v["yes"]}, przeciw {v.get("no")}, wstrzymało się {v.get("abstain")}">'
             f'<i class="vy" style="width:{p(v["yes"])}"></i><i class="vn" style="width:{p(v.get("no"))}"></i><i class="va" style="width:{p(v.get("abstain"))}"></i></div>'
             f'<div class="vl"><span>za <b>{v["yes"]}</b></span><span>przeciw <b>{v.get("no")}</b></span><span>wstrz. <b>{v.get("abstain")}</b></span>'
-            f'<span>nie głos. <b>{v.get("notParticipating", "–")}</b></span></div>')
+            f'<span>nie głos. <b>{v.get("notParticipating", "–")}</b></span>{more}</div>')
 
 
 def ops_details(results: list, title: str) -> str:
@@ -563,15 +683,26 @@ def entry_info(p: dict, today: str) -> str:
     return f'<p class="{cls}"><b>{verb.capitalize()} w życie {fmt_long(first)}</b>{esc(after)}.{esc(more)}</p>'
 
 
+def committee_links(term, codes, names: dict) -> str:
+    return ", ".join(f'<a href="/komisja/{term}/{esc(c)}">{esc(names.get(c) or c)}</a>' for c in codes if c)
+
+
+INIT_LABEL = {"Rada Ministrów": "projekt rządowy (Rada Ministrów)", "posłowie": "projekt poselski", "komisja sejmowa": "projekt komisji sejmowej",
+              "Senat": "projekt Senatu", "Prezydent": "projekt Prezydenta", "obywatele": "projekt obywatelski"}
+
+
 def page_pr(site: Site, p: dict, key: str, acts: dict, graph_links: list, stage_views: list = (), merge_views: list = (),
-            entry: str = "") -> str:
+            entry: str = "", cnames: Optional[dict] = None) -> str:
+    cnames = cnames or {}
     stages = p.get("stages") or []
     tl = "".join(
         f'<div class="ev {esc(s.get("review"))}" id="e-{i}"><span class="dot" aria-hidden="true"></span><div><b>{esc(s.get("actor") or s.get("name"))}</b> '
         f'{esc(REV.get(s.get("review"), ""))} <span class="d">{fmt(s.get("date"))}</span></div>'
         f'<div class="note">{esc(s.get("name"))}{" – " + esc(s["decision"]) if s.get("decision") else ""}'
-        f'{" · druk " + esc(s["print"]) if s.get("print") else ""}{" · skierowano do: " + esc(", ".join(s["referred"])) if s.get("referred") else ""}'
-        f'{" · sprawozdawca " + esc(s["rapporteur"]) if s.get("rapporteur") else ""}</div>{vote_html(s.get("vote"))}</div>'
+        f'{" · druk " + esc(s["print"]) if s.get("print") else ""}{" · skierowano do: " + committee_links(p.get("term"), s["referred"], cnames) if s.get("referred") else ""}'
+        f'{" · sprawozdawca " + esc(s["rapporteur"]) if s.get("rapporteur") else ""}'
+        f'{" · wniosek komisji: " + esc(s["proposal"]) if s.get("proposal") else ""}'
+        f'{" · wnioski mniejszości: " + str(s["minority"]) if s.get("minority") else ""}</div>{vote_html(s.get("vote"))}</div>'
         for i, s in enumerate(stages))
     num = p.get("number") or key.split("-")[1]
     changes = ""
@@ -600,14 +731,21 @@ def page_pr(site: Site, p: dict, key: str, acts: dict, graph_links: list, stage_
     if p.get("superseded_by"):
         sup_ = (f'<div class="banner">Zastąpiony przez <a href="/pr/10-{esc(p["superseded_by"])}">druk {esc(p["superseded_by"])}</a>. '
                 'Poprawek Senatu nie poddano pod głosowanie; ten sam projekt wniesiono ponownie.</div>')
+    comm = ""
+    if p.get("committees"):
+        comm = ('<p class="meta">Komisje: ' + committee_links(p.get("term"), p["committees"], cnames)
+                + '. <span class="note">Zmiany, które wprowadziła komisja, widać w wersji „Sprawozdanie komisji” poniżej. '
+                'API Sejmu nie podaje imiennych wyników głosowań w komisjach.</span></p>')
     gl = ""
     if graph_links:
         gl = '<p class="meta">Na grafie: ' + ", ".join(f'<a href="{esc(h)}">{esc(t)}</a>' for t, h in graph_links) + "</p>"
     body = (f'<p class="crumb"><a href="/pr">Projekty w Sejmie</a> / druk {esc(num)}</p>'
             f'<h1 class="long">{esc(p.get("titleFinal") or p.get("title"))} <span class="num">#{esc(num)}</span></h1>'
-            f'<p>{chip(p.get("state", ""), PRST.get(p.get("state"), p.get("state", "")))} <span class="note">wniesiony {fmt(p.get("documentDate"))}'
+            f'<p>{chip(p.get("state", ""), PRST.get(p.get("state"), p.get("state", "")))} <span class="note">'
+            f'{esc(INIT_LABEL.get(p.get("initiator"), "")) + ", " if p.get("initiator") in INIT_LABEL else ""}'
+            f'{"tryb pilny, " if p.get("urgent") else ""}wniesiony {fmt(p.get("documentDate"))}'
             f'{" · gałąź <code>" + esc(p["branch"]) + "</code>" if p.get("branch") else ""} · <a href="{esc(p.get("url"))}">przebieg na sejm.gov.pl</a></span></p>'
-            f'{gl}{entry}{veto}{sup_}<h2>Przebieg prac</h2><div class="tl">{tl}</div>{changes}')
+            f'{gl}{entry}{veto}{sup_}<h2>Przebieg prac</h2><div class="tl">{tl}</div>{comm}{votings_list(p.get("votings") or [])}{changes}')
     return site.page(f"Druk {num}: {p.get('titleFinal') or p.get('title')} – Lewo", body, cur="pr")
 
 
@@ -864,7 +1002,7 @@ na linię. Gałąź <code>prawo</code> jest generowana automatycznie z Dziennika
 <li><code>main</code> – kod: parser przepisów zmieniających, generator historii i tej strony.</li>
 <li><code>prawo</code> – teksty ustaw (<code>DU/1991/350.tex</code> itd.). Jeden commit na każdą nowelizację w dniu wejścia w życie; data commita to ta data o północy czasu warszawskiego.</li>
 <li><code>druk/&lt;kadencja&gt;/&lt;nr&gt;</code> – projekt ustawy jako gałąź robocza: każda wersja tekstu (projekt, sprawozdanie komisji, tekst po III czytaniu) to commit.</li>
-<li>Tagi <code>tj/*</code> (teksty jednolite – punkty kontrolne), <code>weto/*</code>, <code>x-kadencja</code>; notatki <code>refs/notes/lewo</code> z wynikiem każdej operacji parsera.</li>
+<li>Tagi <code>tj/*</code> (teksty jednolite – punkty kontrolne), <code>weto/*</code>, <code>kadencja/N</code> (stan prawa na początku kadencji Sejmu); notatki <code>refs/notes/lewo</code> z wynikiem każdej operacji parsera.</li>
 <li><code>www</code> – ta strona, prerenderowana w CI.</li>
 </ul>
 <pre class="code"><span class="c">github.com/yasiupl/lewo</span>
@@ -872,7 +1010,7 @@ na linię. Gałąź <code>prawo</code> jest generowana automatycznie z Dziennika
 ├─ <b>prawo</b>         teksty ustaw; commit = wejście w życie zmiany
 ├─ <b>druk/10/3293</b>  projekt w Sejmie jako gałąź robocza
 ├─ <b>www</b>           ta strona, budowana w CI
-└─ tagi         tj/* teksty jednolite · weto/* · x-kadencja</pre>
+└─ tagi         tj/* teksty jednolite · weto/* · kadencja/N</pre>
 <p>Proces legislacyjny ma budowę pracy nad kodem: projekt to gałąź robocza (pull request), prace w Sejmie i Senacie to przegląd zmian,
 podpis Prezydenta to zatwierdzenie, weto to „zmiany wymagane”, ogłoszenie w Dzienniku Ustaw to scalenie, a wejście w życie to commit
 z datą na gałęzi <code>prawo</code>.</p>
@@ -882,17 +1020,26 @@ git log --oneline prawo..druk/10/3293                     # co wnosi zawetowany 
 git notes --ref=lewo show prawo                           # jak parser odczytał ostatnią zmianę</pre>
 <h2>Jak powstaje historia</h2>
 <ol>
-<li>Baza: tekst jednolity obowiązujący na początku X kadencji Sejmu ({fmt_long(start)}).</li>
+<li>Baza: tekst jednolity obowiązujący w dniu {fmt_long(start)}. Gdy ustawa jest późniejsza, bazą jest jej tekst ogłoszony w dniu wejścia w życie.</li>
 <li>Każda nowelizacja jest parsowana. Przepisy w rodzaju „w art. 27 ust. 1 otrzymuje brzmienie” stają się operacjami na drzewie jednostek;
 każda operacja dostaje datę wejścia w życie z przepisu końcowego ustawy.</li>
 <li>Brzmienia odroczone, które tekst jednolity podaje w dwóch wersjach, wchodzą w życie w swojej dacie.</li>
 <li>Każdy kolejny tekst jednolity jest punktem kontrolnym: mierzymy zgodność i przyjmujemy tekst urzędowy jako nową bazę.</li>
 <li>Procesy w Sejmie przychodzą z API Sejmu. Projekty, które nie stały się prawem (weto, zastąpienie), mają własne gałęzie.</li>
 </ol>
+<h2>Zakres danych</h2>
+<ul>
+<li>Dziennik Ustaw (ELI): akty od 1918 r., teksty HTML dla prawie wszystkich ustaw od lat 90., dla starszych skany PDF.
+Dlatego historia tekstu ustaw może sięgać I kadencji Sejmu (1991 r.).</li>
+<li>API Sejmu: przebiegi procesów i głosowania imienne od III kadencji (1997 r.), teksty druków od VI kadencji (2007 r.).
+Dla I i II kadencji nie ma danych o procesach. Etapy „weto” i „wniosek Prezydenta do TK” API podaje dopiero od X kadencji.</li>
+<li>Teksty jednolite starszych lat są w PDF ze składem dwułamowym, więc zgodność z nimi jest mierzona mniej dokładnie.</li>
+</ul>
 <h2>Ograniczenia</h2>
 <ul>
 <li>To tekst nieurzędowy. Wiążący jest tekst ogłoszony w Dzienniku Ustaw.</li>
-<li>Nowelizacja nowelizacji (zmiana ustawy zmieniającej, zanim weszła w życie) jest wykrywana i oznaczana, ale jeszcze nie nakładana.</li>
+<li>Nowelizacja nowelizacji (zmiana ustawy zmieniającej, zanim weszła w życie) jest nakładana na tekst ustawy zmieniającej (§ 91 ZTP).
+Zmiana, której adresu nie da się znaleźć, jest pomijana i wymieniona na stronie zmiany.</li>
 <li>Nie są jeszcze uwzględniane wyroki Trybunału Konstytucyjnego, obwieszczenia o sprostowaniu błędów ani zmiany treści załączników.</li>
 <li>Przepisy, których parser nie rozpoznał, trafiają do raportu przy zmianie, a nie do tekstu.</li>
 </ul>

@@ -136,3 +136,43 @@
     hf.addEventListener('change', apply);
   }
 }
+
+// Filtr tabel: pole [data-filter="#id"] (tekst), przyciski .vf[data-for] (wartość data-v wiersza)
+// i lista select[data-min-for] (najmniejsza wartość data-d wiersza). Wywołaj lewoFilters(el) po dodaniu treści.
+window.lewoFilters = function (scope) {
+  scope = scope || document;
+  function apply(tbl) {
+    var q = (tbl._q || "").toLowerCase(), f = tbl._f || "", min = tbl._min || 0, n = 0;
+    tbl.querySelectorAll("tbody tr").forEach(function (tr) {
+      var d = parseFloat(tr.getAttribute("data-d") || "0");
+      var ok = (!q || tr.textContent.toLowerCase().indexOf(q) >= 0) &&
+               (!f || (" " + (tr.getAttribute("data-v") || "") + " ").indexOf(" " + f + " ") >= 0) && (!min || d >= min);
+      tr.hidden = !ok; if (ok) n++;
+    });
+    var c = document.querySelector('[data-count-for="#' + tbl.id + '"]');
+    if (c) c.textContent = n;
+  }
+  function table(sel) { return document.querySelector(sel); }
+  scope.querySelectorAll("input[data-filter]").forEach(function (inp) {
+    var tbl = table(inp.getAttribute("data-filter"));
+    if (!tbl || inp._bound) return; inp._bound = 1;
+    inp.addEventListener("input", function () { tbl._q = inp.value.trim(); apply(tbl); });
+  });
+  scope.querySelectorAll(".vf[data-for]").forEach(function (box) {
+    var tbl = table(box.getAttribute("data-for"));
+    if (!tbl || box._bound) return; box._bound = 1;
+    box.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      box.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      tbl._f = b.getAttribute("data-f") || ""; apply(tbl);
+    });
+  });
+  scope.querySelectorAll("select[data-min-for]").forEach(function (s) {
+    var tbl = table(s.getAttribute("data-min-for"));
+    if (!tbl || s._bound) return; s._bound = 1;
+    var go = function () { tbl._min = parseFloat(s.value || "0"); apply(tbl); };
+    s.addEventListener("change", go); go();
+  });
+};
+document.addEventListener("DOMContentLoaded", function () { window.lewoFilters(); });

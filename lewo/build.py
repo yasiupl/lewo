@@ -132,8 +132,9 @@ def act_file(eli_id: str) -> str:
 def load_tj_tree(tj_eli: str, futures: list | None = None, ref: Unit | None = None) -> Unit:
     meta = eli.act(tj_eli)
     kind, data = eli.act_text(tj_eli, meta)
-    lines = text_to_lines(kind, data, obwieszczenie=True, futures=futures, asof=meta.get("announcementDate"))
-    if kind == "pdf":
+    original = meta.get("type") != "Obwieszczenie"     # tekst ogłoszony aktu (baza bez t.j.), nie obwieszczenie
+    lines = text_to_lines(kind, data, obwieszczenie=not original, futures=futures, asof=meta.get("announcementDate"))
+    if kind == "pdf" and not original:
         lines = strip_obwieszczenie(lines)
     root = Unit(seg=None)
     root.children = parse_units(lines)
@@ -314,7 +315,11 @@ def collect_events(act_eli: str, start: str, until: str) -> tuple[dict, list[Eve
     base = base[-1] if base else None
     events: list[Event] = []
     if base is None:
-        raise LookupError(f"{act_eli}: brak tekstu jednolitego przed {start}")
+        # brak tekstu jednolitego przed startem: bazą jest tekst ogłoszony aktu w dniu wejścia w życie
+        d0 = meta.get("entryIntoForce") or meta.get("announcementDate")
+        if not d0:
+            raise LookupError(f"{act_eli}: brak tekstu jednolitego przed {start} i daty wejścia w życie")
+        base = (d0, act_eli, meta)
     events.append(Event(base[0], "base", base[1], base[2]["title"], [act_eli], base[0]))
     for d, tid, m in tjs:
         if d > base[0] and d <= until:
@@ -423,6 +428,20 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
     metas = {}
     states_sig = {}
     subjects = {}
+    # równoległe pobranie aktów zmieniających, tekstów jednolitych i nowelizacji nowelizacji (zimny cache)
+    level1 = []
+    for a in acts:
+        m = eli.act(a)
+        level1 += [r["id"] for k in ("Akty zmieniające", "Inf. o tekście jednolitym") for r in eli.refs(m, k)
+                   if (r.get("date") or "9999") >= str(int(start[:4]) - 2)]
+    eli.prefetch(level1, log=log)
+    level2 = []
+    for i in dict.fromkeys(level1):
+        try:
+            level2 += [r["id"] for r in eli.refs(eli.act(i), "Akty zmieniające")]
+        except Exception:  # noqa: BLE001
+            pass
+    eli.prefetch(level2, text=False, log=log)
     for a in acts:
         meta, evs = collect_events(a, start, until)
         metas[a] = meta
@@ -545,8 +564,9 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                 note["acts"][a] = {"units": sum(1 for _ in _keys(root)), "deferred_versions": len(futures)}
                 report["acts"].setdefault(a, {"title": m["title"], "base": ev.eli, "checkpoints": [], "amendments": []})
                 schedule_futures(a, futures, ev.eli, ev.date)
-            msg = (f"Baza: tekst jednolity {display(ev.eli)}\n\n{ev.title}\n\n"
-                   f"ELI: {ev.eli}\nTyp: tekst-jednolity\nAkty: {', '.join(ev.acts)}\n")
+            orig = ev.eli in ev.acts
+            msg = (f"Baza: {'tekst ogłoszony' if orig else 'tekst jednolity'} {display(ev.eli)}\n\n{ev.title}\n\n"
+                   f"ELI: {ev.eli}\nTyp: {'tekst-ogloszony' if orig else 'tekst-jednolity'}\nAkty: {', '.join(ev.acts)}\n")
         elif ev.kind == "checkpoint":
             for a in ev.acts:
                 if a not in states:
@@ -657,8 +677,21 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
             kad_sha = sha
         report["commits"].append({"sha": sha, "date": ev.date, "kind": ev.kind, "eli": ev.eli,
                                   "title": ev.title, "acts": ev.acts})
-    if kad_sha:
-        git.tag("x-kadencja", kad_sha)
+    # tagi kadencja/N: stan prawa w dniu pierwszego posiedzenia Sejmu N-tej kadencji
+    try:
+        from .sejm import terms as sejm_terms
+        cs = [c for c in report["commits"] if c.get("sha")]
+        for t in sejm_terms():
+            d0 = str(t.get("from") or "")[:10]
+            prev = [c for c in cs if c["date"] <= d0]
+            if d0 and prev:
+                git.tag(f"kadencja/{int(t['num'])}", prev[-1]["sha"])
+                if int(t["num"]) == 10:
+                    git.tag("x-kadencja", prev[-1]["sha"])
+    except Exception as e:  # noqa: BLE001
+        log(f"  ! tagi kadencji: {e}")
+        if kad_sha:
+            git.tag("x-kadencja", kad_sha)
     if report_path:
         report_path.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
     return report
@@ -689,7 +722,8 @@ Nie edytuj jej ręcznie – zmiany w gałęzi `main` (parser, konfiguracja, popr
 * jeden commit = jedna nowelizacja w dniu wejścia w życie (data commita),
 * commity „Tekst jednolity … (punkt kontrolny)” podmieniają tekst na urzędowy;
   ich diff pokazuje błąd rekonstrukcji,
-* tag `x-kadencja` – stan na 13.11.2023 (początek X kadencji Sejmu),
+* tagi `kadencja/N` – stan prawa w dniu pierwszego posiedzenia Sejmu N-tej kadencji
+  (`x-kadencja` = `kadencja/10`),
 * metadane builda w `git notes --ref=lewo` (`git log --notes=lewo`).
 
 Tekst nieurzędowy. Urzędowy tekst aktów publikuje Dziennik Ustaw (dziennikustaw.gov.pl).

@@ -486,3 +486,74 @@ def test_old_text_matches_updated_citation():
     assert _replace_in_unit(u, "kapitał, o którym mowa w ustawie o kapitale (Dz. U. z 2023 r. poz. 883), ", "")[0] == 1
     assert _replace_in_unit(u, "ust. 4-4b", "ust. 4–4c")[0] == 1
     assert u.text == "oraz zasiłek, ust. 4–4c"
+
+
+# ---------------------------------------------------------------- analiza procesów (legis)
+
+def _proc(stages, **kw):
+    return {"term": 10, "number": "1", "title": kw.pop("title", "Poselski projekt ustawy o zmianie ustawy o czymś"),
+            "stages": stages, **kw}
+
+
+def test_state_waiting_for_first_reading():
+    from lewo import legis
+    p = _proc([{"stageType": "Start", "date": "2024-01-10"},
+               {"stageType": "ReadingReferral", "date": "2024-02-01", "stageName": "Skierowano do I czytania na posiedzeniu Sejmu"}])
+    assert legis.state(p) == ("i_czytanie", "2024-02-01")
+    assert legis.closure(p) is None
+    assert legis.plenary_first_reading(p)
+    assert legis.state(p, asof="2024-01-20") == ("skierowanie", "2024-01-10")
+
+
+def test_passed_by_sejm_is_not_closed_until_signed():
+    """Etap „Uchwalono” to uchwalenie przez Sejm. Weto bez rozpatrzenia zatrzymuje ustawę."""
+    from lewo import legis
+    base = [{"stageType": "Start", "date": "2025-03-01"},
+            {"stageType": "SejmReading", "date": "2025-06-25", "stageName": "III czytanie na posiedzeniu Sejmu"},
+            {"stageType": "SenatePosition", "date": "2025-07-17", "position": "nie wniósł poprawek"},
+            {"stageType": "ToPresident", "date": "2025-07-20"}, {"stageType": "End", "stageName": "Uchwalono"}]
+    assert legis.closure(_proc(base)) is None
+    assert legis.state(_proc(base))[0] == "prezydent"
+    vetoed = base + [{"stageType": "Veto", "date": "2025-08-08"}]
+    assert legis.state(_proc(vetoed)) == ("weto", "2025-08-08")
+    upheld = vetoed + [{"stageType": "PresidentMotionConsideration", "date": "2025-09-10", "decision": "nie uchwalona ponownie"}]
+    assert legis.closure(_proc(upheld))[0] == "weto_utrzymane"
+    signed = base + [{"stageType": "PresidentSignature", "date": "2025-08-01"}]
+    assert legis.closure(_proc(signed)) == ("uchwalona", "2025-08-01")
+
+
+def test_senate_amendments_wait_for_sejm():
+    from lewo import legis
+    p = _proc([{"stageType": "Start", "date": "2025-01-01"},
+               {"stageType": "SejmReading", "date": "2025-02-01", "stageName": "III czytanie na posiedzeniu Sejmu"},
+               {"stageType": "SenatePosition", "date": "2025-02-20", "position": "wniósł poprawki"}])
+    assert legis.state(p) == ("poprawki_senatu", "2025-02-20")
+
+
+def test_initiator_from_title():
+    from lewo import sejm
+    assert sejm.initiator("Rządowy projekt ustawy o zmianie ustawy o VAT") == "Rada Ministrów"
+    assert sejm.initiator("Przedstawiony przez Prezydenta RP projekt ustawy o …") == "Prezydent"
+    assert sejm.initiator("Obywatelski projekt ustawy o …") == "obywatele"
+    assert sejm.initiator("Komisyjny projekt ustawy o …") == "komisja sejmowa"
+
+
+def test_citizen_deadline():
+    from lewo import legis
+    p = _proc([{"stageType": "Start", "date": "2024-01-31"}], title="Obywatelski projekt ustawy o czymś")
+    assert legis.citizen_deadline(p, "2023-11-13") == "2024-04-30"
+    p["comments"] = "Na podstawie art. 4. ust. 3 ustawy o wykonywaniu inicjatywy ustawodawczej przez obywateli"
+    assert legis.citizen_deadline(p, "2023-11-13") == "2024-05-13"
+
+
+def test_office_holder_same_day_change():
+    from lewo import legis
+    lst = [{"kto": "A", "od": "2015-08-06", "do": "2025-08-05"}, {"kto": "B", "od": "2025-08-06"}]
+    assert legis.holder(lst, "2025-08-05")["kto"] == "A"
+    assert legis.holder(lst, "2025-08-06")["kto"] == "B"
+    assert legis.holder(lst, "2014-01-01") is None
+
+
+def test_prints_in_voting_title():
+    from lewo import sejm
+    assert sejm._prints_in("Sprawozdanie Komisji (druki nr 1234, 1250 i 1260-A)") == {"1234", "1250", "1260-A"}

@@ -20,7 +20,7 @@ from typing import Optional
 
 import yaml
 
-from . import eli, latex
+from . import eli, latex, sejm
 from .apply import apply_all
 from .build import TZ, Git, norm_title, signature, display
 from .parser import AmendmentParser
@@ -93,7 +93,7 @@ def flatten(stages: list[dict], depth: int = 0, parent: Optional[dict] = None) -
             "date": s.get("date"), "kind": kind, "name": s.get("stageName", ""), "actor": actor, "review": review,
             "decision": dec, "comment": s.get("comment"), "print": s.get("printNumber"),
             "sitting": s.get("sittingNum"), "rapporteur": s.get("rapporteurName"),
-            "minority": s.get("minorityMotions"), "textAfter3": s.get("textAfter3"),
+            "minority": s.get("minorityMotions"), "textAfter3": s.get("textAfter3"), "proposal": s.get("proposal"),
             "vote": _vote(s.get("voting")), "depth": depth,
         }
         if kind == "End" and not s.get("date"):
@@ -130,9 +130,19 @@ def process_view(term: int, number: str) -> dict:
         state = "approved"
     else:
         state = "open"
+    for st in stages:
+        if st.get("vote"):
+            st["vote"]["term"] = term
+    p.setdefault("term", term)
+    try:
+        votings = sejm.process_votings(p)
+    except Exception:  # noqa: BLE001
+        votings = []
     return {"term": term, "number": number, "title": p.get("title"), "titleFinal": p.get("titleFinal"),
             "documentDate": p.get("documentDate"), "rclNum": p.get("rclNum"), "passed": p.get("passed"),
-            "state": state, "stages": stages, "superseded_by": replaced,
+            "state": state, "stages": stages, "superseded_by": replaced, "initiator": sejm.initiator(p.get("title")),
+            "urgent": p.get("urgencyStatus") == "URGENT", "votings": votings,
+            "committees": sorted({c for st in stages for c in st.get("referred") or [] if c}),
             "url": f"https://www.sejm.gov.pl/Sejm{term}.nsf/PrzebiegProc.xsp?nr={number}"}
 
 

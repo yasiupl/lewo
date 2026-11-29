@@ -29,7 +29,15 @@ RX_META = re.compile(r"^/eli/acts/(?P<eli>(?:DU|MP)/(?P<y>\d{4})/\d+)$")
 RX_PROC = re.compile(r"^/sejm/term(?P<t>\d+)/processes(?:/[\w-]+|\?.*)?$")
 
 
+RX_SEJM = re.compile(r"^/sejm/term(?P<t>\d+)/(?:votings/\d+|committees(?:/\w+/sittings)?|MP)$")
+
+
 def volatile(api_path: str) -> bool:
+    if api_path == "/sejm/term":
+        return True
+    m = RX_SEJM.match(api_path)
+    if m:
+        return int(m.group("t")) >= TERM
     m = RX_META.match(api_path)
     if m:
         return m.group("eli") in TRACKED or int(m.group("y")) >= time.gmtime().tm_year - 3
@@ -94,6 +102,28 @@ def act_text(eli: str, meta: dict | None = None) -> tuple[str, bytes]:
 
 def refs(meta: dict, key: str) -> list[dict]:
     return meta.get("references", {}).get(key, [])
+
+
+def prefetch(ids: list[str], text: bool = True, workers: int = 8, log=print) -> int:
+    """Pobierz równolegle metadane (i teksty) aktów, których nie ma w cache. Build czyta je potem po kolei z dysku.
+    Zwraca liczbę aktów, dla których wysłano zapytania."""
+    import concurrent.futures as cf
+    todo = [i for i in dict.fromkeys(ids) if i.startswith("DU/") and (
+        not _path(f"/eli/acts/{i}").exists() or (text and not (_path(f"/eli/acts/{i}/text.html").exists()
+                                                              or _path(f"/eli/acts/{i}/text.pdf").exists())))]
+
+    def one(i):
+        try:
+            m = act(i)
+            if text:
+                act_text(i, m)
+        except Exception as e:  # noqa: BLE001
+            log(f"  ! prefetch {i}: {e}")
+    if todo:
+        log(f"  pobieram {len(todo)} aktów ({workers} wątków)…")
+        with cf.ThreadPoolExecutor(workers) as ex:
+            list(ex.map(one, todo))
+    return len(todo)
 
 
 def process(term: int, number: str, force: bool = False) -> dict:

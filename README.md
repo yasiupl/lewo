@@ -13,8 +13,9 @@ Lewo traktuje prawo jak kod źródłowy:
 | weto Prezydenta | „changes requested” blokujące scalenie |
 | ogłoszenie w Dzienniku Ustaw | merge |
 
-Historia zaczyna się od tekstów jednolitych obowiązujących na początku X kadencji Sejmu
-(tag `x-kadencja`, 13.11.2023).
+Historia zaczyna się 25.11.1991 r., w dniu pierwszego posiedzenia Sejmu I kadencji: bazą jest tekst jednolity
+obowiązujący tego dnia, a dla ustawy późniejszej jej tekst ogłoszony. Tagi `kadencja/N` wskazują stan prawa
+w dniu pierwszego posiedzenia każdej kadencji. Przebieg procesów w Sejmie jest dostępny od III kadencji (1997 r.).
 
 ## Repozytorium
 
@@ -22,7 +23,7 @@ Jedno repozytorium, trzy rodzaje gałęzi:
 
 * `main` – kod (`lewo/`), konfiguracja (`config/`), interfejs (`www/`), testy, workflow,
 * `prawo` – **generowana** historia tekstów (gałąź-sierota, przebudowywana od zera); obok niej
-  `druk/*` (projekty), tagi `tj/*` (punkty kontrolne), `x-kadencja`, `weto/*` i notatki `refs/notes/lewo`,
+  `druk/*` (projekty), tagi `tj/*` (punkty kontrolne), `kadencja/N`, `weto/*` i notatki `refs/notes/lewo`,
 * `www` – wygenerowana strona (Vercel wdraża tę gałąź).
 
 `prawo` nie jest edytowana ręcznie. Lepszy parser = nowy build; commity, których zmiana parsera
@@ -65,7 +66,7 @@ api.sejm.gov.pl (ELI) ──► textify (HTML z ELI / PDF Dz.U.) ──► wspó
   Style i skrypty: `www/assets/`.
 * `lewo/sejm.py`, `lewo/legis.py`, `lewo/site_sejm.py`, `lewo/render_sejm.py` – dane Sejmu: wnioskodawca projektu
   (z początku tytułu druku), komisje i ich skład, wyniki imienne głosowań, stan każdego projektu ustawy od III kadencji
-  (strony `/sejm`, `/zamrazarka`, `/glosowania`, `/marszalkowie`, `/prezydenci`, `/glosowanie/<kadencja>/<posiedzenie>/<nr>`,
+  (strony `/proces`, `/zamrazarka`, `/glosowania`, `/marszalkowie`, `/prezydenci`, `/glosowanie/<kadencja>/<posiedzenie>/<nr>`,
   `/komisja/<kadencja>/<kod>`). Osoby na urzędach i ich daty: `config/urzednicy.yaml`. Dane zamkniętych kadencji
   są w `data/sejm/kadencja-N.json.gz` (zwięzła kopia przebiegów; dane się nie zmieniają). `LEWO_SEJM_BUDGET` ogranicza
   liczbę nowych zapytań do API Sejmu w jednym buildzie; kolejne buildy uzupełniają resztę.
@@ -106,6 +107,9 @@ ostatni krok workflow wdraża `build/www` na produkcję przez Vercel CLI, niezal
 
 * Tekst nieurzędowy. Wiążący jest tekst ogłoszony w Dzienniku Ustaw.
 * Metryka jakości: zgodność z kolejnymi tekstami jednolitymi (strona „Jakość” i podsumowanie CI).
+* Dziennik Ustaw do 2011 r. był składany w dwóch łamach, a PDF ma kodowanie znaków Mac CE. Tekst jednolity
+  dostępny tylko w takim PDF nie jest ani bazą, ani punktem kontrolnym. Zgodność z tekstami jednolitymi sprzed 2012 r.
+  jest niższa niż z nowszymi.
 * PDF: indeks górny (art. 300³⁰ k.s.h.) i odnośnik do przypisu mają tę samą małą czcionkę, więc
   ekstrakcja usuwa oba. Dlatego kodeksy (art. 22¹ k.p.) nie są jeszcze w zakresie, a metryka zgodności
   pomija znaczniki indeksu górnego. Do zrobienia: rozróżnienie po położeniu znaku i nawiasie „)”.
@@ -121,5 +125,5 @@ ostatni krok workflow wdraża `build/www` na produkcję przez Vercel CLI, niezal
 * Formuły nierozpoznane przez reguły trafiają do raportu (`unparsed`), nie do tekstu; interfejs
   `lewo/llm_fallback.py` (schemat JSON + bramki walidacji) jest przygotowany, ale nie podłączony.
 * Dane Sejmu: API podaje przebiegi procesów i głosowania od III kadencji (1997 r.), druki od VI kadencji (2007 r.).
-  Etapy „weto” i „wniosek Prezydenta do TK” API podaje dopiero od X kadencji; dla starszych kadencji strona `/prezydenci`
-  liczy ustawy przekazane Prezydentowi bez podpisu i bez ogłoszenia. API nie podaje imiennych wyników głosowań w komisjach.
+  W danych IX kadencji (2019–2023) API nie ma etapów „weto” i „wniosek Prezydenta do TK”; strona `/prezydenci`
+  liczy wtedy ustawy przekazane Prezydentowi bez podpisu i bez ogłoszenia. API nie podaje imiennych wyników głosowań w komisjach.

@@ -121,7 +121,7 @@ def pct(x) -> str:
 
 # ------------------------------------------------------------------ układ strony
 NAV = [("/ustawy", "Ustawy", "ustawy"), ("/historia", "Historia zmian", "historia"),
-       ("/pr", "Projekty w Sejmie", "pr"), ("/sejm", "Sejm", "sejm"), ("/jakosc", "Jakość", "jakosc"),
+       ("/pr", "Projekty w Sejmie", "pr"), ("/proces", "Proces ustawodawczy", "proces"), ("/jakosc", "Jakość", "jakosc"),
        ("/o-projekcie", "O projekcie", "o-projekcie")]
 
 THEME_ICON = ('<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2'
@@ -134,7 +134,8 @@ THEME_ICON = ('<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true
 class Site:
     """Wspólny kontekst stron: wersje zasobów (do cache-bustingu), data builda."""
 
-    def __init__(self, css: str, js: str, today: str, generated: str):
+    def __init__(self, css: str, js: str, today: str, generated: str, start: str = ""):
+        self.start = start
         self.v_css = hashlib.sha1(css.encode()).hexdigest()[:8]
         self.v_js = hashlib.sha1(js.encode()).hexdigest()[:8]
         self.today, self.generated = today, generated
@@ -580,7 +581,7 @@ def page_voting(site: "Site", v: dict, procs: list[tuple[str, str]], clubs: list
     topic = (v.get("topic") or v.get("description") or "Głosowanie").strip().rstrip(".")
     sejm_url = (f"https://www.sejm.gov.pl/Sejm{t}.nsf/agent.xsp?symbol=glosowania&amp;NrKadencji={t}"
                 f"&amp;NrPosiedzenia={s_}&amp;NrGlosowania={n}")
-    head = (f'<p class="crumbs"><a href="/sejm">Sejm</a> › <a href="/glosowania#{t}/{s_}">posiedzenie {s_}</a> › głosowanie {n}</p>'
+    head = (f'<p class="crumbs"><a href="/proces">Proces ustawodawczy</a> › <a href="/glosowania#{t}/{s_}">głosowania w Sejmie, posiedzenie {s_}</a> › głosowanie {n}</p>'
             f'<h1 class="long">{esc(topic[:1].upper() + topic[1:])}</h1>'
             f'<p class="lead">{esc(v.get("title") or "")}</p>'
             f'<p class="note">{fmt_long(str(v.get("date") or "")[:10])}, {str(v.get("date") or "")[11:16]} · {t}. kadencja, '
@@ -609,7 +610,7 @@ def page_voting(site: "Site", v: dict, procs: list[tuple[str, str]], clubs: list
           f'<div class="scroll"><table class="ops" id="mp"><thead><tr><th>Poseł</th><th>Klub</th><th>Głos</th></tr></thead>'
           f'<tbody>{rows}</tbody></table></div>' if votes else
           '<p class="note">Brak wyników imiennych w API (głosowanie bez rejestracji imiennej).</p>')
-    return site.page(f"Głosowanie {s_}/{n} ({t}. kadencja) – Lewo", head + ctab + mp, cur="sejm")
+    return site.page(f"Głosowanie {s_}/{n} ({t}. kadencja) – Lewo", head + ctab + mp, cur="proces")
 
 
 def page_committee(site: "Site", term: int, c: dict, sittings: list[dict], procs_by_print: dict) -> str:
@@ -630,7 +631,7 @@ def page_committee(site: "Site", term: int, c: dict, sittings: list[dict], procs
         sit.append(f'<tr><td class="d">{fmt(x.get("date") or "")}</td><td>{esc(agenda[:400])}'
                    f'<div class="note">{" · ".join(f"<a href={h}>{esc(tl)}</a>" for h, tl in dict.fromkeys(links))}'
                    f'{f" · <a href={esc(vid)}>transmisja</a>" if vid else ""}</div></td></tr>')
-    body = (f'<p class="crumbs"><a href="/sejm">Sejm</a> › komisja</p><h1>{esc(c.get("name") or c.get("code"))}</h1>'
+    body = (f'<p class="crumbs"><a href="/proces">Proces ustawodawczy</a> › komisja Sejmu</p><h1>{esc(c.get("name") or c.get("code"))}</h1>'
             f'<p class="lead">{esc(c.get("scope") or "")}</p><p class="note">{term}. kadencja · kod {esc(c.get("code"))}'
             f' · skład z dnia {fmt(c.get("compositionDate") or "")} · '
             f'<a href="https://www.sejm.gov.pl/Sejm{term}.nsf/agent.xsp?symbol=KOMISJAST&amp;NrKadencji={term}&amp;KodKom={esc(c.get("code"))}">strona komisji w Sejmie</a></p>'
@@ -640,7 +641,7 @@ def page_committee(site: "Site", term: int, c: dict, sittings: list[dict], procs
                f'</thead><tbody>{"".join(sit)}</tbody></table></div>' if sit else "")
             + f'<h2>Skład ({len(members)})</h2><div class="scroll"><table class="ops"><thead><tr><th>Poseł</th><th>Klub</th><th>Funkcja</th></tr>'
             f'</thead><tbody>{rows}</tbody></table></div>')
-    return site.page(f"{c.get('name') or c.get('code')} – Lewo", body, cur="sejm")
+    return site.page(f"{c.get('name') or c.get('code')} – Lewo", body, cur="proces")
 
 
 def vote_html(v: Optional[dict], link: bool = True) -> str:
@@ -795,7 +796,7 @@ def act_rows(site: Site, acts: list) -> str:
 
 def page_acts(site: Site, acts: list) -> str:
     body = ('<h1>Ustawy w repozytorium</h1><p class="lead">Ustawy podatkowe i ustawy, które najczęściej zmienia się razem '
-            f'z nimi – razem {len(acts)}, od tekstów jednolitych obowiązujących na początku X kadencji Sejmu. '
+            f'z nimi – razem {len(acts)}. Historia zaczyna się {fmt_long(site.start)} albo w dniu wejścia w życie późniejszej ustawy. '
             'Zgodność to wynik porównania z ostatnim tekstem jednolitym.</p>' + act_rows(site, acts))
     return site.page("Ustawy – Lewo", body, cur="ustawy")
 
@@ -1032,7 +1033,7 @@ każda operacja dostaje datę wejścia w życie z przepisu końcowego ustawy.</l
 <li>Dziennik Ustaw (ELI): akty od 1918 r., teksty HTML dla prawie wszystkich ustaw od lat 90., dla starszych skany PDF.
 Dlatego historia tekstu ustaw może sięgać I kadencji Sejmu (1991 r.).</li>
 <li>API Sejmu: przebiegi procesów i głosowania imienne od III kadencji (1997 r.), teksty druków od VI kadencji (2007 r.).
-Dla I i II kadencji nie ma danych o procesach. Etapy „weto” i „wniosek Prezydenta do TK” API podaje dopiero od X kadencji.</li>
+Dla I i II kadencji nie ma danych o procesach. W danych IX kadencji (2019–2023) brakuje etapów „weto” i „wniosek Prezydenta do TK”.</li>
 <li>Teksty jednolite starszych lat są w PDF ze składem dwułamowym, więc zgodność z nimi jest mierzona mniej dokładnie.</li>
 </ul>
 <h2>Ograniczenia</h2>

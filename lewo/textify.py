@@ -324,9 +324,20 @@ def html_to_lines(html: bytes | str, obwieszczenie: bool = False, futures: list 
                   asof: str | None = None) -> list[str]:
     """futures: jeśli podana, dostaje (data, id-HTML, linie, rodzaj) dla brzmień odroczonych (duplikatów w t.j.,
     rodzaj „brzmienie”) i jednostek dodanych z późniejszą datą wejścia w życie niż `asof` (rodzaj „nowa”)."""
+    out = _html_to_lines(html, obwieszczenie, futures, asof, "lxml")
+    if not out:
+        # część starszych HTML z ELI ma <div> wewnątrz <span>/<h1> (dymki objaśnień); parser lxml zamyka wtedy
+        # znaczniki inaczej i cała treść trafia do dymka, który usuwamy. html.parser zachowuje jawne domknięcia.
+        out = _html_to_lines(html, obwieszczenie, futures, asof, "html.parser")
+    return out
+
+
+def _html_to_lines(html, obwieszczenie, futures, asof, parser: str) -> list[str]:
     global FUTURES, MODE_TJ, ASOF
     ASOF = asof
-    soup = BeautifulSoup(html, "lxml")
+    if futures is not None:
+        futures.clear()
+    soup = BeautifulSoup(html, parser)
     _annotate_future(soup)
     _strip_glosses(soup)
     FUTURES = futures
@@ -334,10 +345,20 @@ def html_to_lines(html: bytes | str, obwieszczenie: bool = False, futures: list 
     out: list[str] = []
     seen: set = set()
     parts = soup.select("div.part")
+    # w części HTML (np. Dz.U. 2009 poz. 11) w div.part są tylko załączniki, a treść ustawy jest poza nimi
+    outside = [u for u in soup.select("div.unit")
+               if u.find_parent("div", class_="unit") is None and u.find_parent("div", class_="part") is None]
     if not parts:
         parts = [soup]
+    elif outside:
+        parts = [None] + parts
     body_done = False
     for part in parts:
+        if part is None:
+            for u in outside:
+                _render_unit(u, out, seen)
+            body_done = True
+            continue
         h = part.find("h2", recursive=False)
         title = clean(h.get_text(" ")) if h is not None else ""
         if title.startswith("Treść obwieszczenia"):

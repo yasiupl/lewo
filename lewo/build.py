@@ -481,6 +481,30 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
     order = {"base": 0, "checkpoint": 1, "future": 2, "amend": 3}
     queue = list(events)
 
+    raw_cache: dict = {}
+
+    def stale_future(src: str, op: Operation, sig: str) -> bool:
+        """Zmiana przyszła z t.j. pochodzi z ustawy `src`, którą później zmieniono (nowelizacja nowelizacji):
+        przed zmianą `src` dotyczyła tej jednostki, po zmianie już nie."""
+        if src not in parser_cache or not parser_cache[src][0].patched_by:
+            return False
+        if not any(x.get("ok") for x in parser_cache[src][0].patched_by):
+            return False
+        patched, _ = ops_for(parser_cache[src][0], sig)
+        if any(_related(op, o) for o in patched):
+            return False
+        if src not in raw_cache:
+            try:
+                m = eli.act(src)
+                k, data = eli.act_text(src, m)
+                raw_cache[src] = AmendmentParser().parse("\n".join(text_to_lines(k, data)), m["title"])
+            except Exception:  # noqa: BLE001
+                raw_cache[src] = None
+        if raw_cache[src] is None:
+            return False
+        raw, _ = ops_for(raw_cache[src], sig)
+        return any(_related(op, o) for o in raw)
+
     def schedule_futures(a: str, futures: list, source: str, after: str):
         """Brzmienia odroczone z t.j. w dniu wejścia w życie. Data z odnośnika t.j. bywa nieaktualna (termin
         przesunięty później ustawą zmieniającą ustawę zmieniającą), więc gdy w kolejce jest nowelizacja ogłoszona
@@ -490,17 +514,16 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
         pending = [e for e in queue if e.kind == "amend" and a in e.acts and e.date > after
                    and (e.announced or "") <= after]
         by_date: dict[str, list] = {}
-        pend_ops = [o for e in pending for o in getattr(e, "ops_by_act", {}).get(a, [])]
-        known = {e.eli for e in queue if e.kind == "amend" and a in e.acts}
         for date, ops in future_ops(futures, source):
             for op in ops:
-                # zmianę przyszłą zna już nowelizacja z kolejki: ta, którą wskazuje odnośnik t.j., albo inna
-                # zmieniająca tę samą jednostkę. Bierzemy ją z nowelizacji – w brzmieniu i z terminem, które
-                # mogły się zmienić po t.j. (nowelizacja nowelizacji, § 91 ZTP)
                 src = op.parser.split(":", 1)[1] if ":" in op.parser else ""
-                if (src and src in known) or any(_related(op, o) for o in pend_ops):
-                    continue
-                by_date.setdefault(date, []).append(op)
+                cands = [e.date for e in pending if any(_related(op, o) for o in getattr(e, "ops_by_act", {}).get(a, []))]
+                if not cands and src and stale_future(src, op, states_sig[a]):
+                    continue   # ustawę źródłową zmieniono przed wejściem w życie i ta zmiana z niej wypadła (§ 91 ZTP)
+                d = min(cands, key=lambda x: abs(dt.date.fromisoformat(x) - dt.date.fromisoformat(date))) if cands else date
+                if d != date:
+                    op.source_text += f" (termin wg nowelizacji: {d})"
+                by_date.setdefault(d, []).append(op)
         for date, ops in sorted(by_date.items()):
             if after < date <= until:
                 ev = Event(date, "future", source, f"Brzmienia odroczone z tekstu jednolitego {display(source)}",

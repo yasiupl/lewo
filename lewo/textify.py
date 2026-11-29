@@ -409,6 +409,10 @@ def pdf_to_lines(pdf: bytes, min_size: float = 9.5) -> list[str]:
     x_of: dict[str, float] = {}       # ostatnie wcięcie znacznika danego typu
     for x0, t in raw:
         starts = bool(RX_MARKER.match(t))
+        # „… do ukończenia / 25. roku życia” – liczba z kropką na początku zawiniętej linii, nie ustęp
+        # (tekst ustępu zaczyna się wielką literą albo nawiasem „(uchylony)”)
+        if starts and re.match(r"^\d+[a-z]*\.\s+[a-ząćęłńóśźż]", t):
+            starts = False
         if out and not starts:
             prev = out[-1]
             if prev.endswith("-") and t[:1].islower() and not prev.endswith(" -"):

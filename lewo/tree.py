@@ -132,6 +132,11 @@ def parse_units(lines: Iterable[str]) -> list[Unit]:
                 # rodzic najbliższej jednostki typu want[1:]
                 while idx > 0 and (stack[idx][0].seg is None or stack[idx][0].seg.type.value != want[1:]):
                     idx -= 1
+                if idx == 0:
+                    # brak takiej jednostki (np. tabela w załączniku): to zwykła kontynuacja tekstu
+                    cur = stack[-1][0]
+                    cur.text = (cur.text + "\n– " + mc.group(2)) if cur.text else "– " + mc.group(2)
+                    continue
                 idx = max(idx - 1, 0)
             elif want:
                 while idx > 0 and (stack[idx][0].seg is None or stack[idx][0].seg.type.value != want):

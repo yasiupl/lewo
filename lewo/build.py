@@ -129,7 +129,7 @@ def act_file(eli_id: str) -> str:
     return eli_id + ".tex"
 
 
-def load_tj_tree(tj_eli: str, futures: list | None = None) -> Unit:
+def load_tj_tree(tj_eli: str, futures: list | None = None, ref: Unit | None = None) -> Unit:
     meta = eli.act(tj_eli)
     kind, data = eli.act_text(tj_eli, meta)
     lines = text_to_lines(kind, data, obwieszczenie=True, futures=futures, asof=meta.get("announcementDate"))
@@ -139,23 +139,37 @@ def load_tj_tree(tj_eli: str, futures: list | None = None) -> Unit:
     root.children = parse_units(lines)
     split_glued(root)
     if kind == "pdf":
-        drop_future_twins(root)
+        drop_future_twins(root, ref)
     return root
 
 
-def drop_future_twins(u: Unit) -> int:
-    """PDF tekstu jednolitego podaje brzmienie przyszłe tuż po obecnym, pod tym samym oznaczeniem (§ 106a ZTP).
-    Zostawiamy pierwsze (obowiązujące w dniu t.j.); zmiany przyszłe przychodzą z ustaw zmieniających."""
-    n, seen, kept = 0, set(), []
+def drop_future_twins(u: Unit, ref: Unit | None = None) -> int:
+    """PDF tekstu jednolitego podaje dwa brzmienia jednostki pod tym samym oznaczeniem: obowiązujące w dniu t.j.
+    i przyszłe (§ 106a ZTP). Zostaje jedno: najbliższe rekonstrukcji `ref` (jeśli jest), inaczej pierwsze.
+    Zmiany przyszłe przychodzą z ustaw zmieniających."""
+    import difflib
+    # bliźniaki stoją obok siebie; to samo oznaczenie w innym miejscu (np. art. 110 w dwóch rozdziałach) zostaje
+    groups: list[list] = []
     for c in u.children:
-        if c.seg is not None and c.seg.type not in (UnitType.TIR, UnitType.TIR2) and c.seg in seen:
-            n += 1
+        if (c.seg is not None and c.seg.type not in (UnitType.TIR, UnitType.TIR2) and groups
+                and groups[-1][0].seg == c.seg and not c.heading):
+            groups[-1].append(c)
+        else:
+            groups.append([c])
+    drop: set = set()
+    for cs in groups:
+        seg = cs[0].seg
+        if len(cs) < 2:
             continue
-        if c.seg is not None:
-            seen.add(c.seg)
-        kept.append(c)
-    u.children = kept
-    return n + sum(drop_future_twins(c) for c in u.children)
+        keep = cs[0]
+        r = ref.find(seg) if ref is not None else None
+        if r is not None:
+            mine = "\n".join(render_unit(r))
+            keep = max(cs, key=lambda c: difflib.SequenceMatcher(None, mine, "\n".join(render_unit(c))).ratio())
+        drop.update(id(c) for c in cs if c is not keep)
+    u.children = [c for c in u.children if id(c) not in drop]
+    return len(drop) + sum(drop_future_twins(c, ref.find(c.seg) if ref is not None and c.seg is not None else None)
+                           for c in u.children)
 
 
 def future_ops(futures: list, source: str) -> list[tuple[str, list[Operation]]]:
@@ -505,7 +519,7 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                     continue
                 futures = []
                 try:
-                    official = load_tj_tree(ev.eli, futures)
+                    official = load_tj_tree(ev.eli, futures, states[a].root)
                     if sum(1 for _ in _keys(official)) < 0.5 * sum(1 for _ in _keys(states[a].root)):
                         raise ValueError("tekst jednolity wczytany niekompletnie (za mało jednostek)")
                 except Exception as e:  # noqa: BLE001

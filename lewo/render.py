@@ -656,8 +656,9 @@ def act_rows(site: Site, acts: list) -> str:
 
 
 def page_acts(site: Site, acts: list) -> str:
-    body = ('<h1>Ustawy w repozytorium</h1><p class="lead">Na razie pięć ustaw podatkowych, od tekstów jednolitych obowiązujących '
-            'na początku X kadencji Sejmu. Zgodność to wynik porównania z ostatnim tekstem jednolitym.</p>' + act_rows(site, acts))
+    body = ('<h1>Ustawy w repozytorium</h1><p class="lead">Ustawy podatkowe i ustawy, które najczęściej zmienia się razem '
+            f'z nimi – razem {len(acts)}, od tekstów jednolitych obowiązujących na początku X kadencji Sejmu. '
+            'Zgodność to wynik porównania z ostatnim tekstem jednolitym.</p>' + act_rows(site, acts))
     return site.page("Ustawy – Lewo", body, cur="ustawy")
 
 
@@ -685,7 +686,9 @@ def page_quality(site: Site, acts: list, commits: list) -> str:
     body = ('<h1>Jakość rekonstrukcji</h1><p class="note"><a href="/jakosc/reguly">Reguły parsera i ich zastosowania →</a></p>'
             '<p class="lead">Każdy kolejny tekst jednolity to test. Porównujemy z nim tekst odtworzony z nowelizacji, '
             'jednostka po jednostce, z pominięciem różnic czysto redakcyjnych (odesłania do Dz.U., odstępy, myślniki, indeksy górne gubione w PDF) '
-            'i bez załączników, których tabele w HTML i PDF mają inny układ. Potem tekst urzędowy staje się nową bazą.</p>' + "".join(parts))
+            'i bez załączników, których tabele w HTML i PDF mają inny układ. Tekst jednolity pokazuje też zmiany, które wejdą '
+            'w życie później (§ 106a „Zasad techniki prawodawczej”) – te jednostki porównujemy w brzmieniu obowiązującym w dniu '
+            'obwieszczenia. Potem tekst urzędowy staje się nową bazą.</p>' + "".join(parts))
     return site.page("Jakość rekonstrukcji – Lewo", body, cur="jakosc")
 
 

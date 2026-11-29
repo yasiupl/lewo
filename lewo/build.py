@@ -301,6 +301,7 @@ def strip_obwieszczenie(lines: list[str]) -> list[str]:
     return lines
 
 
+PDF_SINGLE_COLUMN_FROM = "2012-01-01"   # od 2012 r. Dziennik Ustaw jest wydawany w postaci elektronicznej, jednołamowo
 LOOKBACK_DAYS = 730   # nowelizacje ogłoszone do 2 lat przed bazą mogą mieć późniejsze daty częściowe
 
 
@@ -309,6 +310,11 @@ def collect_events(act_eli: str, start: str, until: str) -> tuple[dict, list[Eve
     tjs = []
     for r in eli.refs(meta, "Inf. o tekście jednolitym"):
         m = eli.act(r["id"])
+        if not m.get("textHTML") and m["announcementDate"] < PDF_SINGLE_COLUMN_FROM:
+            # Dziennik Ustaw do 2011 r. był składany w dwóch łamach, a jego PDF ma kodowanie znaków Mac CE;
+            # tekst z takiego PDF jest nieczytelny, więc nie jest ani bazą, ani punktem kontrolnym
+            print(f"  pomijam t.j. {r['id']}: tylko PDF w układzie dwułamowym")
+            continue
         tjs.append((m["announcementDate"], r["id"], m))
     tjs.sort()
     base = [t for t in tjs if t[0] <= start]

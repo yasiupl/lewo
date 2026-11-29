@@ -1,6 +1,6 @@
-# Zakres builda. start = stały punkt odniesienia (tag x-kadencja), until = horyzont
+# Zakres builda. start = początek historii (bazą jest t.j. z tego dnia albo tekst ogłoszony późniejszej ustawy), until = horyzont
 # (nowelizacje ogłoszone, które wejdą w życie później, też trafiają do historii).
-start: 2023-11-13
+start: 1991-11-25          # pierwsze posiedzenie Sejmu I kadencji
 until: 2027-12-31
 akty:
   - eli: DU/1991/350   # ustawa o podatku dochodowym od osób fizycznych

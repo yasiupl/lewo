@@ -327,8 +327,8 @@ def president_stats(bills: list[dict], today: str) -> list[dict]:
     """Dla każdego prezydenta: ustawy otrzymane, podpisane, zawetowane (i co dalej z wetem),
     skierowane do TK przed podpisaniem, niepodpisane bez etapu w API oraz własne projekty.
 
-    API Sejmu ma etapy „weto” i „wniosek do TK” dopiero od X kadencji. W starszych danych ustawa, którą przekazano
-    Prezydentowi, a której nie podpisano ani nie ogłoszono, to weto albo wniosek do TK; liczymy ją osobno."""
+    W danych IX kadencji (2019–2023) API Sejmu nie ma etapów „weto” i „wniosek do TK”. Ustawa, którą przekazano
+    Prezydentowi, a której nie podpisano ani nie ogłoszono, to wtedy weto albo wniosek do TK; liczymy ją osobno."""
     pres = officials()["prezydenci"]
     acc = {i: {"who": o["kto"], "od": _d(o["od"]), "do": _d(o.get("do")), "acting": bool(o.get("pelniacy")),
                "ref_vetoes": o.get("weta_pap"), "received": 0, "signed": 0, "vetoes": [], "tk": [], "unsigned": [], "own": [], "own_passed": 0} for i, o in enumerate(pres)}

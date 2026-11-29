@@ -7,12 +7,12 @@ from .render import Site, esc, fmt
 INIT_ORDER = ["Rada Ministrów", "posłowie", "komisja sejmowa", "Senat", "Prezydent", "obywatele", "inny"]
 INIT_SHORT = {"Rada Ministrów": "rząd", "posłowie": "posłowie", "komisja sejmowa": "komisja", "Senat": "Senat",
               "Prezydent": "Prezydent", "obywatele": "obywatele", "inny": "inny"}
-SUBNAV = [("/sejm", "Przegląd"), ("/zamrazarka", "Zamrażarka"), ("/glosowania", "Głosowania"),
-          ("/marszalkowie", "Marszałkowie"), ("/prezydenci", "Prezydenci")]
+SUBNAV = [("/proces", "Przegląd"), ("/zamrazarka", "Zamrażarka"), ("/glosowania", "Głosowania w Sejmie"),
+          ("/marszalkowie", "Marszałkowie Sejmu"), ("/prezydenci", "Prezydenci")]
 
 
 def subnav(cur: str) -> str:
-    return ('<nav class="subnav" aria-label="Sejm">' + "".join(
+    return ('<nav class="subnav" aria-label="Proces ustawodawczy">' + "".join(
         f'<a href="{h}"{" aria-current=page" if h == cur else ""}>{t}</a>' for h, t in SUBNAV) + "</nav>")
 
 
@@ -51,13 +51,14 @@ def page_sejm(site: Site, coverage: list[dict], committees: list[tuple[int, str,
         com = ('<h2>Komisje projektów z Lewo</h2><ul class="cols">' + "".join(
             f'<li><a href="/komisja/{t}/{esc(code)}">{esc(name)}</a> <span class="note">({t}. kadencja)</span></li>'
             for t, code, name in committees) + "</ul>")
-    body = (f'{subnav("/sejm")}<h1>Sejm i proces ustawodawczy</h1>'
-            '<p class="lead">Dane o pracy Sejmu z oficjalnego API Sejmu (api.sejm.gov.pl): przebieg każdego projektu ustawy, '
-            'wyniki głosowań z podziałem na posłów, skład komisji. Na tej podstawie Lewo pokazuje, które projekty utknęły, '
-            'jak marszałkowie kierowali projekty do prac i jak prezydenci korzystali z weta.</p>'
+    body = (f'{subnav("/proces")}<h1>Proces ustawodawczy</h1>'
+            '<p class="lead">Projekt ustawy wnoszą posłowie, Senat, Prezydent, Rada Ministrów albo obywatele. Ustawę uchwala Sejm. '
+            'Senat może ją przyjąć, wnieść poprawki albo ją odrzucić, a Sejm rozpatruje jego stanowisko. Prezydent ustawę podpisuje, '
+            'kieruje do Trybunału Konstytucyjnego albo zwraca Sejmowi do ponownego rozpatrzenia (weto). Dane o każdym etapie pochodzą '
+            'z oficjalnego API Sejmu (api.sejm.gov.pl), które rejestruje przebieg całego procesu, także etapy w Senacie i u Prezydenta.</p>'
             '<div class="cards">'
-            '<a class="card" href="/zamrazarka"><b>Zamrażarka</b><span>Projekty, które od dawna czekają na kolejny etap.</span></a>'
-            '<a class="card" href="/glosowania"><b>Głosowania</b><span>Każde głosowanie od 1997 r.: kto jak głosował.</span></a>'
+            '<a class="card" href="/zamrazarka"><b>Zamrażarka</b><span>Projekty, które w Sejmie od dawna czekają na kolejny etap.</span></a>'
+            '<a class="card" href="/glosowania"><b>Głosowania w Sejmie</b><span>Każde głosowanie od 1997 r.: kto jak głosował.</span></a>'
             '<a class="card" href="/marszalkowie"><b>Marszałkowie Sejmu</b><span>Skierowania do prac i projekty czekające na decyzję marszałka.</span></a>'
             '<a class="card" href="/prezydenci"><b>Prezydenci</b><span>Podpisy, weta i wnioski do Trybunału Konstytucyjnego.</span></a></div>'
             '<h2>Zakres danych</h2><p class="note">API Sejmu podaje przebieg procesów i głosowania od III kadencji (1997 r.), a druki od '
@@ -65,8 +66,8 @@ def page_sejm(site: Site, coverage: list[dict], committees: list[tuple[int, str,
             '<div class="scroll"><table class="ops tstat"><thead><tr><th>Kadencja</th><th>Okres</th><th class="num">Projekty ustaw</th>'
             '<th class="num">z przebiegiem</th><th>Głosowania</th><th>Druki</th></tr></thead>'
             f'<tbody>{rows}</tbody></table></div>{com}')
-    return site.page("Sejm i proces ustawodawczy – Lewo", body, cur="sejm",
-                     desc="Zamrażarka, głosowania, marszałkowie i prezydenci: dane z API Sejmu od 1997 r.")
+    return site.page("Proces ustawodawczy – Lewo", body, cur="proces",
+                     desc="Zamrażarka, głosowania w Sejmie, marszałkowie Sejmu i prezydenci: dane z API Sejmu od 1997 r.")
 
 
 def page_freezer(site: Site, rs: list[dict], summary: list[dict], today: str, term: int, site_prs: dict) -> str:
@@ -162,7 +163,7 @@ def page_freezer(site: Site, rs: list[dict], summary: list[dict], today: str, te
             'Dla projektu obywatelskiego z poprzedniej kadencji liczymy od początku obecnej kadencji.</p>'
             f'<h2>Projekty w toku według stanu i wnioskodawcy</h2>{stab}<h2>Wszystkie projekty czekające w Sejmie</h2>{full}'
             f'{cit_html}{late_html}{hist_html}')
-    return site.page("Zamrażarka: projekty ustaw bez postępu – Lewo", body, cur="sejm",
+    return site.page("Zamrażarka: projekty ustaw bez postępu – Lewo", body, cur="proces",
                      desc="Które projekty ustaw utknęły w Sejmie i od ilu dni czekają na kolejny etap.")
 
 
@@ -204,7 +205,7 @@ def page_marshals(site: Site, ms: list[dict], site_prs: dict) -> str:
             'Czas od wniesienia liczymy od daty wpływu projektu do Sejmu, a dla projektu z poprzedniej kadencji od początku kadencji. '
             'Etap API „skierowano do I czytania” nie obejmuje kierowania projektu do opinii przed skierowaniem do czytania.</p>'
             + "".join(det))
-    return site.page("Marszałkowie Sejmu: skierowania i projekty czekające – Lewo", body, cur="sejm",
+    return site.page("Marszałkowie Sejmu: skierowania i projekty czekające – Lewo", body, cur="proces",
                      desc="Jak szybko marszałkowie Sejmu kierowali projekty ustaw do prac i ile projektów czekało na ich decyzję.")
 
 
@@ -262,15 +263,16 @@ def page_presidents(site: Site, ps: list[dict], data_from: str, site_prs: dict) 
             '<th class="num">Weta łącznie według PAP</th>'
             '<th class="num">Własne projekty / uchwalone</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>'
-            f'<p class="note">Dane z przebiegu procesów w API Sejmu, które zaczynają się {fmt(data_from)} (III kadencja). '
+            f'<p class="note">Prezydent nie jest częścią Sejmu, ale API Sejmu rejestruje jego decyzje w przebiegu każdej ustawy '
+            f'(przekazanie do podpisu, podpis, weto, wniosek do TK). Dane zaczynają się {fmt(data_from)} (III kadencja Sejmu). '
             '* Okres urzędowania jest objęty danymi tylko w części. Etap przypisujemy osobie, która urzędowała w dniu etapu. '
             '„Ustawy otrzymane” liczy przekazania do podpisu, także ponowne po odrzuceniu weta. „Weto” to wniosek o ponowne rozpatrzenie ustawy; '
-            '„bez głosowania” oznacza, że API nie podaje głosowania nad wetem. Etapy „weto” i „wniosek do TK” API podaje dopiero od X kadencji '
-            '(2023 r.). Dla wcześniejszych kadencji kolumna „niepodpisane bez etapu w API” liczy ustawy, które przekazano Prezydentowi, '
+            '„bez głosowania” oznacza, że API nie podaje głosowania nad wetem. W danych IX kadencji Sejmu (2019–2023) API nie ma etapów '
+            '„weto” i „wniosek do TK”; kolumna „niepodpisane bez etapu w API” liczy ustawy, które przekazano Prezydentowi, '
             'a których nie podpisano ani nie ogłoszono: to weta albo wnioski do TK. Kolumna „według PAP” podaje łączną liczbę wet w całym '
             'urzędowaniu z zestawień PAP i Kancelarii Prezydenta, także sprzed 1997 r.; służy do porównania z danymi API.</p>'
             + "".join(det))
-    return site.page("Prezydenci: podpisy, weta, Trybunał – Lewo", body, cur="sejm",
+    return site.page("Prezydenci: podpisy, weta, Trybunał – Lewo", body, cur="proces",
                      desc="Ile ustaw podpisał i zawetował każdy prezydent od 1997 r. i co Sejm zrobił z wetem.")
 
 
@@ -290,5 +292,5 @@ def page_votings(site: Site, terms: list[int], current: int) -> str:
             f'<div id="gl"><label>Kadencja <select id="gl-t">{opts}</select></label><div id="gl-out"><noscript><p class="banner">'
             'Ta przeglądarka wymaga JavaScriptu. Głosowania nad projektami z Lewo mają też statyczne strony, dostępne ze stron projektów.</p>'
             '</noscript></div></div><p class="note">API Sejmu nie podaje imiennych wyników głosowań w komisjach.</p>')
-    return site.page("Głosowania w Sejmie: kto jak głosował – Lewo", body, cur="sejm", scripts=("glosowania.js",),
+    return site.page("Głosowania w Sejmie: kto jak głosował – Lewo", body, cur="proces", scripts=("glosowania.js",),
                      desc="Wyniki imienne każdego głosowania w Sejmie od 1997 r.")

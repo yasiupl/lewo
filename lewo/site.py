@@ -212,7 +212,8 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     generated = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     assets = ROOT / "www" / "assets"
     site = R.Site((assets / "lewo.css").read_text(encoding="utf-8"),
-                  "".join((assets / f).read_text(encoding="utf-8") for f in ("lewo.js", "stan.js")), today, generated)
+                  "".join((assets / f).read_text(encoding="utf-8") for f in ("lewo.js", "stan.js")), today, generated,
+                  str(cfg.get("start") or ""))
 
     def write(rel: str, text: str):
         p = out / rel

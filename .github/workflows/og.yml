@@ -1,0 +1,35 @@
+name: Podgląd linku na obecnej stronie
+
+# Dopisuje znaczniki Open Graph / karty X do gotowej strony w gałęzi www, bez przebudowy danych.
+# Krótkie zadanie (ok. minuty), więc działa na runnerze GitHuba i nie czeka w kolejce za buildem na blade.
+on:
+  push:
+    branches: [main]
+    paths: ["tools/og_patch.py", "www/assets/og.png", ".github/workflows/og.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: og-patch
+  cancel-in-progress: false
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: main }
+      - uses: actions/checkout@v4
+        with: { ref: www, path: site }
+      - name: Znaczniki podglądu i obrazek
+        run: python3 main/tools/og_patch.py site
+      - name: Wypchnij gałąź www
+        run: |
+          cd site
+          git add -A
+          if git diff --cached --quiet; then echo "bez zmian"; exit 0; fi
+          git -c user.name=lewo-bot -c user.email=bot@lewo.invalid commit -q -m "Strona: podgląd linku (Open Graph, karta X)"
+          git push origin HEAD:www

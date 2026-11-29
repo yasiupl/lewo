@@ -245,3 +245,25 @@ table.rules{table-layout:fixed;width:100%;min-width:640px}
 table.rules col.c-rule{width:50%}table.rules col.c-ztp{width:18%}table.rules col.c-n{width:14%}
 table.rules col.c-a{width:9%}table.rules col.c-ok{width:9%}
 table.rules td{vertical-align:top}table.rules blockquote{margin:.4rem 0;font-size:.85em;color:var(--mute)}
+/* głosowania imienne */
+.vt{display:inline-block;padding:0 6px;border-radius:3px;font-size:12px;background:var(--soft)}
+.vt.vy{background:color-mix(in srgb,var(--ok) 22%,transparent)}.vt.vn{background:color-mix(in srgb,var(--red) 22%,transparent)}
+.vt.va{background:color-mix(in srgb,var(--warn) 25%,transparent)}
+.filt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.filt input{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-width:220px}
+.vf button{font:inherit;font-size:13px;padding:4px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;cursor:pointer}
+.vf button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.crumbs{font-size:13px;color:var(--mute);margin:0 0 4px}.crumbs a{color:inherit}
+/* Sejm: podnawigacja, karty, listy */
+.subnav{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 14px;font-size:14px}
+.subnav a{padding:4px 10px;border-radius:14px;color:var(--mute);text-decoration:none;border:1px solid transparent}
+.subnav a:hover{border-color:var(--line)}.subnav a[aria-current]{color:var(--ink);border-color:var(--line);background:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:18px 0 28px}
+.card{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none}
+.card:hover{border-color:var(--mute)}.card span{color:var(--mute);font-size:14px}
+ul.cols{columns:2 320px;padding-left:18px}ul.cols li{break-inside:avoid;margin:3px 0}
+details[id]{margin:10px 0;border-top:1px solid var(--line);padding-top:8px}details[id]>summary{cursor:pointer}
+.filt select{font:inherit;font-size:13px;padding:3px 6px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+#gl label{font-size:14px}#gl select{font:inherit;padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.ops.tstat th{vertical-align:bottom;font-size:13px;line-height:1.25}.ops.tstat th.num{white-space:normal;min-width:64px}
+.ops.tstat td.d{white-space:nowrap}

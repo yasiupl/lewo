@@ -63,6 +63,12 @@ api.sejm.gov.pl (ELI) ──► textify (HTML z ELI / PDF Dz.U.) ──► wspó
   i proces (`/akt/<ELI>`, `/akt/<ELI>/historia`, `/zmiana/<sha>`, `/pr/<kadencja>-<druk>`), graf gałęzi każdej ustawy
   jak `git log --graph`. Tylko widok „stan na dzień” składa tekst w przeglądarce z `data/akty/*.json`.
   Style i skrypty: `www/assets/`.
+* `lewo/sejm.py`, `lewo/legis.py`, `lewo/site_sejm.py`, `lewo/render_sejm.py` – dane Sejmu: wnioskodawca projektu
+  (z początku tytułu druku), komisje i ich skład, wyniki imienne głosowań, stan każdego projektu ustawy od III kadencji
+  (strony `/sejm`, `/zamrazarka`, `/glosowania`, `/marszalkowie`, `/prezydenci`, `/glosowanie/<kadencja>/<posiedzenie>/<nr>`,
+  `/komisja/<kadencja>/<kod>`). Osoby na urzędach i ich daty: `config/urzednicy.yaml`. Dane zamkniętych kadencji
+  są w `data/sejm/kadencja-N.json.gz` (zwięzła kopia przebiegów; dane się nie zmieniają). `LEWO_SEJM_BUDGET` ogranicza
+  liczbę nowych zapytań do API Sejmu w jednym buildzie; kolejne buildy uzupełniają resztę.
 
 ## Uruchomienie
 
@@ -114,3 +120,6 @@ ostatni krok workflow wdraża `build/www` na produkcję przez Vercel CLI, niezal
 * Nie są jeszcze uwzględniane wyroki TK, sprostowania i wzory w tabelach.
 * Formuły nierozpoznane przez reguły trafiają do raportu (`unparsed`), nie do tekstu; interfejs
   `lewo/llm_fallback.py` (schemat JSON + bramki walidacji) jest przygotowany, ale nie podłączony.
+* Dane Sejmu: API podaje przebiegi procesów i głosowania od III kadencji (1997 r.), druki od VI kadencji (2007 r.).
+  Etapy „weto” i „wniosek Prezydenta do TK” API podaje dopiero od X kadencji; dla starszych kadencji strona `/prezydenci`
+  liczy ustawy przekazane Prezydentowi bez podpisu i bez ogłoszenia. API nie podaje imiennych wyników głosowań w komisjach.

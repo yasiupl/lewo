@@ -1,0 +1,294 @@
+"""Strony o Sejmie: zamrażarka, marszałkowie, prezydenci, przeglądarka głosowań, przegląd danych."""
+from __future__ import annotations
+
+from .legis import OUTCOMES, STATE_LABEL, STATES
+from .render import Site, esc, fmt
+
+INIT_ORDER = ["Rada Ministrów", "posłowie", "komisja sejmowa", "Senat", "Prezydent", "obywatele", "inny"]
+INIT_SHORT = {"Rada Ministrów": "rząd", "posłowie": "posłowie", "komisja sejmowa": "komisja", "Senat": "Senat",
+              "Prezydent": "Prezydent", "obywatele": "obywatele", "inny": "inny"}
+SUBNAV = [("/sejm", "Przegląd"), ("/zamrazarka", "Zamrażarka"), ("/glosowania", "Głosowania"),
+          ("/marszalkowie", "Marszałkowie"), ("/prezydenci", "Prezydenci")]
+
+
+def subnav(cur: str) -> str:
+    return ('<nav class="subnav" aria-label="Sejm">' + "".join(
+        f'<a href="{h}"{" aria-current=page" if h == cur else ""}>{t}</a>' for h, t in SUBNAV) + "</nav>")
+
+
+def init_key(who: str) -> str:
+    return INIT_SHORT.get(who, who).replace(" ", "_")
+
+
+def init_buttons(target: str, present: set[str]) -> str:
+    return (f'<span class="vf" data-for="{target}"><button type="button" data-f="" aria-pressed="true">wszyscy</button>'
+            + "".join(f'<button type="button" data-f="{init_key(w)}">{esc(INIT_SHORT[w])}</button>'
+                      for w in INIT_ORDER if w in present) + "</span>")
+
+
+def bill_link(r: dict, site_prs: dict) -> str:
+    key = f'{r["term"]}-{r["number"]}'
+    href = f"/pr/{key}" if key in site_prs else r["url"]
+    t = r.get("titleFinal") or r.get("title") or ""
+    return f'<a href="{esc(href)}">{esc(t)}</a>'
+
+
+def days_txt(n) -> str:
+    if n is None:
+        return "–"
+    if n >= 365:
+        return f"{n} <span class=note>({n / 365.25:.1f} r.)</span>"
+    return str(n)
+
+
+def page_sejm(site: Site, coverage: list[dict], committees: list[tuple[int, str, str]]) -> str:
+    rows = "".join(
+        f'<tr><td>{c["term"]}.</td><td class="d">{fmt(c["from"])} – {fmt(c["to"]) if c["to"] else "trwa"}</td>'
+        f'<td class="num">{c["bills"] if c["bills"] is not None else "–"}</td><td class="num">{c["detail"] if c["detail"] is not None else "–"}</td>'
+        f'<td>{"tak" if c["votings"] else "nie"}</td><td>{"tak" if c["prints"] else "nie"}</td></tr>' for c in coverage)
+    com = ""
+    if committees:
+        com = ('<h2>Komisje projektów z Lewo</h2><ul class="cols">' + "".join(
+            f'<li><a href="/komisja/{t}/{esc(code)}">{esc(name)}</a> <span class="note">({t}. kadencja)</span></li>'
+            for t, code, name in committees) + "</ul>")
+    body = (f'{subnav("/sejm")}<h1>Sejm i proces ustawodawczy</h1>'
+            '<p class="lead">Dane o pracy Sejmu z oficjalnego API Sejmu (api.sejm.gov.pl): przebieg każdego projektu ustawy, '
+            'wyniki głosowań z podziałem na posłów, skład komisji. Na tej podstawie Lewo pokazuje, które projekty utknęły, '
+            'jak marszałkowie kierowali projekty do prac i jak prezydenci korzystali z weta.</p>'
+            '<div class="cards">'
+            '<a class="card" href="/zamrazarka"><b>Zamrażarka</b><span>Projekty, które od dawna czekają na kolejny etap.</span></a>'
+            '<a class="card" href="/glosowania"><b>Głosowania</b><span>Każde głosowanie od 1997 r.: kto jak głosował.</span></a>'
+            '<a class="card" href="/marszalkowie"><b>Marszałkowie Sejmu</b><span>Skierowania do prac i projekty czekające na decyzję marszałka.</span></a>'
+            '<a class="card" href="/prezydenci"><b>Prezydenci</b><span>Podpisy, weta i wnioski do Trybunału Konstytucyjnego.</span></a></div>'
+            '<h2>Zakres danych</h2><p class="note">API Sejmu podaje przebieg procesów i głosowania od III kadencji (1997 r.), a druki od '
+            'VI kadencji (2007 r.). Dla I i II kadencji (1991–1997) API nie ma tych danych; teksty ustaw z tego okresu są w Dzienniku Ustaw (ELI).</p>'
+            '<div class="scroll"><table class="ops tstat"><thead><tr><th>Kadencja</th><th>Okres</th><th class="num">Projekty ustaw</th>'
+            '<th class="num">z przebiegiem</th><th>Głosowania</th><th>Druki</th></tr></thead>'
+            f'<tbody>{rows}</tbody></table></div>{com}')
+    return site.page("Sejm i proces ustawodawczy – Lewo", body, cur="sejm",
+                     desc="Zamrażarka, głosowania, marszałkowie i prezydenci: dane z API Sejmu od 1997 r.")
+
+
+def page_freezer(site: Site, rs: list[dict], summary: list[dict], today: str, term: int, site_prs: dict) -> str:
+    cur = [r for r in rs if r["term"] == term and not r.get("outcome") and not r.get("partial")]
+    sejm_side = [r for r in cur if STATES[r["state"]][1] == "sejm"]
+    other = [r for r in cur if STATES[r["state"]][1] != "sejm"]
+    # podsumowanie: stan × wnioskodawca
+    present = {r["initiator"] for r in sejm_side}
+    cols = [w for w in INIT_ORDER if w in present]
+    order = [k for k in STATES if STATES[k][1] == "sejm"]
+    srows = []
+    for k in order:
+        xs = [r for r in sejm_side if r["state"] == k]
+        if not xs:
+            continue
+        cells = "".join(f'<td class="num">{sum(1 for r in xs if r["initiator"] == w) or ""}</td>' for w in cols)
+        old = sum(1 for r in xs if (r["days"] or 0) > 180)
+        srows.append(f'<tr><td>{esc(STATES[k][0])}</td>{cells}<td class="num"><b>{len(xs)}</b></td><td class="num">{old or ""}</td></tr>')
+    stab = ('<div class="scroll"><table class="ops tstat"><thead><tr><th>Stan</th>' + "".join(f'<th class="num">{esc(INIT_SHORT[w])}</th>' for w in cols)
+            + '<th class="num">razem</th><th class="num">ponad 180 dni</th></tr></thead><tbody>' + "".join(srows) + "</tbody></table></div>")
+    # pełna lista
+    lst = sorted(sejm_side, key=lambda r: -(r["days"] or 0))
+    trs = "".join(
+        f'<tr data-v="{init_key(r["initiator"])}" data-d="{r["days"] or 0}"><td class="num">{esc(r["number"])}</td><td>{bill_link(r, site_prs)}'
+        f'{" <span class=chip>pilny</span>" if r.get("urgent") else ""}</td><td>{esc(INIT_SHORT.get(r["initiator"], r["initiator"]))}</td>'
+        f'<td>{esc(STATES[r["state"]][0])}</td><td class="d">{fmt(r["since"])}</td><td class="num">{days_txt(r["days"])}</td></tr>' for r in lst)
+    flt = ('<div class="filt"><input type="search" placeholder="tytuł albo numer druku" data-filter="#zam" aria-label="Szukaj projektu">'
+           f'{init_buttons("#zam", present)}<label class="note">czeka co najmniej <select data-min-for="#zam">'
+           '<option value="0">0 dni</option><option value="30">30 dni</option><option value="90" selected>90 dni</option>'
+           '<option value="180">180 dni</option><option value="365">rok</option><option value="730">2 lata</option></select></label>'
+           ' <span class="note">widoczne: <b data-count-for="#zam"></b></span></div>')
+    full = (f'{flt}<div class="scroll"><table class="ops" id="zam"><thead><tr><th class="num">Druk</th><th>Projekt</th><th>Wnioskodawca</th>'
+            f'<th>Stan</th><th>Od</th><th class="num">Dni</th></tr></thead><tbody>{trs}</tbody></table></div>')
+    # terminy z Konstytucji i ustaw
+    late = []
+    for r in other:
+        limit = {"senat": 30, "prezydent": 21}.get(r["state"])
+        if limit and (r["days"] or 0) > limit + 3:
+            late.append(r)
+    late_html = ""
+    if late:
+        late_html = ('<h2>Etapy z terminem, które w API trwają dłużej</h2><p class="note">Senat ma 30 dni na stanowisko (art. 121 ust. 2 '
+                     'Konstytucji), a Prezydent 21 dni na podpis, weto albo wniosek do Trybunału (art. 122 ust. 2). Gdy API pokazuje dłuższy '
+                     'czas, zwykle brakuje w nim informacji o kolejnym etapie.</p><div class="scroll"><table class="ops tstat"><thead><tr>'
+                     '<th class="num">Druk</th><th>Ustawa</th><th>Stan</th><th>Od</th><th class="num">Dni</th></tr></thead><tbody>'
+                     + "".join(f'<tr><td class="num">{esc(r["number"])}</td><td>{bill_link(r, site_prs)}</td><td>{esc(STATES[r["state"]][0])}</td>'
+                               f'<td class="d">{fmt(r["since"])}</td><td class="num">{r["days"]}</td></tr>' for r in sorted(late, key=lambda r: -r["days"]))
+                     + "</tbody></table></div>")
+    # projekty obywatelskie: termin I czytania
+    cit = [r for r in rs if r["term"] == term and r.get("deadline")]
+    cit_html = ""
+    if cit:
+        crow = "".join(
+            f'<tr><td class="num">{esc(r["number"])}</td><td>{bill_link(r, site_prs)}</td><td class="d">{fmt(r["deadline"])}</td>'
+            f'<td class="d">{fmt(r["milestones"].get("czytanie1")) or "–"}</td><td>{"<span class=\"chip warn\">po terminie</span>" if r.get("deadline_missed") else "w terminie"}</td></tr>'
+            for r in sorted(cit, key=lambda r: r["deadline"]))
+        cit_html = ('<h2>Projekty obywatelskie: termin I czytania</h2><p class="note">I czytanie projektu obywatelskiego odbywa się w ciągu '
+                    '3 miesięcy od wniesienia. Projekt z poprzedniej kadencji Sejm rozpatruje dalej, a I czytanie odbywa się w ciągu 6 miesięcy '
+                    'od pierwszego posiedzenia Sejmu (art. 4 ust. 3 i art. 13 ustawy z dnia 24 czerwca 1999 r. o wykonywaniu inicjatywy '
+                    'ustawodawczej przez obywateli). „Po terminie” oznacza, że I czytanie odbyło się później albo jeszcze się nie odbyło.</p>'
+                    '<div class="scroll"><table class="ops tstat"><thead><tr><th class="num">Druk</th><th>Projekt</th><th>Termin</th><th>I czytanie</th>'
+                    f'<th></th></tr></thead><tbody>{crow}</tbody></table></div>')
+    # poprzednie kadencje
+    terms = sorted({x["term"] for x in summary}, reverse=True)
+    hist = []
+    for t in terms:
+        xs = [x for x in summary if x["term"] == t]
+        tot = {k: sum(x[k] for x in xs) for k in ("filed", "uchwalona", "odrzucony", "wycofany", "weto_utrzymane", "przepadl",
+                                                  "przepadl_zamrazarka", "przeniesiony", "w_toku")}
+        cells = []
+        for w in INIT_ORDER:
+            x = next((x for x in xs if x["initiator"] == w), None)
+            cells.append(f'<td class="num">{f"{x["uchwalona"]}/{x["filed"]}" if x else ""}</td>')
+        dead = tot["przepadl"]
+        hist.append(f'<tr><td>{t}.</td><td class="num">{tot["filed"]}</td><td class="num">{tot["uchwalona"]} '
+                    f'<span class="note">({100 * tot["uchwalona"] / max(tot["filed"], 1):.0f}%)</span></td>'
+                    f'<td class="num">{tot["odrzucony"] + tot["weto_utrzymane"] or ""}</td><td class="num">{tot["wycofany"] or ""}</td>'
+                    f'<td class="num">{dead or ""}</td><td class="num">{tot["przepadl_zamrazarka"] or ""}</td>'
+                    f'<td class="num">{tot["w_toku"] or ""}</td>{"".join(cells)}</tr>')
+    hist_html = ('<h2>Co stało się z projektami w kolejnych kadencjach</h2><p class="note">Projekt, którego Sejm nie rozpatrzył do końca '
+                 'kadencji, przepada (zasada dyskontynuacji). Wyjątkiem są projekty obywatelskie, które Sejm następnej kadencji rozpatruje dalej. '
+                 'Kolumna „bez I czytania lub w komisji” liczy projekty, które przepadły, zanim komisja przedstawiła sprawozdanie. Kolumny wnioskodawców: '
+                 'uchwalone / wniesione.</p><div class="scroll"><table class="ops tstat"><thead><tr><th>Kadencja</th><th class="num">Wniesione</th>'
+                 '<th class="num">Uchwalone</th><th class="num">Odrzucone</th><th class="num">Wycofane</th><th class="num">Przepadły</th>'
+                 '<th class="num">w tym bez I czytania lub w komisji</th><th class="num">W toku</th>'
+                 + "".join(f'<th class="num">{esc(INIT_SHORT[w])}</th>' for w in INIT_ORDER) + f'</tr></thead><tbody>{"".join(hist)}</tbody></table></div>')
+    body = (f'{subnav("/zamrazarka")}<h1>Zamrażarka</h1>'
+            '<p class="lead">„Zamrażarka” to potoczna nazwa sytuacji, w której projekt ustawy długo nie przechodzi do kolejnego etapu, '
+            'bo nikt nie wyznacza terminu czytania albo komisja nie kończy prac. Prawo nie określa terminów dla większości etapów w Sejmie. '
+            'Ta strona pokazuje, ile dni każdy projekt czeka w obecnym stanie.</p>'
+            f'<p class="note">{term}. kadencja · stan na {fmt(today)} · {len(cur)} projektów w toku, w tym {len(sejm_side)} na etapie, '
+            'o którym decyduje Sejm. Czas liczymy od etapu, który rozpoczął obecny stan (np. od skierowania do I czytania). '
+            'Dla projektu obywatelskiego z poprzedniej kadencji liczymy od początku obecnej kadencji.</p>'
+            f'<h2>Projekty w toku według stanu i wnioskodawcy</h2>{stab}<h2>Wszystkie projekty czekające w Sejmie</h2>{full}'
+            f'{cit_html}{late_html}{hist_html}')
+    return site.page("Zamrażarka: projekty ustaw bez postępu – Lewo", body, cur="sejm",
+                     desc="Które projekty ustaw utknęły w Sejmie i od ilu dni czekają na kolejny etap.")
+
+
+def page_marshals(site: Site, ms: list[dict], site_prs: dict) -> str:
+    rows, det = [], []
+    for i, m in enumerate(ms):
+        period = f'{fmt(m["od"])} –<br>{fmt(m["do"]) if m["do"] else "obecnie"}'
+        if not m["data"]:
+            why = "brak danych o procesach w API (przed 1997 r.)" if m["od"] < "1997-10-20" else "dane z API jeszcze niepełne"
+            rows.append(f'<tr><td>{esc(m["who"])}</td><td class="d">{period}</td><td colspan="6" class="note">{why}</td></tr>')
+            continue
+        bs = m["by_state"]
+        rows.append(f'<tr><td><a href="#m{i}">{esc(m["who"])}</a></td><td class="d">{period}</td><td class="num">{m["filed"]}</td>'
+                    f'<td class="num">{m["referred"]}</td><td class="num">{m["median_days"] if m["median_days"] is not None else "–"}</td>'
+                    f'<td class="num">{m["slow"] or ""}</td><td class="num">{len(m["queue"])}</td><td class="num"><b>{m["queue90"] or ""}</b></td></tr>')
+        q = [r for r in m["queue"] if (r["waited"] or 0) > 90]
+        if q:
+            states = ", ".join(f'{esc(STATE_LABEL[k])}: {n}' for k, n in sorted(bs.items(), key=lambda kv: -kv[1]))
+            inits = ", ".join(f'{esc(INIT_SHORT.get(k, k))}: {n}' for k, n in m["by_init"].items())
+            det.append(f'<details id="m{i}"><summary><b>{esc(m["who"])}</b> · {len(q)} projektów czekało ponad 90 dni '
+                       f'<span class="note">(stan na {fmt(m["at"])})</span></summary><p class="note">Wszystkie czekające: {states}. '
+                       f'Ponad 90 dni według wnioskodawcy: {inits}.</p><div class="scroll"><table class="ops tstat"><thead><tr><th class="num">Druk</th>'
+                       '<th>Projekt</th><th>Wnioskodawca</th><th>Stan</th><th class="num">Dni</th></tr></thead><tbody>'
+                       + "".join(f'<tr><td class="num">{r["term"]}/{esc(r["number"])}</td><td>{bill_link(r, site_prs)}</td>'
+                                 f'<td>{esc(INIT_SHORT.get(r["initiator"], r["initiator"]))}</td><td>{esc(STATE_LABEL[r["q_state"]])}</td>'
+                                 f'<td class="num">{days_txt(r["waited"])}</td></tr>' for r in q[:200])
+                       + "</tbody></table></div></details>")
+    body = (f'{subnav("/marszalkowie")}<h1>Marszałkowie Sejmu</h1>'
+            '<p class="lead">Marszałek Sejmu kieruje projekty ustaw do I czytania i wraz z Prezydium ustala porządek posiedzeń. '
+            'Od tych decyzji zależy, czy projekt trafi pod obrady. Tabela pokazuje, jak szybko marszałkowie kierowali projekty do prac '
+            'i ile projektów czekało na ich decyzję, gdy kończyli urzędowanie.</p>'
+            '<div class="scroll"><table class="ops tstat"><thead><tr><th>Marszałek</th><th>Urzędowanie</th><th class="num">Projekty wniesione</th>'
+            '<th class="num">Skierowania do I czytania</th><th class="num">Mediana dni do skierowania</th><th class="num">skierowane po ponad 90 dniach</th>'
+            '<th class="num">Czekające na koniec urzędowania</th><th class="num">w tym ponad 90 dni</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div>'
+            '<p class="note">„Czekające” to projekty, które w ostatnim dniu urzędowania (albo dziś, albo w ostatnim dniu kadencji) czekały na '
+            'skierowanie do I czytania, na I czytanie na posiedzeniu Sejmu, na II czytanie po sprawozdaniu komisji, na rozpatrzenie stanowiska '
+            'Senatu albo na rozpatrzenie weta. Projekty w komisjach pomijamy, bo terminy ich prac ustalają przewodniczący komisji. '
+            'Czas od wniesienia liczymy od daty wpływu projektu do Sejmu, a dla projektu z poprzedniej kadencji od początku kadencji. '
+            'Etap API „skierowano do I czytania” nie obejmuje kierowania projektu do opinii przed skierowaniem do czytania.</p>'
+            + "".join(det))
+    return site.page("Marszałkowie Sejmu: skierowania i projekty czekające – Lewo", body, cur="sejm",
+                     desc="Jak szybko marszałkowie Sejmu kierowali projekty ustaw do prac i ile projektów czekało na ich decyzję.")
+
+
+FATE = {"odrzucone": "Sejm odrzucił weto (ustawa ponownie uchwalona)", "utrzymane": "Sejm nie odrzucił weta (ustawa nie weszła w życie)",
+        "nierozpatrzone": "Sejm nie głosował nad wetem"}
+
+
+def page_presidents(site: Site, ps: list[dict], data_from: str, site_prs: dict) -> str:
+    rows, det = [], []
+    for i, p in enumerate(ps):
+        period = f'{fmt(p["od"])} –<br>{fmt(p["do"]) if p["do"] else "obecnie"}'
+        who = esc(p["who"]) + (' <span class="note">(pełniący obowiązki)</span>' if p["acting"] else "")
+        if p["do"] and p["do"] < data_from:
+            rows.append(f'<tr><td>{who}</td><td class="d">{period}</td><td colspan="9" class="note">brak danych o procesach w API (przed 1997 r.)</td>'
+                        f'<td class="num">{p["ref_vetoes"] if p.get("ref_vetoes") is not None else ""}</td></tr>')
+            continue
+        v, un = p["vetoes"], p["unsigned"]
+        fate = {k: sum(1 for x in v if x["fate"] == k) for k in FATE}
+        part = " <span class=note>*</span>" if p["od"] < data_from else ""
+        rows.append(f'<tr><td><a href="#p{i}">{who}</a>{part}</td><td class="d">{period}</td><td class="num">{p["received"]}</td>'
+                    f'<td class="num">{p["signed"]}</td><td class="num"><b>{len(v)}</b></td><td class="num">{fate["odrzucone"] or ""}</td>'
+                    f'<td class="num">{fate["utrzymane"] or ""}</td><td class="num">{fate["nierozpatrzone"] or ""}</td>'
+                    f'<td class="num">{len(p["tk"]) or ""}</td><td class="num">{len(un) or ""}</td>'
+                    f'<td class="num">{p["ref_vetoes"] if p.get("ref_vetoes") is not None else ""}</td>'
+                    f'<td class="num">{len(p["own"])}{f" / {p["own_passed"]}" if p["own"] else ""}</td></tr>')
+        parts = []
+        if v:
+            parts.append('<h3>Weta</h3><div class="scroll"><table class="ops tstat"><thead><tr><th>Data</th><th>Ustawa</th><th>Co dalej</th></tr></thead><tbody>'
+                         + "".join(f'<tr><td class="d">{fmt(x["date"])}</td><td>{bill_link(x, site_prs)} <span class="note">druk {x["term"]}/{esc(x["number"])}</span></td>'
+                                   f'<td>{esc(FATE[x["fate"]])}{vote_link(x)}</td></tr>' for x in sorted(v, key=lambda x: x["date"]))
+                         + "</tbody></table></div>")
+        if p["tk"]:
+            parts.append('<h3>Wnioski do Trybunału Konstytucyjnego przed podpisaniem ustawy</h3><ul>'
+                         + "".join(f'<li>{fmt(x["date"])}: {bill_link(x, site_prs)}</li>' for x in sorted(p["tk"], key=lambda x: x["date"])) + "</ul>")
+        if un:
+            parts.append('<h3>Ustawy niepodpisane bez etapu w API</h3><p class="note">Ustawę przekazano Prezydentowi, ale nie ma podpisu ani '
+                         'ogłoszenia w Dzienniku Ustaw. Zwykle oznacza to weto albo wniosek do Trybunału Konstytucyjnego, których API nie podaje.</p><ul>'
+                         + "".join(f'<li>{fmt(x["date"])}: {bill_link(x, site_prs)} <span class="note">druk {x["term"]}/{esc(x["number"])}</span></li>'
+                                   for x in sorted(un, key=lambda x: x["date"])) + "</ul>")
+        if p["own"]:
+            parts.append('<h3>Projekty ustaw Prezydenta</h3><ul>'
+                         + "".join(f'<li>{fmt(x["date"])}: {bill_link(x, site_prs)} <span class="note">'
+                                   f'{esc(OUTCOMES.get(x["outcome"], "w toku") if x["outcome"] else "w toku")}</span></li>'
+                                   for x in sorted(p["own"], key=lambda x: x["date"])) + "</ul>")
+        if parts:
+            det.append(f'<details id="p{i}"><summary><b>{who}</b> · {len(v)} wet, {len(p["tk"])} wniosków do TK, {len(un)} niepodpisanych bez etapu w API, '
+                       f'{len(p["own"])} własnych projektów</summary>{"".join(parts)}</details>')
+    body = (f'{subnav("/prezydenci")}<h1>Prezydenci</h1>'
+            '<p class="lead">Prezydent w ciągu 21 dni podpisuje ustawę, kieruje ją do Trybunału Konstytucyjnego albo przekazuje ją Sejmowi '
+            'do ponownego rozpatrzenia (weto). Sejm odrzuca weto większością 3/5 głosów w obecności co najmniej połowy posłów '
+            '(art. 122 Konstytucji). Prezydent ma też prawo inicjatywy ustawodawczej (art. 118).</p>'
+            '<div class="scroll"><table class="ops tstat"><thead><tr><th>Prezydent</th><th>Urzędowanie</th><th class="num">Ustawy otrzymane</th>'
+            '<th class="num">Podpisane</th><th class="num">Weta</th><th class="num">weto odrzucone</th><th class="num">weto utrzymane</th>'
+            '<th class="num">bez głosowania</th><th class="num">Wnioski do TK</th><th class="num">Niepodpisane bez etapu w API</th>'
+            '<th class="num">Weta łącznie według PAP</th>'
+            '<th class="num">Własne projekty / uchwalone</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div>'
+            f'<p class="note">Dane z przebiegu procesów w API Sejmu, które zaczynają się {fmt(data_from)} (III kadencja). '
+            '* Okres urzędowania jest objęty danymi tylko w części. Etap przypisujemy osobie, która urzędowała w dniu etapu. '
+            '„Ustawy otrzymane” liczy przekazania do podpisu, także ponowne po odrzuceniu weta. „Weto” to wniosek o ponowne rozpatrzenie ustawy; '
+            '„bez głosowania” oznacza, że API nie podaje głosowania nad wetem. Etapy „weto” i „wniosek do TK” API podaje dopiero od X kadencji '
+            '(2023 r.). Dla wcześniejszych kadencji kolumna „niepodpisane bez etapu w API” liczy ustawy, które przekazano Prezydentowi, '
+            'a których nie podpisano ani nie ogłoszono: to weta albo wnioski do TK. Kolumna „według PAP” podaje łączną liczbę wet w całym '
+            'urzędowaniu z zestawień PAP i Kancelarii Prezydenta, także sprzed 1997 r.; służy do porównania z danymi API.</p>'
+            + "".join(det))
+    return site.page("Prezydenci: podpisy, weta, Trybunał – Lewo", body, cur="sejm",
+                     desc="Ile ustaw podpisał i zawetował każdy prezydent od 1997 r. i co Sejm zrobił z wetem.")
+
+
+def vote_link(x: dict) -> str:
+    v = x.get("voting")
+    if not v or not v.get("sitting"):
+        return ""
+    return (f' · <a href="/glosowania#{x["term"]}/{v["sitting"]}/{v["votingNumber"]}">głosowanie: za {v.get("yes")}, '
+            f'przeciw {v.get("no")}</a>')
+
+
+def page_votings(site: Site, terms: list[int], current: int) -> str:
+    opts = "".join(f'<option value="{t}"{" selected" if t == current else ""}>{t}. kadencja</option>' for t in sorted(terms, reverse=True))
+    body = (f'{subnav("/glosowania")}<h1>Głosowania w Sejmie</h1>'
+            '<p class="lead">Każde głosowanie na posiedzeniach Sejmu od III kadencji (1997 r.): wynik, podział na kluby i głos każdego posła. '
+            'Wybierz kadencję, posiedzenie i głosowanie. Dane pobieramy na bieżąco z API Sejmu.</p>'
+            f'<div id="gl"><label>Kadencja <select id="gl-t">{opts}</select></label><div id="gl-out"><noscript><p class="banner">'
+            'Ta przeglądarka wymaga JavaScriptu. Głosowania nad projektami z Lewo mają też statyczne strony, dostępne ze stron projektów.</p>'
+            '</noscript></div></div><p class="note">API Sejmu nie podaje imiennych wyników głosowań w komisjach.</p>')
+    return site.page("Głosowania w Sejmie: kto jak głosował – Lewo", body, cur="sejm", scripts=("glosowania.js",),
+                     desc="Wyniki imienne każdego głosowania w Sejmie od 1997 r.")

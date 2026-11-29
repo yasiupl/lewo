@@ -12,12 +12,13 @@ from .site import build_site
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="lewo", description="Lewo – git dla prawa")
-    ap.add_argument("cmd", choices=["build", "site", "all", "reguly", "odwolania"])
+    ap.add_argument("cmd", choices=["build", "site", "all", "reguly", "odwolania", "sejm-dane"])
     ap.add_argument("--config", default="config/akty.yaml")
     ap.add_argument("--repo", default="build/prawo")
     ap.add_argument("--www", default="build/www")
     ap.add_argument("--report", default="build/report.json")
     ap.add_argument("--acts", nargs="*", help="nadpisuje listę aktów z konfiguracji")
+    ap.add_argument("--start", help="nadpisuje datę startu z konfiguracji (RRRR-MM-DD)")
     a = ap.parse_args(argv)
     cfg = yaml.safe_load(open(a.config, encoding="utf-8"))
     if a.acts:
@@ -25,14 +26,18 @@ def main(argv=None):
     acts = [x["eli"] for x in cfg["akty"]]
     until = str(cfg.get("until") or dt.datetime.now(TZ).date().isoformat())
     if a.cmd in ("build", "all"):
-        build(acts, str(cfg["start"]), until, pathlib.Path(a.repo), pathlib.Path(a.report))
+        build(acts, str(a.start or cfg["start"]), until, pathlib.Path(a.repo), pathlib.Path(a.report))
     if a.cmd == "reguly":
         from .rules import markdown, usage
         print(markdown(usage(pathlib.Path(a.repo))))
         return 0
+    if a.cmd == "sejm-dane":
+        from .site_sejm import snapshot_closed_terms
+        snapshot_closed_terms()
+        return 0
     if a.cmd == "odwolania":
         from .refs import co_amended
-        for eli, title, n, amending in co_amended(acts, str(cfg["start"]), until):
+        for eli, title, n, amending in co_amended(acts, str(a.start or cfg["start"]), until):
             print(f"{n:4d}  {eli:14s} {title[:100]}")
         return 0
     if a.cmd in ("site", "all"):

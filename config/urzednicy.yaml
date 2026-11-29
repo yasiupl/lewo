@@ -1,0 +1,37 @@
+# Osoby na urzędach, które biorą udział w procesie ustawodawczym.
+# "od" i "do" to daty objęcia i zakończenia urzędu. Brak "do" oznacza, że urzędowanie trwa.
+# Etap procesu przypisujemy osobie, która urzędowała w dniu etapu. Gdy urząd zmienia się w ciągu dnia,
+# etap tego dnia przypisujemy osobie, która objęła urząd.
+# Bogdan Borusewicz (marszałek Senatu) pełnił obowiązki Prezydenta przez kilka godzin 8.07.2010; pomijamy ten okres.
+# weta_pap: łączna liczba wet w całym urzędowaniu według zestawień PAP i Kancelarii Prezydenta (2026); do porównania z danymi API.
+# Źródła: Kancelaria Sejmu (lista marszałków), Kancelaria Prezydenta, depesze PAP z dnia zmiany na urzędzie.
+
+marszalkowie_sejmu:
+  - {kto: Wiesław Chrzanowski,   od: 1991-11-25, do: 1993-10-13}
+  - {kto: Józef Oleksy,          od: 1993-10-14, do: 1995-03-02}
+  - {kto: Józef Zych,            od: 1995-03-03, do: 1997-10-19}
+  - {kto: Maciej Płażyński,      od: 1997-10-20, do: 2001-10-18}
+  - {kto: Marek Borowski,        od: 2001-10-19, do: 2004-04-20}
+  - {kto: Józef Oleksy,          od: 2004-04-21, do: 2005-01-04}
+  - {kto: Włodzimierz Cimoszewicz, od: 2005-01-05, do: 2005-10-18}
+  - {kto: Marek Jurek,           od: 2005-10-26, do: 2007-04-26}
+  - {kto: Ludwik Dorn,           od: 2007-04-27, do: 2007-11-04}
+  - {kto: Bronisław Komorowski,  od: 2007-11-05, do: 2010-07-07}
+  - {kto: Grzegorz Schetyna,     od: 2010-07-08, do: 2011-11-07}
+  - {kto: Ewa Kopacz,            od: 2011-11-08, do: 2014-09-21}
+  - {kto: Radosław Sikorski,     od: 2014-09-24, do: 2015-06-22}
+  - {kto: Małgorzata Kidawa-Błońska, od: 2015-06-25, do: 2015-11-11}
+  - {kto: Marek Kuchciński,      od: 2015-11-12, do: 2019-08-08}
+  - {kto: Elżbieta Witek,        od: 2019-08-09, do: 2023-11-12}
+  - {kto: Szymon Hołownia,       od: 2023-11-13, do: 2025-11-17}
+  - {kto: Włodzimierz Czarzasty, od: 2025-11-18}
+
+prezydenci:
+  - {kto: Lech Wałęsa,           od: 1990-12-22, do: 1995-12-22, weta_pap: 27}
+  - {kto: Aleksander Kwaśniewski, od: 1995-12-23, do: 2005-12-22, weta_pap: 35}
+  - {kto: Lech Kaczyński,        od: 2005-12-23, do: 2010-04-10, weta_pap: 18}
+  - {kto: Bronisław Komorowski,  od: 2010-04-10, do: 2010-07-07, pelniacy: true}
+  - {kto: Grzegorz Schetyna,     od: 2010-07-08, do: 2010-08-05, pelniacy: true}
+  - {kto: Bronisław Komorowski,  od: 2010-08-06, do: 2015-08-05, weta_pap: 4}
+  - {kto: Andrzej Duda,          od: 2015-08-06, do: 2025-08-05, weta_pap: 19}
+  - {kto: Karol Nawrocki,        od: 2025-08-06}

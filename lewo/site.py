@@ -411,6 +411,9 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         if not secs:
             secs = [R.note_section(acts_map[a], res) for a, res in (c["note"].get("acts") or {}).items() if a in acts_map]
         write(f"zmiana/{c['sha'][:12]}.html", R.page_commit(site, c, secs, pr_data.get(c.get("pr"))))
+    # ---- dane Sejmu do stron procesów: komisje, głosowania imienne
+    from . import site_sejm
+    sctx = site_sejm.prepare(pr_data, log=log)
     # ---- strony procesów
     for key, p in pr_data.items():
         links = []
@@ -433,7 +436,13 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                 mc = next(c for c in commits if c["sha"] == m["sha"])
                 diffs = [fdiffs[(m["sha"], a)] for a in cfg_acts if (m["sha"], a) in fdiffs]
                 merge_views.append((mc, diffs))
-        write(f"pr/{key}.html", R.page_pr(site, p, key, acts_map, links, stage_views, merge_views, R.entry_info(p, today)))
+        write(f"pr/{key}.html", R.page_pr(site, p, key, acts_map, links, stage_views, merge_views, R.entry_info(p, today),
+                                          cnames=sctx["cnames"].get(int(p.get("term") or 0), {})))
+    try:
+        site_sejm.write_pages(site, write, pr_data, sctx, today, log=log)
+    except Exception as e:  # noqa: BLE001
+        import traceback
+        log(f"  ! strony Sejmu: {e}\n{traceback.format_exc()}")
     write("pr.html", R.page_prs(site, pr_index))
     write("historia.html", R.page_history(site, commits, acts_map))
     write("ustawy.html", R.page_acts(site, acts_index))

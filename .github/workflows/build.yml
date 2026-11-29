@@ -17,22 +17,30 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Build działa na własnym serwerze „blade” (self-hosted runner z etykietą blade): pełny build od 1991 r.
+    # trwa ponad godzinę, a cache odpowiedzi API (kilkaset MB) zostaje na dysku serwera między uruchomieniami.
+    runs-on: [self-hosted, blade]
     timeout-minutes: 330
     env:
+      LEWO_CACHE: ${{ github.workspace }}/../lewo-cache
       VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
       VERCEL_ORG_ID: team_uqvC2kBJ7KxmjSFQU0A0WEOZ
       VERCEL_PROJECT_ID: prj_8LCLlljcrd7woX9aEbI9uOBnfXYr
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install -r requirements.txt
-      - name: Przywróć cache odpowiedzi API (ELI, PDF, HTML)
+      # uv pobiera Pythona 3.12 niezależnie od dystrybucji serwera (setup-python obsługuje tylko obrazy GitHuba)
+      - uses: astral-sh/setup-uv@v5
+      - name: Python 3.12 i zależności
+        run: |
+          uv venv --python 3.12 .venv
+          uv pip install --python .venv -r requirements.txt
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+      - name: Przywróć cache odpowiedzi API (ELI, PDF, HTML) – tylko na runnerze GitHuba
+        if: runner.environment == 'github-hosted'
         uses: actions/cache/restore@v4
         with:
-          path: data/cache
+          path: ${{ env.LEWO_CACHE }}
           key: api-${{ github.run_id }}
           restore-keys: api-
       - name: Testy
@@ -49,11 +57,11 @@ jobs:
             echo "::error title=Build Lewo::$(tail -n 40 build.log | cut -c1-300 | sed 's/%/%25/g' | tr '\n' '\r' | sed 's/\r/%0A/g')"
           fi
           exit $status
-      - name: Zapisz cache odpowiedzi API (także po błędzie)
-        if: always()
+      - name: Zapisz cache odpowiedzi API (także po błędzie) – tylko na runnerze GitHuba
+        if: always() && runner.environment == 'github-hosted'
         uses: actions/cache/save@v4
         with:
-          path: data/cache
+          path: ${{ env.LEWO_CACHE }}
           key: api-${{ github.run_id }}
       - name: Raport różnic względem poprzedniego builda (range-diff)
         run: |

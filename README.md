@@ -103,6 +103,13 @@ Vercel: projekt z tego repozytorium, gałąź produkcyjna `www`, bez komendy bui
 `vercel.json` w `main` wyłącza wdrożenia pozostałych gałęzi. Gdy repozytorium ma sekret `VERCEL_TOKEN`,
 ostatni krok workflow wdraża `build/www` na produkcję przez Vercel CLI, niezależnie od gałęzi produkcyjnej.
 
+Build działa na własnym serwerze jako self-hosted runner GitHub Actions z etykietą `blade`
+(`runs-on: [self-hosted, blade]`). Wymagania serwera: Linux x64, git, ok. 4 GB RAM, kilka GB miejsca na dysku
+i dostęp HTTPS do api.sejm.gov.pl i github.com. Python 3.12 instaluje `uv` w kroku workflow. Cache odpowiedzi API
+jest w katalogu `../lewo-cache` obok katalogu roboczego (`LEWO_CACHE`) i zostaje między uruchomieniami.
+Repozytorium jest publiczne, więc w ustawieniach Actions włącz zatwierdzanie workflow z forków
+(„Require approval for all external contributors”): workflow z cudzego PR nie może uruchomić się na serwerze bez zgody.
+
 ## Stan i ograniczenia
 
 * Tekst nieurzędowy. Wiążący jest tekst ogłoszony w Dzienniku Ustaw.

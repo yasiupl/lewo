@@ -261,6 +261,11 @@ def _op_addresses(op: Operation) -> list[Address]:
     return [op.target]
 
 
+def _same_article(a: Operation, b: Operation) -> bool:
+    arts = lambda op: {x.segs[0] for x in _op_addresses(op) if x.segs}
+    return bool(arts(a) & arts(b))
+
+
 def _related(a: Operation, b: Operation) -> bool:
     for x in _op_addresses(a):
         for y in _op_addresses(b):
@@ -483,13 +488,14 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
         pending = [e for e in queue if e.kind == "amend" and a in e.acts and e.date > after
                    and (e.announced or "") <= after]
         by_date: dict[str, list] = {}
+        pend_ops = [o for e in pending for o in getattr(e, "ops_by_act", {}).get(a, [])]
         for date, ops in future_ops(futures, source):
             for op in ops:
-                cands = [e.date for e in pending if any(_related(op, o) for o in getattr(e, "ops_by_act", {}).get(a, []))]
-                d = min(cands, key=lambda x: abs(dt.date.fromisoformat(x) - dt.date.fromisoformat(date))) if cands else date
-                if d != date:
-                    op.source_text += f" (termin wg nowelizacji: {d})"
-                by_date.setdefault(d, []).append(op)
+                # zmianę przyszłą zna już nowelizacja z kolejki (ta sama jednostka albo ten sam artykuł):
+                # bierzemy ją z nowelizacji – w brzmieniu i z terminem, które mogły się zmienić po t.j.
+                if any(_related(op, o) or _same_article(op, o) for o in pend_ops):
+                    continue
+                by_date.setdefault(date, []).append(op)
         for date, ops in sorted(by_date.items()):
             if after < date <= until:
                 ev = Event(date, "future", source, f"Brzmienia odroczone z tekstu jednolitego {display(source)}",

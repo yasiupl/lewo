@@ -130,6 +130,21 @@ def segment(text: str) -> list[tuple[Item, dict]]:
                 # kontynuacja zawiniętej linii polecenia
                 stack[-1].text += " " + line
                 cur = stack[-1]
+        # treść zaczęta w linii polecenia („… otrzymuje brzmienie: „ Niniejsza ustawa wdraża:”) i niedomknięta:
+        # kolejne linie to treść, nie punkty ustawy zmieniającej
+        m_open = re.search(r"(?:otrzymuj[eą]\s+brzmienie|w\s+brzmieniu)\s*:\s*(„.*)$", cur.text)
+        if m_open and _quote_balance(m_open.group(1)) > 0 and not cur.content:
+            cur.text = cur.text[:m_open.start(1)].rstrip()
+            cur.content.append(m_open.group(1))
+            bal = _quote_balance(m_open.group(1))
+            while i < len(lines) and bal > 0:
+                l = lines[i].strip()
+                i += 1
+                if not l:
+                    continue
+                cur.content.append(l)
+                bal += _quote_balance(l)
+            continue
         # blok treści po „… brzmienie:” / „… w brzmieniu:”
         if CONTENT_OPENERS.search(cur.text) and i < len(lines) and lines[i].strip().startswith("„"):
             bal = 0
@@ -158,7 +173,9 @@ RX_ADDR_TOKEN = re.compile(
 RX_SCOPE = re.compile(
     r"^(?:we?\s+)?(?P<s>zdani(?:u|e)\s+(?:pierwsz|drug|trzeci|czwart|piąt|ostatni)\w*|"
     r"wprowadzeni(?:u|e)\s+do\s+wyliczeni[ea]|częś(?:ci|ć)\s+wspóln\w+|polecenie\s+nowelizacyjne|"
-    r"tytu(?:le|ł)\s+(?:rozdziału|oddziału|działu)\s+[0-9IVXLC]+[a-z]*)\s*")
+    r"tytu(?:le|ł)\s+(?:rozdziału|oddziału|działu)\s+[0-9IVXLC]+[a-z]*|"
+    r"odnośnik(?:u)?\s+nr\s+\d+(?:\s+do\s+tytułu\s+ustawy)?)\s*")
+RX_FOOTNOTE = re.compile(r"^(?:do\s+tytułu\s+ustawy\s+)?dodaje\s+się\s+odnośnik\s+nr\s+\d+|^odnośnik\s+nr\s+\d+")
 # „w dziale II”, „w rozdziale 3” przed adresem: jednostki systematyzacyjne nie są węzłami drzewa
 RX_SYST = re.compile(r"^w\s+(?:dziale|rozdziale|oddziale|księdze)\s+[0-9IVXLC]+[a-z]*\s+(?=\S)")
 SYST_LABEL = {"rozdziału": "Rozdział", "oddziału": "Oddział", "działu": "DZIAŁ"}
@@ -346,8 +363,8 @@ def expand_range(seg_text: str, t: UnitType) -> list[Seg]:
 
 # --------------------------------------------------------------- formuły
 
-WORD = r"(?:wyraz|wyrazy|liczbę|liczby|znak|znaki|symbol|cyfrę|kwotę|oznaczenie)"
-WORD_INSTR = r"(?:wyrazem|wyrazami|liczbą|liczbami|znakiem|znakami|symbolem|cyfrą|kwotą|oznaczeniem)"
+WORD = r"(?:wyraz|wyrazy|słowo|słowa|liczbę|liczby|znak|znaki|symbol|cyfrę|kwotę|oznaczenie)"
+WORD_INSTR = r"(?:wyrazem|wyrazami|słowem|słowami|liczbą|liczbami|znakiem|znakami|symbolem|cyfrą|kwotą|oznaczeniem)"
 Q = r"\x00(\d+)\x00"
 PUNCT = {"kropkę": ".", "kropka": ".", "średnik": ";", "średnikiem": ";",
          "przecinek": ",", "przecinkiem": ",", "kropką": ".", "dwukropek": ":",
@@ -367,7 +384,7 @@ FORMULAS = [
     ("nadanie_brzmienia", re.compile(r"^otrzymuj[eą]\s+brzmienie\s*[:;]?\s*(?:\x00(?P<inlb>\d+)\x00)?$")),
     # § 88: jedno określenie w wielu przepisach (albo w całej ustawie) – zastąpienie albo skreślenie
     ("zmiana_wielu_miejsc", re.compile(
-        rf"^(?P<del>skreśla\s+się\s+)?użyt\w*\s+(?P<where>we?\s+(?!różn).+?)?(?P<infl>,?\s*w\s+różn\w+\s+"
+        rf"^(?P<del>skreśla\s+się\s+)?użyt\w*,?\s+(?P<where>we?\s+(?!różn).+?)?(?P<infl>,?\s*w\s+różn\w+\s+"
         rf"(?:liczbie\s+i\s+(?:różnym\s+)?)?przypadku,?)?\s*{WORD}\s+{Q}"
         rf"(?:\s+zastępuje\s+się\s+.*?{WORD_INSTR}\s*:?\s+{Q})?$")),
     # § 87 ust. 3: zastąpienie, dodanie albo skreślenie wyrazów, liczb lub znaków w jednym przepisie
@@ -563,6 +580,9 @@ class AmendmentParser:
             rest = am.rest
             matched = False
             n0 = len(ops)
+            if (am.scope or "").startswith("odnośnik") or RX_FOOTNOTE.match(rest):
+                # odnośnik (przypis) do tytułu ustawy – Lewo nie przechowuje przypisów; zmiana nie zmienia tekstu
+                continue
             for name, rx in FORMULAS:
                 m = rx.match(rest)
                 if not m:

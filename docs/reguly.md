@@ -66,6 +66,11 @@ Zakres to część jednostki wskazana po adresie. Każda reguła, która zmienia
 | część wspólna | `w art. 5 część wspólna otrzymuje brzmienie:` |
 | tytuł jednostki systematyzacyjnej | `tytuł rozdziału 4 otrzymuje brzmienie:`, `w tytule rozdziału 4 wyrazy „…” zastępuje się …` |
 
+### Przepisy bez wpływu na tekst
+
+Zmiany odnośników (przypisów) do tytułu ustawy (`odnośnik nr 1 do tytułu ustawy otrzymuje brzmienie`,
+`do tytułu ustawy dodaje się odnośnik nr 1`) parser rozpoznaje i pomija. Lewo nie przechowuje przypisów.
+
 ### Kilka zmian w jednej pozycji
 
 ZTP § 94 ust. 2 i 3 pozwala połączyć zmiany kolejnych jednostek w jednej pozycji. Parser dzieli pozycję na
@@ -139,6 +144,10 @@ Te reguły nie należą do ZTP. Usuwają różnice między HTML, PDF i drukami s
 | nagłówek załącznika (`Załącznik nr N`, `Załącznik do ustawy z dnia …`) → `@zal` | `textify.py` | PDF Dziennika Ustaw |
 | koniec obwieszczenia: podpis „Marszałek Sejmu: …” | `build.py` | PDF tekstu jednolitego |
 | znak minus (U+2212) jako myślnik | `parser.py` | PDF ustaw zmieniających |
+| treść zaczęta w linii polecenia (`… brzmienie: „ Niniejsza ustawa wdraża:`) | `parser.py` | ustawy zmieniające |
+| liczba z kropką i mała litera na początku linii (`25. roku życia`) to kontynuacja, nie ustęp | `textify.py` | PDF Dziennika Ustaw |
+| dwa brzmienia jednostki obok siebie: zostaje bliższe rekonstrukcji | `build.py` | PDF tekstu jednolitego |
+| część wspólna bez punktu w stosie (tabela w załączniku) to kontynuacja tekstu | `tree.py` | PDF Dziennika Ustaw |
 | część wspólna rozpoznana po wcięciu | `textify.py` | PDF Dziennika Ustaw |
 | przypis o zmianach tekstu jednolitego i numer strony w druku | `pr.py` | druki sejmowe |
 | artykuł sklejony z poprzednim ustępem (`… ustawy. Art. 26. 1. …`) | `tree.py` | PDF Dziennika Ustaw |

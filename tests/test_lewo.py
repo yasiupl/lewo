@@ -476,3 +476,13 @@ def test_obwieszczenie_cut_at_signature():
              "Art. 15. Ustawa wchodzi w życie … „”", "Marszałek Sejmu: X USTAWA z dnia 1 stycznia 2000 r. o testach",
              "DZIAŁ I Przepisy ogólne", "Art. 1. Treść."]
     assert strip_obwieszczenie(lines)[0] == "DZIAŁ I Przepisy ogólne"
+
+
+def test_old_text_matches_updated_citation():
+    """Ustawa zmieniająca cytuje „(Dz. U. z 2023 r. poz. 883)”, t.j. ma już „(Dz. U. z 2024 r. poz. 120)”."""
+    from lewo.apply import _replace_in_unit
+    from lewo.model import Unit
+    u = Unit(seg=None, text="kapitał, o którym mowa w ustawie o kapitale (Dz. U. z 2024 r. poz. 120), oraz zasiłek, ust. 4–4b")
+    assert _replace_in_unit(u, "kapitał, o którym mowa w ustawie o kapitale (Dz. U. z 2023 r. poz. 883), ", "")[0] == 1
+    assert _replace_in_unit(u, "ust. 4-4b", "ust. 4–4c")[0] == 1
+    assert u.text == "oraz zasiłek, ust. 4–4c"

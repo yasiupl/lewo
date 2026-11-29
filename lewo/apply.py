@@ -60,6 +60,20 @@ def _iter_units(u: Unit):
         yield from _iter_units(c)
 
 
+RX_DZU = re.compile(r"\((?:t\.\s?j\.\s*)?Dz\.\s?U\.[^()]*(?:\([^()]*\)[^()]*)*\)")
+DZU_ANY = r"\((?:t\.\s?j\.\s*)?Dz\.\s?U\.[^()]*(?:\([^()]*\)[^()]*)*\)"
+
+
+def _tolerant(old: str) -> str:
+    """Wzorzec tolerancyjny na odstępy i myślniki. Cytat Dz.U. w nawiasie pasuje do dowolnego cytatu Dz.U.:
+    tekst jednolity aktualizuje odesłania redakcyjnie (§ 107 ust. 1 ZTP), a ustawa zmieniająca cytuje
+    brzmienie z chwili jej uchwalenia."""
+    parts = RX_DZU.split(norm(old))
+    esc = [re.escape(p).replace(r"\ ", r"[\s   ]*").replace("–", "[‐‑‒–—-]").replace(r"\-", "[‐‑‒–—-]")
+           for p in parts]
+    return DZU_ANY.join(esc)
+
+
 def _replace_in_unit(u: Unit, old: str, new: str) -> tuple[int, bool]:
     """Zastępuje we wszystkich tekstach poddrzewa. Zwraca (liczba, fuzzy?)."""
     count = 0
@@ -71,10 +85,8 @@ def _replace_in_unit(u: Unit, old: str, new: str) -> tuple[int, bool]:
                 setattr(x, attr, val.replace(old, new))
     if count:
         return count, False
-    # dopasowanie po normalizacji: budujemy regex tolerancyjny na spacje
-    pat = re.escape(norm(old)).replace(r"\ ", r"[\s   ]*")
-    pat = pat.replace("–", "[‐‑‒–—-]")
-    rx = re.compile(pat)
+    # dopasowanie po normalizacji: regex tolerancyjny na spacje, myślniki i cytaty Dz.U.
+    rx = re.compile(_tolerant(old))
     for x in _iter_units(u):
         for attr in ("text", "tail"):
             val = getattr(x, attr)

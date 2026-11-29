@@ -43,6 +43,15 @@ RX_FUT = re.compile(r"(?:wejdzie|wchodzi)\s+w\s+życie\s+z\s+dniem\s+(\d{1,2})\s
 
 
 RX_GLOSS_REF = re.compile(r"o\s+której\s+mowa\s+w\s+odnośniku\s+(\d+)")
+RX_SRC = re.compile(r"ustawy\s+z\s+dnia\s+\d{1,2}\s+\w+\s+(\d{4})\s+r\..*?\(Dz\.\s*U\.\s*(?:z\s+(\d{4})\s+r\.\s*)?poz\.\s*(\d+)")
+
+
+def source_eli(note: str) -> str:
+    """Odnośnik „… ustawy z dnia 16 czerwca 2023 r. o … (Dz. U. poz. 1598) …” -> 'DU/2023/1598'."""
+    m = RX_SRC.search(re.sub(r"\s+", " ", note))
+    if not m:
+        return ""
+    return f"DU/{m.group(2) or m.group(1)}/{m.group(3)}"
 
 
 def _bold_text(u: Tag) -> bool:
@@ -68,12 +77,17 @@ def _annotate_future(root: Tag) -> None:
         own = [g for g in u.select(".pro-gloss-inner") if g.find_parent("div", class_="unit") is u]
         txt = NBSP.sub(" ", " ".join(g.get_text(" ") for g in own))
         m = RX_FUT.search(txt)
-        if not m:
-            ref = RX_GLOSS_REF.search(txt)
-            if ref and ref.group(1) in notes and _bold_text(u):
-                m = RX_FUT.search(notes[ref.group(1)])
+        src_txt = txt
+        ref = RX_GLOSS_REF.search(txt)
+        if ref and ref.group(1) in notes:
+            src_txt = notes[ref.group(1)]
+            if not m and _bold_text(u):
+                m = RX_FUT.search(src_txt)
         if m and m.group(2) in MONTHS:
             u["data-lewo-from"] = f"{int(m.group(3)):04d}-{MONTHS[m.group(2)]:02d}-{int(m.group(1)):02d}"
+            src = source_eli(src_txt)
+            if src:
+                u["data-lewo-src"] = src
             head = txt.strip().lower()
             u["data-lewo-kind"] = "dodana" if head.startswith("dodan") else "zmieniona"
 
@@ -146,7 +160,7 @@ def _render_unit(unit: Tag, out: list[str], seen: set) -> None:
         seen2 = set()
         _render_unit_plain(unit, fut, seen2)
         if FUTURES is not None:
-            FUTURES.append((fut_from, unit.get("id") or "", fut, "brzmienie"))
+            FUTURES.append((fut_from, unit.get("id") or "", fut, "brzmienie", unit.get("data-lewo-src") or ""))
         out.append(f"@dup {unit.get('id')} {fut_from}")
         return
     if fut_from and FUTURES is not None and ASOF and fut_from > ASOF:
@@ -154,10 +168,10 @@ def _render_unit(unit: Tag, out: list[str], seen: set) -> None:
         _render_unit_plain(unit, fut, set())
         if unit.get("data-lewo-kind") == "dodana":
             # jednostka dodana przepisem, który wejdzie w życie później: nie należy do stanu w dniu t.j.
-            FUTURES.append((fut_from, unit.get("id") or "", fut, "nowa"))
+            FUTURES.append((fut_from, unit.get("id") or "", fut, "nowa", unit.get("data-lewo-src") or ""))
             return
         # brzmienie przyszłe bez obecnego obok: zostaje w tekście, build podmienia je na obecne z rekonstrukcji
-        FUTURES.append((fut_from, unit.get("id") or "", fut, "zmieniona"))
+        FUTURES.append((fut_from, unit.get("id") or "", fut, "zmieniona", unit.get("data-lewo-src") or ""))
     seen.add(key)
 
     inner = unit.find(class_="unit-inner", recursive=False)

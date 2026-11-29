@@ -181,6 +181,7 @@ def future_ops(futures: list, source: str) -> list[tuple[str, list[Operation]]]:
         addr = parse_address(html_id_to_address(hid)).addr
         if not addr.segs:
             continue
+        src = rest[1] if len(rest) > 1 else ""
         if rest and rest[0] == "nowa":
             op = Operation(OpKind.INSERT_UNIT, target=addr.parent(), new="\n".join(lines), new_units=[addr.last],
                            source_ref=f"jednostka dodana w t.j. {source} ({hid})",
@@ -190,6 +191,7 @@ def future_ops(futures: list, source: str) -> list[tuple[str, list[Operation]]]:
                            source_ref=f"brzmienie odroczone w t.j. {source} ({hid})",
                            source_text=f"{source}: {addr} – wejdzie w życie z dniem {date}", parser="tj-future")
         op.rule = "brzmienie_odroczone"
+        op.parser = f"tj-future:{src}" if src else "tj-future"
         out.setdefault(date, []).append(op)
     return sorted(out.items())
 
@@ -489,11 +491,14 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                    and (e.announced or "") <= after]
         by_date: dict[str, list] = {}
         pend_ops = [o for e in pending for o in getattr(e, "ops_by_act", {}).get(a, [])]
+        known = {e.eli for e in queue if e.kind == "amend" and a in e.acts}
         for date, ops in future_ops(futures, source):
             for op in ops:
-                # zmianę przyszłą zna już nowelizacja z kolejki (ta sama jednostka albo ten sam artykuł):
-                # bierzemy ją z nowelizacji – w brzmieniu i z terminem, które mogły się zmienić po t.j.
-                if any(_related(op, o) or _same_article(op, o) for o in pend_ops):
+                # zmianę przyszłą zna już nowelizacja z kolejki: ta, którą wskazuje odnośnik t.j., albo inna
+                # zmieniająca tę samą jednostkę. Bierzemy ją z nowelizacji – w brzmieniu i z terminem, które
+                # mogły się zmienić po t.j. (nowelizacja nowelizacji, § 91 ZTP)
+                src = op.parser.split(":", 1)[1] if ":" in op.parser else ""
+                if (src and src in known) or any(_related(op, o) for o in pend_ops):
                     continue
                 by_date.setdefault(date, []).append(op)
         for date, ops in sorted(by_date.items()):

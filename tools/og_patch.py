@@ -44,6 +44,10 @@ def block(base: str, path: str, title: str, desc: str, ver: str) -> str:
 PLAUSIBLE = "https://plausible.yasiu.pl/js/pa-UZ9rXh3OmT-D4Xi95p811.js"
 
 
+RX_KONTAKT = re.compile(r'<div class="kontakt".*?</div></div>\n(?=Tekst nieurzędowy)', re.S)
+OLD_BASES = ("https://lewo-smoky.vercel.app",)   # dawne adresy strony
+
+
 def main(site_dir: str, base: str = "https://lewo.yasiu.pl", plausible: str = PLAUSIBLE) -> int:
     site = pathlib.Path(site_dir)
     base = base.rstrip("/")
@@ -56,9 +60,19 @@ def main(site_dir: str, base: str = "https://lewo.yasiu.pl", plausible: str = PL
            f'\n<script async src="{plausible}"></script>'
            '\n<script>\n  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},'
            'plausible.init=plausible.init||function(i){plausible.o=i||{}};\n  plausible.init()\n</script>\n')
-    n = n_pl = 0
+    n = n_pl = n_base = 0
     for f in sorted(site.rglob("*.html")):
         text = f.read_text(encoding="utf-8")
+        # zmiana adresu strony: linki kanoniczne i Open Graph wskazują nowy adres, obrazek podglądu ma nową wersję
+        new = text
+        for old in OLD_BASES:
+            if old != base:
+                new = new.replace(f'content="{old}', f'content="{base}').replace(f'href="{old}', f'href="{base}')
+        new = re.sub(r"/assets/og\.png\?v=\w+", f"/assets/og.png?v={ver}", new)
+        if new != text:
+            text = new
+            f.write_text(text, encoding="utf-8")
+            n_base += 1
         if plausible and "plausible.init" not in text and "</head>" in text:
             text = text.replace("</head>", tag + "</head>", 1)
             f.write_text(text, encoding="utf-8")
@@ -77,7 +91,8 @@ def main(site_dir: str, base: str = "https://lewo.yasiu.pl", plausible: str = PL
         f.write_text(text, encoding="utf-8")
         n += 1
     n_ch = chrome_patch(site)
-    print(f"og_patch: podgląd linku dodany do {n} stron, Plausible do {n_pl} stron, kontakt i aplikacja do {n_ch} stron")
+    print(f"og_patch: podgląd linku dodany do {n} stron, adres lub obrazek zmieniony na {n_base} stronach, "
+          f"Plausible do {n_pl} stron, kontakt i aplikacja do {n_ch} stron")
     return 0
 
 
@@ -104,6 +119,9 @@ def chrome_patch(site: pathlib.Path) -> int:
             new = new.replace('<button class="theme"', header + '<button class="theme"', 1)
         if 'class="kontakt"' not in new and '<footer class="foot"><div class="wrap">' in new:
             new = new.replace('<footer class="foot"><div class="wrap">', '<footer class="foot"><div class="wrap">' + footer, 1)
+        else:
+            # blok kontaktu ze starszej wersji szablonu → aktualny (np. z licencją)
+            new = RX_KONTAKT.sub(lambda m: footer, new, count=1)
         if "fb-fab" not in new and "</body>" in new:
             new = new.replace("</body>", fab.lstrip("\n") + "\n</body>", 1)
         if new != text:

@@ -197,6 +197,13 @@ def act_graph(act: str, versions: list, pos: dict, commits: list, prs: dict, tod
         base = base_for(bpos) if bpos is not None else None
         if base == merge:
             base = None
+        if base and merge:
+            # baza musi być starsza niż wersja scalenia (inaczej graf ma cykl); przy niezgodnych datach
+            # (np. druk przypisany do późniejszej części ustawy) bazą jest wersja tuż przed scaleniem
+            idx = {n.id: i for i, n in enumerate(main)}
+            if idx.get(base, -1) >= idx.get(merge, 0):
+                mi = idx.get(merge, 0)
+                base = main[mi - 1].id if mi > 0 else None
         lanes.append(G.Lane(key, p["state"], p["title"], ids, base, merge, broken=broken))
         info.append({"key": key, "state": p["state"], "title": p["title"], "first": ids[-1]})
     return G.build(main, lanes, extra, today), info

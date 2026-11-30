@@ -557,3 +557,12 @@ def test_office_holder_same_day_change():
 def test_prints_in_voting_title():
     from lewo import sejm
     assert sejm._prints_in("Sprawozdanie Komisji (druki nr 1234, 1250 i 1260-A)") == {"1234", "1250", "1260-A"}
+
+
+def test_graph_survives_lane_base_newer_than_merge():
+    """Tor z bazą nowszą niż wersja scalenia tworzy cykl; graf ma powstać ze wszystkimi węzłami."""
+    from lewo import graph as G
+    main = [G.Node(f"m{i}", f"2020-0{i + 1}-01", None, f"v{i}", "#") for i in range(3)]
+    extra = {"p0": G.Node("p0", "2020-02-15", "k", "druk", "#", kind="commit")}
+    g = G.build(main, [G.Lane("k", "merged", "t", ["p0"], "m2", "m0")], extra, "2026-01-01")
+    assert {"m0", "m1", "m2", "p0"} <= set(g["row"])

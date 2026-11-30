@@ -68,12 +68,19 @@ def build(main: list[Node], lanes: list[Lane], extra: dict[str, Node], today: st
     heap = [key(n) for n in nodes.values() if pending[n.id] == 0]
     heapq.heapify(heap)
     order = []
-    while heap:
+    done: set = set()
+    while heap or len(order) < len(nodes):
+        if not heap:
+            # cykl (niezgodne daty torów): wypuść najnowszy z pozostałych węzłów, żeby graf powstał w całości
+            heapq.heappush(heap, min(key(n) for n in nodes.values() if n.id not in done))
         nid = heapq.heappop(heap)[-1]
+        if nid in done:
+            continue
+        done.add(nid)
         order.append(nodes[nid])
         for p in nodes[nid].parents:
             pending[p] -= 1
-            if pending[p] == 0:
+            if pending[p] == 0 and p not in done:
                 heapq.heappush(heap, key(nodes[p]))
 
     # wiersz „dziś” między wersjami zaplanowanymi a obowiązującymi

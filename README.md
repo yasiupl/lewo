@@ -159,9 +159,12 @@ w `config/zdarzenia.yaml` – zawsze ze źródłem.
 
 ## Wdrożenie
 
-`.github/workflows/build.yml` codziennie (i po każdej zmianie w `main`) pobiera dane, uruchamia testy,
-buduje historię i stronę, wypycha `prawo`, `druk/*`, tagi, notatki i `www`, a w podsumowaniu joba
-zapisuje zgodność z tekstami jednolitymi i `range-diff` względem poprzedniego builda.
+`.github/workflows/build.yml` codziennie oraz po zmianie parsera, danych lub konfiguracji aktów
+pobiera dane, uruchamia testy, buduje historię i stronę, wypycha `prawo`, `druk/*`, tagi, notatki i `www`,
+a w podsumowaniu joba zapisuje zgodność z tekstami jednolitymi i `range-diff` względem poprzedniego builda.
+Zmiana samej strony (katalog `www/`, generator HTML, style, dokumentacja) przebudowuje i wypycha tylko `www`,
+bez ponownego odtwarzania historii prawa (`python -m lewo site --reuse-www` korzysta z istniejącej gałęzi `www` i `prawo`, bez odpytywania API). Kolejne wypchnięcia tego samego rodzaju zderzają się w grupie
+`concurrency` i anulują poprzednie niedokończone uruchomienie (`cancel-in-progress`).
 
 Nowe dane w codziennym buildzie:
 

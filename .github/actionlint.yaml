@@ -1,0 +1,4 @@
+# Etykieta własnego runnera „blade” (serwer, na którym trwa pełny build historii).
+self-hosted-runner:
+  labels:
+    - blade

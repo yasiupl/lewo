@@ -30,6 +30,9 @@ def _ts(d: str) -> str:
 
 
 def _announced(e: str, fallback: str) -> str:
+    """Data ogłoszenia z cache ELI; bez sieci, gdy wpisu nie ma na dysku (build samej strony)."""
+    if not eli._path(f"/eli/acts/{e}").exists():
+        return fallback
     try:
         return (eli.act(e).get("announcementDate") or fallback)[:10]
     except Exception:  # noqa: BLE001

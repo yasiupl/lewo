@@ -69,12 +69,14 @@ def footer_block(k: dict) -> str:
         links.append(f'<a href="{e["strona"]}" rel="noopener">{e["strona"].split("://", 1)[-1].rstrip("/")}</a>')
     if e["email"]:
         links.append(f'<a href="mailto:{e["email"]}">{e["email"]}</a>')
+    links.append('<a class="rss" href="/feed.xml">RSS: zmiany ustaw i projekty</a>')
     return (f'<div class="kontakt" data-github="{e["github"]}" data-email="{e["email"]}">'
             f'<div class="kt-who"><b>Lewo</b> to otwarty projekt, który tworzy {e["autor"]}. '
             'Napisz, co poprawić albo czego brakuje – każda uwaga trafia do publicznej listy zgłoszeń.</div>'
             f'<div class="kt-links">{" · ".join(links)}</div>'
             '<div class="kt-cta"><button type="button" class="btn" data-feedback>Zgłoś uwagę lub błąd</button>'
             f'<a class="btn ghost" href="{e["github"]}" rel="noopener">★ Gwiazdka na GitHubie</a>'
+            '<a class="btn ghost" href="/feed.xml">Obserwuj (RSS)</a>'
             '<button type="button" class="btn ghost" data-install hidden>Zainstaluj aplikację</button></div></div>\n')
 
 

@@ -2,13 +2,14 @@
 from __future__ import annotations
 
 from .legis import OUTCOMES, STATE_LABEL, STATES
+from . import render as R
 from .render import Site, esc, fmt
 
 INIT_ORDER = ["Rada Ministrów", "posłowie", "komisja sejmowa", "Senat", "Prezydent", "obywatele", "inny"]
 INIT_SHORT = {"Rada Ministrów": "rząd", "posłowie": "posłowie", "komisja sejmowa": "komisja", "Senat": "Senat",
               "Prezydent": "Prezydent", "obywatele": "obywatele", "inny": "inny"}
 SUBNAV = [("/proces", "Przegląd"), ("/zamrazarka", "Zamrażarka"), ("/glosowania", "Głosowania w Sejmie"),
-          ("/marszalkowie", "Marszałkowie Sejmu"), ("/prezydenci", "Prezydenci")]
+          ("/poslowie", "Posłowie"), ("/marszalkowie", "Marszałkowie Sejmu"), ("/prezydenci", "Prezydenci")]
 
 
 def subnav(cur: str) -> str:
@@ -294,3 +295,56 @@ def page_votings(site: Site, terms: list[int], current: int) -> str:
             '</noscript></div></div><p class="note">API Sejmu nie podaje imiennych wyników głosowań w komisjach.</p>')
     return site.page("Głosowania w Sejmie: kto jak głosował – Lewo", body, cur="proces", scripts=("glosowania.js",),
                      desc="Wyniki imienne każdego głosowania w Sejmie od 1997 r.")
+
+
+def page_mp(site: Site, term: int, mp: dict, rows: list[dict]) -> str:
+    """Głosy jednego posła nad projektami z Lewo: najpierw merytoryczne, potem pozostałe."""
+    name = f'{mp.get("firstName", "")} {mp.get("lastName", "")}'.strip()
+    clubs = sorted({r["club"] for r in rows if r.get("club")})
+    cnt: dict[str, int] = {}
+    for r in rows:
+        cnt[r["vote"]] = cnt.get(r["vote"], 0) + 1
+
+    def tr(r):
+        procs = " · ".join(f'<a href="{h}">{esc(tl)}</a>' for h, tl in r["procs"])
+        return (f'<tr data-v="{esc(r["vote"])}"><td class="d">{fmt(r["date"][:10])}</td>'
+                f'<td><a href="{R.voting_href(term, r["sitting"], r["num"])}">{esc(r["topic"][:140])}</a>'
+                f'<div class="note">{procs}</div></td><td><span class="vt {R.VOTE_CLS.get(r["vote"], "")}">'
+                f'{esc(R.VOTE_PL.get(r["vote"], r["vote"]))}</span></td><td>{esc(r.get("res") or "")}</td></tr>')
+    head = '<thead><tr><th>Data</th><th>Głosowanie</th><th>Głos</th><th>Wynik</th></tr></thead>'
+    key = [r for r in rows if r["key"]]
+    rest = [r for r in rows if not r["key"]]
+    btns = "".join(f'<button type="button" data-f="{k}">{R.VOTE_PL[k]}</button>' for k in ("YES", "NO", "ABSTAIN", "ABSENT"))
+    body = (f'{subnav("/poslowie")}<p class="crumbs"><a href="/poslowie#k{term}">Posłowie {term}. kadencji</a></p>'
+            f'<h1>{esc(name)}</h1><p class="lead">Sejm {term}. kadencji · {esc(", ".join(clubs))}. Głosy w sprawie projektów, '
+            'które zmieniają ustawy śledzone w Lewo.</p>'
+            '<p class="note">' + " · ".join(f'{R.VOTE_PL.get(k, k)}: <b>{n}</b>' for k, n in sorted(cnt.items(), key=lambda kv: -kv[1]))
+            + f' · <a href="https://www.sejm.gov.pl/Sejm{term}.nsf/posel.xsp?id={int(mp.get("MP") or 0):03d}&amp;type=A">strona posła na sejm.gov.pl</a></p>'
+            f'<h2>Najważniejsze głosowania ({len(key)})</h2>'
+            + (f'<div class="scroll"><table class="ops" id="mpk">{head}<tbody>{"".join(map(tr, key))}</tbody></table></div>' if key
+               else '<p class="empty">Brak głosowań nad całością projektu, wetem albo odrzuceniem projektu.</p>')
+            + (f'<details class="more-votes"><summary>Rozwiń: pozostałe głosowania ({len(rest)}) – poprawki, wnioski mniejszości, '
+               f'wnioski formalne</summary><div class="filt"><span class="vf" data-for="#mpr"><button type="button" data-f="" aria-pressed="true">wszystkie</button>{btns}</span></div>'
+               f'<div class="scroll"><table class="ops" id="mpr">{head}<tbody>{"".join(map(tr, rest))}</tbody></table></div></details>' if rest else "")
+            + '<p class="note">Dane: API Sejmu, tylko głosowania na posiedzeniach Sejmu nad projektami z Lewo. API nie podaje imiennych wyników '
+            'głosowań w komisjach.</p>')
+    return site.page(f"{name} ({term}. kadencja) – głosowania – Lewo", body, cur="proces",
+                     desc=f"Jak {name} głosował(a) w sprawie projektów ustaw śledzonych w Lewo.")
+
+
+def page_mps(site: Site, by_term: dict) -> str:
+    """Lista posłów, którzy głosowali nad projektami z Lewo, według kadencji."""
+    secs = []
+    for n, t in enumerate(sorted(by_term, reverse=True)):
+        mps = sorted(by_term[t], key=lambda m: (m["lastName"], m["firstName"]))
+        rows = "".join(f'<tr><td><a href="/posel/{t}/{m["MP"]}">{esc(m["lastName"])} {esc(m["firstName"])}</a></td>'
+                       f'<td>{esc(m["club"])}</td><td class="num">{m["n"]}</td><td class="num">{m["k"]}</td></tr>' for m in mps)
+        secs.append(f'<details id="k{t}"{" open" if n == 0 else ""}><summary><b>{t}. kadencja</b> <span class="note">{len(mps)} posłów</span></summary>'
+                    f'<div class="scroll"><table class="ops"><thead><tr><th>Poseł</th><th>Klub</th><th class="num">głosowania</th>'
+                    f'<th class="num">w tym najważniejsze</th></tr></thead><tbody>{rows}</tbody></table></div></details>')
+    body = (f'{subnav("/poslowie")}<h1>Posłowie</h1><p class="lead">Jak każdy poseł głosował nad projektami, które zmieniają ustawy śledzone '
+            'w Lewo. Najważniejsze głosowania to głosowanie nad całością projektu, nad wetem Prezydenta i nad odrzuceniem projektu.</p>'
+            '<div class="filt"><input type="search" placeholder="nazwisko albo klub" data-filter="#mps" aria-label="Szukaj posła"></div>'
+            f'<div id="mps">{"".join(secs)}</div>')
+    return site.page("Posłowie – głosowania nad projektami – Lewo", body, cur="proces")
+

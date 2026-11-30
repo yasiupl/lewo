@@ -83,22 +83,29 @@
   if (law && lv && panel) {
     const V = JSON.parse(lv.textContent);
     const show = u => {
+      const L = window.LewoLink;
       const k = u.dataset.k, h = (u.dataset.h || '').split(',').filter(Boolean).map(Number);
       law.querySelectorAll('.u.sel').forEach(x => x.classList.remove('sel'));
       law.querySelectorAll(`.u[data-k="${CSS.escape(k)}"]`).forEach(x => x.classList.add('sel'));
       const items = h.slice().reverse().map(i => {
         const [sha, date, subject] = V[i];
         const what = i === 0 ? 'brzmienie wyjściowe' : esc(subject);
-        return `<li><a href="/zmiana/${sha}${i ? `#u-${law.dataset.slug}-${encodeURIComponent(k)}` : ''}"><span class="d">${fmt(date)}</span>${what}</a></li>`;
+        return `<li><a href="/zmiana/${sha.slice(0, 12)}${i ? `#${law.dataset.slug}-${L.anchor(k)}` : ''}"><span class="d">${fmt(date)}</span>${what}</a></li>`;
       }).join('');
       const n = h.filter(i => i > 0).length;
       panel.innerHTML = `<div class="panel unitp"><h3>Historia: ${esc(keyLabel(k))}</h3>
         <p class="note">${n ? `${n} ${n === 1 ? 'zmiana' : n < 5 ? 'zmiany' : 'zmian'} od ${fmt(V[0][1])}.` : `Bez zmian od ${fmt(V[0][1])}.`}
-        <button type="button" data-close>Zamknij</button></p>${items ? `<ol class="vlist">${items}</ol>` : ''}</div>`;
+        <button type="button" data-close>Zamknij</button></p>
+        <p class="ucopy"><button type="button" data-copy="link">Kopiuj link</button><button type="button" data-copy="cite">Kopiuj cytat</button>
+        <a href="/akt/${law.dataset.slug}/stan#${L.anchor(k)}">Brzmienie na inny dzień →</a></p>${items ? `<ol class="vlist">${items}</ol>` : ''}</div>`;
+      panel.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => L.copy(b.dataset.copy, [k], b)));
       panel.querySelector('[data-close]').addEventListener('click', () => { panel.innerHTML = ''; law.querySelectorAll('.u.sel').forEach(x => x.classList.remove('sel')); });
       panel.scrollIntoView({block: 'nearest'});
     };
-    law.addEventListener('click', e => { const u = e.target.closest('.u'); if (u && !e.target.closest('a')) show(u); });
+    law.addEventListener('click', e => {
+      const u = e.target.closest('.u');
+      if (u && !e.target.closest('a') && !e.target.closest('button') && !String(getSelection())) show(u);
+    });
   }
 
   // wyszukiwanie w tekście (również na stronie „stan na dzień”)

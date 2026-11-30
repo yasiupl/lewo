@@ -51,12 +51,40 @@ def _procs_for_vote(pr_data: dict) -> dict:
     return out
 
 
+def mp_pages(site, write, votes: dict, pv: dict, log=print) -> None:
+    per: dict[tuple, dict] = {}
+    for (t, s, n), v in votes.items():
+        key = R.is_key_vote(v)
+        res = R.voting_result(v)
+        for x in v.get("votes") or []:
+            if not x.get("MP"):
+                continue
+            m = per.setdefault((t, x["MP"]), {"MP": x["MP"], "firstName": x.get("firstName") or "", "lastName": x.get("lastName") or "",
+                                               "rows": []})
+            m["rows"].append({"date": str(v.get("date") or ""), "sitting": s, "num": n, "topic": v.get("topic") or v.get("description") or "",
+                              "vote": "LIST" if x.get("vote") == "VOTE_VALID" else (x.get("vote") or ""), "club": x.get("club") or "",
+                              "key": key, "res": res, "procs": pv.get((t, s, n), [])})
+    by_term: dict[int, list] = {}
+    for (t, mp), m in per.items():
+        rows = sorted(m["rows"], key=lambda r: (r["date"], r["sitting"], r["num"]), reverse=True)
+        write(f"posel/{t}/{mp}.html", RS.page_mp(site, t, m, rows))
+        by_term.setdefault(t, []).append({"MP": mp, "firstName": m["firstName"], "lastName": m["lastName"],
+                                          "club": rows[0]["club"], "n": len(rows), "k": sum(r["key"] for r in rows)})
+    write("poslowie.html", RS.page_mps(site, by_term))
+    log(f"  posłowie: {len(per)} stron")
+
+
 def write_pages(site, write, pr_data: dict, ctx: dict, today: str, log=print) -> None:
     # ---- wyniki imienne głosowań
     pv = _procs_for_vote(pr_data)
     for (t, s, n), v in ctx["votes"].items():
         v = {**v, "term": t}
         write(f"glosowanie/{t}/{s}/{n}.html", R.page_voting(site, v, pv.get((t, s, n), []), sejm.club_table(v)))
+    # ---- posłowie: głosy nad projektami z Lewo
+    try:
+        mp_pages(site, write, ctx["votes"], pv, log=log)
+    except Exception as e:  # noqa: BLE001
+        log(f"  ! strony posłów: {e}")
     # ---- komisje
     used: dict[tuple, list] = {}
     for key, p in pr_data.items():

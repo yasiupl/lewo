@@ -219,7 +219,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     generated = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     assets = ROOT / "www" / "assets"
     site = R.Site((assets / "lewo.css").read_text(encoding="utf-8"),
-                  "".join((assets / f).read_text(encoding="utf-8") for f in ("lewo.js", "stan.js")), today, generated,
+                  "".join((assets / f).read_text(encoding="utf-8") for f in ("lewo.js", "link.js", "stan.js")), today, generated,
                   str(cfg.get("start") or ""), str(cfg.get("adres") or R.SITE_URL), str(cfg.get("plausible") or ""))
 
     def write(rel: str, text: str):
@@ -439,7 +439,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                 for a, fb, bo, fn, no, results in stage_flats.get(key, {}).get(st["sha"], []):
                     vers = act_versions.get(a) or []
                     bi = max([i for i, v in enumerate(vers) if bpos is not None and pos[v["sha"]] <= bpos], default=0)
-                    diffs.append(R.file_diff(acts_map[a], fb, bo, fn, no, bi) + R.ops_details(results, "Jak parser odczytał przepisy projektu"))
+                    diffs.append(R.file_diff(acts_map[a], fb, bo, fn, no, bi) + R.ops_details(results, "jak program odczytał przepisy projektu"))
                 stage_views.append((st, diffs))
         else:
             for m in p.get("merge_commits") or []:
@@ -482,6 +482,12 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         "prs": pr_index,
     }
     (out / "data" / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
+    # kanały Atom (zmiany ustaw według ogłoszenia, etapy projektów, weta)
+    from . import feeds
+    made = feeds.write_all(lambda rel, text: (out / rel).parent.mkdir(parents=True, exist_ok=True) or (out / rel).write_text(text, encoding="utf-8"),
+                           commits, pr_data, acts_index, site.base, today)
+    log(f"  kanały RSS: {len(made)}")
+    write("llms.txt", llms_txt(site.base, acts_index))
     shutil.copytree(assets, out / "assets")
     shutil.copy(ROOT / "www" / "vercel.json", out / "vercel.json")
     # aplikacja (PWA) i funkcja formularza uwag
@@ -509,3 +515,40 @@ def main(argv=None):
 
 if __name__ == "__main__":
     main()
+
+
+def llms_txt(base: str, acts: list) -> str:
+    """Opis danych dla agentów i narzędzi AI (format llms.txt): pliki JSON, kanały i adresy przepisów."""
+    rows = "\n".join(f"- [{a['title']}]({base}/akt/{a['slug']}): dane {base}/data/akty/{a['slug']}.json" for a in acts)
+    return f"""# Lewo – git dla polskiego prawa
+
+> Teksty polskich ustaw z historią każdej zmiany, odtworzone z Dziennika Ustaw, oraz przebieg prac nad projektami w Sejmie.
+> Tekst nieurzędowy: wiążący jest tekst ogłoszony w Dzienniku Ustaw.
+
+Dane są statycznymi plikami JSON. Zmieniają się tylko po buildzie (codziennie).
+
+## Dane
+
+- [{base}/data/index.json]({base}/data/index.json): lista ustaw (`acts`), wszystkie zmiany (`commits`: sha, data wejścia w życie, akt zmieniający ELI, zmieniane ustawy) i projekty (`prs`).
+- `{base}/data/akty/<ELI>.json`: historia ustawy. `base` to lista par [klucz, przepis] w wersji 0. `versions[i].delta` ma `del` (usunięte klucze), `ins` (pary [klucz poprzedzający albo null, lista nowych kluczy] – położenie nowych przepisów) i `set` (klucz → nowe brzmienie). Tekst w wersji i = `base` z kolejno nałożonymi deltami 1..i, w każdej najpierw `del`, potem `ins`, potem `set`. `versions[i].date` to dzień wejścia w życie wersji i.
+- `{base}/data/pr/<kadencja>-<druk>.json`: projekt ustawy: etapy (`stages`), głosowania (`votings`), komisje, wnioskodawca, commity scalenia.
+
+Przepis: `{{"t": typ, "n": numer, "x": tekst, "c": część wspólna, "r": uchylony, "h": nagłówki}}`. Klucz przepisu: `art-21/ust-1/pkt-148`.
+
+## Adresy stron
+
+- Tekst obowiązujący: `{base}/akt/<ELI>`; przepis: `{base}/akt/<ELI>#art-21-ust-1-pkt-148` (klucz z `-` zamiast `/`).
+- Tekst na dzień: `{base}/akt/<ELI>/stan?d=RRRR-MM-DD#art-21-ust-1`.
+- Zmiana (porównanie przed i po): `{base}/zmiana/<sha 12 znaków>`.
+- Projekt: `{base}/pr/<kadencja>-<druk>`; głosowanie: `{base}/glosowanie/<kadencja>/<posiedzenie>/<nr>`; poseł: `{base}/posel/<kadencja>/<id>`.
+- Kanały Atom: `{base}/feed.xml`, `{base}/pr/feed.xml`, `{base}/akt/<ELI>/feed.xml`.
+
+## Ustawy
+
+{rows}
+
+## Kod
+
+- [github.com/yasiupl/lewo](https://github.com/yasiupl/lewo): kod (gałąź `main`) i historia tekstów jako repozytorium Gita (gałąź `prawo`).
+"""
+

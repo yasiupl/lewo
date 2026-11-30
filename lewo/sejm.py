@@ -189,8 +189,14 @@ def committees(term: int) -> list[dict]:
     return eli.get(f"/sejm/term{term}/committees")
 
 
+FIRST_TERM_WITH_COMMITTEE_SITTINGS = 7   # dla III–VI kadencji API odpowiada HTTP 500 (stan na XI 2026)
+
+
 def committee_sittings(term: int, code: str) -> list[dict]:
-    return eli.get(f"/sejm/term{term}/committees/{code}/sittings")
+    """Posiedzenia komisji. Zapytanie trwa 10–40 s; przy błędzie serwera nie ponawiamy go wielokrotnie."""
+    if term < FIRST_TERM_WITH_COMMITTEE_SITTINGS:
+        return []
+    return eli.get(f"/sejm/term{term}/committees/{code}/sittings", retries=2)
 
 
 def mps(term: int) -> list[dict]:

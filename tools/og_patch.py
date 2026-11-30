@@ -44,7 +44,7 @@ def block(base: str, path: str, title: str, desc: str, ver: str) -> str:
 PLAUSIBLE = "https://plausible.yasiu.pl/js/pa-UZ9rXh3OmT-D4Xi95p811.js"
 
 
-def main(site_dir: str, base: str = "https://lewo-smoky.vercel.app", plausible: str = PLAUSIBLE) -> int:
+def main(site_dir: str, base: str = "https://lewo.yasiu.pl", plausible: str = PLAUSIBLE) -> int:
     site = pathlib.Path(site_dir)
     base = base.rstrip("/")
     src = ROOT / "www" / "assets" / "og.png"

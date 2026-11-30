@@ -41,7 +41,7 @@ module.exports = async (req, res) => {
   const kind = KINDS[b.kind] ? b.kind : "inne";
   const page = clean(b.page, 300);
   const quote = clean(b.quote, 1000);
-  const site = "https://" + (req.headers["x-forwarded-host"] || req.headers.host || "lewo-smoky.vercel.app");
+  const site = "https://" + (req.headers["x-forwarded-host"] || req.headers.host || "lewo.yasiu.pl");
   const body = [
     message,
     quote ? "\n> " + quote.replace(/\n/g, "\n> ") : "",

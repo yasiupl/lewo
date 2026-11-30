@@ -35,6 +35,8 @@ Link do przepisu: najedź na przepis i kliknij znak `#` z lewej strony. Adres ma
 Shift+kliknięcie zaznacza zakres (`#art-21-ust-1..art-21-ust-3`). Ten sam fragment adresu działa na stronie
 „Stan na dzień” (`/akt/<ELI>/stan?d=2020-01-01#art-21-ust-1`).
 
+Jak czytać oznaczenia przepisów i przepisy zmieniające: strona `/ztp` („Zasady techniki prawodawczej” zwykłym językiem).
+
 Kanały RSS (Atom): wszystkie zmiany i projekty – `/feed.xml`, projekty ustaw – `/pr/feed.xml`,
 jedna ustawa – `/akt/<ELI>/feed.xml`.
 

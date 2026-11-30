@@ -219,7 +219,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     generated = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     assets = ROOT / "www" / "assets"
     site = R.Site((assets / "lewo.css").read_text(encoding="utf-8"),
-                  "".join((assets / f).read_text(encoding="utf-8") for f in ("lewo.js", "link.js", "stan.js")), today, generated,
+                  "".join((assets / f).read_text(encoding="utf-8") for f in ("lewo.js", "link.js", "stan.js", "ztp.js")), today, generated,
                   str(cfg.get("start") or ""), str(cfg.get("adres") or R.SITE_URL), str(cfg.get("plausible") or ""))
 
     def write(rel: str, text: str):
@@ -457,11 +457,17 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     write("historia.html", R.page_history(site, commits, acts_map))
     write("ustawy.html", R.page_acts(site, acts_index))
     write("jakosc/index.html", R.page_quality(site, acts_index, commits))   # obok katalogu jakosc/
+    rule_usage = None
     try:
         from .rules import usage
-        write("jakosc/reguly.html", R.page_rules(site, usage(repo)))
+        rule_usage = usage(repo)
+        write("jakosc/reguly.html", R.page_rules(site, rule_usage))
     except Exception as e:  # noqa: BLE001
         log(f"  ! reguły parsera: {e}")
+    # ---- zasady techniki prawodawczej zwykłym językiem
+    from . import feeds as F
+    from .render_ztp import page_ztp
+    write("ztp.html", page_ztp(site, rule_usage, [{**a, "short": F.short_title(a["title"])} for a in acts_index]))
     write("404.html", R.page_404(site))
     # ---- strona główna: graf ustawy z najnowszym niescalonym procesem
     hero_eli = next((a for a, (g, info) in graphs.items() if any(x["state"] != "merged" for x in info)), cfg_acts[0])

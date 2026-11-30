@@ -3,7 +3,14 @@ name: Buduj historię prawa
 on:
   push:
     branches: [main]
-    paths: ["lewo/**", "config/**", "www/**", ".github/workflows/build.yml"]
+    paths:
+      - "lewo/**"
+      - "config/**"
+      - "www/**"
+      - "data/**"
+      - "docs/**"
+      - "tools/**"
+      - ".github/workflows/build.yml"
   schedule:
     - cron: "17 4 * * *"      # codziennie – nowe pozycje w Dz.U. i etapy procesów
   workflow_dispatch:
@@ -11,16 +18,107 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: build-prawo
-  cancel-in-progress: false
+# Bez concurrency na poziomie workflow: wspólna grupa kolejkowałaby (albo anulowała)
+# przebudowę historii, gdy ktoś wypycha samą stronę. Każde zadanie ma własną grupę.
 
 jobs:
+  changes:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    outputs:
+      data: ${{ steps.filter.outputs.data }}
+      site: ${{ steps.filter.outputs.site }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - id: filter
+        name: Które ścieżki się zmieniły
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          python3 <<'PY'
+          import os, subprocess
+
+          before, after = os.environ.get("BEFORE", ""), os.environ.get("AFTER", "HEAD")
+          zeros = "0" * 40
+          site = data = False
+          files = []
+
+          def write(data_flag, site_flag, reason):
+              with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+                  fh.write(f"data={'true' if data_flag else 'false'}\n")
+                  fh.write(f"site={'true' if site_flag else 'false'}\n")
+              print(f"data={data_flag} site={site_flag} ({reason})")
+              if files:
+                  print("pliki:")
+                  for f in files:
+                      print(f"  {f}")
+
+          if not before or before == zeros:
+              write(True, True, "brak poprzedniego commita – pełny build")
+              raise SystemExit(0)
+
+          try:
+              files = subprocess.check_output(
+                  ["git", "diff", "--name-only", before, after], text=True
+              ).splitlines()
+          except subprocess.CalledProcessError as e:
+              write(True, True, f"nie udało się porównać z {before[:12]} – pełny build ({e})")
+              raise SystemExit(0)
+
+          SITE_PREFIX = ("www/", "tools/", "docs/")
+          SITE_FILES = {
+              "lewo/site.py", "lewo/site_sejm.py", "lewo/render.py",
+              "lewo/render_sejm.py", "lewo/render_ztp.py", "lewo/feeds.py",
+              "lewo/chrome.py", "lewo/graph.py", "lewo/rules.py",
+              "config/kontakt.json", "config/urzednicy.yaml",
+          }
+          DATA_PREFIX = ("data/",)
+          DATA_FILES = {"config/zdarzenia.yaml"}
+
+          def is_site(path: str) -> bool:
+              return path in SITE_FILES or path.startswith(SITE_PREFIX)
+
+          def is_data(path: str) -> bool:
+              if path.startswith(DATA_PREFIX) or path in DATA_FILES:
+                  return True
+              # moduły lewo/* poza generatorem strony = historia prawa, parser, API
+              return path.startswith("lewo/") and path.endswith(".py") and path not in SITE_FILES
+
+          site = any(is_site(p) for p in files)
+          data = any(is_data(p) for p in files)
+
+          if "config/akty.yaml" in files:
+              site = True
+              def norm(rev: str) -> str:
+                  raw = subprocess.check_output(["git", "show", f"{rev}:config/akty.yaml"], text=True)
+                  return "\n".join(
+                      line for line in raw.splitlines()
+                      if not line.strip().startswith(("adres:", "plausible:"))
+                  )
+              try:
+                  if norm(before) != norm(after):
+                      data = True
+              except subprocess.CalledProcessError:
+                  data = True
+
+          write(data, site, "różnica " + before[:12] + "…" + after[:12])
+          PY
+
   build:
+    needs: [changes]
+    if: |
+      always() &&
+      !cancelled() &&
+      (github.event_name != 'push' || (needs.changes.result == 'success' && needs.changes.outputs.data == 'true'))
     # Build działa na własnym serwerze „blade” (self-hosted runner z etykietą blade): pełny build od 1991 r.
     # trwa ponad godzinę, a cache odpowiedzi API (kilkaset MB) zostaje na dysku serwera między uruchomieniami.
     runs-on: [self-hosted, blade]
     timeout-minutes: 330
+    concurrency:
+      group: build-prawo
+      cancel-in-progress: true
     env:
       LEWO_CACHE: ${{ github.workspace }}/../lewo-cache
       VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
@@ -105,6 +203,69 @@ jobs:
           cd build/www
           git init -q -b www && git add -A
           git -c user.name=lewo-bot -c user.email=bot@lewo.invalid commit -q -m "Strona: build ${{ github.run_number }}"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" www:www
+      - name: Wdróż stronę na produkcję Vercel (tylko z sekretem VERCEL_TOKEN)
+        if: ${{ env.VERCEL_TOKEN != '' }}
+        run: npx --yes vercel@latest deploy build/www --prod --yes --token "$VERCEL_TOKEN"
+
+  site:
+    needs: [changes]
+    if: needs.changes.outputs.site == 'true' && needs.changes.outputs.data != 'true'
+    # Sama strona: runner GitHuba, żeby nie czekać w kolejce za pełnym buildem na blade.
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    concurrency:
+      group: build-www
+      cancel-in-progress: true
+    env:
+      LEWO_CACHE: ${{ github.workspace }}/lewo-cache
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      VERCEL_ORG_ID: team_uqvC2kBJ7KxmjSFQU0A0WEOZ
+      VERCEL_PROJECT_ID: prj_8LCLlljcrd7woX9aEbI9uOBnfXYr
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: main }
+      - uses: actions/checkout@v4
+        with: { ref: prawo, path: build/prawo, fetch-depth: 0 }
+      - uses: actions/checkout@v4
+        with: { ref: www, path: build/www-prev }
+      - name: Gałęzie druk/*, tagi i notatki
+        working-directory: build/prawo
+        run: |
+          git checkout -B prawo
+          git fetch origin 'refs/heads/druk/*:refs/heads/druk/*' 'refs/tags/*:refs/tags/*' refs/notes/lewo:refs/notes/lewo
+      - uses: astral-sh/setup-uv@v5
+      - name: Python 3.12 i zależności
+        working-directory: main
+        run: |
+          uv venv --python 3.12 .venv
+          uv pip install --python .venv -r requirements.txt
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+      - name: Przywróć cache odpowiedzi API
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ env.LEWO_CACHE }}
+          key: api-site-${{ github.run_id }}
+          restore-keys: |
+            api-site-
+            api-
+      - name: Testy
+        working-directory: main
+        run: python -m pytest -q tests
+      - name: Zbuduj stronę z istniejącej historii (gałąź prawo)
+        working-directory: main
+        run: python -u -m lewo site --config config/akty.yaml --repo ../build/prawo --www ../build/www --reuse-www ../build/www-prev
+      - name: Zapisz cache odpowiedzi API (także po błędzie)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ env.LEWO_CACHE }}
+          key: api-site-${{ github.run_id }}
+      - name: Wypchnij stronę (gałąź www → Vercel)
+        run: |
+          cd build/www
+          git init -q -b www && git add -A
+          git -c user.name=lewo-bot -c user.email=bot@lewo.invalid commit -q -m "Strona: ${{ github.sha }} (bez przebudowy historii)"
           git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" www:www
       - name: Wdróż stronę na produkcję Vercel (tylko z sekretem VERCEL_TOKEN)
         if: ${{ env.VERCEL_TOKEN != '' }}

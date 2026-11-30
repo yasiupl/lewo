@@ -470,7 +470,8 @@ def page_act_text(site: Site, act: dict, flat: list, hist: dict, versions: list,
     body = (act_head(act, "tekst" if not is_planned else "") +
             f'<div class="actlay"><aside class="side"><h3>Ostatnie zmiany</h3><ol class="vlist">{side}</ol>'
             f'<p><a href="/akt/{s}/historia">Wszystkie wersje i projekty →</a></p>'
-            f'<p><a class="rss" href="/akt/{s}/feed.xml">Obserwuj zmiany tej ustawy (RSS)</a></p>{plan}</aside>'
+            f'<p><a class="rss" href="/akt/{s}/feed.xml">Obserwuj zmiany tej ustawy (RSS)</a></p>'
+            f'<p><a href="/ztp#oznaczenia">Jak czytać oznaczenia przepisów →</a></p>{plan}</aside>'
             f'<div><p class="note">{lead} Kliknij przepis, aby zobaczyć jego historię.</p>{banner}'
             f'<div class="toolbar"><input id="q" type="search" placeholder="Szukaj w tekście ustawy" aria-label="Szukaj w tekście ustawy">'
             f'<form class="asof" action="/akt/{s}/stan" data-asof><label for="asof">Stan na dzień</label><input type="date" id="asof" name="d" '
@@ -991,7 +992,8 @@ def page_rules(site: Site, u: dict) -> str:
               '(zasłonięta przez <code>uchylenie</code>) – usunięta.</p>')
     single = ", ".join(f"<code>{esc(x)}</code>" for x in u["single"]) or "brak"
     unused = ", ".join(f"<code>{esc(x)}</code>" for x in u["unused"]) or "brak"
-    body = ('<h1>Reguły parsera</h1><p class="lead">Ustawy zmieniające pisze się według <a href="https://api.sejm.gov.pl/eli/acts/DU/2002/908">'
+    body = ('<h1>Reguły parsera</h1><p class="note"><a href="/ztp#nowelizacja">Jak zmienia się ustawę – wyjaśnienie zwykłym językiem →</a></p>'
+            '<p class="lead">Ustawy zmieniające pisze się według <a href="https://api.sejm.gov.pl/eli/acts/DU/2002/908">'
             '„Zasad techniki prawodawczej”</a> (rozporządzenie Prezesa Rady Ministrów z 20 czerwca 2002 r.). Dział II tego rozporządzenia '
             'podaje gotowe zwroty: „otrzymuje brzmienie”, „wyrazy „…” zastępuje się wyrazami „…””, „po art. X dodaje się art. Xa”. '
             'Lewo ma jedną regułę na każdy taki zwrot i liczy, ile razy każda reguła zadziałała w historii zmian.</p>'
@@ -1180,6 +1182,9 @@ Zmiana, której adresu nie da się znaleźć, jest pomijana i wymieniona na stro
 <li>Nie są jeszcze uwzględniane wyroki Trybunału Konstytucyjnego, obwieszczenia o sprostowaniu błędów ani zmiany treści załączników.</li>
 <li>Przepisy, których parser nie rozpoznał, trafiają do raportu przy zmianie, a nie do tekstu.</li>
 </ul>
+<h2 id="ztp">Jak czytać ustawy</h2>
+<p>Ustawy pisze się i zmienia według „Zasad techniki prawodawczej”. Według nich działa też parser Lewo.
+<a href="/ztp">Zasady techniki prawodawczej zwykłym językiem →</a></p>
 <h2 id="licencja">Licencja</h2>
 <ul>
 <li>Kod (parser, generator historii, strona): <a href="{GITHUB}/blob/main/LICENSE" rel="license">Apache License 2.0</a>.</li>

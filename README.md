@@ -134,3 +134,12 @@ Repozytorium jest publiczne, więc w ustawieniach Actions włącz zatwierdzanie 
 * Dane Sejmu: API podaje przebiegi procesów i głosowania od III kadencji (1997 r.), druki od VI kadencji (2007 r.).
   W danych IX kadencji (2019–2023) API nie ma etapów „weto” i „wniosek Prezydenta do TK”; strona `/prezydenci`
   liczy wtedy ustawy przekazane Prezydentowi bez podpisu i bez ogłoszenia. API nie podaje imiennych wyników głosowań w komisjach.
+
+## Licencja
+
+* Kod (wszystko poza danymi): [Apache License 2.0](LICENSE).
+* Dane – teksty aktów w gałęzi `prawo`, gałęzie `druk/*`, tagi, katalog `data/` i dane strony: [CC0 1.0](LICENSE-DATA).
+  Teksty aktów normatywnych i urzędowe materiały nie są przedmiotem prawa autorskiego (art. 4 ustawy o prawie autorskim
+  i prawach pokrewnych); CC0 obejmuje wkład Lewo (struktura, odtworzone wersje, metadane).
+
+Wkład w projekt (pull requesty) przyjmujemy na tych samych licencjach.

@@ -550,5 +550,6 @@ Przepis: `{{"t": typ, "n": numer, "x": tekst, "c": część wspólna, "r": uchyl
 ## Kod
 
 - [github.com/yasiupl/lewo](https://github.com/yasiupl/lewo): kod (gałąź `main`) i historia tekstów jako repozytorium Gita (gałąź `prawo`).
+- Licencja: kod Apache-2.0, dane (teksty, wersje, metadane, pliki JSON) CC0 1.0.
 """
 

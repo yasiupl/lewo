@@ -76,8 +76,40 @@ def main(site_dir: str, base: str = "https://lewo-smoky.vercel.app", plausible: 
         text = text[:m_desc.end()] + add + text[m_desc.end():]
         f.write_text(text, encoding="utf-8")
         n += 1
-    print(f"og_patch: podgląd linku dodany do {n} stron, Plausible do {n_pl} stron")
+    n_ch = chrome_patch(site)
+    print(f"og_patch: podgląd linku dodany do {n} stron, Plausible do {n_pl} stron, kontakt i aplikacja do {n_ch} stron")
     return 0
+
+
+def chrome_patch(site: pathlib.Path) -> int:
+    """Kontakt, link do GitHuba, przycisk uwag, aplikacja (PWA) i funkcja formularza – te same elementy co w szablonie."""
+    sys.path.insert(0, str(ROOT))
+    from lewo import chrome
+    www = ROOT / "www"
+    for rel in ("assets/kontakt.js", "assets/pwa.js", "assets/lewo.css", "assets/icon-180.png", "assets/icon-192.png",
+                "assets/icon-512.png", "assets/icon-maskable-512.png", "sw.js", "manifest.webmanifest", "vercel.json",
+                "api/feedback.js"):
+        (site / rel).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(www / rel, site / rel)
+    css_v = hashlib.sha1((www / "assets" / "lewo.css").read_text(encoding="utf-8").encode()).hexdigest()[:8]
+    k = chrome.contact()
+    head, header, footer, fab = chrome.head_tags(), chrome.header_link(k), chrome.footer_block(k), chrome.fab()
+    n = 0
+    for f in sorted(site.rglob("*.html")):
+        text = f.read_text(encoding="utf-8")
+        new = re.sub(r"/assets/lewo\.css\?v=\w+", f"/assets/lewo.css?v={css_v}", text)
+        if 'rel="manifest"' not in new and "</head>" in new:
+            new = new.replace("</head>", head.lstrip("\n") + "\n</head>", 1)
+        if 'class="gh"' not in new and '<button class="theme"' in new:
+            new = new.replace('<button class="theme"', header + '<button class="theme"', 1)
+        if 'class="kontakt"' not in new and '<footer class="foot"><div class="wrap">' in new:
+            new = new.replace('<footer class="foot"><div class="wrap">', '<footer class="foot"><div class="wrap">' + footer, 1)
+        if "fb-fab" not in new and "</body>" in new:
+            new = new.replace("</body>", fab.lstrip("\n") + "\n</body>", 1)
+        if new != text:
+            f.write_text(new, encoding="utf-8")
+            n += 1
+    return n
 
 
 if __name__ == "__main__":

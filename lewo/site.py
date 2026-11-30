@@ -484,6 +484,10 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     (out / "data" / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
     shutil.copytree(assets, out / "assets")
     shutil.copy(ROOT / "www" / "vercel.json", out / "vercel.json")
+    # aplikacja (PWA) i funkcja formularza uwag
+    for f in ("sw.js", "manifest.webmanifest"):
+        shutil.copy(ROOT / "www" / f, out / f)
+    shutil.copytree(ROOT / "www" / "api", out / "api", dirs_exist_ok=True)
     return index
 
 

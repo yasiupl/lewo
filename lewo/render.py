@@ -121,7 +121,7 @@ def pct(x) -> str:
 
 
 # ------------------------------------------------------------------ układ strony
-SITE_URL = "https://lewo-smoky.vercel.app"
+SITE_URL = "https://lewo.yasiu.pl"
 DEFAULT_DESC = ("Git dla polskiego prawa: każda nowelizacja od 1991 r. jako commit, każdy projekt w Sejmie jak pull request, "
                 "głosowania posłów, zamrażarka i weta prezydentów.")
 
@@ -1100,6 +1100,21 @@ def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero
   <p><a href="/historia">Wszystkie zmiany →</a></p>
 </div></section>
 
+<section class="band soft" id="dolacz"><div class="wrap">
+  <h2 class="sec">Lewo jest otwarte. Dołącz</h2>
+  <p class="lead">Kod i dane są publiczne. Każdy może sprawdzić, jak powstał tekst ustawy, i poprawić błąd.
+  Projekt rośnie dzięki uwagom i poprawkom osób, które z niego korzystają.</p>
+  <ul class="join">
+    <li><b>Zgłoś błąd w tekście</b><p>Przepis wygląda inaczej niż w Dzienniku Ustaw? Kliknij „Uwagi” i wklej fragment. Każde zgłoszenie trafia do publicznej listy na GitHubie.</p></li>
+    <li><b>Popraw kod</b><p>Parser przepisów, strona, nowe ustawy. Zadania dobre na początek są opisane i oznaczone na GitHubie.</p></li>
+    <li><b>Użyj danych</b><p>Pliki JSON, kanały RSS i całe repozytorium Gita. Dane są na licencji CC0 – bez ograniczeń, także w projektach komercyjnych.</p></li>
+  </ul>
+  <p class="cta"><button type="button" class="btn" data-feedback>Zgłoś uwagę</button>
+  <a class="btn ghost" href="{GITHUB}/issues?q=is%3Aopen+label%3A%22good+first+issue%22%2C%22help+wanted%22" rel="noopener">Zadania na początek</a>
+  <a class="btn ghost" href="/o-projekcie#dolacz">Jak pomóc</a></p>
+  <p class="note">Licencja: kod – <a href="{GITHUB}/blob/main/LICENSE" rel="license">Apache 2.0</a>, dane – <a href="{GITHUB}/blob/main/LICENSE-DATA" rel="license">CC0 1.0</a>.</p>
+</div></section>
+
 <section class="band ink"><div class="wrap civic">
   <h2 class="sec">Skąd pochodzą te informacje</h2>
   <p>Wszystko pochodzi z oficjalnych źródeł: Dziennika Ustaw i serwisu Sejmu. Lewo nie zmienia prawa ani go nie interpretuje –
@@ -1165,7 +1180,28 @@ Zmiana, której adresu nie da się znaleźć, jest pomijana i wymieniona na stro
 <li>Nie są jeszcze uwzględniane wyroki Trybunału Konstytucyjnego, obwieszczenia o sprostowaniu błędów ani zmiany treści załączników.</li>
 <li>Przepisy, których parser nie rozpoznał, trafiają do raportu przy zmianie, a nie do tekstu.</li>
 </ul>
+<h2 id="licencja">Licencja</h2>
+<ul>
+<li>Kod (parser, generator historii, strona): <a href="{GITHUB}/blob/main/LICENSE" rel="license">Apache License 2.0</a>.</li>
+<li>Dane: teksty ustaw w gałęzi <code>prawo</code>, gałęzie <code>druk/*</code>, tagi, pliki JSON i kanały RSS: <a href="{GITHUB}/blob/main/LICENSE-DATA" rel="license">CC0 1.0</a>.
+Możesz je kopiować, zmieniać i wykorzystywać bez ograniczeń, także komercyjnie, bez pytania o zgodę.</li>
+<li>Teksty aktów normatywnych nie są przedmiotem prawa autorskiego (art. 4 ustawy o prawie autorskim i prawach pokrewnych).
+CC0 obejmuje wkład Lewo: strukturę, odtworzone wersje i metadane.</li>
+</ul>
+<h2 id="dolacz">Dołącz do projektu</h2>
+<p>Lewo jest otwartym projektem. Każda pomoc się przyda, także bez programowania.</p>
+<ul>
+<li><b>Zgłoś błąd w tekście ustawy.</b> Gdy przepis różni się od tekstu w Dzienniku Ustaw, kliknij „Uwagi”, wklej fragment i podaj pozycję Dz.U.
+Link do przepisu skopiujesz znakiem <code>#</code> przy przepisie.</li>
+<li><b>Zgłoś pomysł albo błąd strony</b> – tym samym formularzem albo w <a href="{GITHUB}/issues">zgłoszeniach na GitHubie</a>.</li>
+<li><b>Popraw tekst strony.</b> Opisy i komunikaty mogą być prostsze; to dobre zadanie na początek.</li>
+<li><b>Napisz kod.</b> Parser przepisów zmieniających, nowe ustawy w zakresie, wykresy, serwer MCP.
+<a href="{GITHUB}/issues?q=is%3Aopen+label%3A%22good+first+issue%22%2C%22help+wanted%22">Zadania, w których szczególnie przyda się pomoc →</a></li>
+<li><b>Wykorzystaj dane</b> w swoim projekcie: <a href="/llms.txt">opis danych</a>, pliki JSON w <code>/data</code>, kanały RSS, <code>git clone</code>.</li>
+</ul>
+<p>Jak przygotować pull request: <a href="{GITHUB}/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>. Wkład przyjmujemy na tych samych licencjach
+(kod – Apache 2.0, dane – CC0).</p>
+<p><button type="button" class="btn" data-feedback>Zgłoś uwagę</button> <a class="btn ghost" href="{GITHUB}" rel="noopener">Kod na GitHubie</a></p>
 {texblock}
-<p><a href="{GITHUB}">Kod na GitHubie →</a></p>
 </div>"""
     return site.page("O projekcie – Lewo", body, cur="o-projekcie")

@@ -323,3 +323,8 @@ details.ops-d.tech>summary{font-size:13px;color:var(--mute)}
 .law a.xref:hover{color:var(--red);text-decoration-color:var(--red)}
 .xtip{position:absolute;z-index:70;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px 12px;box-shadow:0 6px 24px rgba(0,0,0,.18);font:14px/1.5 "IBM Plex Serif",Georgia,serif;pointer-events:none}
 .xtip b{display:block;font:600 13px/1.4 "IBM Plex Sans",sans-serif;margin-bottom:4px;color:var(--mute)}
+/* zaproszenie do udziału w projekcie i licencja */
+.join{list-style:none;padding:0;margin:18px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.join li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.join li p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.kontakt .kt-lic{margin-top:10px;font-size:13px;color:var(--mute)}

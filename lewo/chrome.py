@@ -77,7 +77,11 @@ def footer_block(k: dict) -> str:
             '<div class="kt-cta"><button type="button" class="btn" data-feedback>Zgłoś uwagę lub błąd</button>'
             f'<a class="btn ghost" href="{e["github"]}" rel="noopener">★ Gwiazdka na GitHubie</a>'
             '<a class="btn ghost" href="/feed.xml">Obserwuj (RSS)</a>'
-            '<button type="button" class="btn ghost" data-install hidden>Zainstaluj aplikację</button></div></div>\n')
+            '<button type="button" class="btn ghost" data-install hidden>Zainstaluj aplikację</button></div>'
+            f'<div class="kt-lic">Licencja: kod – <a href="{e["github"]}/blob/main/LICENSE" rel="license noopener">Apache 2.0</a>, '
+            f'dane – <a href="{e["github"]}/blob/main/LICENSE-DATA" rel="license noopener">CC0 1.0</a> '
+            '(wolno je kopiować i wykorzystywać bez ograniczeń, także komercyjnie). '
+            '<a href="/o-projekcie#dolacz">Dołącz do projektu →</a></div></div>\n')
 
 
 def fab() -> str:

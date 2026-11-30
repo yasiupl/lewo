@@ -13,7 +13,7 @@ Lewo traktuje prawo jak kod źródłowy:
 | weto Prezydenta | „changes requested” blokujące scalenie |
 | ogłoszenie w Dzienniku Ustaw | merge |
 
-Strona: <https://lewo-smoky.vercel.app>. Kod i wygenerowana historia prawa są publiczne:
+Strona: <https://lewo.yasiu.pl>. Kod i wygenerowana historia prawa są publiczne:
 
 * kod, konfiguracja i interfejs: gałąź [`main`](https://github.com/yasiupl/lewo/tree/main),
 * tekst ustaw z historią każdej zmiany: gałąź [`prawo`](https://github.com/yasiupl/lewo/tree/prawo)
@@ -116,7 +116,7 @@ Przykład: tekst ustawy o PIT (`DU-1991-350`) w brzmieniu z wybranego dnia.
 ```python
 import json, urllib.request
 
-def tekst_na_dzien(eli: str, dzien: str, adres="https://lewo-smoky.vercel.app") -> dict:
+def tekst_na_dzien(eli: str, dzien: str, adres="https://lewo.yasiu.pl") -> dict:
     d = json.load(urllib.request.urlopen(f"{adres}/data/akty/{eli}.json"))
     klucze, przepisy = [k for k, _ in d["base"]], dict(d["base"])
     for v in d["versions"][1:]:
@@ -225,4 +225,4 @@ tekstami jednolitymi.
   Teksty aktów normatywnych i urzędowe materiały nie są przedmiotem prawa autorskiego (art. 4 ustawy o prawie autorskim
   i prawach pokrewnych); CC0 obejmuje wkład Lewo (struktura, odtworzone wersje, metadane).
 
-Wkład w projekt (pull requesty) przyjmujemy na tych samych licencjach.
+Wkład w projekt (pull requesty) przyjmujemy na tych samych licencjach. Jak zacząć: [CONTRIBUTING.md](CONTRIBUTING.md).

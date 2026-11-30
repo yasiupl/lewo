@@ -209,7 +209,104 @@ def act_graph(act: str, versions: list, pos: dict, commits: list, prs: dict, tod
     return G.build(main, lanes, extra, today), info
 
 
-def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, branch_prs: bool = True) -> dict:
+
+def load_from_www(prev: pathlib.Path, repo: pathlib.Path, commits: list, log=print) -> tuple[list, dict, dict]:
+    """Wczytaj projekty i powiązania commit → druk z poprzedniej gałęzi www, bez zapytań do API.
+
+    Historia w gałęzi `prawo` (i gotowe `druk/*`) zostaje; zmienia się tylko generator strony.
+    """
+    index = json.loads((prev / "data" / "index.json").read_text(encoding="utf-8"))
+    by_sha = {c["sha"]: c.get("pr") for c in index.get("commits") or [] if c.get("pr")}
+    for c in commits:
+        if c["sha"] in by_sha:
+            c["pr"] = by_sha[c["sha"]]
+    pr_data = {}
+    for f in sorted((prev / "data" / "pr").glob("*.json")):
+        pr_data[f.stem] = json.loads(f.read_text(encoding="utf-8"))
+    pr_index = list(index.get("prs") or [])
+    stage_flats: dict = {}
+    n_ok = 0
+    for key, view in pr_data.items():
+        base, branch = view.get("base"), view.get("branch")
+        if not base or not branch:
+            continue
+        for c in view.get("commits") or []:
+            rows = []
+            for a in c.get("acts") or []:
+                path = f"{a['act']}.tex"
+                try:
+                    b, _ = latex.parse(git(repo, "show", f"{base}:{path}"))
+                    n, _ = latex.parse(git(repo, "show", f"{c['sha']}:{path}"))
+                except Exception:  # noqa: BLE001
+                    continue
+                lb, ln_ = flatten(b), flatten(n)
+                rows.append((a["act"], dict(lb), [k for k, _ in lb], dict(ln_), [k for k, _ in ln_], a.get("results") or []))
+            if rows:
+                stage_flats.setdefault(key, {})[c["sha"]] = rows
+                n_ok += 1
+    log(f"  projekty: {len(pr_data)} wczytane z poprzedniej strony "
+        f"(bez przebudowy gałęzi druk/*, {n_ok} wersji tekstu z istniejących commitów)")
+    return pr_index, pr_data, stage_flats
+
+
+def _refresh_chrome(html: str, site) -> str:
+    """Nowa ramka (nawigacja, stopka, wersje CSS/JS) na stronie skopiowanej z poprzedniego builda."""
+    from . import chrome as C
+    nav = "".join(f'<a href="{h}">{t}</a>' for h, t, _ in R.NAV)
+    html = re.sub(r'<nav class="main"[^>]*>.*?</nav>', f'<nav class="main" aria-label="Główne">{nav}</nav>', html, count=1, flags=re.S)
+    footer = (f'<footer class="foot"><div class="wrap">{site.chrome_footer}'
+              'Tekst nieurzędowy, odtworzony automatycznie z Dziennika Ustaw i API Sejmu (api.sejm.gov.pl).\n'
+              f'Wiążący jest tekst ogłoszony w Dzienniku Ustaw. Stan danych: {R.fmt_long(site.today)} · '
+              '<a href="/o-projekcie">o projekcie</a></div></footer>')
+    html = re.sub(r'<footer class="foot">.*?</footer>', footer, html, count=1, flags=re.S)
+    html = re.sub(r'/assets/lewo\.css\?v=[a-f0-9]+', f'/assets/lewo.css?v={site.v_css}', html)
+    html = re.sub(
+        r'/assets/(lewo|link|stan|ztp|glosowania)\.js\?v=[a-f0-9]+',
+        lambda m: f'/assets/{m.group(1)}.js?v={site.v_js}',
+        html,
+    )
+    html = re.sub(r'/assets/kontakt\.js\?v=[a-f0-9]+', f'/assets/kontakt.js?v={C._v("kontakt.js")}', html)
+    html = re.sub(r'/assets/pwa\.js\?v=[a-f0-9]+', f'/assets/pwa.js?v={C._v("pwa.js")}', html)
+    html = re.sub(r'/assets/og\.png\?v=[a-f0-9]+', f'/assets/og.png?v={site.v_og}', html)
+    if 'src="/assets/link.js' not in html and 'src="/assets/lewo.js' in html:
+        ins = f'<script src="/assets/link.js?v={site.v_js}" defer></script>'
+        html = re.sub(
+            r'(<script src="/assets/lewo\.js\?v=[a-f0-9]+" defer></script>)',
+            r"\1\n" + ins,
+            html,
+            count=1,
+        )
+    return html
+
+
+def copy_sejm_pages(prev: pathlib.Path, out: pathlib.Path, site, log=print) -> int:
+    """Strony Sejmu (głosowania, komisje, zestawienia) z poprzedniego builda, z nową ramką.
+
+    Pełne wyniki imienne i strony posłów wymagają cache API, którego nie ma poza serwerem blade;
+    wejdą przy następnym pełnym buildzie historii.
+    """
+    rels = []
+    for name in ("proces.html", "zamrazarka.html", "marszalkowie.html", "prezydenci.html", "glosowania.html"):
+        if (prev / name).is_file():
+            rels.append(name)
+    for folder in ("glosowanie", "komisja"):
+        root = prev / folder
+        if root.is_dir():
+            rels += [p.relative_to(prev).as_posix() for p in root.rglob("*.html")]
+    n = 0
+    for rel in rels:
+        src = prev / rel
+        text = _refresh_chrome(src.read_text(encoding="utf-8"), site)
+        dest = out / rel
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(text, encoding="utf-8")
+        n += 1
+    log(f"  strony Sejmu: {n} skopiowane z poprzedniej strony (ramka, style i skrypty z tego builda)")
+    return n
+
+
+def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, branch_prs: bool = True,
+                 reuse_www: pathlib.Path | None = None) -> dict:
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
@@ -255,72 +352,76 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                           "nested": len([n for n in (v.get("nested") or []) if not n.get("applied")])}
                       for a, v in (c["note"].get("acts") or {}).items()}
 
-    # ---- PR scalone (proces z ELI 'prints')
+    # ---- PR: z poprzedniej strony (bez API) albo z ELI i gałęzi druk/*
     pr_index, pr_data, stage_flats = [], {}, {}
-    for c in commits:
-        if c["kind"] != "nowelizacja" or not c["eli"]:
-            continue
-        try:
-            prints = eli.act(c["eli"]).get("prints") or []
-        except Exception:  # noqa: BLE001
-            prints = []
-        if prints:
-            key = f"{prints[0]['term']}-{prints[0]['number']}"
-            c["pr"] = key
-            if key not in pr_data:
-                pr = merged_pr(c["eli"])
-                if pr:
-                    pr_data[key] = pr
-                    pr_index.append({"key": key, "title": pr.get("titleFinal") or pr.get("title"), "state": "merged",
-                                     "eli": c["eli"], "date": c["date"], "documentDate": pr.get("documentDate")})
-    for c in commits:
-        if c.get("pr") in pr_data:
-            pr_data[c["pr"]].setdefault("merge_commits", []).append({"sha": c["sha"], "date": c["date"], "subject": c["subject"]})
+    reuse_www = pathlib.Path(reuse_www) if reuse_www else None
+    if reuse_www:
+        pr_index, pr_data, stage_flats = load_from_www(reuse_www, repo, commits, log=log)
+    if not reuse_www:
+        for c in commits:
+            if c["kind"] != "nowelizacja" or not c["eli"]:
+                continue
+            try:
+                prints = eli.act(c["eli"]).get("prints") or []
+            except Exception:  # noqa: BLE001
+                prints = []
+            if prints:
+                key = f"{prints[0]['term']}-{prints[0]['number']}"
+                c["pr"] = key
+                if key not in pr_data:
+                    pr = merged_pr(c["eli"])
+                    if pr:
+                        pr_data[key] = pr
+                        pr_index.append({"key": key, "title": pr.get("titleFinal") or pr.get("title"), "state": "merged",
+                                         "eli": c["eli"], "date": c["date"], "documentDate": pr.get("documentDate")})
+        for c in commits:
+            if c.get("pr") in pr_data:
+                pr_data[c["pr"]].setdefault("merge_commits", []).append({"sha": c["sha"], "date": c["date"], "subject": c["subject"]})
 
-    # ---- PR-y otwarte / zamknięte (gałęzie druk/*)
-    eli.TRACKED.update(x["eli"] for x in cfg["akty"])
-    projects = list(cfg.get("projekty", []))
-    if branch_prs and cfg.get("projekty_auto", True):
-        try:
-            subjects = [subject(eli.act(x["eli"])["title"]) for x in cfg["akty"]]
-            known = {str(x["druk"]) for x in projects}
-            extra = [x for x in discover_projects(subjects, today, int(cfg.get("projekty_aktywne_dni", 150))) if x["druk"] not in known]
-            projects += extra
-            log(f"  projekty: {len(projects)} (w tym {len(extra)} wykrytych automatycznie)")
-        except Exception as e:  # noqa: BLE001
-            log(f"  ! wykrywanie projektów: {e}")
-    for pcfg in projects if branch_prs else []:
-        term, num = int(pcfg["kadencja"]), str(pcfg["druk"])
-        try:
-            view = build_pr_branch(repo, term, num, [x["eli"] for x in cfg["akty"]], log=log)
-        except Exception as e:  # noqa: BLE001
-            log(f"  ! PR {num}: {e}")
-            continue
-        if not view:
-            continue
-        stage_diffs = []
-        for c in view["commits"]:
-            per_act = []
-            for t in c["acts"]:
-                path = f"{t['act']}.tex"
-                b, _ = latex.parse(git(repo, "show", f"{view['base']}:{path}"))
-                n, _ = latex.parse(git(repo, "show", f"{c['sha']}:{path}"))
-                lb, ln_ = flatten(b), flatten(n)
-                fb, fn = dict(lb), dict(ln_)
-                changes = [{"k": k, "a": fb.get(k), "b": fn.get(k)}
-                           for k in [k for k, _ in ln_] + [k for k in fb if k not in fn] if fb.get(k) != fn.get(k)]
-                per_act.append({"act": t["act"], "changes": changes, "results": t["results"]})
-                stage_flats.setdefault(f"{term}-{num}", {}).setdefault(c["sha"], []).append(
-                    (t["act"], fb, [k for k, _ in lb], fn, [k for k, _ in ln_], t["results"]))
-            stage_diffs.append({"sha": c["sha"], "date": c["date"], "label": c["label"], "acts": per_act})
-        view["stage_diffs"] = stage_diffs
-        key = f"{term}-{num}"
-        pr_data[key] = view
-        pr_index.append({"key": key, "title": view.get("titleFinal") or view.get("title"), "state": view["state"],
-                         "date": view["stages"][-1]["date"] if view["stages"] else view["documentDate"],
-                         "documentDate": view["documentDate"], "branch": view["branch"]})
-        log(f"  PR {key}: {view['state']}, {len(view['commits'])} wersji tekstu")
-    pr_index.sort(key=lambda p: p["date"] or "", reverse=True)
+        # ---- PR-y otwarte / zamknięte (gałęzie druk/*)
+        eli.TRACKED.update(x["eli"] for x in cfg["akty"])
+        projects = list(cfg.get("projekty", []))
+        if branch_prs and cfg.get("projekty_auto", True):
+            try:
+                subjects = [subject(eli.act(x["eli"])["title"]) for x in cfg["akty"]]
+                known = {str(x["druk"]) for x in projects}
+                extra = [x for x in discover_projects(subjects, today, int(cfg.get("projekty_aktywne_dni", 150))) if x["druk"] not in known]
+                projects += extra
+                log(f"  projekty: {len(projects)} (w tym {len(extra)} wykrytych automatycznie)")
+            except Exception as e:  # noqa: BLE001
+                log(f"  ! wykrywanie projektów: {e}")
+        for pcfg in projects if branch_prs else []:
+            term, num = int(pcfg["kadencja"]), str(pcfg["druk"])
+            try:
+                view = build_pr_branch(repo, term, num, [x["eli"] for x in cfg["akty"]], log=log)
+            except Exception as e:  # noqa: BLE001
+                log(f"  ! PR {num}: {e}")
+                continue
+            if not view:
+                continue
+            stage_diffs = []
+            for c in view["commits"]:
+                per_act = []
+                for t in c["acts"]:
+                    path = f"{t['act']}.tex"
+                    b, _ = latex.parse(git(repo, "show", f"{view['base']}:{path}"))
+                    n, _ = latex.parse(git(repo, "show", f"{c['sha']}:{path}"))
+                    lb, ln_ = flatten(b), flatten(n)
+                    fb, fn = dict(lb), dict(ln_)
+                    changes = [{"k": k, "a": fb.get(k), "b": fn.get(k)}
+                               for k in [k for k, _ in ln_] + [k for k in fb if k not in fn] if fb.get(k) != fn.get(k)]
+                    per_act.append({"act": t["act"], "changes": changes, "results": t["results"]})
+                    stage_flats.setdefault(f"{term}-{num}", {}).setdefault(c["sha"], []).append(
+                        (t["act"], fb, [k for k, _ in lb], fn, [k for k, _ in ln_], t["results"]))
+                stage_diffs.append({"sha": c["sha"], "date": c["date"], "label": c["label"], "acts": per_act})
+            view["stage_diffs"] = stage_diffs
+            key = f"{term}-{num}"
+            pr_data[key] = view
+            pr_index.append({"key": key, "title": view.get("titleFinal") or view.get("title"), "state": view["state"],
+                             "date": view["stages"][-1]["date"] if view["stages"] else view["documentDate"],
+                             "documentDate": view["documentDate"], "branch": view["branch"]})
+            log(f"  PR {key}: {view['state']}, {len(view['commits'])} wersji tekstu")
+        pr_index.sort(key=lambda p: p["date"] or "", reverse=True)
     for key, p in pr_data.items():
         (out / "data" / "pr" / f"{key}.json").write_text(json.dumps(p, ensure_ascii=False), encoding="utf-8")
 
@@ -423,7 +524,10 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         write(f"zmiana/{c['sha'][:12]}.html", R.page_commit(site, c, secs, pr_data.get(c.get("pr"))))
     # ---- dane Sejmu do stron procesów: komisje, głosowania imienne
     from . import site_sejm
-    sctx = site_sejm.prepare(pr_data, log=log)
+    if reuse_www:
+        sctx = {"cnames": {}, "coms": {}, "votes": {}}
+    else:
+        sctx = site_sejm.prepare(pr_data, log=log)
     # ---- strony procesów
     for key, p in pr_data.items():
         links = []
@@ -448,11 +552,14 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                 merge_views.append((mc, diffs))
         write(f"pr/{key}.html", R.page_pr(site, p, key, acts_map, links, stage_views, merge_views, R.entry_info(p, today),
                                           cnames=sctx["cnames"].get(int(p.get("term") or 0), {})))
-    try:
-        site_sejm.write_pages(site, write, pr_data, sctx, today, log=log)
-    except Exception as e:  # noqa: BLE001
-        import traceback
-        log(f"  ! strony Sejmu: {e}\n{traceback.format_exc()}")
+    if reuse_www:
+        copy_sejm_pages(reuse_www, out, site, log=log)
+    else:
+        try:
+            site_sejm.write_pages(site, write, pr_data, sctx, today, log=log)
+        except Exception as e:  # noqa: BLE001
+            import traceback
+            log(f"  ! strony Sejmu: {e}\n{traceback.format_exc()}")
     write("pr.html", R.page_prs(site, pr_index))
     write("historia.html", R.page_history(site, commits, acts_map))
     write("ustawy.html", R.page_acts(site, acts_index))
@@ -514,9 +621,11 @@ def main(argv=None):
     ap.add_argument("--out", default="build/www")
     ap.add_argument("--config", default=str(ROOT / "config" / "akty.yaml"))
     ap.add_argument("--no-branch-prs", action="store_true")
+    ap.add_argument("--reuse-www", help="poprzednia gałąź www: weź projekty i strony Sejmu, nie odpytuj API")
     a = ap.parse_args(argv)
     cfg = yaml.safe_load(open(a.config, encoding="utf-8"))
-    build_site(pathlib.Path(a.repo), pathlib.Path(a.out), cfg, branch_prs=not a.no_branch_prs)
+    build_site(pathlib.Path(a.repo), pathlib.Path(a.out), cfg, branch_prs=not a.no_branch_prs,
+               reuse_www=pathlib.Path(a.reuse_www) if a.reuse_www else None)
 
 
 if __name__ == "__main__":

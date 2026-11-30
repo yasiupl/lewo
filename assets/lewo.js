@@ -1,0 +1,185 @@
+// Lewo: przełącznik motywu, przekierowania starych adresów (#…), historia przepisu i wyszukiwanie w tekście.
+{
+  const root = document.documentElement;
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+  const MON = ['sty', 'lut', 'mar', 'kwi', 'maj', 'cze', 'lip', 'sie', 'wrz', 'paź', 'lis', 'gru'];
+  const fmt = d => d ? `${+d.slice(8, 10)} ${MON[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}` : '';
+  const KW = {zal: 'załącznik nr', art: 'art.', par: '§', ust: 'ust.', pkt: 'pkt', lit: 'lit.', tir: 'tiret', tir2: 'tiret'};
+  const keyLabel = k => k.split('/').map(s => { const i = s.indexOf('-'); return (KW[s.slice(0, i)] || s.slice(0, i)) + ' ' + s.slice(i + 1); }).join(' ').replace(/\[([0-9a-z]+)\]/g, '^$1');
+  const sup = s => esc(s).replace(/\[([0-9a-z]+)\]/g, '<sup>$1</sup>');
+  const flatText = r => r ? (r.r ? '(uchylony)' : (r.x || '')) + (r.c ? ' – ' + r.c : '') : '';
+
+  // pełna historia aktu (baza + delty) – wczytywana raz, na żądanie
+  const acts = {}, states = {};
+  const loadAct = src => acts[src] || (acts[src] = fetch(src).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }));
+  const stateAt = (data, idx, src) => {
+    const key = (src || '') + '@' + idx;
+    if (states[key]) return states[key];
+    let keys = data.base.map(([k]) => k);
+    const map = new Map(data.base);
+    for (let i = 1; i <= idx; i++) {
+      const d = data.versions[i].delta; if (!d) continue;
+      if (d.del.length) { const del = new Set(d.del); keys = keys.filter(k => !del.has(k)); d.del.forEach(k => map.delete(k)); }
+      for (const [after, ks] of d.ins) {
+        const set = new Set(ks); keys = keys.filter(k => !set.has(k));
+        let p = after === null ? 0 : keys.indexOf(after) + 1;
+        if (p === 0 && after !== null) p = keys.length;
+        keys.splice(p, 0, ...ks);
+      }
+      for (const [k, r] of Object.entries(d.set)) map.set(k, r);
+    }
+    return (states[key] = {keys, map});
+  };
+  window.Lewo = {esc, fmt, keyLabel, sup, flatText, loadAct, stateAt};
+
+  // diff całej ustawy: rozwijanie zwiniętych przepisów (są niezmienione, więc bierzemy je z wersji data-v)
+  const row = (k, r) => `<div class="fr c"><span class="fs" aria-hidden="true"></span><span class="fk">${esc(keyLabel(k))}</span><span class="fx">${sup(flatText(r))}</span></div>`;
+  const expand = btn => {
+    const fd = btn.closest('.fd'), lab = btn.querySelector('span');
+    btn.disabled = true; lab.textContent = 'wczytywanie…';
+    return loadAct(fd.dataset.src).then(data => {
+      const st = stateAt(data, +fd.dataset.v, fd.dataset.src);
+      const i = st.keys.indexOf(btn.dataset.from), j = st.keys.indexOf(btn.dataset.to);
+      if (i < 0 || j < i) throw new Error('nie znaleziono przepisów');
+      btn.insertAdjacentHTML('afterend', st.keys.slice(i, j + 1).map(k => row(k, st.map.get(k))).join(''));
+      btn.remove();
+    }).catch(e => { btn.disabled = false; lab.textContent = `nie udało się wczytać (${e.message}) – spróbuj ponownie`; });
+  };
+  document.addEventListener('click', e => {
+    const f = e.target.closest('button.fold');
+    if (f) { expand(f); return; }
+    const all = e.target.closest('button.unfold-all');
+    if (all) {
+      all.disabled = true; all.textContent = 'wczytywanie…';
+      Promise.all([...all.closest('.fd').querySelectorAll('button.fold')].map(expand)).then(() => all.remove());
+    }
+  });
+
+  // motyw: domyślnie jak w systemie; wybór zapamiętany w przeglądarce
+  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  document.addEventListener('click', e => {
+    if (!e.target.closest('[data-theme-toggle]')) return;
+    const t = isDark() ? 'light' : 'dark';
+    root.dataset.theme = t;
+    try { localStorage.setItem('lewo-theme', t); } catch (_) { /* tryb prywatny */ }
+  });
+
+  // stare adresy aplikacji jednostronicowej: /#zmiana-…, /#akt-…, /#pr-…
+  if (location.pathname === '/' && location.hash.length > 1) {
+    const h = decodeURIComponent(location.hash.slice(1));
+    let to = null;
+    if (['historia', 'pr', 'jakosc', 'o-projekcie'].includes(h)) to = '/' + h;
+    else if (h.startsWith('zmiana-')) to = '/zmiana/' + h.slice(7, 19);
+    else if (h.startsWith('pr-')) to = '/pr/' + h.slice(3);
+    else if (h.startsWith('akt-')) {
+      const m = h.slice(4).match(/^(DU-\d{4}-\d+)(?:-([0-9a-f]{7,40}))?$/);
+      if (m) to = m[2] ? '/zmiana/' + m[2].slice(0, 12) : '/akt/' + m[1];
+    }
+    if (to) location.replace(to);
+  }
+
+  // tekst ustawy: historia przepisu po kliknięciu (dane wersji osadzone w stronie)
+  const law = document.getElementById('law'), lv = document.getElementById('lv'), panel = document.getElementById('unitpanel');
+  if (law && lv && panel) {
+    const V = JSON.parse(lv.textContent);
+    const show = u => {
+      const L = window.LewoLink;
+      const k = u.dataset.k, h = (u.dataset.h || '').split(',').filter(Boolean).map(Number);
+      law.querySelectorAll('.u.sel').forEach(x => x.classList.remove('sel'));
+      law.querySelectorAll(`.u[data-k="${CSS.escape(k)}"]`).forEach(x => x.classList.add('sel'));
+      const items = h.slice().reverse().map(i => {
+        const [sha, date, subject] = V[i];
+        const what = i === 0 ? 'brzmienie wyjściowe' : esc(subject);
+        return `<li><a href="/zmiana/${sha.slice(0, 12)}${i ? `#${law.dataset.slug}-${L.anchor(k)}` : ''}"><span class="d">${fmt(date)}</span>${what}</a></li>`;
+      }).join('');
+      const n = h.filter(i => i > 0).length;
+      panel.innerHTML = `<div class="panel unitp"><h3>Historia: ${esc(keyLabel(k))}</h3>
+        <p class="note">${n ? `${n} ${n === 1 ? 'zmiana' : n < 5 ? 'zmiany' : 'zmian'} od ${fmt(V[0][1])}.` : `Bez zmian od ${fmt(V[0][1])}.`}
+        <button type="button" data-close>Zamknij</button></p>
+        <p class="ucopy"><button type="button" data-copy="link">Kopiuj link</button><button type="button" data-copy="cite">Kopiuj cytat</button>
+        <a href="/akt/${law.dataset.slug}/stan#${L.anchor(k)}">Brzmienie na inny dzień →</a></p>${items ? `<ol class="vlist">${items}</ol>` : ''}</div>`;
+      panel.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => L.copy(b.dataset.copy, [k], b)));
+      panel.querySelector('[data-close]').addEventListener('click', () => { panel.innerHTML = ''; law.querySelectorAll('.u.sel').forEach(x => x.classList.remove('sel')); });
+      panel.scrollIntoView({block: 'nearest'});
+    };
+    law.addEventListener('click', e => {
+      const u = e.target.closest('.u');
+      if (u && !e.target.closest('a') && !e.target.closest('button') && !String(getSelection())) show(u);
+    });
+  }
+
+  // wyszukiwanie w tekście (również na stronie „stan na dzień”)
+  const q = document.getElementById('q');
+  if (q && law) {
+    let t = 0;
+    q.addEventListener('input', () => {
+      clearTimeout(t);
+      t = setTimeout(() => {
+        const s = q.value.trim().toLowerCase();
+        law.querySelectorAll('.u').forEach(u => { u.hidden = !!s && !u.textContent.toLowerCase().includes(s); });
+        law.querySelectorAll('.h').forEach(h => { h.hidden = !!s; });
+      }, 150);
+    });
+  }
+
+  // stan na dzień z formularza na stronie tekstu
+  document.querySelectorAll('form[data-asof]').forEach(f => f.addEventListener('submit', e => {
+    if (!f.elements.d.value) { e.preventDefault(); f.elements.d.focus(); }
+  }));
+
+  // historia zmian: filtr ustawy
+  const hf = document.querySelector('[data-history-filter]');
+  if (hf) {
+    const list = document.getElementById('hl');
+    const apply = () => {
+      const v = hf.value;
+      list.querySelectorAll('li[data-acts]').forEach(li => { li.hidden = !!v && !li.dataset.acts.split(' ').includes(v); });
+      list.querySelectorAll('li.mh').forEach(mh => {
+        let n = mh.nextElementSibling, any = false;
+        while (n && !n.classList.contains('mh')) { if (!n.hidden) any = true; n = n.nextElementSibling; }
+        mh.hidden = !any;
+      });
+    };
+    hf.addEventListener('change', apply);
+  }
+}
+
+// Filtr tabel: pole [data-filter="#id"] (tekst), przyciski .vf[data-for] (wartość data-v wiersza)
+// i lista select[data-min-for] (najmniejsza wartość data-d wiersza). Wywołaj lewoFilters(el) po dodaniu treści.
+window.lewoFilters = function (scope) {
+  scope = scope || document;
+  function apply(tbl) {
+    var q = (tbl._q || "").toLowerCase(), f = tbl._f || "", min = tbl._min || 0, n = 0;
+    tbl.querySelectorAll("tbody tr").forEach(function (tr) {
+      var d = parseFloat(tr.getAttribute("data-d") || "0");
+      var ok = (!q || tr.textContent.toLowerCase().indexOf(q) >= 0) &&
+               (!f || (" " + (tr.getAttribute("data-v") || "") + " ").indexOf(" " + f + " ") >= 0) && (!min || d >= min);
+      tr.hidden = !ok; if (ok) n++;
+    });
+    var c = document.querySelector('[data-count-for="#' + tbl.id + '"]');
+    if (c) c.textContent = n;
+  }
+  function table(sel) { return document.querySelector(sel); }
+  scope.querySelectorAll("input[data-filter]").forEach(function (inp) {
+    var tbl = table(inp.getAttribute("data-filter"));
+    if (!tbl || inp._bound) return; inp._bound = 1;
+    inp.addEventListener("input", function () { tbl._q = inp.value.trim(); apply(tbl); });
+  });
+  scope.querySelectorAll(".vf[data-for]").forEach(function (box) {
+    var tbl = table(box.getAttribute("data-for"));
+    if (!tbl || box._bound) return; box._bound = 1;
+    box.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      box.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      tbl._f = b.getAttribute("data-f") || ""; apply(tbl);
+    });
+  });
+  scope.querySelectorAll("select[data-min-for]").forEach(function (s) {
+    var tbl = table(s.getAttribute("data-min-for"));
+    if (!tbl || s._bound) return; s._bound = 1;
+    var go = function () { tbl._min = parseFloat(s.value || "0"); apply(tbl); };
+    s.addEventListener("change", go); go();
+  });
+};
+document.addEventListener("DOMContentLoaded", function () { window.lewoFilters(); });

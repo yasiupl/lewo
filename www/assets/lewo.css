@@ -297,3 +297,29 @@ dialog.fb::backdrop{background:rgba(10,12,14,.45)}
 @media (max-width:720px){.inst{bottom:70px}}
 .kontakt [hidden],.inst [hidden]{display:none!important}
 dialog.fb{font-family:"IBM Plex Sans",system-ui,sans-serif}dialog.fb .fb-form h2{font-family:inherit;font-weight:600}
+/* stałe linki do przepisów (#art-21-ust-1); # w marginesie jak numer linii na GitHubie */
+.law .u{position:relative}
+.law .ulink{position:absolute;left:-1.5em;top:2px;width:1.3em;text-align:center;font:600 14px/1.6 "IBM Plex Sans",sans-serif;color:var(--mute);text-decoration:none;opacity:0;border-radius:4px}
+.law .u:hover>.ulink,.law .ulink:focus-visible,.law .u.hl0>.ulink{opacity:1}
+.law .ulink:hover{color:var(--red);background:var(--soft)}
+.law .ulink.done{color:var(--ok);opacity:1}
+.law .u.hl{background:var(--hl);box-shadow:inset 3px 0 var(--warn)}
+.law .u:target{background:var(--hl)}
+.ucopy{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.ucopy button.done{border-color:var(--ok);color:var(--ok)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:8px;font:14px/1.4 "IBM Plex Sans",sans-serif;opacity:0;pointer-events:none;z-index:60;transition:opacity .15s,transform .15s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:600px){.law .ulink{left:-1.2em}}
+a.rss::before{content:"";display:inline-block;width:.75em;height:.75em;margin-right:.35em;border-radius:2px;background:#f26522;vertical-align:-.05em}
+/* najważniejsze głosowania nad projektem */
+.kv{border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:12px 0;background:var(--card)}
+.kv h3{margin:0 0 4px;font-size:17px}
+.kv .clubs{margin-top:10px;font-size:14px}
+details.more-votes{margin:14px 0}
+details.more-votes>summary{cursor:pointer;font-weight:500;padding:6px 0}
+details.ops-d.tech>summary{font-size:13px;color:var(--mute)}
+/* odesłania do przepisów tej samej ustawy */
+.law a.xref{color:inherit;text-decoration:underline dotted var(--mute);text-underline-offset:3px}
+.law a.xref:hover{color:var(--red);text-decoration-color:var(--red)}
+.xtip{position:absolute;z-index:70;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px 12px;box-shadow:0 6px 24px rgba(0,0,0,.18);font:14px/1.5 "IBM Plex Serif",Georgia,serif;pointer-events:none}
+.xtip b{display:block;font:600 13px/1.4 "IBM Plex Sans",sans-serif;margin-bottom:4px;color:var(--mute)}

@@ -18,8 +18,9 @@
       let h = '';
       for (const hd of r.h || []) { const [a, b] = hd.split(' | '); h += `<div class="h">${esc(a)}${b ? `<small>${esc(b)}</small>` : ''}</div>`; }
       const body = r.r ? '<span class="rep">(uchylony)</span>' : text(r.x);
-      let s = `${h}<div class="u d${k.split('/').length} ${r.t === 'art' ? 'art' : r.t === 'zal' ? 'zal' : ''}" data-k="${esc(k)}"><span class="lab">${sup((LBL[r.t] || (n => n))(r.n))}</span> ${body}</div>`;
-      if (r.c) s += `<div class="u cw d${k.split('/').length}">– ${text(r.c)}</div>`;
+      const a = esc(k.replace(/\//g, '-'));
+      let s = `${h}<div class="u d${k.split('/').length} ${r.t === 'art' ? 'art' : r.t === 'zal' ? 'zal' : ''}" id="${a}" data-k="${esc(k)}"><a class="ulink" href="#${a}" aria-label="Link do przepisu" title="Link do przepisu (Shift: zakres)">#</a><span class="lab">${sup((LBL[r.t] || (n => n))(r.n))}</span> ${body}</div>`;
+      if (r.c) s += `<div class="u cw d${k.split('/').length}" data-k="${esc(k)}">– ${text(r.c)}</div>`;
       return s;
     };
     const render = d => {
@@ -30,6 +31,8 @@
         const v = data.versions[idx], st = stateAt(data, idx, law.dataset.src);
         info.innerHTML = `Stan na ${fmt(d)}: wersja z ${fmt(v.date)} – <a href="/zmiana/${v.sha.slice(0, 12)}">${esc(v.subject)}</a>.`;
         law.innerHTML = st.keys.map(k => unit(k, st.map.get(k))).join('');
+        law.dataset.asof = d;
+        law.dispatchEvent(new Event('lewo:rendered'));
         document.title = `Stan na ${fmt(d)} – ${document.title.split(' – ').slice(-2).join(' – ')}`;
       }).catch(e => { law.innerHTML = `<p class="empty">Nie udało się wczytać danych (${esc(e.message)}).</p>`; });
     };
@@ -37,7 +40,7 @@
     form.addEventListener('submit', e => {
       e.preventDefault();
       const d = form.elements.d.value; if (!d) return;
-      history.replaceState(null, '', `?d=${d}`);
+      history.replaceState(null, '', `?d=${d}${/^#\d{4}-/.test(location.hash) ? '' : location.hash}`);
       render(d);
     });
     const d0 = fromUrl();

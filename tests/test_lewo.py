@@ -566,3 +566,31 @@ def test_graph_survives_lane_base_newer_than_merge():
     extra = {"p0": G.Node("p0", "2020-02-15", "k", "druk", "#", kind="commit")}
     g = G.build(main, [G.Lane("k", "merged", "t", ["p0"], "m2", "m0")], extra, "2026-01-01")
     assert {"m0", "m1", "m2", "p0"} <= set(g["row"])
+
+
+def test_anchor_and_key_votes():
+    from lewo import render as R
+    assert R.anchor_id("art-21/ust-1/pkt-148") == "art-21-ust-1-pkt-148"
+    assert R.is_key_vote({"topic": "głosowanie nad całością projektu.", "description": "całość projektu ustawy"})
+    assert R.is_key_vote({"topic": "wniosek o odrzucenie projektu w pierwszym czytaniu."})
+    assert R.is_key_vote({"topic": "wniosek o ponowne uchwalenie ustawy"})
+    assert not R.is_key_vote({"topic": "poprawka 3", "description": ""})
+    assert not R.is_key_vote({"topic": "Wniosek o przerwę"})
+    assert R.plural(1, "a", "b", "c") == "a" and R.plural(3, "a", "b", "c") == "b" and R.plural(12, "a", "b", "c") == "c"
+
+
+def test_atom_feed_ids_stable_and_future_hidden():
+    from lewo import feeds
+    import xml.etree.ElementTree as ET
+    es = [{"id": "tag:x,2026:dzu/DU/2026/1", "date": "2026-01-02", "title": "A & B", "link": "/zmiana/abc",
+           "summary": "s", "acts": [], "category": "zmiana ustawy"},
+          {"id": "tag:x,2026:dzu/DU/2027/1", "date": "2027-01-02", "title": "przyszła", "link": "/zmiana/def",
+           "summary": "s", "acts": [], "category": "zmiana ustawy"}]
+    xml = feeds.atom("T", "/feed.xml", es, "https://x", "2026-06-01")
+    root = ET.fromstring(xml)
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    ents = root.findall("a:entry", ns)
+    assert len(ents) == 1 and ents[0].find("a:id", ns).text == "tag:x,2026:dzu/DU/2026/1"
+    assert ents[0].find("a:title", ns).text == "A & B"
+    assert feeds.short_title("Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych") == "ustawa o podatku dochodowym od osób fizycznych"
+    assert feeds.short_title("Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny") == "Kodeks cywilny"

@@ -13,6 +13,31 @@ Lewo traktuje prawo jak kod źródłowy:
 | weto Prezydenta | „changes requested” blokujące scalenie |
 | ogłoszenie w Dzienniku Ustaw | merge |
 
+Strona: <https://lewo-smoky.vercel.app>. Kod i wygenerowana historia prawa są publiczne:
+
+* kod, konfiguracja i interfejs: gałąź [`main`](https://github.com/yasiupl/lewo/tree/main),
+* tekst ustaw z historią każdej zmiany: gałąź [`prawo`](https://github.com/yasiupl/lewo/tree/prawo)
+  (jeden plik `.tex` na ustawę; `git log -p` pokazuje kolejne nowelizacje),
+* projekty ustaw: gałęzie `druk/<kadencja>/<nr>`,
+* wygenerowana strona: gałąź [`www`](https://github.com/yasiupl/lewo/tree/www).
+
+## Jak korzystać ze strony
+
+1. Wybierz ustawę na stronie głównej albo w zakładce „Ustawy”. Zobaczysz obowiązujący tekst.
+2. Kliknij przepis. Panel z boku pokazuje każdą zmianę tego przepisu, z datą i aktem, który ją wprowadził.
+3. Otwórz „Wszystkie wersje i gałęzie”. Oś czasu pokazuje nowelizacje, teksty jednolite i projekty ustaw.
+4. Otwórz zmianę albo projekt. Zobaczysz porównanie tekstu przed zmianą i po niej, przebieg prac w Sejmie,
+   głosowania i decyzję Prezydenta.
+5. Wybierz „Stan na dzień”, aby zobaczyć tekst ustawy obowiązujący w wybranym dniu.
+
+Link do przepisu: najedź na przepis i kliknij znak `#` z lewej strony. Adres ma postać
+`/akt/<ELI>#art-21-ust-1-pkt-148` i nie zmienia się między buildami, dopóki przepis ma to samo oznaczenie.
+Shift+kliknięcie zaznacza zakres (`#art-21-ust-1..art-21-ust-3`). Ten sam fragment adresu działa na stronie
+„Stan na dzień” (`/akt/<ELI>/stan?d=2020-01-01#art-21-ust-1`).
+
+Kanały RSS (Atom): wszystkie zmiany i projekty – `/feed.xml`, projekty ustaw – `/pr/feed.xml`,
+jedna ustawa – `/akt/<ELI>/feed.xml`.
+
 Historia zaczyna się 25.11.1991 r., w dniu pierwszego posiedzenia Sejmu I kadencji: bazą jest tekst jednolity
 obowiązujący tego dnia, a dla ustawy późniejszej jej tekst ogłoszony. Tagi `kadencja/N` wskazują stan prawa
 w dniu pierwszego posiedzenia każdej kadencji. Przebieg procesów w Sejmie jest dostępny od III kadencji (1997 r.).
@@ -70,6 +95,52 @@ api.sejm.gov.pl (ELI) ──► textify (HTML z ELI / PDF Dz.U.) ──► wspó
   `/komisja/<kadencja>/<kod>`). Osoby na urzędach i ich daty: `config/urzednicy.yaml`. Dane zamkniętych kadencji
   są w `data/sejm/kadencja-N.json.gz` (zwięzła kopia przebiegów; dane się nie zmieniają). `LEWO_SEJM_BUDGET` ogranicza
   liczbę nowych zapytań do API Sejmu w jednym buildzie; kolejne buildy uzupełniają resztę.
+
+## Dane
+
+Strona publikuje dane w formacie JSON. Te same pliki czyta interfejs:
+
+| Plik | Zawartość |
+| --- | --- |
+| `/data/index.json` | ustawy (`acts`), wszystkie commity z wynikiem nakładania (`commits`), projekty (`prs`) |
+| `/data/akty/<ELI>.json` | pełna historia ustawy: tekst bazowy (`base`), wersje z deltami (`versions[].delta`: `del`, `ins`, `set`), historia każdego przepisu (`history`) |
+| `/data/pr/<kadencja>-<druk>.json` | przebieg prac nad projektem: etapy, głosowania, komisje, wnioskodawca, commity scalenia |
+
+Klucz przepisu ma postać `art-21/ust-1/pkt-148`. Kotwica w adresie strony to ten sam klucz z `-` zamiast `/`.
+Tekst w wersji `i` to `base` z kolejno nałożonymi deltami `1..i` (w każdej: `del`, potem `ins`, potem `set`).
+Dane są statyczne i zmieniają się tylko po buildzie. Opis dla agentów i narzędzi AI: `/llms.txt`.
+Pliki są tylko do odczytu i można je pobierać z innej domeny (CORS).
+
+Przykład: tekst ustawy o PIT (`DU-1991-350`) w brzmieniu z wybranego dnia.
+
+```python
+import json, urllib.request
+
+def tekst_na_dzien(eli: str, dzien: str, adres="https://lewo-smoky.vercel.app") -> dict:
+    d = json.load(urllib.request.urlopen(f"{adres}/data/akty/{eli}.json"))
+    klucze, przepisy = [k for k, _ in d["base"]], dict(d["base"])
+    for v in d["versions"][1:]:
+        if v["date"] > dzien:
+            break
+        z = v["delta"] or {"del": [], "ins": [], "set": {}}
+        usuniete = set(z["del"])
+        klucze = [k for k in klucze if k not in usuniete]
+        for k in usuniete:
+            przepisy.pop(k, None)
+        for po, nowe in z["ins"]:
+            klucze = [k for k in klucze if k not in set(nowe)]
+            i = 0 if po is None else (klucze.index(po) + 1 if po in klucze else len(klucze))
+            klucze[i:i] = nowe
+        przepisy.update(z["set"])
+    return {k: przepisy[k] for k in klucze}
+
+pit = tekst_na_dzien("DU-1991-350", "2020-01-01")
+print(pit["art-27/ust-1"]["x"])
+```
+
+Lista zmian ustawy: `versions` w tym samym pliku (data wejścia w życie, akt zmieniający, `sha` strony zmiany).
+Porównanie dwóch wersji: delty między nimi albo strona `/zmiana/<sha>`. Stan projektu: `/data/pr/<kadencja>-<druk>.json`
+(`state`, `stages`, `votings`).
 
 ## Uruchomienie
 
@@ -134,6 +205,18 @@ Repozytorium jest publiczne, więc w ustawieniach Actions włącz zatwierdzanie 
 * Dane Sejmu: API podaje przebiegi procesów i głosowania od III kadencji (1997 r.), druki od VI kadencji (2007 r.).
   W danych IX kadencji (2019–2023) API nie ma etapów „weto” i „wniosek Prezydenta do TK”; strona `/prezydenci`
   liczy wtedy ustawy przekazane Prezydentowi bez podpisu i bez ogłoszenia. API nie podaje imiennych wyników głosowań w komisjach.
+
+## Pokrewne projekty
+
+* [sejmdiff.pl](https://sejmdiff.pl/) – śledzenie zmian w ustawach i rozporządzeniach: oś czasu i porównania wersji.
+* M. Nerć, *[GIT as a tool to ultimate democracy](https://medium.com/@derodu/git-as-a-tool-to-ultimate-democracy-26c0af319dce)*
+  (2019) – propozycja, aby prace nad prawem prowadzić w Gicie.
+* [ProjektyUstaw/Ustawy-o-PIT](https://github.com/ProjektyUstaw/Ustawy-o-PIT) – projekty zmian ustawy o PIT
+  opublikowane jako repozytorium na GitHubie.
+
+Lewo dodaje do tego sam tekst prawa jako repozytorium Gita: gałąź `prawo` z commitem dla każdej zmiany
+w dniu jej wejścia w życie, procesy w Sejmie jako pull requesty i zgodność rekonstrukcji mierzoną
+tekstami jednolitymi.
 
 ## Licencja
 

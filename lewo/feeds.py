@@ -1,7 +1,7 @@
 """Kanały Atom: zmiany ustaw (według ogłoszenia w Dzienniku Ustaw) i etapy projektów w Sejmie.
 
-Identyfikator wpisu zależy tylko od pozycji Dz.U. albo od druku i etapu, więc kolejny build nie dubluje
-wpisów w czytnikach. Data wpisu to dzień ogłoszenia zmiany albo dzień etapu procesu.
+Identyfikator wpisu zależy tylko od pozycji Dz.U. albo od druku i etapu (nie od adresu strony), więc kolejny
+build ani zmiana domeny nie dublują wpisów w czytnikach. Data wpisu to dzień ogłoszenia zmiany albo dzień etapu procesu.
 """
 from __future__ import annotations
 
@@ -9,6 +9,8 @@ import re
 from xml.sax.saxutils import escape
 
 from . import eli
+
+TAG = "tag:yasiu.pl,2026:lewo"     # stały prefiks identyfikatorów wpisów (niezależny od domeny strony)
 
 # etapy, które trafiają też do kanału głównego i kanałów ustaw (pełna lista etapów: /pr/feed.xml)
 KEY_STAGES = {"Start", "SenatePosition", "PresidentSignature", "Veto", "PresidentToTribunal", "ConstitutionalTribunalRuling",
@@ -34,7 +36,7 @@ def _announced(e: str, fallback: str) -> str:
         return fallback
 
 
-def law_entries(commits: list, act_titles: dict, today: str, host: str) -> list[dict]:
+def law_entries(commits: list, act_titles: dict, today: str) -> list[dict]:
     """Jeden wpis na pozycję Dz.U. (części z różnymi datami wejścia w życie razem)."""
     groups: dict[str, list] = {}
     for c in commits:
@@ -55,13 +57,13 @@ def law_entries(commits: list, act_titles: dict, today: str, host: str) -> list[
                    f"Zmienia: {'; '.join(names)}. {verb.capitalize()} {when}.")
         if first.get("pr"):
             summary += f" Projekt: druk {first['pr'].split('-', 1)[-1]}."
-        out.append({"id": f"tag:{host},2026:dzu/{e}", "date": _announced(e, first["date"]),
+        out.append({"id": f"{TAG}/dzu/{e}", "date": _announced(e, first["date"]),
                     "title": PART.sub("", first["subject"]), "link": f"/zmiana/{first['sha'][:12]}",
                     "summary": summary, "acts": acts, "category": "tekst jednolity" if tj else "zmiana ustawy"})
     return out
 
 
-def pr_entries(pr_data: dict, pr_acts: dict, host: str) -> list[dict]:
+def pr_entries(pr_data: dict, pr_acts: dict) -> list[dict]:
     out = []
     for key, p in pr_data.items():
         num = key.split("-", 1)[-1]
@@ -78,7 +80,7 @@ def pr_entries(pr_data: dict, pr_acts: dict, host: str) -> list[dict]:
             # identyfikator z daty i rodzaju etapu (nie z pozycji na liście), żeby nowy etap nie zmienił starych wpisów
             base_id = f"{d}-{s.get('kind')}"
             seen[base_id] = seen.get(base_id, 0) + 1
-            out.append({"id": f"tag:{host},2026:pr/{key}/{base_id}-{seen[base_id]}", "date": d,
+            out.append({"id": f"{TAG}/pr/{key}/{base_id}-{seen[base_id]}", "date": d,
                         "title": f"{'Prezydent: weto' if veto else lab} – {_short(title)} (druk {num})",
                         "link": f"/pr/{key}#e-{i}", "summary": title, "acts": pr_acts.get(key, []),
                         "category": "weto" if veto else "projekt",
@@ -110,14 +112,13 @@ def atom(title: str, path: str, entries: list[dict], base: str, today: str, subt
 
 def write_all(write, commits: list, pr_data: dict, acts: list[dict], base: str, today: str) -> list[tuple[str, str]]:
     """Zapisuje /feed.xml, /pr/feed.xml i /akt/<slug>/feed.xml; zwraca listę (ścieżka, tytuł)."""
-    host = base.split("://", 1)[-1].split("/", 1)[0]
     titles = {a["eli"]: short_title(a["title"]) for a in acts}
     pr_acts: dict[str, set] = {}
     for c in commits:
         if c.get("pr"):
             pr_acts.setdefault(c["pr"], set()).update(c.get("acts") or [])
-    law = law_entries(commits, titles, today, host)
-    prs = pr_entries(pr_data, {k: sorted(v) for k, v in pr_acts.items()}, host)
+    law = law_entries(commits, titles, today)
+    prs = pr_entries(pr_data, {k: sorted(v) for k, v in pr_acts.items()})
     key_prs = [x for x in prs if x.get("key")]
     made = [("/feed.xml", "Lewo: zmiany ustaw i projekty w Sejmie")]
     write("feed.xml", atom(made[0][1], "/feed.xml", law + key_prs, base, today,

@@ -125,6 +125,15 @@ SITE_URL = "https://lewo-smoky.vercel.app"
 DEFAULT_DESC = ("Git dla polskiego prawa: każda nowelizacja od 1991 r. jako commit, każdy projekt w Sejmie jak pull request, "
                 "głosowania posłów, zamrażarka i weta prezydentów.")
 
+def plausible_tag(script: str, base: str = "") -> str:
+    """Skrypt statystyk Plausible (bez ciasteczek) w postaci z panelu Plausible: skrypt strony i plausible.init()."""
+    if not script:
+        return ""
+    return ('\n<!-- Privacy-friendly analytics by Plausible -->'
+            f'\n<script async src="{script}"></script>'
+            '\n<script>\n  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},'
+            'plausible.init=plausible.init||function(i){plausible.o=i||{}};\n  plausible.init()\n</script>')
+
 NAV = [("/ustawy", "Ustawy", "ustawy"), ("/historia", "Historia zmian", "historia"),
        ("/pr", "Projekty w Sejmie", "pr"), ("/proces", "Proces ustawodawczy", "proces"), ("/jakosc", "Jakość", "jakosc"),
        ("/o-projekcie", "O projekcie", "o-projekcie")]
@@ -139,9 +148,11 @@ THEME_ICON = ('<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true
 class Site:
     """Wspólny kontekst stron: wersje zasobów (do cache-bustingu), data builda."""
 
-    def __init__(self, css: str, js: str, today: str, generated: str, start: str = "", base: str = SITE_URL):
+    def __init__(self, css: str, js: str, today: str, generated: str, start: str = "", base: str = SITE_URL,
+                 plausible: str = ""):
         self.start = start
         self.base = base.rstrip("/")
+        self.analytics = plausible_tag(plausible, self.base)
         self.v_css = hashlib.sha1(css.encode()).hexdigest()[:8]
         self.v_js = hashlib.sha1(js.encode()).hexdigest()[:8]
         og = pathlib.Path(__file__).resolve().parent.parent / "www" / "assets" / "og.png"
@@ -174,7 +185,7 @@ class Site:
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/lewo.css?v={self.v_css}">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<script src="/assets/lewo.js?v={self.v_js}" defer></script>{extra}
+<script src="/assets/lewo.js?v={self.v_js}" defer></script>{extra}{self.analytics}
 </head>
 <body>
 <header class="top"><div class="wrap">

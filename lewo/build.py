@@ -350,6 +350,25 @@ def collect_events(act_eli: str, start: str, until: str) -> tuple[dict, list[Eve
 
 # ------------------------------------------------------------------ build
 
+def _trim_memory() -> None:
+    """Oddaj systemowi zwolnioną pamięć (glibc trzyma ją po dużych PDF-ach i drzewach)."""
+    import gc
+    gc.collect()
+    try:
+        import ctypes
+        ctypes.CDLL("libc.so.6").malloc_trim(0)
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def _rss_mb() -> int:
+    try:
+        import resource
+        return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024
+    except Exception:  # noqa: BLE001
+        return 0
+
+
 def amend_ops(amend_eli: str, parser_cache: dict):
     if amend_eli in parser_cache:
         return parser_cache[amend_eli]
@@ -505,13 +524,20 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
     kad_sha = None
     order = {"base": 0, "checkpoint": 1, "future": 2, "amend": 3}
     queue = list(events)
+    n_done = 0
+    _trim_memory()
 
     raw_cache: dict = {}
 
     def stale_future(src: str, op: Operation, sig: str) -> bool:
         """Zmiana przyszła z t.j. pochodzi z ustawy `src`, którą później zmieniono (nowelizacja nowelizacji):
         przed zmianą `src` dotyczyła tej jednostki, po zmianie już nie."""
-        if src not in parser_cache or not parser_cache[src][0].patched_by:
+        if src not in parser_cache:
+            try:
+                amend_ops(src, parser_cache)      # wpis mógł zostać usunięty z pamięci po ostatnim użyciu
+            except Exception:  # noqa: BLE001
+                return False
+        if not parser_cache[src][0].patched_by:
             return False
         if not any(x.get("ok") for x in parser_cache[src][0].patched_by):
             return False
@@ -606,6 +632,10 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                     for ops in applied_ops[a].get(x, []):
                         states[a].root, _ = apply_all(states[a].root, ops)
                 note["acts"][a]["reapplied"] = redo
+                # zmiany ogłoszone przed tym t.j. nie będą już ponawiane (kolejne t.j. mają późniejsze daty)
+                applied_log[a] = [(x, ann) for x, ann in applied_log[a] if ann and ann >= ev.date]
+                keep = {x for x, _ in applied_log[a]}
+                applied_ops[a] = {x: v for x, v in applied_ops[a].items() if x in keep}
                 _write(repo, states[a])
                 schedule_futures(a, futures, ev.eli, ev.date)
             msg = (f"Tekst jednolity: {display(ev.eli)} (punkt kontrolny)\n\n{ev.title}\n\n"
@@ -683,6 +713,15 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
             kad_sha = sha
         report["commits"].append({"sha": sha, "date": ev.date, "kind": ev.kind, "eli": ev.eli,
                                   "title": ev.title, "acts": ev.acts})
+        # ustawa zmieniająca bez kolejnych części w kolejce: zwolnij jej sparsowany tekst (w razie potrzeby
+        # stale_future sparsuje go ponownie)
+        if ev.kind == "amend" and ev.eli in parser_cache and not any(e.eli == ev.eli for e in queue):
+            del parser_cache[ev.eli]
+        n_done += 1
+        if ev.kind == "checkpoint" or n_done % 100 == 0:
+            _trim_memory()
+            if ev.kind == "checkpoint":
+                log(f"  pamięć: szczyt {_rss_mb()} MB")
     # tagi kadencja/N: stan prawa w dniu pierwszego posiedzenia Sejmu N-tej kadencji
     try:
         from .sejm import terms as sejm_terms

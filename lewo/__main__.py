@@ -17,6 +17,7 @@ def main(argv=None):
     ap.add_argument("--repo", default="build/prawo")
     ap.add_argument("--www", default="build/www")
     ap.add_argument("--report", default="build/report.json")
+    ap.add_argument("--reuse-www", help="poprzednia gałąź www: weź projekty i strony Sejmu, nie odpytuj API")
     ap.add_argument("--acts", nargs="*", help="nadpisuje listę aktów z konfiguracji")
     ap.add_argument("--start", help="nadpisuje datę startu z konfiguracji (RRRR-MM-DD)")
     a = ap.parse_args(argv)
@@ -41,7 +42,8 @@ def main(argv=None):
             print(f"{n:4d}  {eli:14s} {title[:100]}")
         return 0
     if a.cmd in ("site", "all"):
-        build_site(pathlib.Path(a.repo), pathlib.Path(a.www), cfg)
+        build_site(pathlib.Path(a.repo), pathlib.Path(a.www), cfg,
+                   reuse_www=pathlib.Path(a.reuse_www) if a.reuse_www else None)
 
 
 if __name__ == "__main__":

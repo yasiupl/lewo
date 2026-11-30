@@ -440,6 +440,9 @@ def pdf_to_lines(pdf: bytes, min_size: float = 9.5) -> list[str]:
                 if not t or RX_PAGE_HEAD.match(t):
                     continue
                 raw.append((x0, t))
+            # pdfplumber trzyma obiekty każdej strony do końca pliku; t.j. ma kilkaset stron (szczyt ok. 1,9 GB)
+            for pg in (p, page):
+                (getattr(pg, "close", None) or getattr(pg, "flush_cache", lambda: None))()
     out: list[str] = []
     x_of: dict[str, float] = {}       # ostatnie wcięcie znacznika danego typu
     for x0, t in raw:

@@ -1,11 +1,15 @@
-name: Podgląd linku na obecnej stronie
+name: Podgląd linku i statystyki na obecnej stronie
 
-# Dopisuje znaczniki Open Graph / karty X do gotowej strony w gałęzi www, bez przebudowy danych.
+# Dopisuje znaczniki Open Graph / karty X i skrypt Plausible do gotowej strony w gałęzi www, bez przebudowy
+# danych. Działa też po każdym buildzie (strona z buildu ma je już sama; wtedy nic nie zmienia).
 # Krótkie zadanie (ok. minuty), więc działa na runnerze GitHuba i nie czeka w kolejce za buildem na blade.
 on:
   push:
     branches: [main]
     paths: ["tools/og_patch.py", "www/assets/og.png", ".github/workflows/og.yml"]
+  workflow_run:
+    workflows: ["Buduj historię prawa"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -31,5 +35,5 @@ jobs:
           cd site
           git add -A
           if git diff --cached --quiet; then echo "bez zmian"; exit 0; fi
-          git -c user.name=lewo-bot -c user.email=bot@lewo.invalid commit -q -m "Strona: podgląd linku (Open Graph, karta X)"
+          git -c user.name=lewo-bot -c user.email=bot@lewo.invalid commit -q -m "Strona: podgląd linku i statystyki Plausible"
           git push origin HEAD:www

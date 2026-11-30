@@ -153,6 +153,10 @@ class Site:
         self.start = start
         self.base = base.rstrip("/")
         self.analytics = plausible_tag(plausible, self.base)
+        from . import chrome
+        k = chrome.contact()
+        self.chrome_head, self.chrome_header = chrome.head_tags(), chrome.header_link(k)
+        self.chrome_footer, self.chrome_fab = chrome.footer_block(k), chrome.fab()
         self.v_css = hashlib.sha1(css.encode()).hexdigest()[:8]
         self.v_js = hashlib.sha1(js.encode()).hexdigest()[:8]
         og = pathlib.Path(__file__).resolve().parent.parent / "www" / "assets" / "og.png"
@@ -185,17 +189,17 @@ class Site:
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/lewo.css?v={self.v_css}">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<script src="/assets/lewo.js?v={self.v_js}" defer></script>{extra}{self.analytics}
+<script src="/assets/lewo.js?v={self.v_js}" defer></script>{extra}{self.chrome_head}{self.analytics}
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/" aria-label="Lewo – strona główna">Lew<b>o</b></a>
 <nav class="main" aria-label="Główne">{nav}</nav>
-<button class="theme" type="button" data-theme-toggle aria-label="Przełącz wersję jasną lub ciemną" title="Wersja jasna / ciemna">{THEME_ICON}</button>
+{self.chrome_header}<button class="theme" type="button" data-theme-toggle aria-label="Przełącz wersję jasną lub ciemną" title="Wersja jasna / ciemna">{THEME_ICON}</button>
 </div></header>
 <main class="{'wide' if wide else 'wrap'}">{body}</main>
-<footer class="foot"><div class="wrap">Tekst nieurzędowy, odtworzony automatycznie z Dziennika Ustaw i API Sejmu (api.sejm.gov.pl).
-Wiążący jest tekst ogłoszony w Dzienniku Ustaw. Stan danych: {fmt_long(self.today)} · <a href="/o-projekcie">o projekcie</a></div></footer>
+<footer class="foot"><div class="wrap">{self.chrome_footer}Tekst nieurzędowy, odtworzony automatycznie z Dziennika Ustaw i API Sejmu (api.sejm.gov.pl).
+Wiążący jest tekst ogłoszony w Dzienniku Ustaw. Stan danych: {fmt_long(self.today)} · <a href="/o-projekcie">o projekcie</a></div></footer>{self.chrome_fab}
 </body>
 </html>
 """

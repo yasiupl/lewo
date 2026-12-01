@@ -218,10 +218,18 @@ Repozytorium jest publiczne, więc w ustawieniach Actions włącz zatwierdzanie 
   (2019) – propozycja, aby prace nad prawem prowadzić w Gicie.
 * [ProjektyUstaw/Ustawy-o-PIT](https://github.com/ProjektyUstaw/Ustawy-o-PIT) – projekty zmian ustawy o PIT
   opublikowane jako repozytorium na GitHubie.
+* [jakglosuja.pl](https://jakglosuja.pl/) – głosowania Sejmu X kadencji: jak głosują poszczególni
+  posłowie i kluby.
+* [sejmpoludzku.pl](https://sejmpoludzku.pl/) – podsumowania ustaw i głosowań bez prawniczego żargonu,
+  z własnym głosowaniem i komentarzami czytelników.
+* [Atlas Polityczny](https://atlaspolityczny.pl/glosowania) – harmonogram posiedzeń Sejmu i archiwum
+  wyników głosowań.
+* [Legislo](https://legislo.pl/) – monitoring projektów ustaw, głosowań i interpelacji z powiadomieniami
+  o zmianach dotyczących wybranej branży.
 
-Lewo dodaje do tego sam tekst prawa jako repozytorium Gita: gałąź `prawo` z commitem dla każdej zmiany
-w dniu jej wejścia w życie, procesy w Sejmie jako pull requesty i zgodność rekonstrukcji mierzoną
-tekstami jednolitymi.
+Te serwisy pokazują przebieg prac i głosowania. Lewo dodaje do tego sam tekst prawa jako repozytorium
+Gita: gałąź `prawo` z commitem dla każdej zmiany w dniu jej wejścia w życie, procesy w Sejmie jako pull
+requesty i zgodność rekonstrukcji mierzoną tekstami jednolitymi.
 
 ## Licencja
 

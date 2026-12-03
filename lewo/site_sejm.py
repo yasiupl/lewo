@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import concurrent.futures as cf
+import sys
 
 from . import eli, legis, sejm
 from . import render as R
@@ -52,24 +53,26 @@ def _procs_for_vote(pr_data: dict) -> dict:
 
 
 def mp_pages(site, write, votes: dict, pv: dict, log=print) -> None:
-    per: dict[tuple, dict] = {}
+    """Strony posłów. Głos posła to krotka (posiedzenie, nr, głos, klub); data, temat, waga i wynik
+    głosowania leżą raz w `vmeta`. Przy 4 tys. głosowań i 460 posłach to ~2 mln pozycji, więc słownik
+    na każdą z nich kosztował kilkaset megabajtów pamięci ponad same dane z API."""
+    vmeta: dict[tuple, tuple] = {}
+    per: dict[tuple, list] = {}
     for (t, s, n), v in votes.items():
-        key = R.is_key_vote(v)
-        res = R.voting_result(v)
+        vmeta[(t, s, n)] = (str(v.get("date") or ""), v.get("topic") or v.get("description") or "",
+                            R.is_key_vote(v), R.voting_result(v))
         for x in v.get("votes") or []:
             if not x.get("MP"):
                 continue
-            m = per.setdefault((t, x["MP"]), {"MP": x["MP"], "firstName": x.get("firstName") or "", "lastName": x.get("lastName") or "",
-                                               "rows": []})
-            m["rows"].append({"date": str(v.get("date") or ""), "sitting": s, "num": n, "topic": v.get("topic") or v.get("description") or "",
-                              "vote": "LIST" if x.get("vote") == "VOTE_VALID" else (x.get("vote") or ""), "club": x.get("club") or "",
-                              "key": key, "res": res, "procs": pv.get((t, s, n), [])})
+            m = per.setdefault((t, x["MP"]), [x.get("firstName") or "", x.get("lastName") or "", []])
+            vote = "LIST" if x.get("vote") == "VOTE_VALID" else (x.get("vote") or "")
+            m[2].append((s, n, sys.intern(vote), sys.intern(x.get("club") or "")))
     by_term: dict[int, list] = {}
-    for (t, mp), m in per.items():
-        rows = sorted(m["rows"], key=lambda r: (r["date"], r["sitting"], r["num"]), reverse=True)
-        write(f"posel/{t}/{mp}.html", RS.page_mp(site, t, m, rows))
-        by_term.setdefault(t, []).append({"MP": mp, "firstName": m["firstName"], "lastName": m["lastName"],
-                                          "club": rows[0]["club"], "n": len(rows), "k": sum(r["key"] for r in rows)})
+    for (t, mp), (first, last, rows) in per.items():
+        rows.sort(key=lambda r: (vmeta[(t, r[0], r[1])][0], r[0], r[1]), reverse=True)
+        write(f"posel/{t}/{mp}.html", RS.page_mp(site, t, {"MP": mp, "firstName": first, "lastName": last}, rows, vmeta, pv))
+        by_term.setdefault(t, []).append({"MP": mp, "firstName": first, "lastName": last, "club": rows[0][3],
+                                          "n": len(rows), "k": sum(vmeta[(t, r[0], r[1])][2] for r in rows)})
     write("poslowie.html", RS.page_mps(site, by_term))
     log(f"  posłowie: {len(per)} stron")
 
@@ -85,6 +88,16 @@ def write_pages(site, write, pr_data: dict, ctx: dict, today: str, log=print) ->
         mp_pages(site, write, ctx["votes"], pv, log=log)
     except Exception as e:  # noqa: BLE001
         log(f"  ! strony posłów: {e}")
+    # ---- wyniki imienne zrobiły swoje: zostaw sam rozkład klubowy, zwolnij listy głosów (setki MB)
+    nvotes = 0
+    for v in ctx["votes"].values():
+        if v.get("votes") is None:
+            continue
+        nvotes += len(v["votes"])
+        v["clubs"] = sejm.club_table(v)
+        v["votes"] = None
+    log(f"  zwolnione wyniki imienne: {nvotes} głosów z {len(ctx['votes'])} głosowań")
+
     # ---- komisje
     used: dict[tuple, list] = {}
     for key, p in pr_data.items():

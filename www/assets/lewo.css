@@ -407,7 +407,8 @@ details.howto ul.plain li{margin:6px 0}
 .drawer .drawer-empty{border:1px dashed var(--line);border-radius:10px;padding:14px 16px;color:var(--mute)}
 .drawer .drawer-empty b{color:var(--ink)}
 .drawer .drawer-empty p{margin:6px 0 0}
-.drawer .dh{display:flex;align-items:baseline;gap:10px;justify-content:space-between;margin:0 0 8px}
+.drawer .dh{display:flex;align-items:baseline;gap:10px;justify-content:space-between;margin:0;flex:none;position:relative}
+.drawer .dbody{overflow:auto;overscroll-behavior:contain;min-height:0}
 .drawer .dh h3{margin:0;font-size:17px}
 .drawer .dclose{flex:none;min-height:32px;padding:2px 10px;font-size:13px;border:1px solid var(--line);border-radius:6px;
   background:var(--bg);color:var(--ink);cursor:pointer}
@@ -415,25 +416,38 @@ details.howto ul.plain li{margin:6px 0}
 .drawer .ucopy{margin:10px 0 2px}
 .drawer .ucopy button,.drawer .ucopy a{font-size:13px;min-height:34px;padding:4px 10px}
 .drawer .vlist{font-size:13px}
-/* domyślnie (telefon, tablet, wąskie okno) szuflada jest dolnym arkuszem – wysuwa się po kliknięciu */
-.drawer{position:fixed;left:0;right:0;bottom:0;z-index:30;max-height:56vh;overflow:auto;background:var(--card);
-  border-top:1px solid var(--line);box-shadow:0 -14px 34px -20px rgb(0 0 0/.55);padding:12px max(4vw,16px) 18px;
-  transform:translateY(102%)}
+/* domyślnie (telefon, tablet, wąskie okno) szuflada jest dolnym arkuszem – wysuwa się po kliknięciu.
+   Nagłówek stoi, przewija się tylko treść: przyklejony nagłówek przepuszczał nad sobą tekst. */
+.drawer{position:fixed;left:0;right:0;bottom:0;z-index:30;max-height:62vh;max-height:62dvh;display:flex;flex-direction:column;
+  overflow:hidden;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -14px 34px -20px rgb(0 0 0/.55);
+  padding:0 max(4vw,16px) env(safe-area-inset-bottom);transform:translateY(102%);
+  /* własna warstwa rysowania: przy przewijaniu strony pod arkuszem przeciekała treść nad jego nagłówek */
+  contain:paint;backface-visibility:hidden;will-change:transform}
 .drawer.on{transform:none}
 .drawer .drawer-empty{display:none}
-.drawer::before{content:"";display:block;width:44px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 8px}
-.drawer .dh{position:sticky;top:0;background:var(--card);padding:4px 0 6px;margin:0 0 4px;border-bottom:1px solid var(--line)}
+.drawer .dh{padding:12px 0 8px;border-bottom:1px solid var(--line);background:var(--card)}
+.drawer .dh::before{content:"";position:absolute;left:50%;top:5px;transform:translateX(-50%);width:44px;height:4px;
+  border-radius:2px;background:var(--line)}
+.drawer .dbody{padding:10px 0 18px}
 :root[data-sheet] .fb-fab,:root[data-sheet] .inst{display:none}
-:root[data-sheet] .law .u{scroll-margin-bottom:60vh}
+:root[data-sheet] .law .u{scroll-margin-bottom:66vh;scroll-margin-bottom:66dvh}
 /* szerokie okno: trzecia kolumna przyklejona do góry, zawsze widoczna */
 @media(min-width:1200px){
 .actlay{grid-template-columns:200px minmax(0,1fr) minmax(300px,24%);gap:clamp(24px,2.2vw,40px)}
 .drawer{position:sticky;top:76px;bottom:auto;left:auto;right:auto;z-index:1;transform:none;max-height:calc(100vh - 100px);
-  border:1px solid var(--line);border-top:1px solid var(--line);border-radius:10px;padding:14px 16px;box-shadow:none}
-.drawer::before{display:none}
+  border:1px solid var(--line);border-radius:10px;padding:14px 16px;box-shadow:none;max-height:calc(100vh - 100px);
+  contain:none;will-change:auto}
 .drawer .drawer-empty{display:block}
-.drawer .dh{position:static;border-bottom:0;padding:0;margin:0 0 8px}
+.drawer .dh{border-bottom:0;padding:0 0 8px}
+.drawer .dh::before{display:none}
+.drawer .dbody{padding:0}
 }
+/* brzmienia przepisu z treścią */
+.drawer .vlist.bl li{padding:8px 10px;border-bottom:1px solid var(--line)}
+.drawer .vlist.bl li:last-child{border-bottom:0}
+.drawer .bl-t{margin:6px 0 0;padding-left:10px;border-left:2px solid var(--line);
+  font:15px/1.5 "IBM Plex Serif",Georgia,serif;color:var(--ink)}
+.drawer .vlist.bl .rep{color:var(--mute)}
 @media(prefers-reduced-motion:no-preference){.drawer{transition:transform .18s ease}}
 /* os brzmien przepisu: jedna kropka na zmiane, wypelniona to brzmienie obecne */
 .utl{margin:10px 0 4px}

@@ -166,6 +166,22 @@
       return `<p class="note">Powołują się na ten przepis: ${list}${seen.size > 10 ? ` i ${seen.size - 10} dalszych` : ''}.</p>`;
     };
 
+    // brzmienia tego przepisu: wartość po każdej zmianie, z jednego przebiegu po deltach
+    const unitTexts = (data, k) => {
+      const out = new Map();
+      let cur = new Map(data.base).get(k) ?? null;
+      out.set(0, cur);
+      for (let i = 1; i < data.versions.length; i++) {
+        const dl = data.versions[i].delta;
+        if (!dl) continue;
+        let hit = false;
+        if (dl.del && dl.del.includes(k)) { cur = null; hit = true; }
+        if (dl.set && Object.prototype.hasOwnProperty.call(dl.set, k)) { cur = dl.set[k]; hit = true; }
+        if (hit) out.set(i, cur);
+      }
+      return out;
+    };
+
     const close = () => {
       panel.classList.remove('on');
       delete document.documentElement.dataset.sheet;
@@ -202,24 +218,43 @@
         head = `<p class="blame"><b>Brzmienie wyjściowe z ${fmt(V[0].d)}</b><br>
           <span class="note">Ten przepis nie zmienił się od początku historii tej ustawy w Lewo.</span></p>`;
       }
-      const items = changes.map(i => {
-        const v = V[i], src = source(v);
-        return `<li><a href="/zmiana/${v.s}${anchor}"><span class="d">${fmt(v.d)}</span>${esc(v.t)}</a>${src ? `<div class="note">${src}</div>` : ''}</li>`;
-      }).join('');
-      const older = n > 1 ? `<details class="blame-all"><summary>Wszystkie brzmienia tego przepisu (${n})</summary><ol class="vlist">${items}</ol>
+      const older = n ? `<details class="blame-all"><summary>Wszystkie brzmienia tego przepisu (${n + 1})</summary>
+        <ol class="vlist bl" data-brzmienia><li class="note">Wczytuję brzmienia…</li></ol>
         <p class="note">Przy poprawce komisji API Sejmu nie podaje jej autora, a imiennych głosowań z komisji się nie publikuje.
         Widać więc wnioskodawcę projektu, nie osobę, która napisała ten przepis.</p></details>` : '';
       const soon = planned.length ? `<p class="blame plan"><b>Zmieni się od ${fmt(V[planned[0]].d)}</b><br>`
         + planned.map(i => `<a href="/zmiana/${V[i].s}${anchor}">${esc(V[i].t)}</a>`).join('<br>') + '</p>' : '';
       panel.innerHTML = `<div class="dh"><h3>${esc(keyLabel(k))}</h3>
         <button type="button" class="dclose" data-close>Zamknij</button></div>
-        ${head}${soon}${timeline(all, curI, anchor)}
+        <div class="dbody">${head}${soon}${timeline(all, curI, anchor)}
         ${n ? `<p class="note">${n} ${n === 1 ? 'zmiana' : n < 5 ? 'zmiany' : 'zmian'} od ${fmt(V[0].d)}.</p>` : ''}
         ${cited(L.anchor(k))}
-        <p class="ucopy"><button type="button" data-copy="link">Kopiuj link</button><button type="button" data-copy="cite">Kopiuj cytat</button>
-        <a href="/akt/${law.dataset.slug}/stan#${L.anchor(k)}">Brzmienie na inny dzień →</a></p>${older}`;
+        <p class="ucopy"><button type="button" data-copy="link">Kopiuj link</button>
+        <button type="button" data-copy="cite">Kopiuj cytat</button></p>${older}</div>`;
       panel.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => L.copy(b.dataset.copy, [k], b)));
       panel.querySelector('[data-close]').addEventListener('click', close);
+      // brzmienia doczytujemy dopiero po rozwinięciu: pełna historia ustawy to osobny plik
+      const det = panel.querySelector('details.blame-all');
+      if (det) det.addEventListener('toggle', () => {
+        const box = det.querySelector('[data-brzmienia]');
+        if (!det.open || !box || box.dataset.done) return;
+        box.dataset.done = '1';
+        loadAct(`/data/akty/${law.dataset.slug}.json`).then(data => {
+          const texts = unitTexts(data, k);
+          const idx = [...texts.keys()].filter(i => i === 0 || all.includes(i)).reverse();
+          box.innerHTML = idx.map(i => {
+            const v = V[i], r = texts.get(i), src = source(v);
+            const body = r ? sup(flatText(r)) : '<span class="rep">(uchylony)</span>';
+            const label = i === curI ? ' – obecne brzmienie' : i > curV ? ' – jeszcze nie obowiązuje'
+              : i && v.k !== 'nowelizacja' ? ' – punkt kontrolny' : '';
+            return `<li><a href="/zmiana/${v.s}${i ? anchor : ''}"><span class="d">${fmt(v.d)}${label}</span>${esc(v.t)}</a>
+              ${src ? `<div class="note">${src}</div>` : ''}<p class="bl-t">${body}</p></li>`;
+          }).join('');
+        }).catch(e => {
+          box.dataset.done = '';
+          box.innerHTML = `<li class="note">Nie udało się wczytać brzmień (${esc(e.message)}). Zwiń i rozwiń, aby spróbować ponownie.</li>`;
+        });
+      });
       panel.classList.add('on');
       panel.scrollTop = 0;
       if (sheet()) {

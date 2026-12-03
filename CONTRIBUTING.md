@@ -26,6 +26,9 @@ python -m lewo all --acts DU/1991/350 --start 2020-01-01   # mały zakres: jedna
 python dev-serve.py build/www 8777                          # podgląd strony
 ```
 
+Inne polecenia: `python -m lewo mcp --dane build/www` (serwer MCP na lokalnych danych),
+`python -m lewo zrzut --repo build/prawo` (zrzut historii do pobrania).
+
 `dev-serve.py` otwiera adresy bez `.html` (`/akt/DU-1991-350`), tak jak robi to Vercel;
 `python -m http.server` tych adresów nie znajduje. Serwer nasłuchuje na `0.0.0.0`, więc stronę
 można otworzyć też z innego urządzenia w tej samej sieci.

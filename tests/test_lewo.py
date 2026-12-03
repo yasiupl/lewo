@@ -594,3 +594,122 @@ def test_atom_feed_ids_stable_and_future_hidden():
     assert ents[0].find("a:title", ns).text == "A & B"
     assert feeds.short_title("Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych") == "ustawa o podatku dochodowym od osób fizycznych"
     assert feeds.short_title("Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny") == "Kodeks cywilny"
+
+
+# ---------------------------------------------------------------- serwer MCP (dane dla narzędzi AI)
+def _mcp_data(tmp_path):
+    """Mała strona z danymi: dwie wersje ustawy i jeden projekt."""
+    import json
+    from lewo import mcp
+    (tmp_path / "data" / "akty").mkdir(parents=True)
+    (tmp_path / "data" / "pr").mkdir(parents=True)
+    index = {"generated": "2026-12-03T10:00:00+00:00", "today": "2026-12-03", "start": "1991-11-25",
+             "acts": [{"eli": "DU/1991/350", "slug": "DU-1991-350", "title": "Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych",
+                       "versions": 3, "first": "1992-01-01", "last": "2026-01-01", "future": 1,
+                       "checkpoints": [{"date": "2026-01-01", "eli": "DU/2026/1", "score": 0.991, "mismatch": 2, "units": 230}]}],
+             "commits": [], "prs": []}
+    (tmp_path / "data" / "index.json").write_text(json.dumps(index), encoding="utf-8")
+    act = {"eli": "DU/1991/350", "title": index["acts"][0]["title"],
+           "base": [["art-1", {"t": "art", "n": "1", "x": "Ustawa reguluje opodatkowanie."}],
+                    ["art-2", {"t": "art", "n": "2", "x": "Stawka wynosi 17 %."}]],
+           "versions": [
+               {"sha": "a" * 40, "date": "1992-01-01", "subject": "Baza", "kind": "tekst-jednolity", "eli": None, "pr": None, "delta": None},
+               {"sha": "b" * 40, "date": "2026-01-01", "subject": "Dz.U. 2026 poz. 1: o zmianie ustawy", "kind": "nowelizacja",
+                "eli": "DU/2026/1", "pr": "10-100",
+                "delta": {"del": [], "ins": [[None, ["art-0"]]], "set": {"art-2": {"t": "art", "n": "2", "x": "Stawka wynosi 12 %."}}}},
+               {"sha": "c" * 40, "date": "2027-01-01", "subject": "Dz.U. 2026 poz. 9: przyszła zmiana", "kind": "nowelizacja",
+                "eli": "DU/2026/9", "pr": None,
+                "delta": {"del": ["art-1"], "ins": [], "set": {}}}],
+           "history": {}}
+    (tmp_path / "data" / "akty" / "DU-1991-350.json").write_text(json.dumps(act), encoding="utf-8")
+    pr = {"term": 10, "number": "100", "title": "o zmianie ustawy", "titleFinal": None, "state": "merged",
+          "initiator": "Rada Ministrów", "eli": "DU/2026/1",
+          "stages": [{"date": "2025-10-01", "kind": "Start", "name": "Projekt wpłynął do Sejmu", "decision": ""}],
+          "votings": [{"date": "2025-11-10", "title": "całość projektu", "yes": 240, "no": 190, "abstain": 2}]}
+    (tmp_path / "data" / "pr" / "10-100.json").write_text(json.dumps(pr), encoding="utf-8")
+    return mcp.Data(str(tmp_path))
+
+
+def test_mcp_state_at_applies_deltas_in_order(tmp_path):
+    from lewo import mcp
+    d = _mcp_data(tmp_path)
+    _, data = d.history("PIT")
+    keys, units = mcp.state_at(data, 1)
+    assert keys == ["art-0", "art-1", "art-2"]          # ins z after=None na początek
+    assert units["art-2"]["x"] == "Stawka wynosi 12 %."  # set nadpisuje brzmienie
+    keys2, _ = mcp.state_at(data, 2)
+    assert "art-1" not in keys2                          # del usuwa jednostkę
+    assert mcp.version_at(data, "2026-06-01") == 1        # brzmienie obowiązujące, nie zaplanowane
+
+
+def test_mcp_tools_resolve_act_and_link_to_source(tmp_path):
+    from lewo import mcp
+    d = _mcp_data(tmp_path)
+    for name in ("PIT", "DU/1991/350", "DU-1991-350", "podatku dochodowym od osób fizycznych"):
+        assert d.act(name)["slug"] == "DU-1991-350"
+    out = mcp.call(d, "tekst", {"ustawa": "PIT", "przepis": "art-2"})
+    txt = out["content"][0]["text"]
+    assert "Stawka wynosi 12 %." in txt and "/akt/DU-1991-350#art-2" in txt and not out.get("isError")
+    # domyślnie brzmienie obowiązujące dziś, a nie najnowsza wersja zaplanowana na 2027 r.
+    assert "art. 1: Ustawa reguluje opodatkowanie." in mcp.call(d, "tekst", {"ustawa": "PIT", "przepis": "art-1"})["content"][0]["text"]
+    zm = mcp.call(d, "zmiany", {"ustawa": "PIT"})["content"][0]["text"]
+    assert "DU/2026/1" in zm and "10-100" in zm and "/zmiana/bbbbbbbbbbbb" in zm
+    roz = mcp.call(d, "roznice", {"ustawa": "PIT", "od": "1992-01-01"})["content"][0]["text"]
+    assert "było: Stawka wynosi 17 %." in roz and "jest: Stawka wynosi 12 %." in roz
+    pr = mcp.call(d, "projekt", {"druk": "100"})["content"][0]["text"]
+    assert "Rada Ministrów" in pr and "ogłoszona w Dzienniku Ustaw" in pr and "za 240" in pr
+    # szukanie: dokładna fraza, a gdy jej nie ma – rdzenie wyrazów (polska odmiana)
+    assert "art. 2" in mcp.call(d, "szukaj", {"ustawa": "PIT", "fraza": "stawka wynosi"})["content"][0]["text"]
+    assert "art. 1" in mcp.call(d, "szukaj", {"ustawa": "PIT", "fraza": "opodatkowanie ustawy"})["content"][0]["text"]
+    assert mcp.call(d, "tekst", {"ustawa": "nieistniejąca"}).get("isError")
+    assert mcp.norm_key("art-21-ust-1-pkt-148") == "art-21/ust-1/pkt-148"
+    assert mcp.norm_key("#art-27/ust-1") == "art-27/ust-1"
+
+
+def test_mcp_protocol_initialize_and_tools_list(tmp_path):
+    from lewo import mcp
+    d = _mcp_data(tmp_path)
+    init = mcp.handle(d, {"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {}})
+    assert init["result"]["protocolVersion"] == mcp.PROTOCOL and init["result"]["serverInfo"]["name"] == "lewo"
+    assert mcp.handle(d, {"jsonrpc": "2.0", "method": "notifications/initialized"}) is None
+    tools = mcp.handle(d, {"jsonrpc": "2.0", "id": 2, "method": "tools/list"})["result"]["tools"]
+    assert {t["name"] for t in tools} == {"ustawy", "tekst", "zmiany", "roznice", "projekt", "szukaj"}
+    assert all("fn" not in t and t["inputSchema"]["type"] == "object" for t in tools)
+    assert mcp.handle(d, {"jsonrpc": "2.0", "id": 3, "method": "nic"})["error"]["code"] == -32601
+
+
+def test_zrzut_bundle_has_prawo_projekty_tagi_i_notatki(tmp_path):
+    """Zrzut odtwarza repozytorium: gałąź prawo, projekt druk/*, tag i notatkę."""
+    import subprocess
+    from lewo import dump
+    src = tmp_path / "src"
+    src.mkdir()
+    run = lambda *a, **kw: subprocess.run(["git", "-C", str(kw.pop("cwd", src)), *a], check=True, capture_output=True, text=True)
+    run("init", "-q", "-b", "prawo")
+    run("config", "user.email", "t@t.invalid")
+    run("config", "user.name", "T")
+    (src / "DU" / "1991").mkdir(parents=True)
+    (src / "DU" / "1991" / "350.tex").write_text("\\art{1}\n", encoding="utf-8")
+    run("add", "-A")
+    run("commit", "-q", "-m", "Baza")
+    run("tag", "tj/DU/1991/350")
+    run("notes", "--ref=lewo", "add", "-m", '{"parser": "0.2.0", "acts": {"DU/1991/350": {"score": 0.99}}}')
+    run("checkout", "-q", "-b", "druk/10/3293")
+    (src / "DU" / "1991" / "350.tex").write_text("\\art{1}\n\\art{2}\n", encoding="utf-8")
+    run("commit", "-qam", "Projekt")
+    run("checkout", "-q", "prawo")
+
+    meta = dump.dump(src, tmp_path / "out", base="https://lewo.test", log=lambda *a: None)
+    assert meta["prawo"]["ustawy"][0]["eli"] == "DU/1991/350"
+    assert meta["prawo"]["ustawy"][0]["zgodnosc"] == 0.99
+    assert meta["projekty"]["galezie"] == 1 and meta["tagi"]["tj"] == 1
+    assert [f["nazwa"].endswith(".bundle") for f in meta["pliki"]][0]
+    assert not (tmp_path / "out" / ".repo").exists()           # repozytorium pomocnicze usunięte
+    sums = (tmp_path / "out" / "SHA256SUMS").read_text(encoding="utf-8")
+    assert len(sums.strip().splitlines()) == len(list((tmp_path / "out").iterdir())) - 1
+
+    klon = tmp_path / "klon"
+    subprocess.run(["git", "clone", "-q", "--branch", "prawo", str(tmp_path / "out" / meta["pliki"][0]["nazwa"]), str(klon)], check=True)
+    refs = subprocess.run(["git", "-C", str(klon), "ls-remote", "origin"], check=True, capture_output=True, text=True).stdout
+    assert "refs/heads/druk/10/3293" in refs and "refs/tags/tj/DU/1991/350" in refs and "refs/notes/lewo" in refs
+    assert (klon / "DU" / "1991" / "350.tex").read_text(encoding="utf-8") == "\\art{1}\n"

@@ -78,26 +78,70 @@
     if (to) location.replace(to);
   }
 
-  // tekst ustawy: historia przepisu po kliknięciu (dane wersji osadzone w stronie)
+  // tekst ustawy: „blame” przepisu po kliknięciu – kiedy dostał obecne brzmienie i z czego ono pochodzi
   const law = document.getElementById('law'), lv = document.getElementById('lv'), panel = document.getElementById('unitpanel');
+  const lp = document.getElementById('lp');
   if (law && lv && panel) {
     const V = JSON.parse(lv.textContent);
+    const P = lp ? JSON.parse(lp.textContent) : {};
+    const INIT = {'Rada Ministrów': 'projekt rządowy (Rada Ministrów)', 'posłowie': 'projekt poselski',
+      'komisja sejmowa': 'projekt komisji sejmowej', 'Senat': 'projekt Senatu', 'Prezydent': 'projekt Prezydenta',
+      'obywatele': 'projekt obywatelski'};
+    const PRST = {merged: 'ogłoszona w Dzienniku Ustaw', changes_requested: 'zawetowana przez Prezydenta',
+      superseded: 'zastąpiona innym projektem', approved: 'uchwalona, czeka na podpis', open: 'w Sejmie'};
+    const dzu = e => { const [t, y, n] = e.split('/'); return `${t === 'DU' ? 'Dz.U.' : 'M.P.'} ${y} poz. ${n}`; };
+    const isap = e => { const [t, y, n] = e.split('/'); return `https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=W${t}${y}${String(+n).padStart(7, '0')}`; };
+    // skąd pochodzi brzmienie: akt zmieniający, druk sejmowy i wnioskodawca projektu
+    const source = v => {
+      const out = [];
+      if (v.e) out.push(`<a href="${isap(v.e)}" rel="noopener">${esc(dzu(v.e))}</a>`);
+      const pr = v.p && P[v.p];
+      if (pr) {
+        const who = INIT[pr.i] ? ` – ${esc(INIT[pr.i])}` : '';
+        const st = pr.st && pr.st !== 'merged' ? `, ${esc(PRST[pr.st] || pr.st)}` : '';
+        out.push(`<a href="/pr/${esc(v.p)}" title="${esc(pr.t || '')}">druk ${esc(pr.n)}</a>${who}${st}`);
+      }
+      return out.join(' · ');
+    };
     const show = u => {
       const L = window.LewoLink;
       const k = u.dataset.k, h = (u.dataset.h || '').split(',').filter(Boolean).map(Number);
       law.querySelectorAll('.u.sel').forEach(x => x.classList.remove('sel'));
       law.querySelectorAll(`.u[data-k="${CSS.escape(k)}"]`).forEach(x => x.classList.add('sel'));
-      const items = h.slice().reverse().map(i => {
-        const [sha, date, subject] = V[i];
-        const what = i === 0 ? 'brzmienie wyjściowe' : esc(subject);
-        return `<li><a href="/zmiana/${sha.slice(0, 12)}${i ? `#${law.dataset.slug}-${L.anchor(k)}` : ''}"><span class="d">${fmt(date)}</span>${what}</a></li>`;
+      const changes = h.filter(i => i > 0).slice().reverse();
+      const n = changes.length;
+      const anchor = `#${law.dataset.slug}-${L.anchor(k)}`;
+      // brzmienie nadaje nowelizacja; tekst jednolity to punkt kontrolny, nie zmiana prawa
+      const lastI = changes[0], realI = changes.find(i => V[i].k === 'nowelizacja');
+      const line = (v, label) => `<b>${label} ${fmt(v.d)}</b><br>
+        <a href="/zmiana/${v.s}${anchor}">${esc(v.t)}</a>${source(v) ? `<br><span class="note">${source(v)}</span>` : ''}`;
+      let head;
+      if (realI !== undefined) {
+        const check = lastI !== realI
+          ? `<br><span class="note">Sprawdzone z tekstem urzędowym: ${esc(V[lastI].t)} (${fmt(V[lastI].d)}).</span>`
+          : '';
+        head = `<p class="blame">${line(V[realI], 'Obecne brzmienie od')}${check}</p>`;
+      } else if (n) {
+        head = `<p class="blame">${line(V[lastI], 'Brzmienie z tekstu jednolitego z')}<br>
+          <span class="note">Żadna nowelizacja w historii Lewo nie zmieniła tego przepisu – brzmienie pochodzi
+          z urzędowego tekstu jednolitego.</span></p>`;
+      } else {
+        head = `<p class="blame"><b>Brzmienie wyjściowe z ${fmt(V[0].d)}</b><br>
+          <span class="note">Ten przepis nie zmienił się od początku historii tej ustawy w Lewo.</span></p>`;
+      }
+      const items = changes.map(i => {
+        const v = V[i], src = source(v);
+        return `<li><a href="/zmiana/${v.s}${anchor}"><span class="d">${fmt(v.d)}</span>${esc(v.t)}</a>${src ? `<div class="note">${src}</div>` : ''}</li>`;
       }).join('');
-      const n = h.filter(i => i > 0).length;
-      panel.innerHTML = `<div class="panel unitp"><h3>Historia: ${esc(keyLabel(k))}</h3>
-        <p class="note">${n ? `${n} ${n === 1 ? 'zmiana' : n < 5 ? 'zmiany' : 'zmian'} od ${fmt(V[0][1])}.` : `Bez zmian od ${fmt(V[0][1])}.`}
+      const older = n > 1 ? `<details class="blame-all"><summary>Wszystkie brzmienia tego przepisu (${n})</summary><ol class="vlist">${items}</ol>
+        <p class="note">Przy poprawce komisji API Sejmu nie podaje jej autora, a imiennych głosowań z komisji się nie publikuje.
+        Widać więc wnioskodawcę projektu, nie osobę, która napisała ten przepis.</p></details>` : '';
+      panel.innerHTML = `<div class="panel unitp"><h3>${esc(keyLabel(k))}</h3>
+        ${head}
+        <p class="note">${n ? `${n} ${n === 1 ? 'zmiana' : n < 5 ? 'zmiany' : 'zmian'} od ${fmt(V[0].d)}.` : ''}
         <button type="button" data-close>Zamknij</button></p>
         <p class="ucopy"><button type="button" data-copy="link">Kopiuj link</button><button type="button" data-copy="cite">Kopiuj cytat</button>
-        <a href="/akt/${law.dataset.slug}/stan#${L.anchor(k)}">Brzmienie na inny dzień →</a></p>${items ? `<ol class="vlist">${items}</ol>` : ''}</div>`;
+        <a href="/akt/${law.dataset.slug}/stan#${L.anchor(k)}">Brzmienie na inny dzień →</a></p>${older}</div>`;
       panel.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => L.copy(b.dataset.copy, [k], b)));
       panel.querySelector('[data-close]').addEventListener('click', () => { panel.innerHTML = ''; law.querySelectorAll('.u.sel').forEach(x => x.classList.remove('sel')); });
       panel.scrollIntoView({block: 'nearest'});

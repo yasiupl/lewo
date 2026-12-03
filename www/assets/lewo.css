@@ -394,3 +394,11 @@ details.howto>summary{font-weight:600;padding:4px 0}
 details.howto ul.plain{margin:6px 0 4px;font-size:15px;color:var(--ink)}
 details.howto ul.plain li{margin:6px 0}
 .toolbar #actq{flex:1 1 280px}
+/* blame przepisu: skąd pochodzi obecne brzmienie */
+.unitp p.blame{margin:4px 0 10px;font-size:15px;line-height:1.5}
+.unitp p.blame b{font-size:16px}
+.unitp p.blame a{text-decoration:none}
+.unitp details.blame-all{margin:8px 0 0}
+.unitp details.blame-all>summary{font-size:14px;color:var(--mute)}
+.unitp details.blame-all .vlist li{padding:4px 0}
+.unitp details.blame-all .vlist .note{padding:0 10px 2px}

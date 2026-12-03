@@ -119,7 +119,9 @@ Przykład: tekst ustawy o PIT (`DU-1991-350`) w brzmieniu z wybranego dnia.
 import json, urllib.request
 
 def tekst_na_dzien(eli: str, dzien: str, adres="https://lewo.yasiu.pl") -> dict:
-    d = json.load(urllib.request.urlopen(f"{adres}/data/akty/{eli}.json"))
+    # własny User-Agent: domyślny „Python-urllib” odbija się od ochrony przed botami
+    req = urllib.request.Request(f"{adres}/data/akty/{eli}.json", headers={"User-Agent": "moj-projekt/1.0"})
+    d = json.load(urllib.request.urlopen(req))
     klucze, przepisy = [k for k, _ in d["base"]], dict(d["base"])
     for v in d["versions"][1:]:
         if v["date"] > dzien:
@@ -143,6 +145,32 @@ print(pit["art-27/ust-1"]["x"])
 Lista zmian ustawy: `versions` w tym samym pliku (data wejścia w życie, akt zmieniający, `sha` strony zmiany).
 Porównanie dwóch wersji: delty między nimi albo strona `/zmiana/<sha>`. Stan projektu: `/data/pr/<kadencja>-<druk>.json`
 (`state`, `stages`, `votings`).
+
+### Serwer MCP (dla modeli i edytorów)
+
+```
+python -m lewo mcp                 # transport stdio, dane z https://lewo.yasiu.pl
+claude mcp add lewo -- python -m lewo mcp
+```
+
+Narzędzia: `ustawy`, `tekst` (brzmienie na dzień, całość albo jeden przepis), `zmiany`,
+`roznice` (co zmieniło się między dwoma dniami), `projekt` (etapy i głosowania w Sejmie),
+`szukaj`. Tylko do odczytu, bez klucza; każda odpowiedź ma link do strony.
+Opis i przykład wywołania: [docs/mcp.md](docs/mcp.md).
+
+### Zrzut całej historii do pobrania
+
+Gałąź `prawo` jest przebudowywana od zera przy każdej poprawce parsera, więc SHA części commitów
+może się zmienić. Dlatego każdy pełny build publikuje **zrzut z datą** jako wydanie `zrzut/<data>`:
+
+* `lewo-prawo-<data>.bundle` – `git clone <plik>` odtwarza całą historię razem z projektami
+  `druk/*`, tagami i notatkami, bez dostępu do GitHuba,
+* `lewo-prawo-<data>.tar.gz` – same pliki `.tex` w stanie bieżącym,
+* `lewo-prawo-<data>.json` – wersja parsera, commit gałęzi `prawo`, ustawy ze zgodnością z t.j., sumy kontrolne.
+
+Najnowszy zrzut: <https://github.com/yasiupl/lewo/releases/latest>; wszystkie:
+<https://github.com/yasiupl/lewo/releases>. Stare zostają dostępne, więc jest co zacytować
+w pracy i czym przypiąć zależność. Lokalnie: `python -m lewo zrzut --repo build/prawo`.
 
 ## Uruchomienie
 

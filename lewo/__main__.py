@@ -12,11 +12,13 @@ from .site import build_site
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="lewo", description="Lewo – git dla prawa")
-    ap.add_argument("cmd", choices=["build", "site", "all", "reguly", "odwolania", "sejm-dane"])
+    ap.add_argument("cmd", choices=["build", "site", "all", "reguly", "odwolania", "sejm-dane", "zrzut", "mcp"])
     ap.add_argument("--config", default="config/akty.yaml")
     ap.add_argument("--repo", default="build/prawo")
     ap.add_argument("--www", default="build/www")
     ap.add_argument("--report", default="build/report.json")
+    ap.add_argument("--dane", default="https://lewo.yasiu.pl", help="serwer MCP: adres strony albo katalog builda")
+    ap.add_argument("--zrzut", default="build/zrzut", help="katalog na zrzut historii prawa (git bundle, archiwum, metadane)")
     ap.add_argument("--reuse-www", help="poprzednia gałąź www: weź projekty i strony Sejmu, nie odpytuj API")
     ap.add_argument("--acts", nargs="*", help="nadpisuje listę aktów z konfiguracji")
     ap.add_argument("--start", help="nadpisuje datę startu z konfiguracji (RRRR-MM-DD)")
@@ -31,6 +33,13 @@ def main(argv=None):
     if a.cmd == "reguly":
         from .rules import markdown, usage
         print(markdown(usage(pathlib.Path(a.repo))))
+        return 0
+    if a.cmd == "mcp":
+        from .mcp import serve
+        return serve(a.dane)
+    if a.cmd == "zrzut":
+        from .dump import dump
+        dump(pathlib.Path(a.repo), pathlib.Path(a.zrzut), str(cfg.get("adres") or "https://lewo.yasiu.pl"))
         return 0
     if a.cmd == "sejm-dane":
         from .site_sejm import snapshot_closed_terms

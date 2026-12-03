@@ -1,0 +1,60 @@
+name: Zrzut historii prawa
+
+# Zrzut gałęzi `prawo` jako wydanie z datą: punkt odniesienia, który nie przebuduje się
+# przy następnej poprawce parsera (zgłoszenie #21). Powstaje z samych refów, więc nie
+# potrzebuje cache API ani serwera „blade” – idzie na runnerze GitHuba.
+
+on:
+  workflow_run:
+    workflows: ["Buduj historię prawa"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  zrzut:
+    # po buildzie z harmonogramu (raz na dobę) albo ręcznie – nie z każdego pusha
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'schedule') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: zrzut
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gałąź prawo, projekty druk/*, tagi i notatki
+        run: |
+          git fetch --no-tags origin \
+            'refs/heads/prawo:refs/heads/prawo' \
+            'refs/heads/druk/*:refs/heads/druk/*' \
+            refs/notes/lewo:refs/notes/lewo
+          git fetch --tags origin
+      - uses: astral-sh/setup-uv@v5
+      - name: Python 3.12 i zależności
+        run: |
+          uv venv --python 3.12 .venv
+          uv pip install --python .venv -r requirements.txt
+      - name: Zrzut (bundle, archiwum tekstów, metadane, sumy kontrolne)
+        run: .venv/bin/python -m lewo zrzut --repo . --zrzut build/zrzut
+      - name: Wydanie z datą
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          data=$(TZ=Europe/Warsaw date +%F)
+          tag="zrzut/$data"
+          pliki=$(ls build/zrzut/lewo-prawo-*.bundle build/zrzut/lewo-prawo-*.tar.gz build/zrzut/lewo-prawo-*.json build/zrzut/SHA256SUMS)
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" $pliki --clobber
+            gh release edit "$tag" --notes-file build/zrzut/opis.md
+          else
+            gh release create "$tag" $pliki \
+              --title "Historia prawa – zrzut z $data" \
+              --notes-file build/zrzut/opis.md
+          fi
+          {
+            echo "## Zrzut $data"
+            echo
+            sed -n '1,12p' build/zrzut/opis.md
+          } >> "$GITHUB_STEP_SUMMARY"

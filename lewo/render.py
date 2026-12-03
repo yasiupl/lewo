@@ -493,16 +493,23 @@ def page_act_text(site: Site, act: dict, flat: list, hist: dict, versions: list,
                   f'Zmienione jednostki są podświetlone. <a href="/akt/{s}">Tekst obowiązujący →</a></div>')
     lead = (f'Tekst obowiązujący od {fmt_long(v["date"])} – ostatnia zmiana: <a href="/zmiana/{v["sha"][:12]}">{esc(v["subject"])}</a>.'
             if not is_planned else f'Wersja: <a href="/zmiana/{v["sha"][:12]}">{esc(v["subject"])}</a>.')
+    # szuflada z metadanymi przepisu: na szerokim ekranie trzecia kolumna przyklejona do góry,
+    # na telefonie dolny arkusz. Treść wypełnia lewo.js po kliknięciu w przepis.
+    drawer = ('<aside class="drawer" id="unitpanel" aria-live="polite" aria-label="Wybrany przepis">'
+              '<div class="drawer-empty"><b>Kliknij przepis</b><p class="note">Zobaczysz, od kiedy obowiązuje jego '
+              'obecne brzmienie, która ustawa je wprowadziła, z jakiego druku sejmowego pochodzi i jak Sejm nad nią '
+              'głosował – razem z osią wszystkich jego brzmień.</p></div></aside>')
     body = (act_head(act, "tekst" if not is_planned else "") +
             f'<div class="actlay"><aside class="side"><h3>Ostatnie zmiany</h3><ol class="vlist">{side}</ol>'
             f'<p><a href="/akt/{s}/historia">Wszystkie wersje i projekty →</a></p>'
             f'<p><a class="rss" href="/akt/{s}/feed.xml">Obserwuj zmiany tej ustawy (RSS)</a></p>'
             f'<p><a href="/ztp#oznaczenia">Jak czytać oznaczenia przepisów →</a></p>{plan}</aside>'
-            f'<div><p class="note">{lead} Kliknij przepis, aby zobaczyć jego historię.</p>{banner}'
+            f'<div class="actmain"><p class="note">{lead} Kliknij przepis, aby zobaczyć jego historię.</p>{banner}'
             f'<div class="toolbar"><input id="q" type="search" placeholder="Szukaj w tekście ustawy" aria-label="Szukaj w tekście ustawy">'
             f'<form class="asof" action="/akt/{s}/stan" data-asof><label for="asof">Stan na dzień</label><input type="date" id="asof" name="d" '
             f'min="{versions[0]["date"]}"><button type="submit">Pokaż</button></form></div>'
-            f'<div id="unitpanel" aria-live="polite"></div><div class="law" id="law" data-slug="{s}" data-title="{esc(act["title"])}" data-from="{v["date"]}">{law}</div></div></div>'
+            f'<div class="law" id="law" data-slug="{s}" data-title="{esc(act["title"])}" data-from="{v["date"]}">{law}</div></div>'
+            f'{drawer}</div>'
             f'<script type="application/json" id="lv">{vjson}</script>'
             f'<script type="application/json" id="lp">{pjson}</script>')
     title = f"{short_name(act['title'])} – tekst {'od ' + fmt(v['date']) if is_planned else 'obowiązujący'} – Lewo"

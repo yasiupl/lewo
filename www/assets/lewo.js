@@ -78,7 +78,8 @@
     if (to) location.replace(to);
   }
 
-  // tekst ustawy: „blame” przepisu po kliknięciu – kiedy dostał obecne brzmienie i z czego ono pochodzi
+  // tekst ustawy: szuflada z metadanymi przepisu – skąd pochodzi brzmienie, oś zmian, głosowanie.
+  // Kliknięcie w przepis nie przewija strony: na wąskim ekranie szuflada wysuwa się od dołu.
   const law = document.getElementById('law'), lv = document.getElementById('lv'), panel = document.getElementById('unitpanel');
   const lp = document.getElementById('lp');
   if (law && lv && panel) {
@@ -91,6 +92,10 @@
       superseded: 'zastąpiona innym projektem', approved: 'uchwalona, czeka na podpis', open: 'w Sejmie'};
     const dzu = e => { const [t, y, n] = e.split('/'); return `${t === 'DU' ? 'Dz.U.' : 'M.P.'} ${y} poz. ${n}`; };
     const isap = e => { const [t, y, n] = e.split('/'); return `https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=W${t}${y}${String(+n).padStart(7, '0')}`; };
+    const sheet = () => !matchMedia('(min-width: 1200px)').matches;
+    // wersja pokazana na tej stronie: późniejsze wersje to zmiany jeszcze nieobowiązujące
+    const curV = V.map((v, i) => [v, i]).filter(([v]) => v.d <= (law.dataset.from || V[0].d)).map(([, i]) => i).at(-1) ?? 0;
+
     // skąd pochodzi brzmienie: akt zmieniający, druk sejmowy i wnioskodawca projektu
     const source = v => {
       const out = [];
@@ -103,25 +108,81 @@
       }
       return out.join(' · ');
     };
+
+    // głosowanie, w którym przeszła ustawa wprowadzająca to brzmienie
+    const vote = v => {
+      const g = v.p && P[v.p] && P[v.p].g;
+      if (!g || g.y == null) return '';
+      const tot = (g.y || 0) + (g.n || 0) + (g.a || 0);
+      const bar = tot ? `<span class="vote" aria-hidden="true"><i class="vy" style="width:${g.y / tot * 100}%"></i>`
+        + `<i class="vn" style="width:${g.n / tot * 100}%"></i><i class="va" style="width:${g.a / tot * 100}%"></i></span>` : '';
+      const link = g.h ? `<a href="${esc(g.h)}">wyniki imienne →</a>` : `<a href="/pr/${esc(v.p)}">przebieg prac →</a>`;
+      return `<div class="uvote"><b>${g.y}</b> za · <b>${g.n}</b> przeciw · <b>${g.a}</b> wstrzym.
+        ${g.r ? `– ${esc(g.r)}` : ''}${bar}<span class="note">${esc(g.o || 'głosowanie nad ustawą')} (${fmt(g.d)})</span><br>${link}</div>`;
+    };
+
+    // oś brzmień przepisu: kropka na każdą zmianę, wypełniona to brzmienie obecne
+    const timeline = (changes, curI, anchor) => {
+      if (!changes.length) return '';
+      const t = d => Date.parse(d + 'T00:00:00Z');
+      const idx = [0, ...changes.slice().reverse()];
+      const t0 = t(V[0].d), t1 = Math.max(t(V[idx[idx.length - 1]].d), t(law.dataset.from || V[0].d));
+      const span = Math.max(1, t1 - t0), W = 100;
+      const x = d => 2 + (t(d) - t0) / span * (W - 4);
+      const dots = idx.map(i => {
+        const v = V[i], cls = (i === curI ? 'cur' : (v.k === 'nowelizacja' ? '' : 'tj')) + (i > curV ? ' fut' : '');
+        const title = `${fmt(v.d)} – ${v.t}`;
+        return `<a href="/zmiana/${v.s}${i ? anchor : ''}"><title>${esc(title)}</title>`
+          + `<circle class="${cls}" cx="${x(v.d).toFixed(2)}%" cy="22" r="4.5"/></a>`;
+      }).join('');
+      return `<div class="utl"><svg viewBox="0 0 100 46" preserveAspectRatio="none" role="img"
+        aria-label="Oś zmian tego przepisu: ${idx.length} brzmień od ${fmt(V[0].d)}">
+        <line class="ax" x1="2%" y1="22" x2="98%" y2="22"/>${dots}
+        <text x="0" y="40">${V[0].d.slice(0, 4)}</text><text x="100%" y="40" text-anchor="end">${V[idx[idx.length - 1]].d.slice(0, 4)}</text>
+        </svg></div>`;
+    };
+
+    // kto się na ten przepis powołuje: odesłania „o której mowa w art. …” w tej samej ustawie
+    const cited = id => {
+      const seen = new Map();
+      for (const a of law.querySelectorAll(`a.xref[href="#${id}"]`)) {
+        const u = a.closest('.u[data-k]');
+        if (u && !seen.has(u.dataset.k)) seen.set(u.dataset.k, u.id || '');
+      }
+      if (!seen.size) return '';
+      const list = [...seen].slice(0, 10).map(([k, id]) => `<a href="#${id || k.replace(/\//g, '-')}">${esc(keyLabel(k))}</a>`).join(', ');
+      return `<p class="note">Powołują się na ten przepis: ${list}${seen.size > 10 ? ` i ${seen.size - 10} dalszych` : ''}.</p>`;
+    };
+
+    const close = () => {
+      panel.classList.remove('on');
+      delete document.documentElement.dataset.sheet;
+      law.querySelectorAll('.u.sel').forEach(x => x.classList.remove('sel'));
+    };
+
     const show = u => {
       const L = window.LewoLink;
       const k = u.dataset.k, h = (u.dataset.h || '').split(',').filter(Boolean).map(Number);
       law.querySelectorAll('.u.sel').forEach(x => x.classList.remove('sel'));
       law.querySelectorAll(`.u[data-k="${CSS.escape(k)}"]`).forEach(x => x.classList.add('sel'));
-      const changes = h.filter(i => i > 0).slice().reverse();
+      const all = h.filter(i => i > 0).slice().reverse();
+      const changes = all.filter(i => i <= curV);           // brzmienia, które już obowiązywały
+      const planned = all.filter(i => i > curV).reverse();  // zmiany jeszcze nieobowiązujące
       const n = changes.length;
       const anchor = `#${law.dataset.slug}-${L.anchor(k)}`;
       // brzmienie nadaje nowelizacja; tekst jednolity to punkt kontrolny, nie zmiana prawa
       const lastI = changes[0], realI = changes.find(i => V[i].k === 'nowelizacja');
       const line = (v, label) => `<b>${label} ${fmt(v.d)}</b><br>
         <a href="/zmiana/${v.s}${anchor}">${esc(v.t)}</a>${source(v) ? `<br><span class="note">${source(v)}</span>` : ''}`;
-      let head;
+      let head, curI = 0;
       if (realI !== undefined) {
+        curI = realI;
         const check = lastI !== realI
           ? `<br><span class="note">Sprawdzone z tekstem urzędowym: ${esc(V[lastI].t)} (${fmt(V[lastI].d)}).</span>`
           : '';
-        head = `<p class="blame">${line(V[realI], 'Obecne brzmienie od')}${check}</p>`;
+        head = `<p class="blame">${line(V[realI], 'Obecne brzmienie od')}${check}</p>${vote(V[realI])}`;
       } else if (n) {
+        curI = lastI;
         head = `<p class="blame">${line(V[lastI], 'Brzmienie z tekstu jednolitego z')}<br>
           <span class="note">Żadna nowelizacja w historii Lewo nie zmieniła tego przepisu – brzmienie pochodzi
           z urzędowego tekstu jednolitego.</span></p>`;
@@ -136,20 +197,31 @@
       const older = n > 1 ? `<details class="blame-all"><summary>Wszystkie brzmienia tego przepisu (${n})</summary><ol class="vlist">${items}</ol>
         <p class="note">Przy poprawce komisji API Sejmu nie podaje jej autora, a imiennych głosowań z komisji się nie publikuje.
         Widać więc wnioskodawcę projektu, nie osobę, która napisała ten przepis.</p></details>` : '';
-      panel.innerHTML = `<div class="panel unitp"><h3>${esc(keyLabel(k))}</h3>
-        ${head}
-        <p class="note">${n ? `${n} ${n === 1 ? 'zmiana' : n < 5 ? 'zmiany' : 'zmian'} od ${fmt(V[0].d)}.` : ''}
-        <button type="button" data-close>Zamknij</button></p>
+      const soon = planned.length ? `<p class="blame plan"><b>Zmieni się od ${fmt(V[planned[0]].d)}</b><br>`
+        + planned.map(i => `<a href="/zmiana/${V[i].s}${anchor}">${esc(V[i].t)}</a>`).join('<br>') + '</p>' : '';
+      panel.innerHTML = `<div class="dh"><h3>${esc(keyLabel(k))}</h3>
+        <button type="button" class="dclose" data-close>Zamknij</button></div>
+        ${head}${soon}${timeline(all, curI, anchor)}
+        ${n ? `<p class="note">${n} ${n === 1 ? 'zmiana' : n < 5 ? 'zmiany' : 'zmian'} od ${fmt(V[0].d)}.</p>` : ''}
+        ${cited(L.anchor(k))}
         <p class="ucopy"><button type="button" data-copy="link">Kopiuj link</button><button type="button" data-copy="cite">Kopiuj cytat</button>
-        <a href="/akt/${law.dataset.slug}/stan#${L.anchor(k)}">Brzmienie na inny dzień →</a></p>${older}</div>`;
+        <a href="/akt/${law.dataset.slug}/stan#${L.anchor(k)}">Brzmienie na inny dzień →</a></p>${older}`;
       panel.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => L.copy(b.dataset.copy, [k], b)));
-      panel.querySelector('[data-close]').addEventListener('click', () => { panel.innerHTML = ''; law.querySelectorAll('.u.sel').forEach(x => x.classList.remove('sel')); });
-      panel.scrollIntoView({block: 'nearest'});
+      panel.querySelector('[data-close]').addEventListener('click', close);
+      panel.classList.add('on');
+      panel.scrollTop = 0;
+      if (sheet()) {
+        // arkusz zasłania dół ekranu, więc przepis ma pod sobą margines przewijania (CSS);
+        // „nearest” przewija najmniej, ile trzeba – i nic, gdy przepis i tak jest widoczny
+        document.documentElement.dataset.sheet = '1';
+        requestAnimationFrame(() => u.scrollIntoView({block: 'nearest'}));
+      }
     };
     law.addEventListener('click', e => {
       const u = e.target.closest('.u');
       if (u && !e.target.closest('a') && !e.target.closest('button') && !String(getSelection())) show(u);
     });
+    addEventListener('keydown', e => { if (e.key === 'Escape' && panel.classList.contains('on')) close(); });
   }
 
   // wyszukiwanie w tekście (również na stronie „stan na dzień”)

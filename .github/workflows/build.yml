@@ -150,28 +150,42 @@ jobs:
           python -c "from lewo import eli; print('api.sejm.gov.pl:', eli.get('/sejm/term', force=True)[-1]['num'])"
       - name: Diagnostyka pamięci (limit cgroup, RAM, swap)
         run: |
-          free -m || true
+          grep -E '^(MemTotal|MemAvailable|SwapTotal|SwapFree):' /proc/meminfo || true
           for f in /sys/fs/cgroup/memory.max /sys/fs/cgroup/memory.high /sys/fs/cgroup/memory.swap.max /sys/fs/cgroup/memory/memory.limit_in_bytes; do
             [ -r "$f" ] && echo "$f: $(cat "$f")"
           done
           cat /proc/self/cgroup || true
           ulimit -a | grep -i -E "memory|virtual" || true
-      - name: Build historii i strony
+      - name: Historia prawa
         env:
           LEWO_TTL_HOURS: "20"      # metadane aktów i przebiegi procesów odświeżane raz na dobę
         run: |
           set +e
-          # historia i strona w osobnych procesach: pamięć buildu historii zwalnia się przed budową strony
+          # historia i strona w osobnych krokach: pamięć buildu historii zwalnia się przed budową strony,
+          # a gotowa historia jest wypychana zanim ruszy strona – pad strony nie wstrzymuje danych
           python -u -m lewo build --config config/akty.yaml --repo build/prawo 2>&1 | tee build.log
           status=${PIPESTATUS[0]}
-          if [ "$status" -eq 0 ]; then
-            python -u -m lewo site --config config/akty.yaml --repo build/prawo --www build/www 2>&1 | tee -a build.log
-            status=${PIPESTATUS[0]}
-          fi
           [ "$status" -eq 137 ] && echo "::error title=Brak pamięci::proces zabity sygnałem KILL (zwykle limit pamięci, OOM)"
           if [ "$status" -ne 0 ]; then
             # ostatnie linie logu jako adnotacja (widoczna także przez publiczne API)
-            echo "::error title=Build Lewo::$(tail -n 40 build.log | cut -c1-300 | sed 's/%/%25/g' | tr '\n' '\r' | sed 's/\r/%0A/g')"
+            echo "::error title=Historia prawa::$(tail -n 40 build.log | cut -c1-300 | sed 's/%/%25/g' | tr '\n' '\r' | sed 's/\r/%0A/g')"
+          fi
+          exit $status
+      - name: Wypchnij gałęzie prawo, druk/*, tagi i notatki
+        run: |
+          cd build/prawo
+          URL="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push --force "$URL" prawo:prawo 'refs/heads/druk/*:refs/heads/druk/*' 'refs/tags/*:refs/tags/*' refs/notes/lewo:refs/notes/lewo
+      - name: Strona z historii prawa
+        env:
+          LEWO_TTL_HOURS: "20"
+        run: |
+          set +e
+          python -u -m lewo site --config config/akty.yaml --repo build/prawo --www build/www 2>&1 | tee -a build.log
+          status=${PIPESTATUS[0]}
+          [ "$status" -eq 137 ] && echo "::error title=Brak pamięci::proces zabity sygnałem KILL (zwykle limit pamięci, OOM)"
+          if [ "$status" -ne 0 ]; then
+            echo "::error title=Strona Lewo::$(tail -n 40 build.log | cut -c1-300 | sed 's/%/%25/g' | tr '\n' '\r' | sed 's/\r/%0A/g')"
           fi
           exit $status
       - name: Zapisz cache odpowiedzi API (także po błędzie) – tylko na runnerze GitHuba
@@ -193,11 +207,6 @@ jobs:
             git range-diff --no-color refs/remotes/old/prawo...prawo 2>/dev/null | grep -v ' = ' | head -200 || echo "(pierwszy build)"
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
-      - name: Wypchnij gałęzie prawo, druk/*, tagi i notatki
-        run: |
-          cd build/prawo
-          URL="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
-          git push --force "$URL" prawo:prawo 'refs/heads/druk/*:refs/heads/druk/*' 'refs/tags/*:refs/tags/*' refs/notes/lewo:refs/notes/lewo
       - name: Wypchnij stronę (gałąź www → Vercel)
         run: |
           cd build/www

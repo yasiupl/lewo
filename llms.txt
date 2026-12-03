@@ -13,6 +13,8 @@ Dane są statycznymi plikami JSON. Zmieniają się tylko po buildzie (codziennie
 
 Przepis: `{"t": typ, "n": numer, "x": tekst, "c": część wspólna, "r": uchylony, "h": nagłówki}`. Klucz przepisu: `art-21/ust-1/pkt-148`.
 
+Pobierając pliki programem, ustaw własny nagłówek `User-Agent`: domyślny `Python-urllib` odbija się od ochrony przed botami (HTTP 403). Z przeglądarki działa bez tego (CORS).
+
 ## Adresy stron
 
 - Tekst obowiązujący: `https://lewo.yasiu.pl/akt/<ELI>`; przepis: `https://lewo.yasiu.pl/akt/<ELI>#art-21-ust-1-pkt-148` (klucz z `-` zamiast `/`).
@@ -34,6 +36,16 @@ Przepis: `{"t": typ, "n": numer, "x": tekst, "c": część wspólna, "r": uchylo
 - [Ustawa z dnia 16 listopada 2006 r. o opłacie skarbowej](https://lewo.yasiu.pl/akt/DU-2006-1635): dane https://lewo.yasiu.pl/data/akty/DU-2006-1635.json
 - [Ustawa z dnia 6 grudnia 2008 r. o podatku akcyzowym](https://lewo.yasiu.pl/akt/DU-2009-11): dane https://lewo.yasiu.pl/data/akty/DU-2009-11.json
 - [Ustawa z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników](https://lewo.yasiu.pl/akt/DU-1995-702): dane https://lewo.yasiu.pl/data/akty/DU-1995-702.json
+
+## Serwer MCP
+
+- `python -m lewo mcp` (transport stdio) daje narzędzia: `ustawy`, `tekst` (brzmienie na dzień, całość albo jeden przepis), `zmiany`, `roznice` (co zmieniło się między dwoma dniami), `projekt` (etapy i głosowania w Sejmie), `szukaj`. Tylko do odczytu, bez klucza; dane te same co w plikach JSON.
+- Instalacja i przykład wywołania: [github.com/yasiupl/lewo/blob/main/docs/mcp.md](https://github.com/yasiupl/lewo/blob/main/docs/mcp.md).
+
+## Cała historia jako jeden plik
+
+- Wydania `zrzut/<data>` w [github.com/yasiupl/lewo/releases](https://github.com/yasiupl/lewo/releases): `lewo-prawo-<data>.bundle` (`git clone <plik>` odtwarza historię z projektami `druk/*`, tagami i notatkami), `lewo-prawo-<data>.tar.gz` (same pliki `.tex`) i `lewo-prawo-<data>.json` (wersja parsera, commit gałęzi `prawo`, zgodność z tekstami jednolitymi, sumy kontrolne).
+- Gałąź `prawo` jest przebudowywana przy każdej poprawce parsera, więc do integracji i cytowania lepiej wskazać zrzut z datą niż bieżący commit.
 
 ## Kod
 

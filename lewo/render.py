@@ -672,11 +672,15 @@ def is_key_vote(v: dict) -> bool:
 def club_mini(v: dict) -> str:
     """Wynik według klubów dla jednego głosowania (z danych imiennych, gdy są w buildzie)."""
     d = STATIC_VOTES.get((int(v["term"]), int(v["sitting"]), int(v["num"])))
-    if not d or not d.get("votes"):
+    if not d:
         return ""
     from .sejm import club_table
+    # po stronach posłów zostaje sam rozkład klubowy: listy imienne są zwalniane (pamięć buildu)
+    table = d.get("clubs") or (club_table(d) if d.get("votes") else [])
+    if not table:
+        return ""
     rows = []
-    for club, c in club_table(d):
+    for club, c in table:
         tot = sum(c.values()) or 1
         top = sorted(("YES", "NO", "ABSTAIN"), key=lambda k: -c.get(k, 0))
         win = top[0]

@@ -713,3 +713,45 @@ def test_zrzut_bundle_has_prawo_projekty_tagi_i_notatki(tmp_path):
     refs = subprocess.run(["git", "-C", str(klon), "ls-remote", "origin"], check=True, capture_output=True, text=True).stdout
     assert "refs/heads/druk/10/3293" in refs and "refs/tags/tj/DU/1991/350" in refs and "refs/notes/lewo" in refs
     assert (klon / "DU" / "1991" / "350.tex").read_text(encoding="utf-8") == "\\art{1}\n"
+# ---------------------------------------------------------------- strony posłów: pamięć i treść
+def _vote(term, sitting, num, topic, mps):
+    return {"term": term, "sitting": sitting, "num": num, "date": f"2026-11-{num:02d}T10:00:00", "topic": topic,
+            "yes": 2, "no": 1, "abstain": 0, "kind": "ELECTRONIC", "majorityType": "SIMPLE_MAJORITY",
+            "votes": [{"MP": mp, "firstName": f"Imię{mp}", "lastName": f"Nazwisko{mp}", "club": club, "vote": v}
+                      for mp, club, v in mps]}
+
+
+def test_mp_pages_rows_without_dict_per_vote():
+    """Głos posła to krotka, a dane głosowania leżą raz w vmeta – przy 2 mln głosów to setki MB różnicy."""
+    from lewo import site_sejm
+    from lewo import render as R
+    votes = {(10, 1, 1): _vote(10, 1, 1, "głosowanie nad całością projektu ustawy", [(1, "KO", "YES"), (2, "PiS", "NO")]),
+             (10, 1, 2): _vote(10, 1, 2, "poprawka nr 3", [(1, "KO", "ABSTAIN"), (2, "PiS", "YES")])}
+    R.STATIC_VOTES.clear()
+    R.STATIC_VOTES.update(votes)
+    site = R.Site("", "", "2026-12-03", "2026-12-03T00:00:00Z", "1991-11-25", "https://lewo.test", "")
+    pages = {}
+    site_sejm.mp_pages(site, lambda rel, text: pages.__setitem__(rel, text), votes,
+                       {(10, 1, 1): [("/pr/10-3293", "druk 3293: o PIT")]}, log=lambda *a: None)
+    assert set(pages) == {"posel/10/1.html", "posel/10/2.html", "poslowie.html"}
+    mp1 = pages["posel/10/1.html"]
+    assert "Nazwisko1" in mp1 and "głosowanie nad całością projektu ustawy" in mp1 and "poprawka nr 3" in mp1
+    assert "druk 3293: o PIT" in mp1                      # projekt doklejany z pv, nie kopiowany do każdego głosu
+    assert "Najważniejsze głosowania (1)" in mp1          # całość tak, poprawka nie
+    assert "KO" in mp1 and "za" in mp1
+    assert "Nazwisko1" in pages["poslowie.html"] and "Nazwisko2" in pages["poslowie.html"]
+
+
+def test_club_mini_uses_saved_club_table_after_votes_freed():
+    """Po stronach posłów listy imienne są zwalniane; rozkład klubowy zostaje zapisany w głosowaniu."""
+    from lewo import sejm
+    from lewo import render as R
+    v = _vote(10, 2, 5, "głosowanie nad całością", [(1, "KO", "YES"), (2, "KO", "YES"), (3, "PiS", "NO")])
+    R.STATIC_VOTES.clear()
+    R.STATIC_VOTES.update({(10, 2, 5): v})
+    full = R.club_mini(v)
+    assert "KO" in full and "za" in full and "PiS" in full
+    v["clubs"] = sejm.club_table(v)
+    v["votes"] = None
+    assert R.club_mini(v) == full                          # ten sam wynik bez list imiennych
+    R.STATIC_VOTES.clear()

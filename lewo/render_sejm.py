@@ -297,23 +297,28 @@ def page_votings(site: Site, terms: list[int], current: int) -> str:
                      desc="Wyniki imienne każdego głosowania w Sejmie od 1997 r.")
 
 
-def page_mp(site: Site, term: int, mp: dict, rows: list[dict]) -> str:
-    """Głosy jednego posła nad projektami z Lewo: najpierw merytoryczne, potem pozostałe."""
+def page_mp(site: Site, term: int, mp: dict, rows: list[tuple], vmeta: dict, pv: dict) -> str:
+    """Głosy jednego posła nad projektami z Lewo: najpierw merytoryczne, potem pozostałe.
+
+    `rows` to krotki (posiedzenie, nr, głos, klub); data, temat, waga i wynik głosowania są wspólne
+    dla wszystkich posłów i leżą w `vmeta`, a projekty, których dotyczy głosowanie, w `pv`."""
     name = f'{mp.get("firstName", "")} {mp.get("lastName", "")}'.strip()
-    clubs = sorted({r["club"] for r in rows if r.get("club")})
+    clubs = sorted({r[3] for r in rows if r[3]})
     cnt: dict[str, int] = {}
     for r in rows:
-        cnt[r["vote"]] = cnt.get(r["vote"], 0) + 1
+        cnt[r[2]] = cnt.get(r[2], 0) + 1
 
     def tr(r):
-        procs = " · ".join(f'<a href="{h}">{esc(tl)}</a>' for h, tl in r["procs"])
-        return (f'<tr data-v="{esc(r["vote"])}"><td class="d">{fmt(r["date"][:10])}</td>'
-                f'<td><a href="{R.voting_href(term, r["sitting"], r["num"])}">{esc(r["topic"][:140])}</a>'
-                f'<div class="note">{procs}</div></td><td><span class="vt {R.VOTE_CLS.get(r["vote"], "")}">'
-                f'{esc(R.VOTE_PL.get(r["vote"], r["vote"]))}</span></td><td>{esc(r.get("res") or "")}</td></tr>')
+        s, n, vote, _club = r
+        date, topic, _key, res = vmeta[(term, s, n)]
+        procs = " · ".join(f'<a href="{h}">{esc(tl)}</a>' for h, tl in pv.get((term, s, n)) or [])
+        return (f'<tr data-v="{esc(vote)}"><td class="d">{fmt(date[:10])}</td>'
+                f'<td><a href="{R.voting_href(term, s, n)}">{esc(topic[:140])}</a>'
+                f'<div class="note">{procs}</div></td><td><span class="vt {R.VOTE_CLS.get(vote, "")}">'
+                f'{esc(R.VOTE_PL.get(vote, vote))}</span></td><td>{esc(res or "")}</td></tr>')
     head = '<thead><tr><th>Data</th><th>Głosowanie</th><th>Głos</th><th>Wynik</th></tr></thead>'
-    key = [r for r in rows if r["key"]]
-    rest = [r for r in rows if not r["key"]]
+    key = [r for r in rows if vmeta[(term, r[0], r[1])][2]]
+    rest = [r for r in rows if not vmeta[(term, r[0], r[1])][2]]
     btns = "".join(f'<button type="button" data-f="{k}">{R.VOTE_PL[k]}</button>' for k in ("YES", "NO", "ABSTAIN", "ABSENT"))
     body = (f'{subnav("/poslowie")}<p class="crumbs"><a href="/poslowie#k{term}">Posłowie {term}. kadencji</a></p>'
             f'<h1>{esc(name)}</h1><p class="lead">Sejm {term}. kadencji · {esc(", ".join(clubs))}. Głosy w sprawie projektów, '

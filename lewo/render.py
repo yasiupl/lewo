@@ -471,10 +471,14 @@ LEGEND = ('<ul class="legend" aria-label="Legenda">'
 
 # ------------------------------------------------------------------ strony aktu
 def page_act_text(site: Site, act: dict, flat: list, hist: dict, versions: list, v: dict, planned: list,
-                  is_planned: bool = False) -> str:
+                  is_planned: bool = False, pr_meta: Optional[dict] = None) -> str:
     changed = set(v.get("changed") or []) if is_planned else set()
     law = "".join(unit_html(k, r, hist.get(k) if hist.get(k) and hist[k] != [0] else None, k in changed) for k, r in flat)
-    vjson = json.dumps([[x["sha"][:12], x["date"], x["subject"]] for x in versions], ensure_ascii=False).replace("</", "<\\/")
+    # dane do „blame” przepisu: skąd pochodzi każde brzmienie (akt zmieniający, druk, wnioskodawca)
+    vjson = json.dumps([{"s": x["sha"][:12], "d": x["date"], "t": x["subject"], "e": x.get("eli") or "",
+                         "p": x.get("pr") or "", "k": x.get("kind") or ""} for x in versions],
+                       ensure_ascii=False).replace("</", "<\\/")
+    pjson = json.dumps(pr_meta or {}, ensure_ascii=False).replace("</", "<\\/")
     s = act["slug"]
     recent = [x for x in versions if x["date"] <= site.today][-8:][::-1]
     side = "".join(f'<li><a href="/zmiana/{x["sha"][:12]}"><span class="d">{fmt(x["date"])}</span>{esc(x["subject"])}</a></li>' for x in recent)
@@ -499,7 +503,8 @@ def page_act_text(site: Site, act: dict, flat: list, hist: dict, versions: list,
             f'<form class="asof" action="/akt/{s}/stan" data-asof><label for="asof">Stan na dzień</label><input type="date" id="asof" name="d" '
             f'min="{versions[0]["date"]}"><button type="submit">Pokaż</button></form></div>'
             f'<div id="unitpanel" aria-live="polite"></div><div class="law" id="law" data-slug="{s}" data-title="{esc(act["title"])}" data-from="{v["date"]}">{law}</div></div></div>'
-            f'<script type="application/json" id="lv">{vjson}</script>')
+            f'<script type="application/json" id="lv">{vjson}</script>'
+            f'<script type="application/json" id="lp">{pjson}</script>')
     title = f"{short_name(act['title'])} – tekst {'od ' + fmt(v['date']) if is_planned else 'obowiązujący'} – Lewo"
     return site.page(title, body, cur="ustawy", desc=f"{act['title']} – tekst ustawy z historią każdej zmiany.",
                      feed=(f"/akt/{act['slug']}/feed.xml", f"Lewo: {_feeds().short_title(act['title'])}"))
@@ -1241,6 +1246,20 @@ Zmiana, której adresu nie da się znaleźć, jest pomijana i wymieniona na stro
 <h2 id="ztp">Jak czytać ustawy</h2>
 <p>Ustawy pisze się i zmienia według „Zasad techniki prawodawczej”. Według nich działa też parser Lewo.
 <a href="/ztp">Zasady techniki prawodawczej zwykłym językiem →</a></p>
+<h2 id="dane">Dane dla programów i modeli</h2>
+<ul>
+<li><b>Pliki JSON</b> – te same, które czyta ta strona: <code>/data/index.json</code>, <code>/data/akty/&lt;ELI&gt;.json</code>
+(tekst bazowy i delty kolejnych wersji), <code>/data/pr/&lt;kadencja&gt;-&lt;druk&gt;.json</code>. Tylko do odczytu, z CORS.
+Opis dla narzędzi AI: <a href="/llms.txt">/llms.txt</a>.</li>
+<li><b>Serwer MCP</b> – <code>python -m lewo mcp</code>: narzędzia <code>ustawy</code>, <code>tekst</code> (brzmienie na dzień),
+<code>zmiany</code>, <code>roznice</code>, <code>projekt</code>, <code>szukaj</code>. Model dostaje tekst z linkiem do źródła,
+zamiast zgadywać, co dziś obowiązuje. Opis: <a href="{GITHUB}/blob/main/docs/mcp.md">docs/mcp.md</a>.</li>
+<li><b>Cała historia jednym plikiem</b> – wydania <code>zrzut/&lt;data&gt;</code> w
+<a href="{GITHUB}/releases">releases</a>: <code>git clone lewo-prawo-&lt;data&gt;.bundle</code> odtwarza historię razem
+z projektami <code>druk/*</code>, tagami i notatkami. Gałąź <code>prawo</code> jest przebudowywana przy każdej poprawce
+parsera, więc w integracji i w cytowaniu lepiej wskazać zrzut z datą niż bieżący commit.</li>
+<li><b>Kanały Atom</b> – <code>/feed.xml</code>, <code>/pr/feed.xml</code>, <code>/akt/&lt;ELI&gt;/feed.xml</code>.</li>
+</ul>
 <h2 id="licencja">Licencja</h2>
 <ul>
 <li>Kod (parser, generator historii, strona): <a href="{GITHUB}/blob/main/LICENSE" rel="license">Apache License 2.0</a>.</li>

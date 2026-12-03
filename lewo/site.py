@@ -501,11 +501,22 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         acts_index.append(act)
         # strony tekstu: obowiązujący i zaplanowane
         planned = [versions[i] for i in sorted(planned_flats)]
+        # projekty, z których pochodzą kolejne brzmienia przepisów (blame przepisu na stronie tekstu)
+        pr_meta = {}
+        for v in versions:
+            k = v.get("pr")
+            if not k or k in pr_meta:
+                continue
+            pp = pr_data.get(k) or {}
+            pr_meta[k] = {"n": k.split("-")[-1], "i": pp.get("initiator") or "", "st": pp.get("state") or "",
+                          "t": pp.get("titleFinal") or pp.get("title") or ""}
         if cur_flat is not None:
-            write(f"akt/{s}/index.html", R.page_act_text(site, act, cur_flat, history, versions, versions[cur_i], planned))
+            write(f"akt/{s}/index.html", R.page_act_text(site, act, cur_flat, history, versions, versions[cur_i], planned,
+                                                        pr_meta=pr_meta))
         for i, fl in planned_flats.items():
             pv = {**versions[i], "changed": list((versions[i]["delta"] or {}).get("set", {}))}
-            write(f"akt/{s}/{versions[i]['sha'][:12]}.html", R.page_act_text(site, act, fl, history, versions, pv, planned, is_planned=True))
+            write(f"akt/{s}/{versions[i]['sha'][:12]}.html",
+                  R.page_act_text(site, act, fl, history, versions, pv, planned, is_planned=True, pr_meta=pr_meta))
         write(f"akt/{s}/stan.html", R.page_act_asof(site, act))
         # graf gałęzi
         prs_for = {p["key"]: {"state": p["state"], "title": p["title"], "branch": p.get("branch"), "data": pr_data[p["key"]]}
@@ -650,6 +661,8 @@ Dane są statycznymi plikami JSON. Zmieniają się tylko po buildzie (codziennie
 
 Przepis: `{{"t": typ, "n": numer, "x": tekst, "c": część wspólna, "r": uchylony, "h": nagłówki}}`. Klucz przepisu: `art-21/ust-1/pkt-148`.
 
+Pobierając pliki programem, ustaw własny nagłówek `User-Agent`: domyślny `Python-urllib` odbija się od ochrony przed botami (HTTP 403). Z przeglądarki działa bez tego (CORS).
+
 ## Adresy stron
 
 - Tekst obowiązujący: `{base}/akt/<ELI>`; przepis: `{base}/akt/<ELI>#art-21-ust-1-pkt-148` (klucz z `-` zamiast `/`).
@@ -661,6 +674,16 @@ Przepis: `{{"t": typ, "n": numer, "x": tekst, "c": część wspólna, "r": uchyl
 ## Ustawy
 
 {rows}
+
+## Serwer MCP
+
+- `python -m lewo mcp` (transport stdio) daje narzędzia: `ustawy`, `tekst` (brzmienie na dzień, całość albo jeden przepis), `zmiany`, `roznice` (co zmieniło się między dwoma dniami), `projekt` (etapy i głosowania w Sejmie), `szukaj`. Tylko do odczytu, bez klucza; dane te same co w plikach JSON.
+- Instalacja i przykład wywołania: [github.com/yasiupl/lewo/blob/main/docs/mcp.md](https://github.com/yasiupl/lewo/blob/main/docs/mcp.md).
+
+## Cała historia jako jeden plik
+
+- Wydania `zrzut/<data>` w [github.com/yasiupl/lewo/releases](https://github.com/yasiupl/lewo/releases): `lewo-prawo-<data>.bundle` (`git clone <plik>` odtwarza historię z projektami `druk/*`, tagami i notatkami), `lewo-prawo-<data>.tar.gz` (same pliki `.tex`) i `lewo-prawo-<data>.json` (wersja parsera, commit gałęzi `prawo`, zgodność z tekstami jednolitymi, sumy kontrolne).
+- Gałąź `prawo` jest przebudowywana przy każdej poprawce parsera, więc do integracji i cytowania lepiej wskazać zrzut z datą niż bieżący commit.
 
 ## Kod
 

@@ -183,3 +183,71 @@ window.lewoFilters = function (scope) {
   });
 };
 document.addEventListener("DOMContentLoaded", function () { window.lewoFilters(); });
+
+// Historia ustawy: filtr „obowiązujące prawo / projekty w Sejmie” i widok listy zamiast grafu.
+// Filtr zawsze przechodzi na listę: po ukryciu części gałęzi linie torów nie odpowiadałyby wierszom.
+{
+  const tools = document.querySelector('[data-graph-tools]');
+  const graph = document.querySelector('.graph');
+  if (tools && graph) {
+    const hint = document.querySelector('[data-graph-hint]');
+    const view = tools.querySelector('[data-graph-view]');
+    const KEY = 'lewo-graph-view';
+    let filter = '';
+    const rows = [...graph.querySelectorAll('li.gr[data-g]')];
+    const paint = () => {
+      const list = !!filter || view.getAttribute('aria-pressed') === 'true';
+      graph.classList.toggle('list', list);
+      view.textContent = list ? 'Pokaż graf' : 'Pokaż jako listę';
+      if (hint) hint.hidden = !filter;
+      rows.forEach(li => { li.hidden = !!filter && li.dataset.g !== filter; });
+    };
+    tools.addEventListener('click', e => {
+      const b = e.target.closest('.gfilt button');
+      if (b) {
+        filter = b.dataset.g || '';
+        tools.querySelectorAll('.gfilt button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+        if (filter) view.setAttribute('aria-pressed', 'true');
+        paint();
+        return;
+      }
+      if (e.target.closest('[data-graph-view]')) {
+        const on = view.getAttribute('aria-pressed') !== 'true';
+        view.setAttribute('aria-pressed', on ? 'true' : 'false');
+        try { localStorage.setItem(KEY, on ? 'list' : 'graph'); } catch (_) { /* tryb prywatny */ }
+        paint();
+      }
+    });
+    let saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (_) { /* tryb prywatny */ }
+    // na telefonie graf z kilkudziesięcioma torami jest nieczytelny – domyślnie lista
+    if (saved === 'list' || (saved !== 'graph' && innerWidth <= 700)) view.setAttribute('aria-pressed', 'true');
+    paint();
+  }
+}
+
+// Lista ustaw: szukanie po nazwie potocznej („PIT”), tytule, pozycji Dz.U. albo adresie ELI
+{
+  const q = document.querySelector('input[data-act-find]');
+  if (q) {
+    const list = document.querySelector(q.dataset.actFind);
+    const count = document.querySelector('[data-act-count]');
+    const empty = document.querySelector('[data-act-empty]');
+    const rows = list ? [...list.querySelectorAll('.actrow')] : [];
+    const norm = s => s.toLowerCase().replace(/[.„”"']/g, ' ').replace(/\s+/g, ' ').trim();
+    const apply = () => {
+      const terms = norm(q.value).split(' ').filter(Boolean);
+      let n = 0;
+      rows.forEach(li => {
+        const hay = norm(li.dataset.find || li.textContent);
+        const ok = terms.every(t => hay.includes(t));
+        li.hidden = !ok;
+        if (ok) n++;
+      });
+      if (count) count.textContent = n;
+      if (empty) empty.hidden = n > 0;
+    };
+    q.addEventListener('input', apply);
+    if (q.value) apply();
+  }
+}

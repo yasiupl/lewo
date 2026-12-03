@@ -188,7 +188,7 @@ class Site:
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{og_title}">
 <meta name="twitter:description" content="{d}"><meta name="twitter:image" content="{img}">
 <link rel="canonical" href="{self.base}__OG_PATH__">
-<script>try{{var t=localStorage.getItem('lewo-theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
+<script>document.documentElement.dataset.js='1';try{{var t=localStorage.getItem('lewo-theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/lewo.css?v={self.v_css}">
@@ -199,7 +199,7 @@ class Site:
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/" aria-label="Lewo – strona główna">Lew<b>o</b></a>
-<details class="navd"><summary>Menu</summary><nav class="main" aria-label="Główne">{nav}</nav></details>
+<button class="navbtn" type="button" data-nav aria-expanded="false" aria-controls="mainnav">Menu</button><nav class="main" id="mainnav" aria-label="Główne">{nav}</nav>
 {self.chrome_header}<button class="theme" type="button" data-theme-toggle aria-label="Przełącz wersję jasną lub ciemną" title="Wersja jasna / ciemna">{THEME_ICON}</button>
 </div></header>
 <main class="{'wide' if wide else 'wrap'}">{body}</main>

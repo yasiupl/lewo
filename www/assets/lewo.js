@@ -55,6 +55,17 @@
     }
   });
 
+  // menu na wąskim ekranie: przycisk rozwija pasek nawigacji (zamknięty <details> chował go też na PC)
+  {
+    const btn = document.querySelector('[data-nav]'), nav = document.getElementById('mainnav');
+    if (btn && nav) {
+      const set = on => { nav.classList.toggle('on', on); btn.setAttribute('aria-expanded', on ? 'true' : 'false'); };
+      btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
+      document.addEventListener('click', e => { if (!e.target.closest('#mainnav, [data-nav]')) set(false); });
+      addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+    }
+  }
+
   // motyw: domyślnie jak w systemie; wybór zapamiętany w przeglądarce
   const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
   document.addEventListener('click', e => {
@@ -133,12 +144,13 @@
         const v = V[i], cls = (i === curI ? 'cur' : (v.k === 'nowelizacja' ? '' : 'tj')) + (i > curV ? ' fut' : '');
         const title = `${fmt(v.d)} – ${v.t}`;
         return `<a href="/zmiana/${v.s}${i ? anchor : ''}"><title>${esc(title)}</title>`
-          + `<circle class="${cls}" cx="${x(v.d).toFixed(2)}%" cy="22" r="4.5"/></a>`;
+          + `<circle class="${cls}" cx="${x(v.d).toFixed(2)}%" cy="22" r="5"/></a>`;
       }).join('');
-      return `<div class="utl"><svg viewBox="0 0 100 46" preserveAspectRatio="none" role="img"
+      // bez viewBox: 1 jednostka = 1 piksel, więc kółka zostają kołami, a podpisy nie rozciągają się
+      return `<div class="utl"><svg width="100%" height="46" role="img"
         aria-label="Oś zmian tego przepisu: ${idx.length} brzmień od ${fmt(V[0].d)}">
         <line class="ax" x1="2%" y1="22" x2="98%" y2="22"/>${dots}
-        <text x="0" y="40">${V[0].d.slice(0, 4)}</text><text x="100%" y="40" text-anchor="end">${V[idx[idx.length - 1]].d.slice(0, 4)}</text>
+        <text x="0" y="42">${V[0].d.slice(0, 4)}</text><text x="100%" y="42" text-anchor="end">${V[idx[idx.length - 1]].d.slice(0, 4)}</text>
         </svg></div>`;
     };
 

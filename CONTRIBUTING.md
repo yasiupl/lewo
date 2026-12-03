@@ -23,8 +23,15 @@ Przed większą zmianą napisz w zgłoszeniu, co chcesz zrobić. Tak unikniemy p
 pip install -r requirements.txt
 python -m pytest -q tests
 python -m lewo all --acts DU/1991/350 --start 2020-01-01   # mały zakres: jedna ustawa od 2020 r.
-python -m http.server -d build/www                          # podgląd strony
+python dev-serve.py build/www 8777                          # podgląd strony
 ```
+
+`dev-serve.py` otwiera adresy bez `.html` (`/akt/DU-1991-350`), tak jak robi to Vercel;
+`python -m http.server` tych adresów nie znajduje. Serwer nasłuchuje na `0.0.0.0`, więc stronę
+można otworzyć też z innego urządzenia w tej samej sieci.
+
+Samą stronę, bez odtwarzania historii prawa, składa `python -m lewo site --reuse-www <poprzednia www>`.
+Zmiany w `www/assets/*.css` i `*.js` wystarczy skopiować do `build/www/assets/` – bez przebudowy.
 
 Pierwszy build pobiera dane z API Sejmu i zapisuje je w `data/cache`. Kolejne buildy używają cache.
 

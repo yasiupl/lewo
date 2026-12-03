@@ -199,7 +199,7 @@ class Site:
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/" aria-label="Lewo – strona główna">Lew<b>o</b></a>
-<nav class="main" aria-label="Główne">{nav}</nav>
+<details class="navd"><summary>Menu</summary><nav class="main" aria-label="Główne">{nav}</nav></details>
 {self.chrome_header}<button class="theme" type="button" data-theme-toggle aria-label="Przełącz wersję jasną lub ciemną" title="Wersja jasna / ciemna">{THEME_ICON}</button>
 </div></header>
 <main class="{'wide' if wide else 'wrap'}">{body}</main>
@@ -377,6 +377,21 @@ def file_diff(act: dict, before: dict, before_order: list, after: dict, after_or
 
 
 # ------------------------------------------------------------------ elementy wspólne
+# krótkie „jak się z tego korzysta”, dostępne z każdej zakładki ustawy
+HOWTO = ('<details class="howto"><summary>Jak czytać tę stronę</summary>'
+         '<ul class="plain">'
+         '<li><b>Tekst</b> – obowiązujące brzmienie ustawy. Kliknij przepis: zobaczysz każdą jego zmianę z datą i ustawą, '
+         'która ją wprowadziła. Znak <code>#</code> przy przepisie kopiuje stały link do niego.</li>'
+         '<li><b>Historia i projekty</b> – pionowa oś czasu ustawy. Każda nowelizacja w dniu wejścia w życie to jeden punkt '
+         'na głównej osi, a każdy projekt w Sejmie to osobna gałąź, która odchodzi od tekstu z dnia wniesienia '
+         'i wraca do niego dopiero po ogłoszeniu w Dzienniku Ustaw – albo kończy się wetem.</li>'
+         '<li><b>Stan na dzień</b> – tekst ustawy w brzmieniu z dowolnego dnia.</li>'
+         '<li>Na stronie zmiany tło <b>czerwone</b> oznacza tekst usunięty, <b>zielone</b> – dodany.</li>'
+         '<li>Oznaczenia przepisów („art. 21 ust. 1 pkt 148”) i przepisy zmieniające tłumaczy strona '
+         '<a href="/ztp">zasad techniki prawodawczej</a>; skąd biorą się dane – <a href="/o-projekcie">o projekcie</a>.</li>'
+         '</ul></details>')
+
+
 def act_head(act: dict, tab: str) -> str:
     s = act["slug"]
     tabs = [("tekst", f"/akt/{s}", "Tekst"), ("historia", f"/akt/{s}/historia", "Historia i projekty"),
@@ -386,11 +401,16 @@ def act_head(act: dict, tab: str) -> str:
     score = pct(cp["score"]) if cp else "–"
     cur_attr = ' aria-current="page"'
     tabs_html = "".join(f'<a href="{h}"{cur_attr if k == tab else ""}>{t}</a>' for k, h, t in tabs)
+    cp_date = f' z {fmt(cp["date"])}' if cp else ""
+    trust = (f'<p class="trust">Tekst odtwarza parser, stosując <a href="/ztp">zasady techniki prawodawczej</a>: '
+             f'nakłada kolejne nowelizacje na tekst ustawy i nie ocenia treści ani skutków przepisów. '
+             f'Zgodność z ostatnim tekstem jednolitym{cp_date}: <b>{score}</b> '
+             f'<a href="/jakosc">– jak to mierzymy</a>.</p>')
     return (f'<p class="crumb"><a href="/ustawy">Ustawy</a> / {esc(dzu(act["eli"]))}</p>'
             f'<h1 class="act">{esc(act["title"])}</h1>'
             f'<p class="meta">{esc(short_name(act["title"]))} · {act["versions"]} wersji od {fmt(act["first"])} · '
-            f'ostatnia zmiana {fmt(act["last"])}{fut} · zgodność z tekstem jednolitym {score} · '
-            f'<a href="{isap(act["eli"])}">ISAP</a></p><nav class="tabs" aria-label="Widoki aktu">{tabs_html}</nav>')
+            f'ostatnia zmiana {fmt(act["last"])}{fut} · '
+            f'<a href="{isap(act["eli"])}">ISAP</a></p>{trust}<nav class="tabs" aria-label="Widoki aktu">{tabs_html}</nav>{HOWTO}')
 
 
 def commit_chips(c: dict, today: str) -> str:
@@ -431,8 +451,10 @@ def graph_html(g: dict, start: int = 0, end: Optional[int] = None, H: int = 34) 
             continue
         ln = lanes.get(nd.lane)
         cls = f"gr k-{nd.kind}" + (f" s-{ln.state}" if ln else "")
+        # obowiązujące prawo (gałąź prawo) czy prace nad projektem w Sejmie – do filtra na stronie historii
+        what = "pr" if nd.lane else "law"
         chips = "".join(chip(c, t, h) for c, t, h in nd.chips)
-        lis.append(f'<li class="{cls}" id="g-{esc(nd.id)}"><span class="d">{fmt(nd.date)}</span>'
+        lis.append(f'<li class="{cls}" data-g="{what}" id="g-{esc(nd.id)}"><span class="d">{fmt(nd.date)}</span>'
                    f'<a class="t" href="{esc(nd.href)}" title="{esc(nd.label)}"><span class="dm">{fmt(nd.date)} · </span>{esc(nd.label)}</a>'
                    f'<span class="cx">{chips}</span></li>')
     return (f'<div class="graph" style="--g:{width}px;--rh:{H}px">{s}<ol class="grows">{"".join(lis)}</ol></div>')
@@ -494,7 +516,15 @@ def page_act_graph(site: Site, act: dict, g: dict, prs: list) -> str:
         op = '<div class="panel"><h3>Projekty, które nie weszły w życie</h3><ul class="plain">' + "".join(
             f'<li><a href="#g-{esc(p["first"])}">druk {esc(p["key"].split("-")[1])}</a> – {esc(PRST.get(p["state"], p["state"]))}: '
             f'{esc(p["title"])}</li>' for p in open_prs) + "</ul></div>"
-    body = act_head(act, "historia") + intro + op + LEGEND + graph_html(g)
+    tools = ('<div class="gtools" data-graph-tools>'
+             '<div class="vf gfilt" role="group" aria-label="Co pokazać">'
+             '<button type="button" data-g="" aria-pressed="true">Wszystko</button>'
+             '<button type="button" data-g="law">Obowiązujące prawo</button>'
+             '<button type="button" data-g="pr">Projekty w Sejmie</button></div>'
+             '<button type="button" class="gview" data-graph-view aria-pressed="false">Pokaż jako listę</button></div>'
+             '<p class="note" data-graph-hint hidden>Filtr pokazuje listę zdarzeń bez grafu: po odfiltrowaniu części '
+             'gałęzi linie torów nie odpowiadałyby temu, co widać.</p>')
+    body = act_head(act, "historia") + intro + op + tools + LEGEND + graph_html(g)
     return site.page(f"{short_name(act['title'])} – historia i projekty – Lewo", body, cur="ustawy",
                      desc=f"Graf zmian: {act['title']} – nowelizacje i projekty ustaw jak branche w Gicie.")
 
@@ -900,25 +930,51 @@ def page_history(site: Site, commits: list, acts: dict) -> str:
     return site.page("Historia zmian – Lewo", body, cur="historia")
 
 
-def act_rows(site: Site, acts: list) -> str:
+# nazwy potoczne, po których ludzie szukają ustawy (wyszukiwanie na /ustawy)
+ALIAS = {
+    "DU/1991/350": "pit podatek dochodowy od osób fizycznych skala podatkowa ulga podatkowa",
+    "DU/1992/86": "cit podatek dochodowy od osób prawnych spółki estoński",
+    "DU/1998/930": "ryczałt ewidencjonowany karta podatkowa",
+    "DU/1997/926": "ordynacja podatkowa przedawnienie interpretacja",
+    "DU/2004/535": "vat podatek od towarów i usług faktura",
+    "DU/2016/1947": "kas krajowa administracja skarbowa urząd skarbowy",
+    "DU/1966/151": "egzekucja w administracji zajęcie wynagrodzenia",
+    "DU/1999/930": "kks kodeks karny skarbowy",
+    "DU/2006/1635": "opłata skarbowa",
+    "DU/2009/11": "akcyza podatek akcyzowy",
+    "DU/1995/702": "nip ewidencja i identyfikacja podatników",
+}
+
+
+def act_rows(site: Site, acts: list, list_id: str = "") -> str:
     out = []
     for a in acts:
         cp = a["checkpoints"][-1] if a["checkpoints"] else None
         fut = f' · {a["future"]} zaplanowanych' if a["future"] else ""
         score = pct(cp["score"]) if cp else "–"
         width = (cp["score"] * 100) if cp else 0
-        out.append(f'<li class="actrow"><div class="an2">{esc(short_name(a["title"]))}</div><div class="ad"><a class="at" href="/akt/{a["slug"]}">{esc(a["title"])}</a>'
+        alias = " ".join((short_name(a["title"]), a["title"], dzu(a["eli"]), a["eli"], a["slug"], ALIAS.get(a["eli"], ""))).lower()
+        out.append(f'<li class="actrow" data-find="{esc(alias)}"><div class="an2">{esc(short_name(a["title"]))}</div>'
+                   f'<div class="ad"><a class="at" href="/akt/{a["slug"]}">{esc(a["title"])}</a>'
                    f'<div class="note">{esc(dzu(a["eli"]))} · {a["versions"]} wersji · ostatnia zmiana {fmt(a["last"])}{fut}</div></div>'
                    f'<div class="aq"><span class="note">zgodność</span> <b>{score}</b>'
                    f'<div class="meter" aria-hidden="true"><i style="width:{width:.1f}%"></i></div></div>'
                    f'<div class="al"><a href="/akt/{a["slug"]}">Tekst</a><a href="/akt/{a["slug"]}/historia">Historia</a></div></li>')
-    return f'<ul class="acts">{"".join(out)}</ul>'
+    ident = f' id="{list_id}"' if list_id else ""
+    return f'<ul class="acts"{ident}>{"".join(out)}</ul>'
 
 
 def page_acts(site: Site, acts: list) -> str:
     body = (f'<h1>Ustawy w repozytorium</h1><p class="lead">{len(acts)} ustaw: podatkowe i te, które Sejm najczęściej zmienia '
             f'razem z nimi. Historia każdej z nich zaczyna się {fmt_long(site.start)}, a ustawy uchwalonej później – w dniu jej wejścia w życie.</p>'
-            '<p class="note">Zgodność: ile przepisów odtworzonego tekstu jest identycznych z ostatnim tekstem jednolitym.</p>' + act_rows(site, acts))
+            '<div class="toolbar"><input id="actq" type="search" data-act-find="#actlist" '
+            'placeholder="Szukaj ustawy: PIT, akcyza, ordynacja, Dz.U. 2004 poz. 535…" aria-label="Szukaj ustawy po nazwie">'
+            f'<span class="note"><b data-act-count>{len(acts)}</b> z {len(acts)}</span></div>'
+            '<p class="note">Zgodność: ile przepisów odtworzonego tekstu jest identycznych z ostatnim tekstem jednolitym.</p>'
+            + act_rows(site, acts, list_id="actlist")
+            + '<p class="empty" data-act-empty hidden>Żadna ze śledzonych ustaw nie pasuje do tej nazwy. '
+              'Zakres jest na razie podatkowy; co dalej dodajemy, opisuje '
+              f'<a href="{GITHUB}/issues/9">zgłoszenie #9</a>.</p>')
     return site.page("Ustawy – Lewo", body, cur="ustawy")
 
 

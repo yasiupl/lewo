@@ -135,31 +135,48 @@
       }
     }
   };
-  // podgląd przepisu po najechaniu na odesłanie
+  // podgląd przepisu: najechanie myszą, a na dotyku tapnięcie (bez hovera nie ma jak pokazać dymka)
   let tip = null;
-  const hideTip = () => tip?.remove();
+  const hideTip = () => { tip?.remove(); tip = null; };
+  const showTip = (a, tap = false) => {
+    const id = a.getAttribute('href').slice(1), tgt = document.getElementById(id);
+    if (!tgt) return false;
+    hideTip();
+    let txt = units().filter(u => u.dataset.k === tgt.dataset.k).map(u => u.textContent.replace(/^#/, '').trim()).join(' ');
+    if (txt.length > 600) txt = txt.slice(0, 600).replace(/\s\S*$/, '') + ' …';
+    tip = Object.assign(document.createElement('div'), {className: tap ? 'xtip tap' : 'xtip', role: 'tooltip'});
+    tip.innerHTML = '<b></b><div></div>';
+    tip.children[0].textContent = label(tgt.dataset.k);
+    tip.children[1].textContent = txt;
+    if (tap) {
+      const act = document.createElement('div');
+      act.className = 'xact';
+      act.innerHTML = `<a href="#${id}">Przejdź do przepisu →</a><button type="button" data-xclose>Zamknij</button>`;
+      act.querySelector('[data-xclose]').addEventListener('click', hideTip);
+      act.querySelector('a').addEventListener('click', hideTip);
+      tip.append(act);
+    }
+    document.body.append(tip);
+    const r = a.getBoundingClientRect(), w = Math.min(460, innerWidth - 24);
+    tip.style.width = w + 'px';
+    tip.style.left = Math.max(12, Math.min(r.left + scrollX, scrollX + innerWidth - w - 12)) + 'px';
+    const below = r.bottom + 8 + tip.offsetHeight < innerHeight;
+    tip.style.top = (below ? r.bottom + scrollY + 8 : r.top + scrollY - tip.offsetHeight - 8) + 'px';
+    return true;
+  };
   if (law) {
-    law.addEventListener('mouseover', e => {
+    law.addEventListener('mouseover', e => { const a = e.target.closest('a.xref'); if (a) showTip(a); });
+    law.addEventListener('mouseout', e => { if (e.target.closest('a.xref') && !tip?.classList.contains('tap')) hideTip(); });
+    law.addEventListener('click', e => {
       const a = e.target.closest('a.xref');
       if (!a) return;
-      const id = a.getAttribute('href').slice(1), tgt = document.getElementById(id);
-      if (!tgt) return;
-      hideTip();
-      let txt = units().filter(u => u.dataset.k === tgt.dataset.k).map(u => u.textContent.replace(/^#/, '').trim()).join(' ');
-      if (txt.length > 600) txt = txt.slice(0, 600).replace(/\s\S*$/, '') + ' …';
-      tip = Object.assign(document.createElement('div'), {className: 'xtip', role: 'tooltip'});
-      tip.innerHTML = `<b></b><div></div>`;
-      tip.firstChild.textContent = label(tgt.dataset.k);
-      tip.lastChild.textContent = txt;
-      document.body.append(tip);
-      const r = a.getBoundingClientRect(), w = Math.min(460, innerWidth - 24);
-      tip.style.width = w + 'px';
-      tip.style.left = Math.max(12, Math.min(r.left + scrollX, scrollX + innerWidth - w - 12)) + 'px';
-      const below = r.bottom + 8 + tip.offsetHeight < innerHeight;
-      tip.style.top = (below ? r.bottom + scrollY + 8 : r.top + scrollY - tip.offsetHeight - 8) + 'px';
+      if (matchMedia('(hover: none)').matches && !tip?.classList.contains('tap') && showTip(a, true)) e.preventDefault();
+      else hideTip();
+      window.plausible?.('Odesłanie');
     });
-    law.addEventListener('mouseout', e => { if (e.target.closest('a.xref')) hideTip(); });
-    law.addEventListener('click', e => { if (e.target.closest('a.xref')) { hideTip(); window.plausible?.('Odesłanie'); } });
+    document.addEventListener('click', e => {
+      if (tip?.classList.contains('tap') && !e.target.closest('.xtip, a.xref')) hideTip();
+    });
     law.addEventListener('lewo:rendered', xrefs);
     if (law.querySelector('.u')) (window.requestIdleCallback || setTimeout)(xrefs);
   }

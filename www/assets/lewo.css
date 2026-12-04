@@ -490,3 +490,13 @@ details.howto ul.plain li{margin:6px 0}
 .sit-ev .ev-vote.key{border-left:3px solid var(--red);margin-left:-14px;padding-left:11px}
 .sit-ev .vote{max-width:320px;margin:4px 0 0}
 a.an.sit{margin-left:8px;text-decoration:none}
+/* nagłówek: stan całego prawa (lista zdarzeń bez torów grafu) */
+.graph.plain{--g:0px;--rh:30px;margin:0}
+.graph.plain .gr{padding-left:2px}
+.graph.plain .gr .t{font-size:14px}
+.hero-graph.whole .graph.plain{max-height:none}
+.hero-graph.whole .gr .cx{display:flex;gap:4px}
+.hero-graph.whole .gr.k-planned .t{color:var(--mute)}
+/* podsumowanie ostatniego posiedzenia pod torem etapów */
+.last-sit{margin:18px 0 0;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:15px}
+.last-sit a{white-space:nowrap}

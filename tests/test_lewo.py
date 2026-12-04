@@ -813,3 +813,43 @@ def test_sejm_now_groups_projects_by_stage():
     assert "/pr/10-2806" in html and "15 dni na tym etapie" in html and "VAT" in html
     assert "wejdzie w życie 1 sty 2027" in html
     assert R.sejm_now_html([], SITTINGS, "2026-12-04") == ""      # brak projektów w toku: brak sekcji
+
+
+def test_whole_law_card_and_pipeline():
+    """Nagłówek pokazuje stan wszystkich ustaw, a /proces – cały proces w Sejmie."""
+    from lewo import render as R
+    from lewo import render_sejm as RS
+    acts = [{"eli": "DU/1991/350", "title": "Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych"},
+            {"eli": "DU/2004/535", "title": "Ustawa z dnia 11 marca 2004 r. o podatku od towarów i usług"}]
+    commits = [{"sha": "a" * 40, "date": "2026-11-05", "subject": "Dz.U. 2026 poz. 1371", "kind": "nowelizacja",
+                "acts": ["DU/1991/350"], "eli": "DU/2026/1371"},
+               {"sha": "b" * 40, "date": "2027-01-01", "subject": "Dz.U. 2026 poz. 1541", "kind": "nowelizacja",
+                "acts": ["DU/1991/350", "DU/2004/535"], "eli": "DU/2026/1541"}]
+    card = R.whole_law_card(acts, commits, "2026-12-04", now=[{"state": "komisja", "label": "w komisji", "items": [1, 2]}])
+    assert "Stan całego prawa" in card and "2 ustaw" in card
+    assert "1 zmiana czeka na wejście w życie" in card and "2 projekty w Sejmie" in card
+    assert "dziś – wyżej zmiany zaplanowane" in card          # linia dnia dzisiejszego rozdziela zmiany
+    assert "/zmiana/aaaaaaaaaaaa" in card and "/zmiana/bbbbbbbbbbbb" in card
+    assert "PIT" in card and "VAT" in card
+
+    live = [{"term": 10, "number": "3089", "state": "i_czytanie", "days": 80},
+            {"term": 10, "number": "2806", "state": "komisja", "days": 14},
+            {"term": 10, "number": "9999", "state": "komisja", "days": 300}]
+    pipe = RS.pipeline_html(10, live, {"10-2806"})
+    assert "Co jest teraz w Sejmie – 10. kadencja" in pipe
+    assert "3 projekty ustaw czekają" in pipe and "(tych jest 1)" in pipe
+    assert "śledzone w Lewo" in pipe and "najdłużej czeka druk 9999" in pipe
+
+
+def test_sitting_summary_counts_what_sejm_did():
+    from lewo import render as R
+    sit = {"term": 10, "number": 70, "from": "2026-12-01", "to": "2026-12-03"}
+    ev = [{"kind": "etap", "number": "3087", "name": "I czytanie na posiedzeniu Sejmu", "decision": ""},
+          {"kind": "etap", "number": "3245", "name": "III czytanie na posiedzeniu Sejmu", "decision": "uchwalono"},
+          {"kind": "etap", "number": "3245", "name": "Sprawozdanie komisji", "decision": ""},
+          {"kind": "glosowanie", "number": "3245", "topic": "całość", "yes": 1, "no": 2, "abstain": 0}]
+    out = R.sitting_summary(sit, ev)
+    assert "Ostatnie posiedzenie (70." in out and "2 czytania" in out and "1 ustawa uchwalona" in out
+    assert "1 sprawozdanie komisji" in out and "1 głosowanie" in out and "2 projekty" in out
+    assert "/posiedzenia/10#p10-70" in out
+    assert R.sitting_summary(None, []) == ""

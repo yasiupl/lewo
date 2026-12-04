@@ -134,7 +134,9 @@ def write_pages(site, write, pr_data: dict, ctx: dict, today: str, log=print) ->
         cov.append({"term": t, "from": f, "to": to, "bills": len(bs) if bs is not None else None,
                     "detail": sum(1 for b in bs if b.get("stages")) if bs is not None else None,
                     "votings": t >= first, "prints": t >= 6})
-    write("proces.html", RS.page_sejm(site, cov, sorted(clist, key=lambda x: (-x[0], x[2]))))
+    live = [r for r in rows if r["term"] == last and not r.get("outcome")]
+    write("proces.html", RS.page_sejm(site, cov, sorted(clist, key=lambda x: (-x[0], x[2])),
+                                      live=live, term=last, tracked=site_prs))
     write("zamrazarka.html", RS.page_freezer(site, rows, legis.term_summary(rows), today, last, site_prs))
     write("marszalkowie.html", RS.page_marshals(site, legis.marshal_stats(rows, today), site_prs))
     write("prezydenci.html", RS.page_presidents(site, legis.president_stats(allbills, today), td.get(first, ("1997-10-20",))[0], site_prs))

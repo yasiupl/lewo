@@ -24,6 +24,38 @@ akty:
   - eli: DU/1997/553   # Kodeks karny (12 projektów)
   - eli: DU/2017/59    # Prawo oświatowe (10 projektów)
   - eli: DU/1964/59    # Kodeks rodzinny i opiekuńczy (4 projekty, piecza współdzielona – druki 3034 i 3335)
+  # etap 1 pokrycia prac Sejmu (python -m lewo pokrycie): ustawy zmieniane przez projekty w toku,
+  # tanie w budowie (≤40 nowelizacji). Zmierzone lokalnie 4.12.2026: 734 wersje, 37 min, szczyt 307 MB,
+  # zgodność z ostatnim tekstem jednolitym 97,0–100,0%.
+  - eli: DU/1997/724  # o ochronie zwierząt (6 proj.)
+  - eli: DU/2022/655  # o obronie Ojczyzny (4 proj.)
+  - eli: DU/2005/141  # o mniejszościach narodowych i etnicznych oraz o języku reg (3 proj.)
+  - eli: DU/2015/1916 # o zdrowiu publicznym (3 proj.)
+  - eli: DU/2018/646  # Prawo przedsiębiorców (3 proj.)
+  - eli: DU/2010/857  # o sporcie (3 proj.)
+  - eli: DU/2009/417  # o prawach pacjenta i Rzeczniku Praw Pacjenta (3 proj.)
+  - eli: DU/1996/350  # o wykonywaniu mandatu posła i senatora (3 proj.)
+  - eli: DU/2011/696  # o refundacji leków, środków spożywczych specjalnego przezn (3 proj.)
+  - eli: DU/1999/321  # o sejmowej komisji śledczej (2 proj.)
+  - eli: DU/2018/305  # o ograniczeniu handlu w niedziele i święta oraz w niektóre (2 proj.)
+  - eli: DU/2012/161  # o obywatelstwie polskim (2 proj.)
+  - eli: DU/2018/729  # o Straży Marszałkowskiej (2 proj.)
+  - eli: DU/1982/84   # o Trybunale Stanu (2 proj.)
+  - eli: DU/2017/623  # o Krajowym Ośrodku Wsparcia Rolnictwa (2 proj.)
+  - eli: DU/2013/455  # o środkach ochrony roślin (2 proj.)
+  - eli: DU/2000/985  # o referendum lokalnym (2 proj.)
+  - eli: DU/2002/1204 # o świadczeniu usług drogą elektroniczną (2 proj.)
+  - eli: DU/2011/714  # o Krajowej Radzie Sądownictwa (2 proj.)
+  - eli: DU/2011/1385 # o szczególnych rozwiązaniach związanych z usuwaniem skutkó (2 proj.)
+  - eli: DU/2016/177  # Prawo o prokuraturze (2 proj.)
+  - eli: DU/2003/592  # o kształtowaniu ustroju rolnego (2 proj.)
+  - eli: DU/1997/679  # o ograniczeniu prowadzenia działalności gospodarczej przez (2 proj.)
+  - eli: DU/2018/723  # o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terr (2 proj.)
+  - eli: DU/1999/549  # o broni i amunicji (2 proj.)
+  - eli: DU/2016/2259 # o zasadach zarządzania mieniem państwowym (2 proj.)
+  # zmierzone, ale odłożone do czasu poprawy parsera (zgodność poniżej progu 97%):
+  # DU/2022/583 o pomocy obywatelom Ukrainy (45,3%), DU/2022/2243 o środkach nadzwyczajnych – ceny
+  # energii (82,8%), DU/2024/1572 o dochodach jednostek samorządu terytorialnego (84,1%).
   # następne w kolejce, gdy zmierzymy czas nocnego builda po powyższych:
   # DU/1997/555 Kodeks postępowania karnego (173 nowelizacje), DU/1971/114 Kodeks wykroczeń (117),
   # DU/1964/296 Kodeks postępowania cywilnego (357), DU/2004/2135 o świadczeniach opieki zdrowotnej (243).

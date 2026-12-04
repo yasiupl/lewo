@@ -1152,7 +1152,7 @@ def _panel_bills(rows: list, term: int, limit: int = 6) -> str:
 
 def _why(b: dict) -> str:
     """Czego projekt dotyczy – z opisu w API Sejmu; bez tego sam tytuł druku niewiele mówi."""
-    return f'<div class="why">{esc(cut(b.get("why"), 180))}</div>' if b.get("why") else ""
+    return f'<div class="why">{esc(b["why"])}</div>' if b.get("why") else ""     # CSS przycina do dwóch wierszy
 
 
 def _recent_passed(ov: dict, index: dict, term: int, skip: set, limit: int = 5) -> str:

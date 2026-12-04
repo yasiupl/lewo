@@ -484,7 +484,7 @@ def sitting_bills(rows: list, term: int) -> str:
                    f'<div class="bl"><a href="{esc(href)}">druk {esc(num)}</a>'
                    f'<span class="what">{esc(what) or "prace nad projektem"}</span>{badge}</div>'
                    f'<div class="t">{esc(R.cut(b.get("title"), 170))}</div>'
-                   + (f'<div class="why">{esc(R.cut(b.get("why"), 220))}</div>' if b.get("why") else "")
+                   + (f'<div class="why">{esc(b["why"])}</div>' if b.get("why") else "")
                    + f'{vhtml}</li>')
     return "".join(out)
 

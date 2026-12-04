@@ -3,13 +3,14 @@ from __future__ import annotations
 
 from .legis import OUTCOMES, STATE_LABEL, STATES
 from . import render as R
-from .render import Site, esc, fmt
+from .render import Site, chip, esc, fmt, fmt_long, plural
 
 INIT_ORDER = ["Rada Ministrów", "posłowie", "komisja sejmowa", "Senat", "Prezydent", "obywatele", "inny"]
 INIT_SHORT = {"Rada Ministrów": "rząd", "posłowie": "posłowie", "komisja sejmowa": "komisja", "Senat": "Senat",
               "Prezydent": "Prezydent", "obywatele": "obywatele", "inny": "inny"}
-SUBNAV = [("/proces", "Przegląd"), ("/zamrazarka", "Zamrażarka"), ("/glosowania", "Głosowania w Sejmie"),
-          ("/poslowie", "Posłowie"), ("/marszalkowie", "Marszałkowie Sejmu"), ("/prezydenci", "Prezydenci")]
+SUBNAV = [("/proces", "Przegląd"), ("/posiedzenia", "Posiedzenia Sejmu"), ("/zamrazarka", "Zamrażarka"),
+          ("/glosowania", "Głosowania w Sejmie"), ("/poslowie", "Posłowie"), ("/marszalkowie", "Marszałkowie Sejmu"),
+          ("/prezydenci", "Prezydenci")]
 
 
 def subnav(cur: str) -> str:
@@ -353,3 +354,96 @@ def page_mps(site: Site, by_term: dict) -> str:
             f'<div id="mps">{"".join(secs)}</div>')
     return site.page("Posłowie – głosowania nad projektami – Lewo", body, cur="proces")
 
+
+def _sitting_days(s: dict) -> str:
+    """„1–3 grudnia 2026” albo „4 grudnia 2026”."""
+    a, b = s["from"], s["to"]
+    if a == b:
+        return fmt_long(a)
+    if a[:7] == b[:7]:
+        return f"{int(a[8:10])}–{fmt_long(b)}"
+    return f"{fmt(a)} – {fmt_long(b)}"
+
+
+def sitting_rows(events: list, term: int) -> str:
+    """Zdarzenia jednego posiedzenia: etapy czytań i głosowania nad projektami z Lewo."""
+    out = []
+    for e in events:
+        if e["kind"] == "etap":
+            what = esc(e["name"]) + (f' – {esc(e["decision"])}' if e.get("decision") else "")
+            out.append(f'<li class="ev-stage"><span class="d">{fmt(e["date"])}</span>'
+                       f'<a href="/pr/{esc(f"{term}-{e["number"]}")}">druk {esc(e["number"])}</a> {what}'
+                       f'<div class="note">{esc(e["title"][:110])}</div></li>')
+        else:
+            tot = (e.get("yes") or 0) + (e.get("no") or 0) + (e.get("abstain") or 0)
+            bar = ""
+            if tot:
+                bar = (f'<span class="vote" aria-hidden="true"><i class="vy" style="width:{(e["yes"] or 0) / tot * 100:.1f}%"></i>'
+                       f'<i class="vn" style="width:{(e["no"] or 0) / tot * 100:.1f}%"></i>'
+                       f'<i class="va" style="width:{(e["abstain"] or 0) / tot * 100:.1f}%"></i></span>')
+            res = f' – <b>{esc(e["result"])}</b>' if e.get("result") else ""
+            out.append(f'<li class="ev-vote{" key" if e.get("key_vote") else ""}"><span class="d">{fmt(e["date"])}</span>'
+                       f'<a href="/pr/{esc(f"{term}-{e["number"]}")}">druk {esc(e["number"])}</a> '
+                       f'{esc((e.get("topic") or "głosowanie")[:120])}{res}<br>'
+                       f'<span class="note">{e.get("yes")} za · {e.get("no")} przeciw · {e.get("abstain")} wstrzym.</span>{bar}</li>')
+    return "".join(out)
+
+
+def is_now(s: dict, today: str) -> bool:
+    """API oznacza jako „bieżące” także ostatnie posiedzenie zamkniętej kadencji – sprawdzamy daty."""
+    return bool(s.get("current")) and s["from"] <= today <= s["to"]
+
+
+def page_sittings(site: Site, sittings: list, events: dict, today: str, term: int, terms: list) -> str:
+    """Posiedzenia jednej kadencji i to, co na nich zrobiono ze śledzonymi ustawami.
+
+    Bieżąca kadencja w całości (widać rytm obrad i terminy zaplanowane), wcześniejsze kadencje
+    tylko z posiedzeniami, na których działo się coś ze śledzonymi ustawami."""
+    newest = max(terms) if terms else term
+    mine = sorted([s for s in sittings if s["term"] == term], key=lambda s: (s["from"], s["number"]), reverse=True)
+    cur = next((s for s in mine if is_now(s, today)), None)
+    nxt = next((s for s in reversed(mine) if s["from"] > today), None)
+    lead_now = ""
+    if cur:
+        lead_now = (f'<p class="banner"><b>Trwa {cur["number"]}. posiedzenie Sejmu</b> – {_sitting_days(cur)}. '
+                    f'<a href="#p{cur["term"]}-{cur["number"]}">Co na nim zrobiono →</a></p>')
+    elif nxt:
+        label = f'{nxt["number"]}. posiedzenie' if nxt["number"] else "Planowane posiedzenie"
+        lead_now = f'<p class="banner">Najbliższe: <b>{label}</b> – {_sitting_days(nxt)}.</p>'
+    items, skipped = [], 0
+    for s in mine:
+        ev = events.get((s["term"], s["number"])) or []
+        if not ev and term != newest:                 # starsze kadencje: tylko posiedzenia ze zdarzeniami
+            skipped += 1
+            continue
+        if s["from"] > today:
+            badge = chip("fut", "zaplanowane")
+        elif is_now(s, today):
+            badge = chip("open", "trwa")
+        elif ev:
+            badge = chip("merged", f'{len(ev)} {plural(len(ev), "zdarzenie", "zdarzenia", "zdarzeń")}')
+        else:
+            badge = '<span class="note">bez zmian w śledzonych ustawach</span>'
+        num = f'{s["number"]}. posiedzenie' if s["number"] else "Posiedzenie (planowane)"
+        if len(ev) > 8:
+            body = (f'<ul class="sit-ev">{sitting_rows(ev[:8], s["term"])}</ul>'
+                    f'<details class="more-votes"><summary>Rozwiń pozostałe zdarzenia ({len(ev) - 8})</summary>'
+                    f'<ul class="sit-ev">{sitting_rows(ev[8:], s["term"])}</ul></details>')
+        else:
+            body = f'<ul class="sit-ev">{sitting_rows(ev, s["term"])}</ul>' if ev else ""
+        items.append(f'<li class="sit" id="p{s["term"]}-{s["number"]}"><div class="sit-h"><b>{esc(num)}</b>'
+                     f'<span class="d">{_sitting_days(s)}</span>{badge}</div>{body}</li>')
+    skip_note = (f'<p class="note">Pominięto {skipped} {plural(skipped, "posiedzenie", "posiedzenia", "posiedzeń")} '
+                 'bez zdarzeń w śledzonych ustawach.</p>' if skipped else "")
+    others = " · ".join(f'<a href="/posiedzenia/{t}">{t}. kadencja</a>' if t != term else f'<b>{t}. kadencja</b>'
+                        for t in sorted(terms, reverse=True))
+    body = (f'{subnav("/posiedzenia")}<h1>Posiedzenia Sejmu – {term}. kadencja</h1>'
+            '<p class="lead">Kiedy Sejm obraduje i co na posiedzeniu zrobił z ustawami, które śledzi Lewo: czytania, '
+            'sprawozdania komisji, uchwalenie, rozpatrzenie weta i głosowania z wynikiem.</p>'
+            f'<p class="crumbs">{others}</p>{lead_now}{skip_note}'
+            f'<ol class="sits">{"".join(items)}</ol>'
+            '<p class="note">Lista posiedzeń pochodzi z API Sejmu, razem z terminami dopiero zaplanowanymi. Pokazujemy wyłącznie '
+            'zdarzenia dotyczące śledzonych ustaw. Porządku obrad API nie podaje w postaci danych, tylko jako stronę HTML, '
+            'więc nie rozpisujemy go na punkty – do czasu czytania albo głosowania posiedzenie bywa puste.</p>')
+    return site.page(f"Posiedzenia Sejmu {term}. kadencji – Lewo", body, cur="proces",
+                     desc=f"Posiedzenia Sejmu {term}. kadencji i to, co na nich zrobiono z ustawami śledzonymi w Lewo.")

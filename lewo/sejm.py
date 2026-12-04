@@ -185,6 +185,28 @@ def voting(term: int, sitting: int, num: int) -> dict:
     return eli.get(path)
 
 
+def proceedings(term: int) -> list[dict]:
+    """Posiedzenia Sejmu kadencji: numer, dni, flaga trwającego. Jedno zapytanie na build."""
+    return eli.get(f"/sejm/term{term}/proceedings") or []
+
+
+def sittings(term: int, log=print) -> list[dict]:
+    """Posiedzenia w formie, której używa strona. Numer 0 mają posiedzenia dopiero zaplanowane."""
+    out = []
+    try:
+        raw = proceedings(term)
+    except Exception as e:  # noqa: BLE001
+        log(f"  ! posiedzenia kadencji {term}: {e}")
+        return []
+    for p in raw:
+        days = sorted(d for d in (p.get("dates") or []) if d)
+        if not days:
+            continue
+        out.append({"term": term, "number": int(p.get("number") or 0), "from": days[0], "to": days[-1],
+                    "days": days, "current": bool(p.get("current")), "title": " ".join((p.get("title") or "").split())})
+    return sorted(out, key=lambda s: (s["from"], s["number"]))
+
+
 def committees(term: int) -> list[dict]:
     return eli.get(f"/sejm/term{term}/committees")
 

@@ -154,3 +154,101 @@ def snapshot_closed_terms(log=print) -> list:
         log(f"  kadencja {t}: {len(bs)} projektów → {out[-1]}")
     return out
 
+
+# ------------------------------------------------------------------ „Teraz w Sejmie”: stan projektów i posiedzenia
+def _as_process(p: dict) -> dict:
+    """Nasze znormalizowane etapy w postaci, którą rozumie maszyna stanów z `legis`."""
+    return {"term": p.get("term"), "number": p.get("number"), "title": p.get("title"),
+            "stages": [{"stageType": s.get("kind"), "stageName": s.get("name"), "date": s.get("date"),
+                        "decision": s.get("decision"), "comment": s.get("comment")} for s in p.get("stages") or []]}
+
+
+# kolejność etapów na stronie głównej: od wniesienia projektu do wejścia w życie
+TRACK = [
+    ("skierowanie", "czeka na skierowanie"),
+    ("i_czytanie", "czeka na I czytanie"),
+    ("komisja", "w komisji"),
+    ("ii_czytanie", "czeka na II czytanie"),
+    ("iii_czytanie", "czeka na III czytanie"),
+    ("senat", "w Senacie"),
+    ("poprawki_senatu", "poprawki Senatu w Sejmie"),
+    ("prezydent", "u Prezydenta"),
+    ("tk", "w Trybunale Konstytucyjnym"),
+    ("weto", "weto czeka na Sejm"),
+    ("ogloszona", "ogłoszona, czeka na wejście w życie"),
+]
+
+
+def now_in_sejm(pr_data: dict, pr_index: list, pr_acts: dict, acts: dict, commits: list, today: str, log=print) -> list[dict]:
+    """Projekty w toku pogrupowane po etapie procesu: od wniesienia do wejścia w życie.
+
+    Stan liczy maszyna stanów z `legis` na naszych etapach, więc działa też w lekkim buildzie
+    strony, bez odpytywania API."""
+    meta = {p["key"]: p for p in pr_index}
+    by_state: dict[str, list] = {}
+
+    def names(key: str) -> list:
+        return sorted({R.short_name(acts[a]["title"]) for a in pr_acts.get(key, []) if a in acts})
+
+    for key, p in pr_data.items():
+        state = (meta.get(key) or {}).get("state") or p.get("state") or ""
+        if state in ("merged", "superseded"):
+            continue
+        raw = _as_process(p)
+        st, since = legis.state_of(legis.milestones(raw), legis.senate_amended(raw), today)
+        last = next((s for s in reversed(p.get("stages") or []) if s.get("date")), {})
+        by_state.setdefault(st, []).append({
+            "key": key, "number": str(p.get("number")), "title": p.get("titleFinal") or p.get("title") or "",
+            "initiator": p.get("initiator") or "", "since": since, "days": legis.days(since, today),
+            "acts": names(key), "state": state,
+            "last": " ".join(x for x in (last.get("name") or "", last.get("decision") or "") if x).strip()})
+
+    # ogłoszone w Dzienniku Ustaw, ale jeszcze nieobowiązujące: wejście w życie dopiero przed nami
+    soon: dict[str, list] = {}
+    for c in commits:
+        if c.get("pr") and c["date"] > today:
+            soon.setdefault(c["pr"], []).append(c)
+    for key, cs in soon.items():
+        c = min(cs, key=lambda x: x["date"])
+        p = pr_data.get(key) or {}
+        by_state.setdefault("ogloszona", []).append({
+            "key": key, "number": str(p.get("number") or key.split("-")[-1]),
+            "title": p.get("titleFinal") or p.get("title") or c["subject"], "initiator": p.get("initiator") or "",
+            "since": c["date"], "days": None, "entry": c["date"], "parts": len(cs),
+            "acts": sorted({R.short_name(acts[a]["title"]) for a in c.get("acts") or [] if a in acts}),
+            "state": "merged", "last": c["subject"]})
+
+    out = []
+    for st, label in TRACK:
+        items = by_state.get(st) or []
+        items.sort(key=lambda x: str(x.get("since") or ""), reverse=(st != "ogloszona"))
+        if items:
+            out.append({"state": st, "label": label, "items": items})
+    log(f"  teraz w Sejmie: {sum(len(g['items']) for g in out)} projektów w {len(out)} etapach")
+    return out
+
+
+def sitting_events(pr_data: dict) -> dict:
+    """Co się działo na posiedzeniach w sprawie śledzonych ustaw: etapy czytań i głosowania."""
+    ev: dict[tuple, list] = {}
+    for key, p in pr_data.items():
+        term = int(p.get("term") or 0)
+        num = str(p.get("number"))
+        for s in p.get("stages") or []:
+            if not s.get("sitting"):
+                continue
+            ev.setdefault((term, int(s["sitting"])), []).append(
+                {"kind": "etap", "key": key, "number": num, "date": str(s.get("date") or "")[:10],
+                 "name": s.get("name") or s.get("kind") or "", "decision": s.get("decision") or "",
+                 "title": p.get("titleFinal") or p.get("title") or ""})
+        for v in p.get("votings") or []:
+            if not v.get("sitting"):
+                continue
+            ev.setdefault((term, int(v["sitting"])), []).append(
+                {"kind": "glosowanie", "key": key, "number": num, "date": str(v.get("date") or "")[:10],
+                 "topic": v.get("topic") or v.get("title") or "", "yes": v.get("yes"), "no": v.get("no"),
+                 "abstain": v.get("abstain"), "num": v.get("num"), "result": R.voting_result(v),
+                 "key_vote": R.is_key_vote(v), "title": p.get("titleFinal") or p.get("title") or ""})
+    for k in ev:
+        ev[k].sort(key=lambda e: (e["date"], e["kind"] != "etap"))
+    return ev

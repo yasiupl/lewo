@@ -755,3 +755,61 @@ def test_club_mini_uses_saved_club_table_after_votes_freed():
     v["votes"] = None
     assert R.club_mini(v) == full                          # ten sam wynik bez list imiennych
     R.STATIC_VOTES.clear()
+
+
+# ---------------------------------------------------------------- posiedzenia Sejmu i „Teraz w Sejmie”
+def _site():
+    from lewo import render as R
+    return R.Site("", "", "2026-12-04", "2026-12-04T00:00:00Z", "1991-11-25", "https://lewo.test", "")
+
+
+SITTINGS = [
+    {"term": 10, "number": 71, "from": "2026-12-04", "to": "2026-12-04", "days": ["2026-12-04"], "current": True, "title": ""},
+    {"term": 10, "number": 70, "from": "2026-12-01", "to": "2026-12-03", "days": [], "current": False, "title": ""},
+    {"term": 10, "number": 0, "from": "2027-01-13", "to": "2027-01-15", "days": [], "current": False, "title": ""},
+    {"term": 9, "number": 40, "from": "2022-05-10", "to": "2022-05-12", "days": [], "current": False, "title": ""},
+]
+
+
+def test_page_sittings_shows_current_and_events():
+    from lewo import render_sejm as RS
+    ev = {(10, 70): [
+        {"kind": "etap", "key": "10-3087", "number": "3087", "date": "2026-12-03",
+         "name": "III czytanie na posiedzeniu Sejmu", "decision": "uchwalono", "title": "o zmianie Kodeksu…"},
+        {"kind": "glosowanie", "key": "10-3087", "number": "3087", "date": "2026-12-03", "topic": "całość projektu",
+         "yes": 240, "no": 190, "abstain": 2, "num": 12, "result": "przyjęto", "key_vote": True, "title": "x"}]}
+    html = RS.page_sittings(_site(), SITTINGS, ev, "2026-12-04", 10, [9, 10])
+    assert "Trwa 71. posiedzenie Sejmu" in html and 'id="p10-70"' in html
+    assert "III czytanie" in html and "uchwalono" in html and "240 za" in html and "przyjęto" in html
+    assert "Posiedzenie (planowane)" in html                     # termin bez numeru
+    assert "9. kadencja</a>" in html                             # starsze kadencje na osobnych stronach
+    # bez trwającego posiedzenia pokazujemy najbliższy termin
+    later = [{**s, "current": False} for s in SITTINGS]
+    assert "Najbliższe" in RS.page_sittings(_site(), later, {}, "2026-12-05", 10, [9, 10])
+
+
+def test_current_sitting_only_when_date_matches():
+    """API oznacza jako bieżące także ostatnie posiedzenie zamkniętej kadencji – liczy się data."""
+    from lewo import render_sejm as RS
+    stale = {"term": 7, "number": 102, "from": "2015-10-08", "to": "2015-10-09", "current": True}
+    assert not RS.is_now(stale, "2026-12-04")
+    assert RS.is_now(SITTINGS[0], "2026-12-04")
+    html = RS.page_sittings(_site(), [stale], {}, "2026-12-04", 7, [7, 10])
+    assert "Trwa" not in html
+
+
+def test_sejm_now_groups_projects_by_stage():
+    from lewo import render as R
+    now = [{"state": "komisja", "label": "w komisji",
+            "items": [{"key": "10-2806", "number": "2806", "title": "o zmianie ustawy – Prawo przedsiębiorców",
+                       "initiator": "posłowie", "since": "2026-11-19", "days": 15, "acts": ["VAT"], "state": "open",
+                       "last": "I czytanie"}]},
+           {"state": "ogloszona", "label": "ogłoszona, czeka na wejście w życie",
+            "items": [{"key": "10-2580", "number": "2580", "title": "o osobistych kontach inwestycyjnych",
+                       "initiator": "Rada Ministrów", "since": "2027-01-01", "entry": "2027-01-01", "days": None,
+                       "parts": 1, "acts": ["PIT"], "state": "merged", "last": "Dz.U. 2026 poz. 1098"}]}]
+    html = R.sejm_now_html(now, SITTINGS, "2026-12-04")
+    assert "Trwa 71. posiedzenie Sejmu" in html and "w komisji" in html
+    assert "/pr/10-2806" in html and "15 dni na tym etapie" in html and "VAT" in html
+    assert "wejdzie w życie 1 sty 2027" in html
+    assert R.sejm_now_html([], SITTINGS, "2026-12-04") == ""      # brak projektów w toku: brak sekcji

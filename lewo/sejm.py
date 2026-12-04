@@ -62,10 +62,11 @@ def term_of(date: str) -> Optional[int]:
     return None
 
 
-def process_list(term: int) -> list[dict]:
+def process_list(term: int, fresh: bool = False) -> list[dict]:
+    """Lista procesów kadencji. `fresh` pomija cache – tak sprawdzamy, co zmieniło się w Sejmie od ostatniego builda."""
     out, off = [], 0
     while True:
-        page = eli.get(f"/sejm/term{term}/processes?limit=500&offset={off}")
+        page = eli.get(f"/sejm/term{term}/processes?limit=500&offset={off}", force=fresh, retries=3 if fresh else 7)
         out += page
         if len(page) < 500:
             return out
@@ -183,6 +184,28 @@ def voting(term: int, sitting: int, num: int) -> dict:
     path = f"/sejm/term{term}/votings/{sitting}/{num}"
     spend(path)
     return eli.get(path)
+
+
+def proceedings(term: int, fresh: bool = False) -> list[dict]:
+    """Posiedzenia Sejmu kadencji: numer, dni, flaga trwającego. Jedno zapytanie na build."""
+    return eli.get(f"/sejm/term{term}/proceedings", force=fresh, retries=3 if fresh else 7) or []
+
+
+def sittings(term: int, log=print, fresh: bool = False) -> list[dict]:
+    """Posiedzenia w formie, której używa strona. Numer 0 mają posiedzenia dopiero zaplanowane."""
+    out = []
+    try:
+        raw = proceedings(term, fresh=fresh)
+    except Exception as e:  # noqa: BLE001
+        log(f"  ! posiedzenia kadencji {term}: {e}")
+        return []
+    for p in raw:
+        days = sorted(d for d in (p.get("dates") or []) if d)
+        if not days:
+            continue
+        out.append({"term": term, "number": int(p.get("number") or 0), "from": days[0], "to": days[-1],
+                    "days": days, "current": bool(p.get("current")), "title": " ".join((p.get("title") or "").split())})
+    return sorted(out, key=lambda s: (s["from"], s["number"]))
 
 
 def committees(term: int) -> list[dict]:

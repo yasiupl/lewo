@@ -313,6 +313,7 @@ window.lewoFilters = function (scope) {
   scope = scope || document;
   function apply(tbl) {
     var q = (tbl._q || "").toLowerCase(), f = tbl._f || "", min = tbl._min || 0, n = 0;
+    if (tbl.classList.contains("board")) return applyBoard(tbl, q, f);
     tbl.querySelectorAll("tbody tr").forEach(function (tr) {
       var d = parseFloat(tr.getAttribute("data-d") || "0");
       var ok = (!q || tr.textContent.toLowerCase().indexOf(q) >= 0) &&
@@ -322,6 +323,24 @@ window.lewoFilters = function (scope) {
     var c = document.querySelector('[data-count-for="#' + tbl.id + '"]');
     if (c) c.textContent = n;
   }
+  // tablica kanban: filtrujemy karty [data-v] i przeliczamy licznik każdej kolumny
+  function applyBoard(board, q, f) {
+    var total = 0;
+    board.querySelectorAll(":scope > li").forEach(function (col) {
+      var n = 0;
+      col.querySelectorAll("[data-v]").forEach(function (card) {
+        var ok = (!q || card.textContent.toLowerCase().indexOf(q) >= 0) &&
+                 (!f || (" " + (card.getAttribute("data-v") || "") + " ").indexOf(" " + f + " ") >= 0);
+        card.hidden = !ok; if (ok) n++;
+      });
+      var c = col.querySelector(".ch .n");
+      if (c) c.textContent = n;
+      total += n;
+    });
+    var out = document.querySelector('[data-count-for="#' + board.id + '"]');
+    if (out) out.textContent = total;
+  }
+
   function table(sel) { return document.querySelector(sel); }
   scope.querySelectorAll("input[data-filter]").forEach(function (inp) {
     var tbl = table(inp.getAttribute("data-filter"));

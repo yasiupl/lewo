@@ -497,6 +497,18 @@ a.an.sit{margin-left:8px;text-decoration:none}
 .hero-graph.whole .graph.plain{max-height:none}
 .hero-graph.whole .gr .cx{display:flex;gap:4px}
 .hero-graph.whole .gr.k-planned .t{color:var(--mute)}
+.graph.plain.days .gr{height:auto;min-height:30px;padding-top:3px;padding-bottom:3px}
+.gr .lw{display:inline-block;margin-right:12px;text-decoration:none;font-size:14px;white-space:nowrap}
+.gr .lw b{font-weight:600}
+.gr .lw:hover b{text-decoration:underline}
+.gr .lw .n{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+.gr .lw.rest{color:var(--mute);font-size:13px}
+.gr.later .t{color:var(--mute);font-size:13px}
+.graph.plain.days .gr{align-items:flex-start;padding-top:5px}
+.graph.plain.days .gr .t{white-space:normal;overflow:visible;text-overflow:clip;line-height:20px}
+.graph.plain.days .gr .d,.graph.plain.days .gr .cx{padding-top:1px}
+.hero-graph.whole .gr .cx .an{margin:0}
+@media(max-width:600px){.graph.plain.days .gr .t{-webkit-line-clamp:3}.gr .lw{margin-right:8px}}
 /* podsumowanie ostatniego posiedzenia pod torem etapów */
 .last-sit{margin:18px 0 0;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:15px}
 .last-sit a{white-space:nowrap}

@@ -1391,30 +1391,72 @@ def sejm_now_html(now: list, sittings: list, today: str, ov: Optional[dict] = No
             f'{sejm_board(now, ov)}')
 
 
+def law_day_rows(acts: list, commits: list, today: str, back: int = 5, fwd: int = 5) -> list:
+    """Zmiany pogrupowane po dniu wejścia w życie: dzień → {ustawa: zmiany}.
+
+    Nazwa aktu zmieniającego nic nie mówi czytelnikowi, więc w nagłówku liczy się
+    tylko to, która ustawa się zmienia i ile jej zmian wchodzi danego dnia."""
+    info = {a["eli"]: a for a in acts}
+    real = [c for c in commits if c["kind"] in ("nowelizacja", "tekst-ogloszony")]
+    days: dict = {}
+    for c in real:
+        for e in c["acts"]:
+            if e in info:
+                days.setdefault(c["date"], {}).setdefault(e, []).append(c)
+    dates = sorted(days)
+    past = [(d, days[d]) for d in dates if d <= today][-back:]
+    future = [(d, days[d]) for d in dates if d > today][:fwd]
+    return ([(d, per, "fut") for d, per in reversed(future)] + [(None, None, "today")]
+            + [(d, per, "past") for d, per in reversed(past)])
+
+
+def law_day_cells(per: dict, info: dict, limit: int = 3) -> str:
+    """Ustawy zmieniane danego dnia, z liczbą zmian; link prowadzi do samej zmiany."""
+    items = sorted(per.items(), key=lambda kv: (-len(kv[1]), short_name(info[kv[0]]["title"])))
+    out = []
+    for eli, cs in items[:limit]:
+        a, n = info[eli], len(cs)
+        href = (f'/zmiana/{cs[0]["sha"][:12]}' if n == 1
+                else (f'/akt/{a["slug"]}/historia' if a.get("slug") else "/historia"))
+        cnt = f'{n} {plural(n, "zmiana", "zmiany", "zmian")}'
+        out.append(f'<a class="lw" href="{esc(href)}" title="{esc(a["title"])}">'
+                   f'<b>{esc(short_name(a["title"]))}</b> <span class="n">{cnt}</span></a>')
+    rest = len(items) - limit
+    if rest > 0:
+        out.append(f'<a class="lw rest" href="/historia">i {rest} '
+                   f'{plural(rest, "inna ustawa", "inne ustawy", "innych ustaw")}</a>')
+    return "".join(out)
+
+
 def whole_law_card(acts: list, commits: list, today: str, now: Optional[list] = None) -> str:
     """Nagłówek strony: stan całego prawa, a nie jednej ustawy.
 
-    To, co właśnie weszło w życie we wszystkich śledzonych ustawach, i to, co wejdzie –
-    w jednym ciągu, z dniem dzisiejszym pośrodku."""
-    names = {a["eli"]: short_name(a["title"]) for a in acts}
+    Jeden wiersz na dzień: data, zmieniane ustawy i ile zmian każdej z nich wtedy
+    wchodzi w życie – bez nazw aktów zmieniających. Dzień dzisiejszy pośrodku."""
+    info = {a["eli"]: a for a in acts}
     real = [c for c in commits if c["kind"] in ("nowelizacja", "tekst-ogloszony")]
-    past, future = [c for c in real if c["date"] <= today][-5:], [c for c in real if c["date"] > today][:5]
-    rows = []
-    for c in reversed(future):
-        rows.append((c, "fut"))
-    rows.append((None, "today"))
-    for c in reversed(past):
-        rows.append((c, "past"))
+    rows = law_day_rows(acts, commits, today)
     lis = []
-    for c, kind in rows:
+    shown = {d for d, _, k in rows if k == "fut"}
+    later = sorted({c["date"] for c in real if c["date"] > today
+                    and any(a in info for a in c["acts"])} - shown)
+    if later:
+        lis.append(f'<li class="gr k-planned later"><span class="d">później</span>'
+                   f'<a class="t" href="/historia">i {len(later)} '
+                   f'{plural(len(later), "dalszy termin", "dalsze terminy", "dalszych terminów")} '
+                   f'– do {fmt(later[-1])} →</a></li>')
+    for d, per, kind in rows:
         if kind == "today":
             lis.append(f'<li class="gr today"><span class="d">{fmt(today)}</span>'
                        '<span class="t">dziś – wyżej zmiany zaplanowane</span></li>')
             continue
-        chips = "".join(f'<span class="an">{esc(names[a])}</span>' for a in c["acts"] if a in names)
-        lis.append(f'<li class="gr k-{"planned" if kind == "fut" else "commit"}"><span class="d">{fmt(c["date"])}</span>'
-                   f'<a class="t" href="/zmiana/{c["sha"][:12]}" title="{esc(c["subject"])}">'
-                   f'<span class="dm">{fmt(c["date"])} · </span>{esc(c["subject"])}</a><span class="cx">{chips}</span></li>')
+        left = days_between(today, d)
+        when = (f'<span class="cx"><span class="an">za {left} '
+                f'{plural(left, "dzień", "dni", "dni")}</span></span>' if kind == "fut" else "")
+        lis.append(f'<li class="gr k-{"planned" if kind == "fut" else "commit"}">'
+                   f'<span class="d">{fmt(d)}</span>'
+                   f'<span class="t"><span class="dm">{fmt(d)} · </span>{law_day_cells(per, info)}</span>'
+                   f'{when}</li>')
     waiting = len([c for c in real if c["date"] > today])
     in_sejm = sum(len(g["items"]) for g in (now or []) if g["state"] != "ogloszona")
     note = f'{len(acts)} ustaw · {waiting} {plural(waiting, "zmiana czeka", "zmiany czekają", "zmian czeka")} na wejście w życie'
@@ -1423,7 +1465,7 @@ def whole_law_card(acts: list, commits: list, today: str, now: Optional[list] = 
                  'te ustawy')
     return (f'<figure class="hero-graph whole"><figcaption><a href="/historia">Stan całego prawa</a>'
             f'<span class="note">{note}</span></figcaption>'
-            f'<div class="graph plain"><ol class="grows">{"".join(lis)}</ol></div>'
+            f'<div class="graph plain days"><ol class="grows">{"".join(lis)}</ol></div>'
             f'<a class="more" href="/historia">Wszystkie zmiany →</a></figure>')
 
 

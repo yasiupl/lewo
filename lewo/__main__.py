@@ -1,6 +1,7 @@
 """python -m lewo {build,site,all,reguly} --config config/akty.yaml"""
 import argparse
 import datetime as dt
+import os
 import pathlib
 import sys
 
@@ -23,7 +24,7 @@ def _load_json(src: str) -> dict:
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="lewo", description="Lewo – git dla prawa")
-    ap.add_argument("cmd", choices=["build", "site", "all", "reguly", "odwolania", "sejm-dane", "sejm-zmiany", "zrzut", "mcp"])
+    ap.add_argument("cmd", choices=["build", "site", "all", "reguly", "odwolania", "pokrycie", "sejm-dane", "sejm-zmiany", "zrzut", "mcp"])
     ap.add_argument("--config", default="config/akty.yaml")
     ap.add_argument("--repo", default="build/prawo")
     ap.add_argument("--www", default="build/www")
@@ -72,6 +73,25 @@ def main(argv=None):
     if a.cmd == "sejm-dane":
         from .site_sejm import snapshot_closed_terms
         snapshot_closed_terms()
+        return 0
+    if a.cmd == "pokrycie":
+        # ile z tego, nad czym pracuje Sejm, ma w Lewie pełny tekst – i co dołożyć, żeby było więcej
+        from . import sejm as _sejm
+        from .pokrycie import coverage
+        term = int(os.environ.get("LEWO_TERM", "10"))
+        bills = [{"n": str(b.get("number") or ""), "title": b.get("title") or ""}
+                 for b in _sejm.process_list(term) if b.get("documentType") == "projekt ustawy"]
+        rows = coverage(bills, set(acts), str(a.start or cfg["start"]), until, only_live=False,
+                        log=lambda m: print(m, file=sys.stderr))
+        have = sum(r["bills"] for r in rows if r["covered"])
+        allp = sum(r["bills"] for r in rows)
+        print(f"# pokrycie {term}. kadencji: {have}/{allp} par ustawa×projekt "
+              f"({100 * have / max(allp, 1):.0f}%), ustaw w Lewie "
+              f"{len({r['eli'] for r in rows if r['covered']})} z {len({r['eli'] for r in rows if r['eli']})}")
+        print("# projekty  nowelizacje  ELI            ustawa")
+        for r in rows:
+            mark = "+" if r["covered"] else " "
+            print(f'{mark} {r["bills"]:8d}  {r["amending"]:11d}  {r["eli"] or "—":13s}  {r["name"][:70]}')
         return 0
     if a.cmd == "odwolania":
         from .refs import co_amended

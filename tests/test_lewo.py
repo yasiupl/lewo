@@ -819,18 +819,31 @@ def test_whole_law_card_and_pipeline():
     """Nagłówek pokazuje stan wszystkich ustaw, a /proces – cały proces w Sejmie."""
     from lewo import render as R
     from lewo import render_sejm as RS
-    acts = [{"eli": "DU/1991/350", "title": "Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych"},
-            {"eli": "DU/2004/535", "title": "Ustawa z dnia 11 marca 2004 r. o podatku od towarów i usług"}]
+    acts = [{"eli": "DU/1991/350", "slug": "pit", "title": "Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych"},
+            {"eli": "DU/2004/535", "slug": "vat", "title": "Ustawa z dnia 11 marca 2004 r. o podatku od towarów i usług"}]
     commits = [{"sha": "a" * 40, "date": "2026-11-05", "subject": "Dz.U. 2026 poz. 1371", "kind": "nowelizacja",
                 "acts": ["DU/1991/350"], "eli": "DU/2026/1371"},
                {"sha": "b" * 40, "date": "2027-01-01", "subject": "Dz.U. 2026 poz. 1541", "kind": "nowelizacja",
-                "acts": ["DU/1991/350", "DU/2004/535"], "eli": "DU/2026/1541"}]
+                "acts": ["DU/1991/350", "DU/2004/535"], "eli": "DU/2026/1541"},
+               {"sha": "c" * 40, "date": "2027-01-01", "subject": "Dz.U. 2026 poz. 1555", "kind": "nowelizacja",
+                "acts": ["DU/1991/350"], "eli": "DU/2026/1555"}]
     card = R.whole_law_card(acts, commits, "2026-12-04", now=[{"state": "komisja", "label": "w komisji", "items": [1, 2]}])
     assert "Stan całego prawa" in card and "2 ustaw" in card
-    assert "1 zmiana czeka na wejście w życie" in card and "2 projekty w Sejmie zmieniają te ustawy" in card
+    assert "2 zmiany czekają na wejście w życie" in card and "2 projekty w Sejmie zmieniają te ustawy" in card
     assert "dziś – wyżej zmiany zaplanowane" in card          # linia dnia dzisiejszego rozdziela zmiany
-    assert "/zmiana/aaaaaaaaaaaa" in card and "/zmiana/bbbbbbbbbbbb" in card
-    assert "PIT" in card and "VAT" in card
+    # wiersz to dzień: nazwa ustawy i liczba jej zmian, bez nazwy aktu zmieniającego
+    assert "<b>PIT</b> <span class=\"n\">2 zmiany</span>" in card
+    assert "<b>VAT</b> <span class=\"n\">1 zmiana</span>" in card
+    assert "Dz.U. 2026 poz. 1541" not in card and "Dz.U. 2026 poz. 1371" not in card
+    assert "/zmiana/aaaaaaaaaaaa" in card                     # jedna zmiana danego dnia: link wprost do niej
+    assert "/akt/pit/historia" in card                        # kilka zmian: historia ustawy
+    assert "za 28 dni" in card and "obowiązuje" not in card   # ile dni do wejścia tylko przy zmianach zaplanowanych
+
+    # więcej terminów niż mieści nagłówek: jeden wiersz o dalszych, z najpóźniejszą datą
+    many = commits + [{"sha": f"{i}" * 40, "date": f"2027-0{i}-01", "subject": "x", "kind": "nowelizacja",
+                       "acts": ["DU/2004/535"], "eli": f"DU/2026/{i}"} for i in range(2, 9)]
+    card2 = R.whole_law_card(acts, many, "2026-12-04")
+    assert "i 3 dalsze terminy – do 1 sie 2027" in card2
 
     live = [{"term": 10, "number": "3089", "state": "i_czytanie", "days": 80},
             {"term": 10, "number": "2806", "state": "komisja", "days": 14},

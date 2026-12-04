@@ -181,6 +181,19 @@ TRACK = [
 ]
 
 
+# tory tablicy kanban: etapy procesu zgrupowane w kolumny, w kolejności drogi ustawy
+LANES = [
+    ("wplynal", "Czeka na I czytanie", ("skierowanie", "i_czytanie")),
+    ("komisja", "W komisji", ("komisja",)),
+    ("czytania", "Czytania w Sejmie", ("ii_czytanie", "iii_czytanie")),
+    ("senat", "W Senacie", ("senat", "poprawki_senatu")),
+    ("prezydent", "U Prezydenta", ("prezydent", "tk")),
+    ("weto", "Weto wraca do Sejmu", ("weto",)),
+    ("ogloszona", "Czeka na wejście w życie", ("ogloszona",)),
+]
+LANE_OF = {st: key for key, _, sts in LANES for st in sts}
+
+
 def now_in_sejm(pr_data: dict, pr_index: list, pr_acts: dict, acts: dict, commits: list, today: str, log=print) -> list[dict]:
     """Projekty w toku pogrupowane po etapie procesu: od wniesienia do wejścia w życie.
 
@@ -260,31 +273,105 @@ def overview(term: int, today: str, tracked: set, log=print) -> dict:
 
     Wymaga pełnych danych API (cache na runnerze), więc powstaje tylko w pełnym buildzie. Lekki build
     czyta plik z poprzedniego builda – dane bywają wtedy o dobę starsze."""
-    bills = sejm.bills(term, log=log)
-    out, events = [], {}
-    for p in bills:
+    bills, events = [], {}
+    for p in sejm.bills(term, log=log):
         p.setdefault("term", term)
-        r = legis.bill_row(p, today)
-        num = str(r["number"])
-        item = {"n": num, "title": (r.get("titleFinal") or r.get("title") or "").strip(),
-                "ini": r["initiator"], "lewo": f"{term}-{num}" in tracked, "url": r["url"]}
-        why = _short(p.get("description") or "", 300)      # „projekt dotyczy…” – jedyne miejsce, gdzie API mówi o treści
-        if why:
-            item["why"] = why[0].upper() + why[1:]
-        for k in ("state", "since", "days", "outcome", "closed"):     # puste pola pomijamy: plik czyta przeglądarka
-            if r.get(k) is not None:
-                item[k] = r[k]
-        if r.get("urgent"):
-            item["urgent"] = True
-        if p.get("ELI"):
-            item["eli"] = p["ELI"]
-        out.append(item)
-        for sit, evs in _event_rows(p).items():
-            events.setdefault(str(sit), []).append({"n": num, "ev": evs})
-    live = [b for b in out if not b.get("outcome")]
-    log(f"  wszystkie projekty kadencji {term}: {len(out)}, w toku {len(live)}, "
-        f"zmieniających ustawy z Lewa {sum(1 for b in out if b['lewo'])}, posiedzeń ze zdarzeniami {len(events)}")
-    return {"term": term, "today": today, "bills": out, "events": events}
+        item, evs = _item(p, term, today, tracked)
+        bills.append(item)
+        if evs:
+            events[item["n"]] = evs
+    return _pack(bills, events, term, today, log=log)
+
+
+def _item(p: dict, term: int, today: str, tracked: set) -> tuple[dict, dict]:
+    """Jeden projekt przeglądu: skrócony rekord i jego zdarzenia na posiedzeniach."""
+    r = legis.bill_row(p, today)
+    num = str(r["number"])
+    item = {"n": num, "title": (r.get("titleFinal") or r.get("title") or "").strip(),
+            "ini": r["initiator"], "lewo": f"{term}-{num}" in tracked, "url": r["url"]}
+    for k in ("state", "since", "days", "outcome", "closed"):     # puste pola pomijamy: plik czyta przeglądarka
+        if r.get(k) is not None:
+            item[k] = r[k]
+    why = _short(p.get("description") or "", 300)      # „projekt dotyczy…” – jedyne miejsce, gdzie API mówi o treści
+    if why:
+        item["why"] = why[0].upper() + why[1:]
+    if r.get("urgent"):
+        item["urgent"] = True
+    if p.get("ELI"):
+        item["eli"] = p["ELI"]
+    if p.get("changeDate"):
+        item["chg"] = str(p["changeDate"])
+    return item, _event_rows(p)
+
+
+def _pack(bills: list[dict], events: dict[str, dict], term: int, today: str, log=print) -> dict:
+    """Przegląd w postaci zapisywanej do pliku: projekty i zdarzenia pogrupowane po posiedzeniu."""
+    by_sitting: dict[str, list] = {}
+    for num, evs in events.items():
+        for sit, ev in evs.items():
+            by_sitting.setdefault(str(sit), []).append({"n": num, "ev": ev})
+    for k in by_sitting:
+        by_sitting[k].sort(key=lambda x: int(x["n"]) if str(x["n"]).isdigit() else 0)
+    live = [b for b in bills if not b.get("outcome")]
+    log(f"  wszystkie projekty kadencji {term}: {len(bills)}, w toku {len(live)}, "
+        f"zmieniających ustawy z Lewa {sum(1 for b in bills if b['lewo'])}, posiedzeń ze zdarzeniami {len(by_sitting)}")
+    return {"term": term, "today": today, "bills": sorted(bills, key=lambda b: int(b["n"]) if b["n"].isdigit() else 0),
+            "events": by_sitting}
+
+
+def refresh(prev: dict, term: int, today: str, tracked: set, log=print) -> dict:
+    """Przegląd odświeżony przyrostowo: z API pobieramy tylko procesy o nowszej dacie zmiany niż w pliku.
+
+    Dzięki temu lekki build strony (runner GitHuba, bez cache historii) potrafi pokazać stan Sejmu sprzed
+    kilku minut, zamiast stanu z nocnego builda."""
+    lst = [p for p in sejm.process_list(term, fresh=True) if p.get("documentType") == "projekt ustawy"]
+    old_b = {str(b["n"]): b for b in prev.get("bills") or []}
+    old_ev: dict[str, dict] = {}
+    for sit, rows in (prev.get("events") or {}).items():
+        for x in rows:
+            old_ev.setdefault(str(x["n"]), {})[int(sit)] = x["ev"]
+    bills, events, stale = [], {}, []
+    for p in lst:
+        num = str(p.get("number"))
+        b = old_b.get(num)
+        if b and b.get("chg") and str(p.get("changeDate") or "") <= b["chg"]:
+            b = dict(b)
+            b["lewo"] = f"{term}-{num}" in tracked
+            if b.get("since"):                      # dni na etapie liczymy na dziś, bez pytania API
+                b["days"] = legis.days(b["since"], b.get("closed") or today)
+            bills.append(b)
+            if old_ev.get(num):
+                events[num] = old_ev[num]
+            continue
+        stale.append(p)
+    def one(p):
+        try:
+            d = sejm.process(term, str(p["number"]), p.get("changeDate") or "")
+        except Exception as e:  # noqa: BLE001
+            log(f"  ! proces {term}/{p['number']}: {e}")
+            d = dict(p)
+        d.setdefault("term", term)
+        return _item(d, term, today, tracked)
+    if stale:
+        with cf.ThreadPoolExecutor(8) as ex:
+            for item, evs in ex.map(one, stale):
+                bills.append(item)
+                if evs:
+                    events[item["n"]] = evs
+    log(f"  odświeżenie przeglądu Sejmu: {len(stale)} {'proces' if len(stale) == 1 else 'procesów'} ze zmianą "
+        f"od poprzedniego builda, {len(bills) - len(stale)} bez zmian")
+    return _pack(bills, events, term, today, log=log)
+
+
+def changed_since(prev: dict, term: int) -> tuple[bool, str]:
+    """Czy w Sejmie coś się zmieniło od zapisanego przeglądu: (tak/nie, powód)."""
+    lst = [p for p in sejm.process_list(term, fresh=True) if p.get("documentType") == "projekt ustawy"]
+    old_b = {str(b["n"]): b for b in prev.get("bills") or []}
+    new = [p for p in lst if str(p.get("number")) not in old_b]
+    chg = [p for p in lst if (b := old_b.get(str(p.get("number")))) and str(p.get("changeDate") or "") > (b.get("chg") or "")]
+    if new or chg:
+        return True, f"{len(new)} nowych projektów, {len(chg)} ze zmianą etapu"
+    return False, f"bez zmian w {len(lst)} projektach"
 
 
 def overview_index(ov: dict | None) -> dict:

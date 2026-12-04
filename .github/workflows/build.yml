@@ -12,7 +12,8 @@ on:
       - "tools/**"
       - ".github/workflows/build.yml"
   schedule:
-    - cron: "17 4 * * *"      # codziennie – nowe pozycje w Dz.U. i etapy procesów
+    - cron: "17 4 * * *"      # codziennie – pełna przebudowa historii prawa (nowe pozycje w Dz.U.)
+    - cron: "25 6-21 * * *"   # co godzinę w dzień – sama strona, gdy w Sejmie coś drgnęło
   workflow_dispatch:
 
 permissions:
@@ -111,7 +112,9 @@ jobs:
     if: |
       always() &&
       !cancelled() &&
-      (github.event_name != 'push' || (needs.changes.result == 'success' && needs.changes.outputs.data == 'true'))
+      (github.event_name == 'workflow_dispatch'
+       || (github.event_name == 'schedule' && github.event.schedule == '17 4 * * *')
+       || (github.event_name == 'push' && needs.changes.result == 'success' && needs.changes.outputs.data == 'true'))
     # Build działa na własnym serwerze „blade” (self-hosted runner z etykietą blade): pełny build od 1991 r.
     # trwa ponad godzinę, a cache odpowiedzi API (kilkaset MB) zostaje na dysku serwera między uruchomieniami.
     runs-on: [self-hosted, blade]
@@ -217,9 +220,39 @@ jobs:
         if: ${{ env.VERCEL_TOKEN != '' }}
         run: npx --yes vercel@latest deploy build/www --prod --yes --token "$VERCEL_TOKEN"
 
+  # Co godzinę w dzień: czy w Sejmie coś się zmieniło od ostatniej wersji strony. Jedno zapytanie do API
+  # i porównanie dat zmian z data/sejm-projekty.json na gałęzi www – bez tego budowalibyśmy stronę bez potrzeby.
+  sejm_check:
+    if: github.event_name == 'schedule' && github.event.schedule != '17 4 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      go: ${{ steps.zmiany.outputs.go }}
+      powod: ${{ steps.zmiany.outputs.powod }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Python 3.12 i zależności
+        run: |
+          uv venv --python 3.12 .venv
+          uv pip install --python .venv -r requirements.txt
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+      - id: zmiany
+        name: Czy w Sejmie coś się zmieniło
+        run: |
+          python -m lewo sejm-zmiany \
+            --prev "https://raw.githubusercontent.com/${{ github.repository }}/www/data/sejm-projekty.json" \
+            >> "$GITHUB_OUTPUT"
+          echo "Sejm: $(grep '^powod=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2-)" >> "$GITHUB_STEP_SUMMARY"
+
   site:
-    needs: [changes]
-    if: needs.changes.outputs.site == 'true' && needs.changes.outputs.data != 'true'
+    needs: [changes, sejm_check]
+    if: |
+      always() &&
+      !cancelled() &&
+      ((github.event_name == 'push' && needs.changes.result == 'success'
+        && needs.changes.outputs.site == 'true' && needs.changes.outputs.data != 'true')
+       || (github.event_name == 'schedule' && needs.sejm_check.result == 'success' && needs.sejm_check.outputs.go == 'true'))
     # Sama strona: runner GitHuba, żeby nie czekać w kolejce za pełnym buildem na blade.
     runs-on: ubuntu-latest
     timeout-minutes: 90
@@ -274,7 +307,7 @@ jobs:
         run: |
           cd build/www
           git init -q -b www && git add -A
-          git -c user.name=lewo-bot -c user.email=bot@lewo.invalid commit -q -m "Strona: ${{ github.sha }} (bez przebudowy historii)"
+          git -c user.name=lewo-bot -c user.email=bot@lewo.invalid commit -q -m "Strona: ${{ github.sha }} (bez przebudowy historii)${{ github.event_name == 'schedule' && ' – odświeżenie danych Sejmu' || '' }}"
           git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" www:www
       - name: Wdróż stronę na produkcję Vercel (tylko z sekretem VERCEL_TOKEN)
         if: ${{ env.VERCEL_TOKEN != '' }}

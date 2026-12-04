@@ -76,7 +76,9 @@ def short_name(title: str) -> str:
     for k, v in (("o zmianie", None), ("osób fizycznych", "PIT"), ("osób prawnych", "CIT"), ("ordynacja", "Ordynacja"),
                  ("zryczałtowanym", "Ryczałt"), ("towarów i usług", "VAT"), ("krajowej administracji skarbowej", "KAS"),
                  ("postępowaniu egzekucyjnym", "Egzekucja"), ("karny skarbowy", "KKS"), ("opłacie skarbowej", "Opłata skarbowa"),
-                 ("podatku akcyzowym", "Akcyza"), ("ewidencji i identyfikacji", "NIP")):
+                 ("podatku akcyzowym", "Akcyza"), ("ewidencji i identyfikacji", "NIP"),
+                 ("kodeks wyborczy", "Kodeks wyborczy"), ("kodeks karny", "Kodeks karny"),
+                 ("prawo oświatowe", "Prawo oświatowe"), ("rodzinny i opiekuńczy", "Kodeks rodzinny")):
         if v is None:
             if t.startswith(k) or f" {k} " in t[:40]:
                 break
@@ -955,6 +957,10 @@ ALIAS = {
     "DU/1992/86": "cit podatek dochodowy od osób prawnych spółki estoński",
     "DU/1998/930": "ryczałt ewidencjonowany karta podatkowa",
     "DU/1997/926": "ordynacja podatkowa przedawnienie interpretacja",
+    "DU/2011/112": "kodeks wyborczy wybory kadencja wójt burmistrz prezydent miasta okręg komisja wyborcza",
+    "DU/1997/553": "kodeks karny przestępstwo kara grzywna więzienie",
+    "DU/2017/59": "prawo oświatowe szkoła uczeń nauczyciel przedszkole",
+    "DU/1964/59": "kodeks rodzinny opiekuńczy małżeństwo rozwód alimenty piecza władza rodzicielska",
     "DU/2004/535": "vat podatek od towarów i usług faktura",
     "DU/2016/1947": "kas krajowa administracja skarbowa urząd skarbowy",
     "DU/1966/151": "egzekucja w administracji zajęcie wynagrodzenia",
@@ -984,7 +990,7 @@ def act_rows(site: Site, acts: list, list_id: str = "") -> str:
 
 
 def page_acts(site: Site, acts: list) -> str:
-    body = (f'<h1>Ustawy w repozytorium</h1><p class="lead">{len(acts)} ustaw: podatkowe i te, które Sejm najczęściej zmienia '
+    body = (f'<h1>Ustawy w repozytorium</h1><p class="lead">{len(acts)} ustaw: podatkowe, kodeksy i te, które Sejm najczęściej zmienia '
             f'razem z nimi. Historia każdej z nich zaczyna się {fmt_long(site.start)}, a ustawy uchwalonej później – w dniu jej wejścia w życie.</p>'
             '<div class="toolbar"><input id="actq" type="search" data-act-find="#actlist" '
             'placeholder="Szukaj ustawy: PIT, akcyza, ordynacja, Dz.U. 2004 poz. 535…" aria-label="Szukaj ustawy po nazwie">'
@@ -992,7 +998,7 @@ def page_acts(site: Site, acts: list) -> str:
             '<p class="note">Zgodność: ile przepisów odtworzonego tekstu jest identycznych z ostatnim tekstem jednolitym.</p>'
             + act_rows(site, acts, list_id="actlist")
             + '<p class="empty" data-act-empty hidden>Żadna ze śledzonych ustaw nie pasuje do tej nazwy. '
-              'Zakres jest na razie podatkowy; co dalej dodajemy, opisuje '
+              'Zakres rośnie: po podatkach dokładamy ustawy, które Sejm zmienia najczęściej – co dalej, opisuje '
               f'<a href="{GITHUB}/issues/9">zgłoszenie #9</a>.</p>')
     return site.page("Ustawy – Lewo", body, cur="ustawy")
 
@@ -1186,42 +1192,145 @@ def _recent_passed(ov: dict, index: dict, term: int, skip: set, limit: int = 5) 
     return "".join(out)
 
 
-def _panel_track(now: list, ov: Optional[dict]) -> str:
-    """Tor etapów: ile projektów stoi na każdym etapie w całym Sejmie i które z nich zna Lewo."""
-    from .site_sejm import TRACK
-    allc: dict[str, int] = {}
-    for b in (ov or {}).get("bills") or []:
-        if not b.get("outcome") and b.get("state"):
-            allc[b["state"]] = allc.get(b["state"], 0) + 1
-    mine = {g["state"]: g for g in now}
-    cols = []
-    for st, label in TRACK:
-        g = mine.get(st)
-        n = allc.get(st)
-        if not g and not n:
+def kanban(cols: list[dict], label: str = "") -> str:
+    """Tablica kanban: kolumna = etap, karta = projekt albo zmiana w prawie."""
+    out = []
+    for c in cols:
+        if not c.get("cards") and not c.get("keep"):
             continue
-        items = []
-        for it in (g["items"] if g else [])[:3]:
-            acts = "".join(f'<span class="an">{esc(a)}</span>' for a in it["acts"])
-            if it.get("entry"):
-                note = f'wejdzie w życie {fmt(it["entry"])}'
-            elif it.get("days") is not None:
-                note = f'{it["days"]} {plural(it["days"], "dzień", "dni", "dni")} na tym etapie'
-            else:
-                note = esc(it.get("last", ""))[:60]
-            items.append(f'<li><a href="/pr/{esc(it["key"])}">druk {esc(it["number"])}</a> {acts}'
-                         f'<div class="note">{note}</div></li>')
-        more = len(g["items"]) - 3 if g else 0
-        rest = f'<li class="more"><a href="/pr">i {more} {plural(more, "dalszy", "dalsze", "dalszych")} →</a></li>' if more > 0 else ""
-        head = f'<span class="n">{n}</span>' if n is not None else f'<span class="n">{len(g["items"])}</span>'
-        sub = ""
-        if n is not None and g and st != "ogloszona":
-            sub = f'<div class="note">w Lewie: {len(g["items"])}</div>'
-        elif n is None:
-            sub = '<div class="note">tylko ustawy z Lewa</div>'
-        cols.append(f'<li class="step"><div class="th"><b>{esc(label)}</b>{head}</div>{sub}'
-                    f'<ul>{"".join(items)}{rest}</ul></li>')
-    return f'<ol class="track">{"".join(cols)}</ol>' if cols else ""
+        n = c.get("n")
+        head = (f'<div class="ch"><b>{esc(c["label"])}'
+                + (f'<span class="sub">{esc(c["sub"])}</span>' if c.get("sub") else "") + "</b>"
+                + (f'<span class="n">{n}</span>' if n is not None else "") + "</div>")
+        more = ""
+        if c.get("more"):
+            href, text = c["more"]
+            more = f'<p class="more"><a href="{esc(href)}">{esc(text)}</a></p>'
+        out.append(f'<li id="{esc(c.get("id") or "")}">{head}<ul class="cl">{"".join(c["cards"])}</ul>{more}</li>')
+    if not out:
+        return ""
+    lab = f' aria-label="{esc(label)}"' if label else ""
+    return f'<ol class="board"{lab}>{"".join(out)}</ol>'
+
+
+def kan_card(head: str, title: str, notes: str = "", lewo: bool = False, why: str = "", data: str = "") -> str:
+    return (f'<li class="card-k{" lewo" if lewo else ""}"{data}><div class="kh">{head}</div>'
+            f'<div class="kt">{esc(title)}</div>'
+            + (f'<div class="kn">{notes}</div>' if notes else "")
+            + (f'<div class="why">{esc(why)}</div>' if why else "") + "</li>")
+
+
+def _ord(d) -> int:
+    return int(str(d or "").replace("-", "") or 0)
+
+
+def bill_card(b: dict, term: int, acts: Optional[list] = None, note: str = "", why: bool = True) -> str:
+    """Karta projektu ustawy: druk, tytuł, czas na etapie i to, czy Lewo ma tekst zmienianych ustaw."""
+    num = str(b["n"])
+    href = f'/pr/{b["key"]}' if b.get("key") else (f"/pr/{term}-{num}" if b.get("lewo") else (b.get("url") or "#"))
+    head = f'<a href="{esc(href)}">druk {esc(num)}</a>'
+    if b.get("lewo"):
+        head += '<span class="chip merged">w Lewie</span>'
+    if b.get("urgent"):
+        head += '<span class="chip warn">pilny</span>'
+    notes = []
+    if note:
+        notes.append(note)
+    elif b.get("days") is not None:
+        notes.append(f'{b["days"]} {plural(b["days"], "dzień", "dni", "dni")} na tym etapie')
+    if b.get("ini"):
+        notes.append(esc(b["ini"]))
+    for a in acts or []:
+        notes.append(f'<span class="an">{esc(a)}</span>')
+    data = f' data-v="{esc(b.get("lane") or "")}{" lewo" if b.get("lewo") else ""}"'
+    return kan_card(head, cut(b.get("title"), 150), " · ".join(notes), bool(b.get("lewo")),
+                    (b.get("why") or "") if why else "", data=data)
+
+
+def sejm_lanes(now: list, ov: Optional[dict]) -> list[dict]:
+    """Projekty w toku rozłożone na tory tablicy: wszystkie z API, śledzone w Lewie na początku kolumny."""
+    from .site_sejm import LANES, LANE_OF
+    by: dict[str, list] = {}
+    for b in (ov or {}).get("bills") or []:
+        if b.get("outcome") or not b.get("state"):
+            continue
+        lane = LANE_OF.get(b["state"])
+        if lane:
+            by.setdefault(lane, []).append({**b, "lane": lane})
+    mine = {g["state"]: g for g in now or []}
+    acts_of = {str(it["number"]): it.get("acts") or [] for g in (now or []) for it in g["items"]}
+    lanes = []
+    for key, label, _states in LANES:
+        if key == "ogloszona":                       # „ogłoszona, czeka na wejście w życie” zna tylko Lewo
+            g = mine.get("ogloszona")
+            items = [{"n": str(it["number"]), "title": it["title"], "lewo": True, "ini": it.get("initiator"),
+                      "entry": it.get("entry"), "lane": key, "key": it.get("key"), "acts": it.get("acts") or []}
+                     for it in (g["items"] if g else [])]
+            items.sort(key=lambda x: str(x.get("entry") or ""))
+        else:
+            items = list(by.get(key) or [])
+            have = {str(b["n"]) for b in items}
+            for st in _states:                       # projekty z Lewa spoza przeglądu (inna kadencja, starszy plik)
+                for it in (mine.get(st) or {}).get("items") or []:
+                    if str(it["number"]) not in have:
+                        items.append({"n": str(it["number"]), "title": it["title"], "lewo": True, "lane": key,
+                                      "key": it.get("key"), "ini": it.get("initiator"), "days": it.get("days"),
+                                      "since": it.get("since"), "acts": it.get("acts") or []})
+            items.sort(key=lambda x: (0 if x.get("lewo") else 1, -_ord(x.get("since"))))
+        lanes.append({"id": f"etap-{key}", "label": label, "n": len(items), "items": items, "acts": acts_of})
+    return lanes
+
+
+def sejm_board(now: list, ov: Optional[dict], limit: int = 4) -> str:
+    """Tablica „Teraz w Sejmie”: po kilka projektów na torze, reszta w pełnym wykazie."""
+    term = int((ov or {}).get("term") or 0)
+    cols = []
+    for lane in sejm_lanes(now, ov):
+        cards = []
+        for b in lane["items"][:limit]:
+            acts = b.get("acts") or lane["acts"].get(str(b["n"]), [])
+            note = f'wejdzie w życie {fmt(b["entry"])}' if b.get("entry") else ""
+            cards.append(bill_card(b, term, acts, note, why=not b.get("entry")))
+        rest = lane["n"] - len(cards)
+        mine = sum(1 for b in lane["items"] if b.get("lewo"))
+        cols.append({"id": lane["id"], "label": lane["label"], "n": lane["n"], "cards": cards,
+                     "sub": f"w Lewie: {mine}" if mine else "",
+                     "more": (f'/projekty#{lane["id"]}',
+                              f'i {rest} {plural(rest, "dalszy", "dalsze", "dalszych")} →') if rest > 0 else None})
+    return kanban(cols, "Projekty ustaw w Sejmie według etapu")
+
+
+def days_between(a: str, b: str) -> int:
+    from .legis import days
+    return days(a, b) or 0
+
+
+def law_board(commits: list, acts_map: dict, today: str, limit: int = 4) -> str:
+    """Tablica zmian w tekstach ustaw: co czeka na wejście w życie, co weszło ostatnio, co wcześniej."""
+    real = [c for c in commits if c["kind"] in ("nowelizacja", "tekst-ogloszony")]
+    future = sorted([c for c in real if c["date"] > today], key=lambda c: c["date"])
+    past = sorted([c for c in real if c["date"] <= today], key=lambda c: c["date"], reverse=True)
+    month = [c for c in past if days_between(c["date"], today) <= 30]
+    older = [c for c in past if days_between(c["date"], today) > 30]
+
+    def card(c, note):
+        chips = "".join(f'<span class="an">{esc(short_name(acts_map[a]["title"]))}</span>' for a in c["acts"] if a in acts_map)
+        head = f'<a href="/zmiana/{c["sha"][:12]}">{fmt(c["date"])}</a>'
+        return kan_card(head, cut(c["subject"], 150), f'{note} · {chips}' if chips else note)
+
+    def more(xs, word):
+        n = len(xs) - limit
+        return ("/historia", f'i {n} {plural(n, "dalsza", "dalsze", "dalszych")} →') if n > 0 else ("/historia", word)
+    cols = [
+        {"id": "zmiany-czekaja", "label": "Wejdzie w życie", "n": len(future), "keep": True,
+         "cards": [card(c, f'za {days_between(today, c["date"])} {plural(days_between(today, c["date"]), "dzień", "dni", "dni")}')
+                   for c in future[:limit]], "more": more(future, "wszystkie zaplanowane →")},
+        {"id": "zmiany-weszly", "label": "Weszło w życie w ostatnim miesiącu", "n": len(month), "keep": True,
+         "cards": [card(c, "obowiązuje") for c in month[:limit]], "more": more(month, "cała historia →")},
+        {"id": "zmiany-wczesniej", "label": "Wcześniejsze zmiany", "n": len(older), "keep": True,
+         "cards": [card(c, fmt_long(c["date"])) for c in older[:limit]], "more": ("/historia", "cała historia zmian →")},
+    ]
+    return kanban(cols, "Zmiany w tekstach ustaw")
 
 
 def sejm_now_html(now: list, sittings: list, today: str, ov: Optional[dict] = None,
@@ -1273,14 +1382,13 @@ def sejm_now_html(now: list, sittings: list, today: str, ov: Optional[dict] = No
     elif last_sitting:
         body = sitting_summary(*last_sitting)
     note = (f'Lewo ma pełny tekst i historię zmian {acts} '
-            f'{plural(acts, "ustawy podatkowej", "ustaw podatkowych", "ustaw podatkowych")} – zmienia je {tracked_live} '
+            f'{plural(acts, "ustawy", "ustaw", "ustaw")} – zmienia je {tracked_live} '
             f'{plural(tracked_live, "projekt", "projekty", "projektów")} z tych, które są teraz w Sejmie. Przebieg prac '
             'pokazujemy dla wszystkich projektów ustaw; te z pełnym tekstem w Lewie są oznaczone.' if ov else
             'Projekty zmieniające ustawy, których pełny tekst ma Lewo.')
-    return (f'<h2 class="sec">Teraz w Sejmie</h2>'
-            f'<div class="sejm-now"><p class="sn-when">{when}</p><ul class="sn-nums">{nums_html}</ul>{body}</div>'
+    return (f'<div class="sejm-now"><p class="sn-when">{when}</p><ul class="sn-nums">{nums_html}</ul>{body}</div>'
             f'<p class="lead">{note}</p>'
-            f'{_panel_track(now, ov)}')
+            f'{sejm_board(now, ov)}')
 
 
 def whole_law_card(acts: list, commits: list, today: str, now: Optional[list] = None) -> str:
@@ -1355,7 +1463,7 @@ def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero
               last_sitting: Optional[tuple] = None, ov: Optional[dict] = None) -> str:
     open_prs = [p for p in prs if p["state"] != "merged"]
     lead_pr = open_prs[0] if open_prs else None
-    stats = (f'<ul class="stats"><li><b>{len(acts)}</b> ustaw podatkowych</li><li><b>{len(commits)}</b> wersji tekstu</li>'
+    stats = (f'<ul class="stats"><li><b>{len(acts)}</b> ustaw z pełnym tekstem</li><li><b>{len(commits)}</b> wersji tekstu</li>'
              f'<li><b>{len(prs)}</b> projektów ustaw</li><li>śledzimy od <b>{fmt_long(ex.get("start"))}</b></li></ul>')
     cta2 = ""
     if lead_pr:
@@ -1379,25 +1487,32 @@ def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero
         qa.append(("Czy można temu ufać?", "/jakosc",
                    f"Lewo porównuje swoje teksty z każdym oficjalnym tekstem jednolitym. W ostatnich porównaniach zgadza się w {rng} przepisów."))
     qa_html = "".join(f'<li><a href="{esc(h)}"><b>{esc(q)}</b><span>{esc(t)}</span></a></li>' for q, h, t in qa)
-    recent = [c for c in commits if c["kind"] == "nowelizacja" and c["date"] <= site.today][-6:][::-1]
     acts_map = {a["eli"]: a for a in acts}
-    soon = sorted([c for c in commits if c["date"] > site.today], key=lambda c: c["date"])[:6]
-    soon_html = ""
-    if soon:
-        soon_html = ('<h2 class="sec">Wkrótce wchodzi w życie</h2><ul class="log">'
-                     + "".join(log_row(c, site.today, acts_map) for c in soon) + "</ul>")
     body = f"""
 <section class="hero band"><div class="wrap hero-in">
   <div class="hero-t">
     <p class="kicker">Lewo · historia zmian w prawie</p>
     <h1 class="big">Każda ustawa ma swoją historię. Zobacz, kto, kiedy i co w niej zmienił.</h1>
-    <p class="lead">Ustawy podatkowe zmieniają się kilkanaście razy w roku. Lewo zbiera w jednym miejscu zmiany z Dziennika Ustaw
+    <p class="lead">Ustawa zmienia się kilka razy w roku, a czasem kilkanaście. Lewo zbiera w jednym miejscu zmiany z Dziennika Ustaw
     i prace Sejmu: pokazuje, co dokładnie się zmieniło, od kiedy obowiązuje i jaką drogę przeszedł każdy projekt – także ten,
     który nie wszedł w życie.</p>
     <p class="cta"><a class="btn" href="/ustawy">Przeglądaj ustawy</a>{cta2}</p>
     {stats}
   </div>
   {hero_card}
+</div></section>
+
+<section class="band" id="sejm"><div class="wrap">
+  <div class="board-h"><h2 class="sec">Teraz w Sejmie</h2>
+  <p class="note"><a href="/posiedzenia">Posiedzenia Sejmu →</a> <a href="/projekty">Wszystkie projekty →</a></p></div>
+  {sejm_now_html(now or [], sittings or [], site.today, ov, last_sitting, len(acts)) or ("<ul class='log'>" + "".join(map(pr_row, open_prs)) + "</ul>" if open_prs else "")}
+</div></section>
+
+<section class="band soft" id="zmiany"><div class="wrap">
+  <div class="board-h"><h2 class="sec">Zmiany w tekstach ustaw</h2>
+  <p class="note"><a href="/historia">Cała historia zmian →</a></p></div>
+  <p class="lead">Każda zmiana to nowa wersja tekstu ustawy: widać w niej, który przepis się zmienił i od kiedy obowiązuje.</p>
+  {law_board(commits, acts_map, site.today)}
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -1413,13 +1528,12 @@ def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero
 </div></section>
 
 <section class="band" id="ustawy"><div class="wrap">
-  <h2 class="sec">Ustawy, które śledzimy</h2>
+  <div class="board-h"><h2 class="sec">Ustawy z pełnym tekstem i historią</h2>
+  <p class="note"><a href="/ustawy">Wszystkie ustawy w Lewie →</a></p></div>
+  <p class="lead">Dla tych ustaw Lewo odtwarza każdą wersję tekstu od {fmt_long(ex.get("start"))} i pokazuje, co zmieniła każda nowelizacja.
+  Przebieg prac w Sejmie pokazujemy dla wszystkich projektów ustaw – tekstami obejmujemy kolejne ustawy, zaczynając od tych,
+  które Sejm zmienia najczęściej.</p>
   {act_rows(site, acts)}
-  {sejm_now_html(now or [], sittings or [], site.today, ov, last_sitting, len(acts)) or ("<h2 class='sec'>Teraz w Sejmie</h2><ul class='log'>" + "".join(map(pr_row, open_prs)) + "</ul>" if open_prs else "")}
-  {soon_html}
-  <h2 class="sec">Ostatnie zmiany w prawie</h2>
-  <ul class="log">{"".join(log_row(c, site.today, acts_map) for c in recent)}</ul>
-  <p><a href="/historia">Wszystkie zmiany →</a></p>
 </div></section>
 
 <section class="band soft" id="dolacz"><div class="wrap">
@@ -1446,7 +1560,7 @@ def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero
 </div></section>
 """
     return site.page("Lewo – git dla polskiego prawa", body, cur="", wide=True,
-                     desc="Każda nowelizacja ustaw podatkowych od 1991 r. jako commit, każdy projekt w Sejmie jak pull request. "
+                     desc="Każda nowelizacja śledzonych ustaw od 1991 r. jako commit, każdy projekt w Sejmie jak pull request. "
                           "Do tego głosowania posłów, zamrażarka, marszałkowie i weta prezydentów.")
 
 

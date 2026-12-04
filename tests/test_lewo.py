@@ -809,7 +809,7 @@ def test_sejm_now_groups_projects_by_stage():
                        "initiator": "Rada Ministrów", "since": "2027-01-01", "entry": "2027-01-01", "days": None,
                        "parts": 1, "acts": ["PIT"], "state": "merged", "last": "Dz.U. 2026 poz. 1098"}]}]
     html = R.sejm_now_html(now, SITTINGS, "2026-12-04")
-    assert "Trwa 71. posiedzenie Sejmu" in html and "w komisji" in html
+    assert "Trwa 71. posiedzenie Sejmu" in html and "W komisji" in html     # tory tablicy kanban
     assert "/pr/10-2806" in html and "15 dni na tym etapie" in html and "VAT" in html
     assert "wejdzie w życie 1 sty 2027" in html
     assert R.sejm_now_html([], SITTINGS, "2026-12-04") == ""      # brak projektów w toku: brak sekcji
@@ -944,3 +944,71 @@ def test_panel_na_stronie_glownej_pokazuje_ostatnie_posiedzenie():
     assert html.index("druk 2080") < html.index("druk 3293")           # uchwalone na początku listy
     assert "ustaw z pełną historią tekstu w Lewie" in html
     assert "/projekty" in html and "/posiedzenia/10#p10-70" in html
+
+
+def test_tablica_kanban_uklada_projekty_po_torach():
+    """Strona główna: kolumna = etap procesu, karta = projekt; śledzone w Lewie na początku."""
+    from lewo import render as R
+    now = [{"state": "weto", "label": "weto czeka na Sejm",
+            "items": [{"key": "10-3293", "number": "3293", "title": "PIT", "initiator": "Rada Ministrów",
+                       "since": "2026-11-27", "days": 7, "acts": ["PIT"], "state": "open", "last": "weto"}]},
+           {"state": "ogloszona", "label": "ogłoszona, czeka na wejście w życie",
+            "items": [{"key": "10-2580", "number": "2580", "title": "o kontach inwestycyjnych", "initiator": "Rada Ministrów",
+                       "since": "2027-01-01", "entry": "2027-01-01", "days": None, "acts": ["PIT"], "state": "merged",
+                       "last": "Dz.U. 2026 poz. 1098"}]}]
+    html = R.sejm_board(now, OV)
+    assert 'id="etap-senat"' in html and "W Senacie" in html
+    assert 'id="etap-weto"' in html and "/pr/10-3293" in html
+    assert "druk 2080" in html and 'data-v="senat"' in html          # projekt spoza Lewa też ma kartę i filtr
+    assert 'data-v="weto lewo"' in html and "w Lewie: 1" in html
+    assert "wejdzie w życie 1 sty 2027" in html                      # tor „czeka na wejście w życie” z danych Lewa
+    assert "zniesienia zasady dwukadencyjności" in html              # karta mówi, czego projekt dotyczy
+
+
+def test_tablica_zmian_w_prawie_dzieli_na_czeka_i_weszlo():
+    from lewo import render as R
+    acts = {"DU/1991/350": {"eli": "DU/1991/350", "title": "Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych"}}
+    commits = [{"sha": "a" * 40, "date": "2026-12-01", "subject": "Dz.U. 2026 poz. 1347", "kind": "nowelizacja", "acts": ["DU/1991/350"]},
+               {"sha": "b" * 40, "date": "2027-01-01", "subject": "Dz.U. 2026 poz. 1541", "kind": "nowelizacja", "acts": ["DU/1991/350"]},
+               {"sha": "c" * 40, "date": "2026-05-05", "subject": "Dz.U. 2026 poz. 100", "kind": "nowelizacja", "acts": ["DU/1991/350"]}]
+    html = R.law_board(commits, acts, "2026-12-04")
+    assert 'id="zmiany-czekaja"' in html and "za 28 dni" in html
+    assert 'id="zmiany-weszly"' in html and "obowiązuje" in html and "/zmiana/aaaaaaaaaaaa" in html
+    assert 'id="zmiany-wczesniej"' in html and "/zmiana/cccccccccccc" in html
+    assert "PIT" in html
+
+
+def test_przeglad_sejmu_odswieza_sie_przyrostowo():
+    """Lekki build dopytuje API tylko o procesy ze zmianą od poprzedniego builda."""
+    from lewo import sejm, site_sejm
+    prev = {"term": 10, "today": "2026-12-04", "acts": 11,
+            "bills": [{"n": "100", "title": "stary projekt", "ini": "posłowie", "lewo": False, "url": "u",
+                       "state": "komisja", "since": "2026-10-05", "days": 60, "chg": "2026-11-01T10:00:00"},
+                      {"n": "200", "title": "ruszył projekt", "ini": "Senat", "lewo": False, "url": "u",
+                       "state": "komisja", "since": "2026-10-01", "days": 64, "chg": "2026-11-02T10:00:00"}],
+            "events": {"70": [{"n": "100", "ev": [{"k": "etap", "d": "2026-12-01", "name": "I czytanie", "dec": ""}]}]}}
+    lst = [{"number": 100, "documentType": "projekt ustawy", "changeDate": "2026-11-01T10:00:00"},
+           {"number": 200, "documentType": "projekt ustawy", "changeDate": "2026-12-05T09:00:00"},
+           {"number": 300, "documentType": "projekt ustawy", "changeDate": "2026-12-05T09:30:00"},
+           {"number": 999, "documentType": "projekt uchwały", "changeDate": "2026-12-05T09:30:00"}]
+    asked = []
+
+    def fake_process(term, number, change=""):
+        asked.append(str(number))
+        return {"term": term, "number": number, "title": f"Poselski projekt ustawy nr {number}",
+                "processStartDate": "2026-12-01", "changeDate": change,
+                "stages": [{"date": "2026-12-05", "stageType": "SejmReading", "stageName": "III czytanie na posiedzeniu Sejmu",
+                            "decision": "uchwalono", "sittingNum": 71}]}
+    old_list, old_proc = sejm.process_list, sejm.process
+    sejm.process_list, sejm.process = (lambda term, fresh=False: lst), fake_process
+    try:
+        ov = site_sejm.refresh(prev, 10, "2026-12-06", {"10-300"}, log=lambda *a: None)
+    finally:
+        sejm.process_list, sejm.process = old_list, old_proc
+    assert sorted(asked) == ["200", "300"]                 # tylko zmienione i nowe, uchwały pomijamy
+    by = site_sejm.overview_index(ov)
+    assert set(by) == {"100", "200", "300"}
+    assert by["100"]["title"] == "stary projekt" and by["100"]["days"] == 62      # dni przeliczone na dziś
+    assert by["300"]["lewo"] is True and by["200"]["state"] == "senat"            # nowy etap z API
+    assert [x["n"] for x in ov["events"]["70"]] == ["100"]                        # stare zdarzenia zachowane
+    assert [x["n"] for x in ov["events"]["71"]] == ["200", "300"]                 # nowe doczytane

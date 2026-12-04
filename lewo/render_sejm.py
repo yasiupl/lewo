@@ -586,7 +586,7 @@ def page_sittings(site: Site, sittings: list, events: dict, today: str, term: in
     src = ('<p class="note">Dane: API Sejmu – lista posiedzeń razem z terminami dopiero zaplanowanymi oraz przebieg każdego '
            'procesu legislacyjnego. Porządku obrad API nie podaje w postaci danych, tylko jako stronę HTML, więc nie rozpisujemy '
            'go na punkty – projekt pojawia się na posiedzeniu dopiero wtedy, gdy ma czytanie albo głosowanie. '
-           + (f'Lewo ma pełny tekst i historię {(ov or {}).get("acts") or 11} ustaw podatkowych; przebieg prac w Sejmie '
+           + (f'Lewo ma pełny tekst i historię {(ov or {}).get("acts") or 11} ustaw; przebieg prac w Sejmie '
                'pokazujemy dla wszystkich projektów.'
               if full else 'Pełny wykaz wszystkich projektów prowadzimy dla bieżącej kadencji.') + '</p>')
     body = (f'{subnav("/posiedzenia")}<h1>Posiedzenia Sejmu – {term}. kadencja</h1>'
@@ -598,53 +598,43 @@ def page_sittings(site: Site, sittings: list, events: dict, today: str, term: in
 
 
 def page_bills(site: Site, ov: dict, today: str) -> str:
-    """Wszystkie projekty ustaw w Sejmie bieżącej kadencji, z oznaczeniem tych, których pełny tekst ma Lewo."""
-    from .site_sejm import TRACK
+    """Tablica wszystkich projektów ustaw w Sejmie: kolumna = etap procesu, karta = projekt.
+
+    Projekty, których tekst Lewo prowadzi w całości, stoją na początku kolumny i są oznaczone."""
     term = int(ov.get("term") or 0)
     bills = ov.get("bills") or []
     live = [b for b in bills if not b.get("outcome")]
-    order = {st: i for i, (st, _) in enumerate(TRACK)}
-    labels = dict(TRACK)
-    live.sort(key=lambda b: (order.get(b.get("state"), 99), -(b.get("days") or 0)))
-    by: dict[str, int] = {}
-    for b in live:
-        by[b.get("state") or ""] = by.get(b.get("state") or "", 0) + 1
     mine = sum(1 for b in live if b.get("lewo"))
+    lanes = R.sejm_lanes([], ov)
+    cols = []
+    for lane in lanes:
+        n = len(lane["items"])
+        mine_lane = sum(1 for b in lane["items"] if b.get("lewo"))
+        cols.append({"id": lane["id"], "label": lane["label"], "n": n, "keep": n > 0,
+                     "sub": f"w Lewie: {mine_lane}" if mine_lane else "",
+                     "cards": [R.bill_card(b, term) for b in lane["items"]]})
+    board = R.kanban(cols, "Projekty ustaw w Sejmie według etapu").replace('<ol class="board"', '<ol class="board" id="bills"', 1)
     done: dict[str, int] = {}
     for b in bills:
         if b.get("outcome"):
             done[b["outcome"]] = done.get(b["outcome"], 0) + 1
-    rows = []
-    for b in live:
-        num = str(b["n"])
-        href = f"/pr/{term}-{num}" if b.get("lewo") else (b.get("url") or "#")
-        st = b.get("state") or ""
-        mark = chip("merged", "pełny tekst") if b.get("lewo") else '<span class="note">–</span>'
-        rows.append(f'<tr data-v="{esc(st)}{" lewo" if b.get("lewo") else ""}" data-d="{b.get("days") or 0}">'
-                    f'<td class="num"><a href="{esc(href)}">{esc(num)}</a></td>'
-                    f'<td>{esc(R.cut(b.get("title"), 200))}'
-                    + (f'<div class="why">{esc(b.get("why"))}</div>' if b.get("why") else "") + '</td>'
-                    f'<td>{esc(b.get("ini") or "")}</td>'
-                    f'<td>{esc(labels.get(st, STATE_LABEL.get(st, st)))}</td>'
-                    f'<td class="num">{days_txt(b.get("days"))}</td><td>{mark}</td></tr>')
-    btns = "".join(f'<button type="button" data-f="{esc(st)}">{esc(label)} ({by[st]})</button>'
-                   for st, label in TRACK if by.get(st))
-    flt = ('<div class="filt"><input type="search" placeholder="tytuł albo numer druku" data-filter="#bills" aria-label="Szukaj projektu">'
+    present = {b.get("ini") for b in live}
+    inits = "".join(f'<button type="button" data-f="{esc(init_key(w))}">{esc(INIT_SHORT[w])}</button>'
+                    for w in INIT_ORDER if w in present)
+    flt = ('<div class="filt"><input type="search" placeholder="tytuł, opis albo numer druku" data-filter="#bills" '
+           'aria-label="Szukaj projektu">'
            f'<span class="vf" data-for="#bills"><button type="button" data-f="" aria-pressed="true">wszystkie</button>'
-           f'<button type="button" data-f="lewo">w Lewie ({mine})</button>{btns}</span>'
+           f'<button type="button" data-f="lewo">w Lewie ({mine})</button>{inits}</span>'
            f'<span class="note"><b data-count-for="#bills">{len(live)}</b> z {len(live)}</span></div>')
     fin = " · ".join(f'{OUTCOMES.get(k, k)}: <b>{v}</b>' for k, v in sorted(done.items(), key=lambda kv: -kv[1]))
     body = (f'{subnav("/projekty")}<h1>Wszystkie projekty ustaw w Sejmie – {term}. kadencja</h1>'
-            f'<p class="lead">Wszystkie projekty ustaw wniesione w tej kadencji: <b>{len(bills)}</b>, z tego '
-            f'<b>{len(live)}</b> {plural(len(live), "czeka", "czekają", "czeka")} na kolejny krok procesu. '
-            f'Pełny tekst i historię zmian Lewo ma dla {ov.get("acts") or 11} ustaw podatkowych – zmienia je <b>{mine}</b> '
-            f'{plural(mine, "z tych projektów", "z tych projektów", "z tych projektów")}. Pozostałe pokazujemy z przebiegu '
-            'prac w Sejmie, bez tekstu ustawy; prowadzą do opisu procesu na stronie Sejmu.</p>'
-            f'<p class="note">Zakończone w tej kadencji – {fin}.</p>{flt}'
-            '<div class="scroll"><table class="ops" id="bills"><thead><tr><th class="num">Druk</th><th>Tytuł</th>'
-            '<th>Wnioskodawca</th><th>Etap</th><th class="num">Dni na etapie</th><th>Lewo</th></tr></thead>'
-            f'<tbody>{"".join(rows)}</tbody></table></div>'
+            f'<p class="lead">Każdy projekt wniesiony w tej kadencji – <b>{len(bills)}</b>, z tego <b>{len(live)}</b> '
+            f'{plural(len(live), "czeka", "czekają", "czeka")} na kolejny krok. Kolumna to etap procesu: projekt wędruje '
+            'od wniesienia, przez komisje i czytania, do Senatu, Prezydenta i wejścia w życie. '
+            f'Pełny tekst i historię zmian Lewo prowadzi dla {ov.get("acts") or 11} ustaw – zmienia je <b>{mine}</b> '
+            'z tych projektów; pozostałe pokazujemy z przebiegu prac w Sejmie i prowadzą do opisu procesu na stronie Sejmu.</p>'
+            f'<p class="note">Zakończone w tej kadencji – {fin}.</p>{flt}{board}'
             f'<p class="note">Dane: API Sejmu (api.sejm.gov.pl), stan na {fmt_long(ov.get("today") or today)}. Etap wyznaczamy '
             'z najdalszego kroku, do którego projekt doszedł; „dni na etapie” liczymy od daty tego kroku.</p>')
     return site.page(f"Wszystkie projekty ustaw w Sejmie – {term}. kadencja – Lewo", body, cur="proces",
-                     desc=f"Wszystkie projekty ustaw w Sejmie {term}. kadencji: etap, wnioskodawca i czas oczekiwania.")
+                     desc=f"Wszystkie projekty ustaw w Sejmie {term}. kadencji na tablicy etapów: od wniesienia do wejścia w życie.")

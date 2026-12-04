@@ -11,6 +11,7 @@ from __future__ import annotations
 import datetime as dt
 import difflib
 import json
+import os
 import pathlib
 import re
 import shutil
@@ -604,9 +605,11 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         for x in info:
             pr_acts.setdefault(x["key"], []).append(a)
     terms = sorted({int(p.get("term") or 0) for p in pr_data.values() if p.get("term")})
+    # lekki build odświeża dane Sejmu z API (LEWO_SEJM_REFRESH=0 wyłącza – np. przy pracy bez sieci)
+    live_sejm = os.environ.get("LEWO_SEJM_REFRESH", "1") != "0"
     sittings = []
-    for t in terms:
-        sittings += sejm_mod.sittings(t, log=log)          # jedno zapytanie na kadencję, także w lekkim buildzie
+    for t in terms:                                        # jedno zapytanie na kadencję, także w lekkim buildzie
+        sittings += sejm_mod.sittings(t, log=log, fresh=live_sejm and t == eli.TERM)
     if not sittings and reuse_www:
         prev = reuse_www / "data" / "posiedzenia.json"      # brak sieci: lista z poprzedniego builda
         if prev.is_file():
@@ -620,9 +623,19 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
             log(f"  ! przegląd projektów Sejmu: {e}")
     if ov is None and reuse_www:
         prev = reuse_www / site_sejm.OVERVIEW_REL
-        if prev.is_file():
+        if not prev.is_file() and live_sejm:
+            try:                                           # pierwszy lekki build po wdrożeniu: liczymy przegląd z API
+                ov = site_sejm.overview(eli.TERM, today, set(pr_data), log=log)
+            except Exception as e:  # noqa: BLE001
+                log(f"  ! przegląd projektów Sejmu z API: {e}")
+        if ov is None and prev.is_file():
             ov = json.loads(prev.read_text(encoding="utf-8"))
             log(f"  przegląd projektów Sejmu z poprzedniego builda: {len(ov.get('bills') or [])} projektów (stan {ov.get('today')})")
+            if live_sejm:
+                try:                                       # dociągamy z API tylko procesy zmienione od tamtego builda
+                    ov = site_sejm.refresh(ov, int(ov.get("term") or eli.TERM), today, set(pr_data), log=log)
+                except Exception as e:  # noqa: BLE001
+                    log(f"  ! odświeżenie przeglądu Sejmu: {e} – zostaje stan z poprzedniego builda")
     if ov:
         ov["acts"] = len(acts_index)                       # ile ustaw ma w Lewie pełny tekst – do opisu pokrycia
         f = out / site_sejm.OVERVIEW_REL

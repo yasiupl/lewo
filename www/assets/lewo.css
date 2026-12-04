@@ -541,3 +541,28 @@ a.an.sit{margin-left:8px;text-decoration:none}
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .sn-bills .why{grid-column:1/-1}
 table.ops .why{max-width:60ch}
+/* tablica kanban: kolumny = etapy, karty = projekty albo zmiany */
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(270px,1fr);gap:12px;margin:18px 0 0;
+  padding:0 0 8px;list-style:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity}
+.board>li{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px 10px 12px;
+  scroll-snap-align:start;min-width:0;display:flex;flex-direction:column}
+.board .ch{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:2px 2px 9px;
+  border-bottom:1px solid var(--line);margin-bottom:9px}
+.board .ch b{font-size:14px;line-height:1.25}
+.board .ch .n{font:600 19px/1 "IBM Plex Sans",sans-serif;font-variant-numeric:tabular-nums;flex:none}
+.board .ch .sub{display:block;color:var(--mute);font-size:12px;font-weight:400;margin-top:2px}
+.board .cl{list-style:none;margin:0;padding:0;display:grid;gap:8px;align-content:start;overflow:auto;max-height:62vh}
+.board .cl:empty::after{content:"brak";color:var(--mute);font-size:13px}
+.card-k{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:13.5px;line-height:1.4}
+.card-k.lewo{border-left:3px solid var(--lane)}
+.card-k .kh{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
+.card-k .kh a{text-decoration:none;font-weight:600;white-space:nowrap}
+.card-k .kt{margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card-k .kn{color:var(--mute);font-size:12.5px;margin-top:4px;display:flex;flex-wrap:wrap;gap:3px 8px;align-items:center}
+.card-k .kn .an{margin:0}
+.card-k .why{-webkit-line-clamp:2}
+.board .more a{display:block;padding:7px 2px 0;font-size:13px;color:var(--mute);text-decoration:none}
+.board .more a:hover{color:var(--red)}
+@media(max-width:700px){.board{grid-auto-columns:minmax(240px,86%)}.board .cl{max-height:none}}
+.board-h{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;justify-content:space-between}
+.board-h .note{margin:0}

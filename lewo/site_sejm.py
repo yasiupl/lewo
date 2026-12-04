@@ -230,6 +230,68 @@ def now_in_sejm(pr_data: dict, pr_index: list, pr_acts: dict, acts: dict, commit
     return out
 
 
+# ------------------------------------------------------------------ wszystkie projekty ustaw, nie tylko śledzone
+OVERVIEW_REL = "data/sejm-projekty.json"
+
+
+def _event_rows(p: dict) -> dict[int, list]:
+    """Co się działo z projektem na posiedzeniach Sejmu: etapy z numerem posiedzenia i głosowania z etapów."""
+    out: dict[int, list] = {}
+    for s in sejm.walk(p.get("stages") or []):
+        sit = s.get("sittingNum")
+        if sit:
+            out.setdefault(int(sit), []).append({"k": "etap", "d": str(s.get("date") or "")[:10],
+                                                 "name": " ".join((s.get("stageName") or "").split()),
+                                                 "dec": " ".join((s.get("decision") or "").split())})
+        v = s.get("voting") or {}
+        if v.get("sitting"):
+            out.setdefault(int(v["sitting"]), []).append(
+                {"k": "glos", "d": str(v.get("date") or "")[:10], "num": v.get("votingNumber"),
+                 "desc": " ".join((v.get("description") or v.get("topic") or "").split()),
+                 "y": v.get("yes"), "n": v.get("no"), "a": v.get("abstain")})
+    for k in out:
+        out[k].sort(key=lambda e: (e["d"], e["k"] != "etap"))
+    return out
+
+
+def overview(term: int, today: str, tracked: set, log=print) -> dict:
+    """Wszystkie projekty ustaw kadencji z API Sejmu: stan w procesie, przebieg na posiedzeniach i to,
+    które z nich zmieniają ustawy z pełnym tekstem w Lewie.
+
+    Wymaga pełnych danych API (cache na runnerze), więc powstaje tylko w pełnym buildzie. Lekki build
+    czyta plik z poprzedniego builda – dane bywają wtedy o dobę starsze."""
+    bills = sejm.bills(term, log=log)
+    out, events = [], {}
+    for p in bills:
+        p.setdefault("term", term)
+        r = legis.bill_row(p, today)
+        num = str(r["number"])
+        item = {"n": num, "title": (r.get("titleFinal") or r.get("title") or "").strip(),
+                "ini": r["initiator"], "lewo": f"{term}-{num}" in tracked, "url": r["url"]}
+        why = _short(p.get("description") or "", 300)      # „projekt dotyczy…” – jedyne miejsce, gdzie API mówi o treści
+        if why:
+            item["why"] = why[0].upper() + why[1:]
+        for k in ("state", "since", "days", "outcome", "closed"):     # puste pola pomijamy: plik czyta przeglądarka
+            if r.get(k) is not None:
+                item[k] = r[k]
+        if r.get("urgent"):
+            item["urgent"] = True
+        if p.get("ELI"):
+            item["eli"] = p["ELI"]
+        out.append(item)
+        for sit, evs in _event_rows(p).items():
+            events.setdefault(str(sit), []).append({"n": num, "ev": evs})
+    live = [b for b in out if not b.get("outcome")]
+    log(f"  wszystkie projekty kadencji {term}: {len(out)}, w toku {len(live)}, "
+        f"zmieniających ustawy z Lewa {sum(1 for b in out if b['lewo'])}, posiedzeń ze zdarzeniami {len(events)}")
+    return {"term": term, "today": today, "bills": out, "events": events}
+
+
+def overview_index(ov: dict | None) -> dict:
+    """Projekty z przeglądu po numerze druku – do łączenia z listą posiedzeń."""
+    return {b["n"]: b for b in (ov or {}).get("bills") or []}
+
+
 def sitting_events(pr_data: dict) -> dict:
     """Co się działo na posiedzeniach w sprawie śledzonych ustaw: etapy czytań i głosowania."""
     ev: dict[tuple, list] = {}

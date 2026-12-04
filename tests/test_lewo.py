@@ -827,7 +827,7 @@ def test_whole_law_card_and_pipeline():
                 "acts": ["DU/1991/350", "DU/2004/535"], "eli": "DU/2026/1541"}]
     card = R.whole_law_card(acts, commits, "2026-12-04", now=[{"state": "komisja", "label": "w komisji", "items": [1, 2]}])
     assert "Stan całego prawa" in card and "2 ustaw" in card
-    assert "1 zmiana czeka na wejście w życie" in card and "2 projekty w Sejmie" in card
+    assert "1 zmiana czeka na wejście w życie" in card and "2 projekty w Sejmie zmieniają te ustawy" in card
     assert "dziś – wyżej zmiany zaplanowane" in card          # linia dnia dzisiejszego rozdziela zmiany
     assert "/zmiana/aaaaaaaaaaaa" in card and "/zmiana/bbbbbbbbbbbb" in card
     assert "PIT" in card and "VAT" in card
@@ -853,3 +853,94 @@ def test_sitting_summary_counts_what_sejm_did():
     assert "1 sprawozdanie komisji" in out and "1 głosowanie" in out and "2 projekty" in out
     assert "/posiedzenia/10#p10-70" in out
     assert R.sitting_summary(None, []) == ""
+
+
+OV = {"term": 10, "today": "2026-12-04",
+      "bills": [{"n": "2080", "title": "o zmianie ustawy – Kodeks wyborczy", "ini": "Senat",
+                 "why": "Projekt dotyczy zniesienia zasady dwukadencyjności wójtów",
+                 "lewo": False, "url": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2080",
+                 "state": "senat", "since": "2026-12-03", "days": 1},
+                {"n": "3293", "title": "o zmianie ustawy o podatku dochodowym od osób fizycznych", "ini": "Rada Ministrów",
+                 "lewo": True, "url": "x", "state": "weto", "since": "2026-11-27", "days": 7},
+                {"n": "1529", "title": "o zmianie ustawy – Kodeks wyborczy", "ini": "posłowie", "lewo": False,
+                 "url": "y", "outcome": "odrzucony", "closed": "2026-10-22"}],
+      "events": {"70": [{"n": "2080", "ev": [{"k": "etap", "d": "2026-12-03", "name": "III czytanie na posiedzeniu Sejmu",
+                                              "dec": "uchwalono"},
+                                             {"k": "glos", "d": "2026-12-03", "num": 25, "desc": "całość projektu ustawy",
+                                              "y": 223, "n": 212, "a": 7},
+                                             {"k": "glos", "d": "2026-12-03", "num": 24, "desc": "poprawka 1",
+                                              "y": 10, "n": 20, "a": 0}]},
+                        {"n": "3293", "ev": [{"k": "etap", "d": "2026-12-02", "name": "II czytanie na posiedzeniu Sejmu",
+                                              "dec": ""}]}]}}
+
+
+def test_overview_zbiera_wszystkie_projekty_i_oznacza_pokrycie():
+    """Przegląd kadencji: każdy projekt ustawy z API, nie tylko zmieniające ustawy z Lewa."""
+    from lewo import sejm, site_sejm
+    proc = {"term": 10, "number": 2080, "title": "Senacki projekt ustawy o zmianie ustawy - Kodeks wyborczy",
+            "processStartDate": "2025-11-28",
+            "stages": [{"date": "2026-12-03", "stageType": "SejmReading", "stageName": "III czytanie na posiedzeniu Sejmu",
+                        "decision": "uchwalono", "sittingNum": 70,
+                        "children": [{"date": "2026-12-03", "stageType": "Voting", "stageName": "Głosowanie",
+                                      "voting": {"sitting": 70, "votingNumber": 25, "yes": 223, "no": 212, "abstain": 7,
+                                                 "description": "całość projektu ustawy", "date": "2026-12-03T18:49:35"}}]}]}
+    tracked = {"term": 10, "number": 3293, "title": "Rządowy projekt ustawy o zmianie ustawy o podatku dochodowym",
+               "processStartDate": "2026-10-01", "stages": [{"date": "2026-10-20", "stageType": "Start",
+                                                             "stageName": "Projekt wpłynął do Sejmu"}]}
+    old = sejm._BILLS.get(10)
+    sejm._BILLS[10] = [proc, tracked]
+    try:
+        ov = site_sejm.overview(10, "2026-12-04", {"10-3293"}, log=lambda *a: None)
+    finally:
+        sejm._BILLS.pop(10, None)
+        if old is not None:
+            sejm._BILLS[10] = old
+    by = site_sejm.overview_index(ov)
+    assert set(by) == {"2080", "3293"}
+    assert by["2080"]["lewo"] is False and by["3293"]["lewo"] is True
+    assert by["2080"]["state"] == "senat"                      # po III czytaniu ustawa jest w Senacie
+    ev = {x["n"]: x["ev"] for x in ov["events"]["70"]}         # zdarzenia pod numerem posiedzenia
+    assert [e["k"] for e in ev["2080"]] == ["etap", "glos"]
+    assert ev["2080"][1]["y"] == 223 and ev["2080"][0]["dec"] == "uchwalono"
+    assert "3293" not in ev                                   # bez etapu na posiedzeniu
+
+
+def test_posiedzenia_pokazuja_wszystkie_projekty_z_oznaczeniem_lewa():
+    from lewo import render_sejm as RS
+    html = RS.page_sittings(_site(), SITTINGS, {}, "2026-12-04", 10, [9, 10], ov=OV)
+    assert "druk 2080" in html and "Kodeks wyborczy" in html           # projekt spoza zakresu Lewa
+    assert "zniesienia zasady dwukadencyjności" in html                # czego projekt dotyczy, nie tylko tytuł druku
+    assert "III czytanie na posiedzeniu Sejmu – uchwalono" in html
+    assert "całość projektu ustawy: <b>223</b> za · 212 przeciw" in html
+    assert "i 1 dalsze głosowanie" in html                             # poprawki zliczone, nie rozpisane
+    assert "PrzebiegProc.xsp?nr=2080" in html                          # bez tekstu w Lewie: link do Sejmu
+    assert "/pr/10-3293" in html and "pełny tekst w Lewie" in html     # śledzony projekt prowadzi do Lewa
+    assert "<b>2</b> projekty ustaw" in html and "<b>1</b> ustawa uchwalona" in html
+    assert "1 zmienia ustawy z pełnym tekstem w Lewie" in html
+
+
+def test_strona_projektow_liczy_wszystkie_i_filtruje():
+    from lewo import render_sejm as RS
+    html = RS.page_bills(_site(), OV, "2026-12-04")
+    assert "Wszystkie projekty ustaw w Sejmie – 10. kadencja" in html
+    assert "<b>3</b>" in html and "<b>2</b> czekają" in html            # 3 wniesione, 2 w toku
+    assert "odrzucony: <b>1</b>" in html                                # zakończone poza listą
+    assert "data-f=\"lewo\"" in html and "w Lewie (1)" in html
+    assert "zniesienia zasady dwukadencyjności" in html                # opis wpada też w wyszukiwarkę tabeli
+    assert "PrzebiegProc.xsp?nr=2080" in html and "/pr/10-3293" in html
+
+
+def test_panel_na_stronie_glownej_pokazuje_ostatnie_posiedzenie():
+    from lewo import render as R
+    now = [{"state": "weto", "label": "weto czeka na Sejm",
+            "items": [{"key": "10-3293", "number": "3293", "title": "PIT", "initiator": "Rada Ministrów",
+                       "since": "2026-11-27", "days": 7, "acts": ["PIT"], "state": "open", "last": "weto"}]}]
+    html = R.sejm_now_html(now, SITTINGS, "2026-12-04", OV, None, 11)
+    assert "Trwa 71. posiedzenie Sejmu" in html
+    assert "Co Sejm zrobił na 70. posiedzeniu" in html
+    assert "druk 2080" in html and "223:212" in html                   # wynik głosowania nad całością
+    assert "zniesienia zasady dwukadencyjności" in html
+    assert ">2<" in html and "projekty ustaw czekają w Sejmie" in html  # liczby z całego Sejmu
+    assert html.index("druk 2080") < html.index("druk 3293")           # uchwalone na początku listy
+    assert "ustaw z pełną historią tekstu w Lewie" in html
+    assert "/projekty" in html and "/posiedzenia/10#p10-70" in html

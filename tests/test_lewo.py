@@ -1025,3 +1025,41 @@ def test_przeglad_sejmu_odswieza_sie_przyrostowo():
     assert by["300"]["lewo"] is True and by["200"]["state"] == "senat"            # nowy etap z API
     assert [x["n"] for x in ov["events"]["70"]] == ["100"]                        # stare zdarzenia zachowane
     assert [x["n"] for x in ov["events"]["71"]] == ["200", "300"]                 # nowe doczytane
+
+
+def test_pokrycie_czyta_tytul_druku_i_trafia_w_akt_bazowy(monkeypatch):
+    """Z tytułu druku wyciągamy zmieniane ustawy, a nazwę rozstrzygamy na akt bazowy w ELI."""
+    from lewo import pokrycie as P
+
+    assert P.amended_names("Poselski projekt ustawy o zmianie ustawy - Kodeks karny") == (["Kodeks karny"], False)
+    assert P.amended_names("Rządowy projekt ustawy o zmianie ustawy o rynku mocy oraz niektórych innych ustaw") \
+        == (["o rynku mocy"], True)                      # „niektóre inne ustawy”: tytuł ich nie wymienia
+    names, _ = P.amended_names("Senacki projekt ustawy o zmianie ustawy - Kodeks karny, ustawy - Kodeks "
+                               "postępowania karnego i ustawy o Policji")
+    assert names == ["Kodeks karny", "Kodeks postępowania karnego", "o Policji"]
+    assert P.amended_names("Poselski projekt ustawy o bezpiecznym przerywaniu ciąży") == ([], False)
+    # nowelizacja nowelizacji nie jest osobnym aktem do śledzenia
+    assert P.amended_names("Projekt ustawy o zmianie ustawy o zmianie ustawy o podatku akcyzowym") == ([], False)
+
+    # „o ochronie zwierząt” nie może trafić w „o ochronie zwierząt wykorzystywanych do celów naukowych”
+    # ani w nowelizację, której tytuł kończy się tak samo
+    items = [{"ELI": "DU/2015/266", "type": "Ustawa", "title": "Ustawa z dnia 15 stycznia 2015 r. o ochronie "
+              "zwierząt wykorzystywanych do celów naukowych"},
+             {"ELI": "DU/2024/9", "type": "Ustawa", "title": "Ustawa z dnia 3 stycznia 2024 r. o zmianie ustawy "
+              "o ochronie zwierząt"},
+             {"ELI": "DU/2026/77", "type": "Obwieszczenie", "title": "Obwieszczenie w sprawie ogłoszenia "
+              "jednolitego tekstu ustawy o ochronie zwierząt",
+              "references": {"Tekst jednolity dla aktu": [{"id": "DU/1997/724"}]}}]
+    meta = {"ELI": "DU/1997/724", "type": "Ustawa", "title": "Ustawa z dnia 21 sierpnia 1997 r. o ochronie zwierząt.",
+            "references": {"Akty zmieniające": [{"id": "DU/2024/9", "date": "2024-01-03"},
+                                                {"id": "DU/2030/1", "date": "2030-01-01"}]}}
+    monkeypatch.setattr(P, "search", lambda name, limit=50: items)
+    monkeypatch.setattr(P.eli, "act", lambda e, force=False: meta if e == "DU/1997/724" else {})
+    got = P.resolve("o ochronie zwierząt")
+    assert got["ELI"] == "DU/1997/724"
+    assert P.amending_count(got, "1991-11-25", "2027-12-31") == 1      # poza horyzontem nie liczymy
+
+    rows = P.coverage([{"n": "100", "title": "Poselski projekt ustawy o zmianie ustawy o ochronie zwierząt"},
+                       {"n": "101", "title": "Poselski projekt ustawy o zmianie ustawy o ochronie zwierząt"}],
+                      {"DU/1997/724"}, "1991-11-25", "2027-12-31", log=lambda m: None)
+    assert rows[0]["bills"] == 2 and rows[0]["covered"] and rows[0]["prints"] == ["100", "101"]

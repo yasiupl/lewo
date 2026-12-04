@@ -17,6 +17,16 @@ akty:
   - eli: DU/2006/1635  # ustawa o opłacie skarbowej
   - eli: DU/2009/11    # ustawa o podatku akcyzowym
   - eli: DU/1995/702   # ustawa o zasadach ewidencji i identyfikacji podatników i płatników
+  # ustawy najczęściej zmieniane przez projekty, które są teraz w Sejmie (python -m lewo site → /projekty):
+  # dopisujemy je, zanim Sejm je uchwali, żeby kolejne posiedzenie miało od razu całą historię tekstu.
+  # Liczba w nawiasie: projekty w toku, które je zmieniają (stan 4.12.2026).
+  - eli: DU/2011/112   # Kodeks wyborczy (12 projektów, w tym dwukadencyjność wójtów – druk 2080)
+  - eli: DU/1997/553   # Kodeks karny (12 projektów)
+  - eli: DU/2017/59    # Prawo oświatowe (10 projektów)
+  - eli: DU/1964/59    # Kodeks rodzinny i opiekuńczy (4 projekty, piecza współdzielona – druki 3034 i 3335)
+  # następne w kolejce, gdy zmierzymy czas nocnego builda po powyższych:
+  # DU/1997/555 Kodeks postępowania karnego (173 nowelizacje), DU/1971/114 Kodeks wykroczeń (117),
+  # DU/1964/296 Kodeks postępowania cywilnego (357), DU/2004/2135 o świadczeniach opieki zdrowotnej (243).
 # Projekty (PR) bez publikacji w Dz.U. – gałęzie druk/<kadencja>/<nr>.
 # projekty_auto: także projekty bieżącej kadencji wyszukane w API Sejmu po tytułach śledzonych aktów
 # (nieogłoszone; w toku – tylko z aktywnością w ostatnich projekty_aktywne_dni dniach).

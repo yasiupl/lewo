@@ -10,9 +10,20 @@ from .build import TZ, build
 from .site import build_site
 
 
+def _load_json(src: str) -> dict:
+    """Poprzedni przegląd Sejmu: ścieżka albo adres (gałąź www jest publiczna)."""
+    if src and src.startswith(("http://", "https://")):
+        import json
+        import urllib.request
+        with urllib.request.urlopen(src, timeout=60) as r:
+            return json.loads(r.read().decode("utf-8"))
+    import json
+    return json.loads(pathlib.Path(src).read_text(encoding="utf-8"))
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="lewo", description="Lewo – git dla prawa")
-    ap.add_argument("cmd", choices=["build", "site", "all", "reguly", "odwolania", "sejm-dane", "zrzut", "mcp"])
+    ap.add_argument("cmd", choices=["build", "site", "all", "reguly", "odwolania", "sejm-dane", "sejm-zmiany", "zrzut", "mcp"])
     ap.add_argument("--config", default="config/akty.yaml")
     ap.add_argument("--repo", default="build/prawo")
     ap.add_argument("--www", default="build/www")
@@ -21,6 +32,7 @@ def main(argv=None):
     ap.add_argument("--zrzut", default="build/zrzut", help="katalog na zrzut historii prawa (git bundle, archiwum, metadane)")
     ap.add_argument("--reuse-www", help="poprzednia gałąź www: weź projekty i strony Sejmu, nie odpytuj API")
     ap.add_argument("--acts", nargs="*", help="nadpisuje listę aktów z konfiguracji")
+    ap.add_argument("--prev", help="sejm-zmiany: plik albo adres poprzedniego data/sejm-projekty.json")
     ap.add_argument("--start", help="nadpisuje datę startu z konfiguracji (RRRR-MM-DD)")
     a = ap.parse_args(argv)
     cfg = yaml.safe_load(open(a.config, encoding="utf-8"))
@@ -40,6 +52,22 @@ def main(argv=None):
     if a.cmd == "zrzut":
         from .dump import dump
         dump(pathlib.Path(a.repo), pathlib.Path(a.zrzut), str(cfg.get("adres") or "https://lewo.yasiu.pl"))
+        return 0
+    if a.cmd == "sejm-zmiany":
+        # czy od poprzedniego builda coś w Sejmie drgnęło; wynik w postaci dla GITHUB_OUTPUT
+        from .site_sejm import changed_since
+        from . import eli as _eli
+        today = dt.datetime.now(TZ).date().isoformat()
+        try:
+            prev = _load_json(a.prev)
+            go, why = changed_since(prev, int(prev.get("term") or _eli.TERM))
+            if not go and str(prev.get("today") or "") != today:
+                go, why = True, f"nowy dzień ({prev.get('today')} → {today})"
+        except Exception as e:  # noqa: BLE001
+            go, why = True, f"nie udało się porównać z poprzednim przeglądem ({e})"
+        print(f"go={'true' if go else 'false'}")
+        print(f"powod={why}")
+        print(("budujemy stronę: " if go else "nic nowego: ") + why, file=sys.stderr)
         return 0
     if a.cmd == "sejm-dane":
         from .site_sejm import snapshot_closed_terms

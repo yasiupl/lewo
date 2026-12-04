@@ -1,6 +1,8 @@
 """Strony o Sejmie: zamrażarka, marszałkowie, prezydenci, przeglądarka głosowań, przegląd danych."""
 from __future__ import annotations
 
+from typing import Optional
+
 from .legis import OUTCOMES, STATE_LABEL, STATES
 from . import render as R
 from .render import Site, chip, esc, fmt, fmt_long, plural
@@ -43,7 +45,43 @@ def days_txt(n) -> str:
     return str(n)
 
 
-def page_sejm(site: Site, coverage: list[dict], committees: list[tuple[int, str, str]]) -> str:
+WHO = {"sejm": "Sejm", "senat": "Senat", "prezydent": "Prezydent", "tk": "Trybunał Konstytucyjny"}
+
+
+def pipeline_html(term: int, live: list[dict], tracked: set) -> str:
+    """Cały proces legislacyjny kadencji: ile projektów stoi na którym etapie i u kogo."""
+    if not live:
+        return ""
+    by: dict[str, list] = {}
+    for r in live:
+        by.setdefault(r.get("state") or "", []).append(r)
+    cols = []
+    for st, (label, who) in STATES.items():
+        rs = by.get(st) or []
+        if not rs:
+            continue
+        mine = [r for r in rs if f'{r["term"]}-{r["number"]}' in tracked]
+        oldest = sorted(rs, key=lambda r: r.get("days") or 0, reverse=True)[0]
+        longest = (f'<div class="note">najdłużej czeka druk {esc(str(oldest["number"]))}: {oldest["days"]} '
+                   f'{plural(oldest["days"], "dzień", "dni", "dni")}</div>' if oldest.get("days") else "")
+        mine_html = ""
+        if mine:
+            links = ", ".join(f'<a href="/pr/{r["term"]}-{r["number"]}">{esc(str(r["number"]))}</a>' for r in mine[:6])
+            mine_html = (f'<div class="note">śledzone w Lewo: <b>{len(mine)}</b> – '
+                         f'{"druk " if len(mine) == 1 else "druki "}{links}{" i dalsze" if len(mine) > 6 else ""}</div>')
+        cols.append(f'<li class="step"><div class="th"><b>{esc(label)}</b><span class="n">{len(rs)}</span></div>'
+                    f'<div class="note">u kogo: {esc(WHO.get(who, who))}</div>{mine_html}{longest}</li>')
+    total = len(live)
+    tr = len([r for r in live if f'{r["term"]}-{r["number"]}' in tracked])
+    return (f'<h2>Co jest teraz w Sejmie – {term}. kadencja</h2>'
+            f'<p class="lead">{total} {plural(total, "projekt ustawy czeka", "projekty ustaw czekają", "projektów ustaw czeka")} '
+            f'na kolejny krok procesu – wszystkie wniesione projekty, nie tylko te zmieniające ustawy śledzone w Lewo '
+            f'(tych jest {tr}). Etapy w kolejności procesu, liczba to projekty stojące na danym etapie.</p>'
+            f'<ol class="track">{"".join(cols)}</ol>')
+
+
+def page_sejm(site: Site, coverage: list[dict], committees: list[tuple[int, str, str]],
+              live: Optional[list] = None, term: int = 0, tracked: Optional[set] = None) -> str:
     rows = "".join(
         f'<tr><td>{c["term"]}.</td><td class="d">{fmt(c["from"])} – {fmt(c["to"]) if c["to"] else "trwa"}</td>'
         f'<td class="num">{c["bills"] if c["bills"] is not None else "–"}</td><td class="num">{c["detail"] if c["detail"] is not None else "–"}</td>'
@@ -53,11 +91,13 @@ def page_sejm(site: Site, coverage: list[dict], committees: list[tuple[int, str,
         com = ('<h2>Komisje projektów z Lewo</h2><ul class="cols">' + "".join(
             f'<li><a href="/komisja/{t}/{esc(code)}">{esc(name)}</a> <span class="note">({t}. kadencja)</span></li>'
             for t, code, name in committees) + "</ul>")
+    pipe = pipeline_html(term, live or [], tracked or set())
     body = (f'{subnav("/proces")}<h1>Proces ustawodawczy</h1>'
             '<p class="lead">Projekt ustawy wnoszą posłowie, Senat, Prezydent, Rada Ministrów albo obywatele. Ustawę uchwala Sejm. '
             'Senat może ją przyjąć, wnieść poprawki albo ją odrzucić, a Sejm rozpatruje jego stanowisko. Prezydent ustawę podpisuje, '
             'kieruje do Trybunału Konstytucyjnego albo zwraca Sejmowi do ponownego rozpatrzenia (weto). Dane o każdym etapie pochodzą '
             'z oficjalnego API Sejmu (api.sejm.gov.pl), które rejestruje przebieg całego procesu, także etapy w Senacie i u Prezydenta.</p>'
+            f'{pipe}'
             '<div class="cards">'
             '<a class="card" href="/zamrazarka"><b>Zamrażarka</b><span>Projekty, które w Sejmie od dawna czekają na kolejny etap.</span></a>'
             '<a class="card" href="/glosowania"><b>Głosowania w Sejmie</b><span>Każde głosowanie od 1997 r.: kto jak głosował.</span></a>'

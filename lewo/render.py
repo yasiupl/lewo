@@ -1140,7 +1140,75 @@ def sejm_now_html(now: list, sittings: list, today: str) -> str:
             f'<ol class="track">{"".join(cols)}</ol>')
 
 
-def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero_act: dict, ex: dict, now: Optional[list] = None, sittings: Optional[list] = None) -> str:
+def whole_law_card(acts: list, commits: list, today: str, now: Optional[list] = None) -> str:
+    """Nagłówek strony: stan całego prawa, a nie jednej ustawy.
+
+    To, co właśnie weszło w życie we wszystkich śledzonych ustawach, i to, co wejdzie –
+    w jednym ciągu, z dniem dzisiejszym pośrodku."""
+    names = {a["eli"]: short_name(a["title"]) for a in acts}
+    real = [c for c in commits if c["kind"] in ("nowelizacja", "tekst-ogloszony")]
+    past, future = [c for c in real if c["date"] <= today][-5:], [c for c in real if c["date"] > today][:5]
+    rows = []
+    for c in reversed(future):
+        rows.append((c, "fut"))
+    rows.append((None, "today"))
+    for c in reversed(past):
+        rows.append((c, "past"))
+    lis = []
+    for c, kind in rows:
+        if kind == "today":
+            lis.append(f'<li class="gr today"><span class="d">{fmt(today)}</span>'
+                       '<span class="t">dziś – wyżej zmiany zaplanowane</span></li>')
+            continue
+        chips = "".join(f'<span class="an">{esc(names[a])}</span>' for a in c["acts"] if a in names)
+        lis.append(f'<li class="gr k-{"planned" if kind == "fut" else "commit"}"><span class="d">{fmt(c["date"])}</span>'
+                   f'<a class="t" href="/zmiana/{c["sha"][:12]}" title="{esc(c["subject"])}">'
+                   f'<span class="dm">{fmt(c["date"])} · </span>{esc(c["subject"])}</a><span class="cx">{chips}</span></li>')
+    waiting = len([c for c in real if c["date"] > today])
+    in_sejm = sum(len(g["items"]) for g in (now or []) if g["state"] != "ogloszona")
+    note = f'{len(acts)} ustaw · {waiting} {plural(waiting, "zmiana czeka", "zmiany czekają", "zmian czeka")} na wejście w życie'
+    if in_sejm:
+        note += f' · {in_sejm} {plural(in_sejm, "projekt", "projekty", "projektów")} w Sejmie'
+    return (f'<figure class="hero-graph whole"><figcaption><a href="/historia">Stan całego prawa</a>'
+            f'<span class="note">{note}</span></figcaption>'
+            f'<div class="graph plain"><ol class="grows">{"".join(lis)}</ol></div>'
+            f'<a class="more" href="/historia">Wszystkie zmiany →</a></figure>')
+
+
+def sitting_summary(sit: dict, ev: list) -> str:
+    """Jedno zdanie o tym, co Sejm zrobił na ostatnim posiedzeniu ze śledzonymi ustawami."""
+    if not sit or not ev:
+        return ""
+    low = lambda e: (e.get("name") or "").lower()                              # noqa: E731
+    readings = sum(1 for e in ev if e["kind"] == "etap" and "czytanie" in low(e))
+    passed = sum(1 for e in ev if e["kind"] == "etap" and (e.get("decision") or "").startswith("uchwalono"))
+    vetoes = sum(1 for e in ev if e["kind"] == "etap" and "weto" in low(e))
+    reports = sum(1 for e in ev if e["kind"] == "etap" and "sprawozdanie" in low(e))
+    votes = sum(1 for e in ev if e["kind"] == "glosowanie")
+    bills = len({e["number"] for e in ev})
+    parts = []
+    if readings:
+        parts.append(f'{readings} {plural(readings, "czytanie", "czytania", "czytań")}')
+    if reports:
+        parts.append(f'{reports} {plural(reports, "sprawozdanie komisji", "sprawozdania komisji", "sprawozdań komisji")}')
+    if passed:
+        parts.append(f'{passed} {plural(passed, "ustawa uchwalona", "ustawy uchwalone", "ustaw uchwalonych")}')
+    if vetoes:
+        parts.append(f'{vetoes} {plural(vetoes, "wniosek o ponowne rozpatrzenie", "wnioski o ponowne rozpatrzenie", "wniosków o ponowne rozpatrzenie")}')
+    if votes:
+        parts.append(f'{votes} {plural(votes, "głosowanie", "głosowania", "głosowań")}')
+    what = ", ".join(parts) if parts else "bez zmian w śledzonych ustawach"
+    days = fmt(sit["from"]) if sit["to"] == sit["from"] else (
+        f'{int(sit["from"][8:10])}–{fmt(sit["to"])}' if sit["from"][:7] == sit["to"][:7]
+        else f'{fmt(sit["from"])} – {fmt(sit["to"])}')
+    return (f'<p class="last-sit"><b>Ostatnie posiedzenie ({sit["number"]}., {days})</b>: {what} '
+            f'– {bills} {plural(bills, "projekt", "projekty", "projektów")} '
+            f'{plural(bills, "dotyczący", "dotyczące", "dotyczących")} śledzonych ustaw. '
+            f'<a href="/posiedzenia/{sit["term"]}#p{sit["term"]}-{sit["number"]}">Co dokładnie →</a></p>')
+
+
+def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero_act: dict, ex: dict, now: Optional[list] = None, sittings: Optional[list] = None,
+              last_sitting: Optional[tuple] = None) -> str:
     open_prs = [p for p in prs if p["state"] != "merged"]
     lead_pr = open_prs[0] if open_prs else None
     stats = (f'<ul class="stats"><li><b>{len(acts)}</b> ustaw podatkowych</li><li><b>{len(commits)}</b> wersji tekstu</li>'
@@ -1150,11 +1218,7 @@ def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero
         num = lead_pr["key"].split("-")[1]
         what = "Zawetowany projekt" if lead_pr["state"] == "changes_requested" else "Projekt w Sejmie"
         cta2 = f'<a class="btn ghost" href="/pr/{esc(lead_pr["key"])}">{what}: druk {esc(num)} →</a>'
-    ti = next((i for i, nd in enumerate(hero["rows"]) if nd.kind == "today"), 0)
-    hs = max(0, ti - 2)
-    hero_card = (f'<figure class="hero-graph"><figcaption><a href="/akt/{hero_act["slug"]}/historia">{esc(hero_act["title"])}</a>'
-                 f'<span class="note">ostatnie zmiany i projekty, od najnowszych</span></figcaption>{graph_html(hero, start=hs, end=hs + 12, H=32)}'
-                 f'{HERO_LEGEND}<a class="more" href="/akt/{hero_act["slug"]}/historia">Cała historia tej ustawy →</a></figure>')
+    hero_card = whole_law_card(acts, commits, site.today, now)
     steps = "".join(f'<li><span class="n">{i + 1}</span><b>{esc(a)}</b><p>{esc(d)}</p></li>' for i, (a, d) in enumerate(STEPS))
     qa = []
     if ex.get("commit"):
@@ -1208,6 +1272,7 @@ def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero
   <h2 class="sec">Ustawy, które śledzimy</h2>
   {act_rows(site, acts)}
   {sejm_now_html(now or [], sittings or [], site.today) or ("<h2 class='sec'>Teraz w Sejmie</h2><ul class='log'>" + "".join(map(pr_row, open_prs)) + "</ul>" if open_prs else "")}
+  {sitting_summary(*last_sitting) if last_sitting else ""}
   {soon_html}
   <h2 class="sec">Ostatnie zmiany w prawie</h2>
   <ul class="log">{"".join(log_row(c, site.today, acts_map) for c in recent)}</ul>

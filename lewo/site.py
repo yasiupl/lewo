@@ -613,6 +613,12 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
             sittings = json.loads(prev.read_text(encoding="utf-8")).get("sittings") or []
     now = site_sejm.now_in_sejm(pr_data, pr_index, pr_acts, acts_map, commits, today, log=log)
     events = site_sejm.sitting_events(pr_data)
+    last_sitting = None                                    # ostatnie zakończone posiedzenie, na którym coś się działo
+    for s in sorted([x for x in sittings if x["to"] <= today], key=lambda x: (x["from"], x["number"]), reverse=True):
+        ev = events.get((s["term"], s["number"])) or []
+        if ev:
+            last_sitting = (s, ev)
+            break
     sit_terms = sorted({s["term"] for s in sittings})
     if sittings:
         for t in sit_terms:                                   # osobna strona na kadencję: bieżąca jest też pod /posiedzenia
@@ -634,7 +640,8 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     tex = "\n".join(l if len(l) <= 92 else l[:91] + "…" for l in lines[k:k + 4])
     ex = {"start": str(cfg.get("start")), "commit": ex_commit, "asof": f"{today[:4]}-01-01", "qmin": min(scores, default=None), "qmax": max(scores, default=None)}
     write("index.html", R.page_home(site, acts_index, commits, pr_index, graphs[hero_eli][0], hero_act, ex,
-                                    now=now, sittings=[s for s in sittings if s["term"] == sit_terms[-1]] if sittings else []))
+                                    now=now, sittings=[s for s in sittings if s["term"] == sit_terms[-1]] if sittings else [],
+                                    last_sitting=last_sitting))
     write("o-projekcie.html", R.page_about(site, str(cfg.get("start")), tex))
 
     index = {

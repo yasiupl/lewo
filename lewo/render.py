@@ -864,7 +864,9 @@ def page_pr(site: Site, p: dict, key: str, acts: dict, graph_links: list, stage_
     stages = p.get("stages") or []
     tl = "".join(
         f'<div class="ev {esc(s.get("review"))}" id="e-{i}"><span class="dot" aria-hidden="true"></span><div><b>{esc(s.get("actor") or s.get("name"))}</b> '
-        f'{esc(REV.get(s.get("review"), ""))} <span class="d">{fmt(s.get("date"))}</span></div>'
+        f'{esc(REV.get(s.get("review"), ""))} <span class="d">{fmt(s.get("date"))}</span>'
+        + (f'<a class="an sit" href="/posiedzenia/{p.get("term")}#p{p.get("term")}-{s.get("sitting")}">{s.get("sitting")}. posiedzenie</a>'
+           if s.get("sitting") else "") + '</div>'
         f'<div class="note">{esc(s.get("name"))}{" – " + esc(s["decision"]) if s.get("decision") else ""}'
         f'{" · druk " + esc(s["print"]) if s.get("print") else ""}{" · skierowano do: " + committee_links(p.get("term"), s["referred"], cnames) if s.get("referred") else ""}'
         f'{" · sprawozdawca " + esc(s["rapporteur"]) if s.get("rapporteur") else ""}'
@@ -1100,7 +1102,45 @@ HERO_LEGEND = ('<ul class="legend mini" aria-label="Legenda">'
                '<li><svg width="14" height="14" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="var(--red)" stroke-width="2.5" stroke-linecap="round"/></svg>weto</li></ul>')
 
 
-def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero_act: dict, ex: dict) -> str:
+def sejm_now_html(now: list, sittings: list, today: str) -> str:
+    """Projekty w toku na torze etapów: od wniesienia do wejścia w życie."""
+    if not now:
+        return ""
+    from .render_sejm import is_now
+    cur = next((s for s in sittings or [] if is_now(s, today)), None)
+    nxt = next((s for s in sorted(sittings or [], key=lambda v: v["from"]) if s["from"] > today), None)
+    when = ""
+    if cur:
+        when = f'<b>Trwa {cur["number"]}. posiedzenie Sejmu</b> ({fmt_long(cur["from"])}) – '
+    elif nxt:
+        num = f'{nxt["number"]}. posiedzenie' if nxt["number"] else "Kolejne posiedzenie"
+        when = f'{num} Sejmu {fmt_long(nxt["from"])} – '
+    total = sum(len(g["items"]) for g in now)
+    cols = []
+    for g in now:
+        items = []
+        for it in g["items"][:4]:
+            acts = "".join(f'<span class="an">{esc(a)}</span>' for a in it["acts"])
+            if it.get("entry"):
+                note = f'wejdzie w życie {fmt(it["entry"])}'
+            elif it.get("days") is not None:
+                note = f'{it["days"]} {plural(it["days"], "dzień", "dni", "dni")} na tym etapie'
+            else:
+                note = esc(it.get("last", ""))[:60]
+            items.append(f'<li><a href="/pr/{esc(it["key"])}">druk {esc(it["number"])}</a> {acts}'
+                         f'<div class="note">{note}</div><div class="t">{esc(it["title"][:80])}</div></li>')
+        more = len(g["items"]) - 4
+        rest = f'<li class="more"><a href="/pr">i {more} {plural(more, "dalszy", "dalsze", "dalszych")} →</a></li>' if more > 0 else ""
+        cols.append(f'<li class="step"><div class="th"><b>{esc(g["label"])}</b><span class="n">{len(g["items"])}</span></div>'
+                    f'<ul>{"".join(items)}{rest}</ul></li>')
+    link = '<a href="/posiedzenia">Posiedzenia Sejmu →</a>' if sittings else '<a href="/pr">Wszystkie projekty →</a>'
+    return (f'<h2 class="sec">Teraz w Sejmie</h2>'
+            f'<p class="lead">{when}{total} {plural(total, "projekt zmienia", "projekty zmieniają", "projektów zmienia")} '
+            f'śledzone ustawy i {plural(total, "czeka", "czekają", "czeka")} na kolejny krok. {link}</p>'
+            f'<ol class="track">{"".join(cols)}</ol>')
+
+
+def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero_act: dict, ex: dict, now: Optional[list] = None, sittings: Optional[list] = None) -> str:
     open_prs = [p for p in prs if p["state"] != "merged"]
     lead_pr = open_prs[0] if open_prs else None
     stats = (f'<ul class="stats"><li><b>{len(acts)}</b> ustaw podatkowych</li><li><b>{len(commits)}</b> wersji tekstu</li>'
@@ -1167,7 +1207,7 @@ def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero
 <section class="band" id="ustawy"><div class="wrap">
   <h2 class="sec">Ustawy, które śledzimy</h2>
   {act_rows(site, acts)}
-  {"<h2 class='sec'>Teraz w Sejmie</h2><ul class='log'>" + "".join(map(pr_row, open_prs)) + "</ul>" if open_prs else ""}
+  {sejm_now_html(now or [], sittings or [], site.today) or ("<h2 class='sec'>Teraz w Sejmie</h2><ul class='log'>" + "".join(map(pr_row, open_prs)) + "</ul>" if open_prs else "")}
   {soon_html}
   <h2 class="sec">Ostatnie zmiany w prawie</h2>
   <ul class="log">{"".join(log_row(c, site.today, acts_map) for c in recent)}</ul>

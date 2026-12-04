@@ -10,7 +10,7 @@ from .render import Site, chip, esc, fmt, fmt_long, plural
 INIT_ORDER = ["Rada Ministrów", "posłowie", "komisja sejmowa", "Senat", "Prezydent", "obywatele", "inny"]
 INIT_SHORT = {"Rada Ministrów": "rząd", "posłowie": "posłowie", "komisja sejmowa": "komisja", "Senat": "Senat",
               "Prezydent": "Prezydent", "obywatele": "obywatele", "inny": "inny"}
-SUBNAV = [("/proces", "Przegląd"), ("/posiedzenia", "Posiedzenia Sejmu"), ("/zamrazarka", "Zamrażarka"),
+SUBNAV = [("/proces", "Przegląd"), ("/projekty", "Wszystkie projekty"), ("/posiedzenia", "Posiedzenia Sejmu"), ("/zamrazarka", "Zamrażarka"),
           ("/glosowania", "Głosowania w Sejmie"), ("/poslowie", "Posłowie"), ("/marszalkowie", "Marszałkowie Sejmu"),
           ("/prezydenci", "Prezydenci")]
 
@@ -434,12 +434,105 @@ def is_now(s: dict, today: str) -> bool:
     return bool(s.get("current")) and s["from"] <= today <= s["to"]
 
 
-def page_sittings(site: Site, sittings: list, events: dict, today: str, term: int, terms: list) -> str:
-    """Posiedzenia jednej kadencji i to, co na nich zrobiono ze śledzonymi ustawami.
+SITTING_LIMIT = 10          # projektów na posiedzeniu przed „Rozwiń”; reszta pod rozwinięciem
+
+
+def _bill_summary(ev: list) -> tuple[str, tuple[list, int]]:
+    """Z zdarzeń jednego projektu na posiedzeniu: co się z nim stało i które głosowania pokazać."""
+    steps, votes = [], []
+    for e in ev:
+        if e["k"] == "etap":
+            what = e.get("name") or ""
+            if e.get("dec"):
+                what += f' – {e["dec"]}'
+            if what and what not in steps:
+                steps.append(what)
+        else:
+            votes.append(e)
+    main = [v for v in votes if "całość" in (v.get("desc") or "")] or votes[-1:]
+    return " · ".join(steps), (main, len(votes) - len(main))
+
+
+def vote_bar(y, n, a) -> str:
+    tot = (y or 0) + (n or 0) + (a or 0)
+    if not tot:
+        return ""
+    return (f'<span class="vote" aria-hidden="true"><i class="vy" style="width:{(y or 0) / tot * 100:.1f}%"></i>'
+            f'<i class="vn" style="width:{(n or 0) / tot * 100:.1f}%"></i>'
+            f'<i class="va" style="width:{(a or 0) / tot * 100:.1f}%"></i></span>')
+
+
+def sitting_bills(rows: list, term: int) -> str:
+    """Projekty ustaw rozpatrywane na posiedzeniu: co się z nimi stało i jak wypadło głosowanie."""
+    out = []
+    for b, ev in rows:
+        num = str(b["n"])
+        href = f'/pr/{term}-{num}' if b.get("lewo") else (
+            b.get("url") or f"https://www.sejm.gov.pl/Sejm{term}.nsf/PrzebiegProc.xsp?nr={num}")
+        badge = chip("merged", "pełny tekst w Lewie") if b.get("lewo") else ""
+        what, (votes, more) = _bill_summary(ev)
+        vhtml = ""
+        for v in votes:
+            if not ((v.get("y") or 0) + (v.get("n") or 0) + (v.get("a") or 0)):
+                continue
+            vhtml += (f'<div class="vres">{esc(v.get("desc") or "głosowanie")}: <b>{v.get("y")}</b> za · '
+                      f'{v.get("n")} przeciw · {v.get("a")} wstrzym.{vote_bar(v.get("y"), v.get("n"), v.get("a"))}</div>')
+        if more > 0:
+            vhtml += (f'<div class="note">i {more} {plural(more, "dalsze głosowanie", "dalsze głosowania", "dalszych głosowań")} '
+                      'nad poprawkami i wnioskami</div>')
+        out.append(f'<li class="bill{" lewo" if b.get("lewo") else ""}">'
+                   f'<div class="bl"><a href="{esc(href)}">druk {esc(num)}</a>'
+                   f'<span class="what">{esc(what) or "prace nad projektem"}</span>{badge}</div>'
+                   f'<div class="t">{esc(R.cut(b.get("title"), 170))}</div>'
+                   + (f'<div class="why">{esc(R.cut(b.get("why"), 220))}</div>' if b.get("why") else "")
+                   + f'{vhtml}</li>')
+    return "".join(out)
+
+
+def sitting_stats(rows: list) -> str:
+    """Jedno zdanie o posiedzeniu: ile ustaw uchwalono, ile czytań i głosowań, ile projektów zna Lewo."""
+    passed = readings = votes = 0
+    for _, ev in rows:
+        for e in ev:
+            if e["k"] == "etap":
+                readings += 1 if "czytanie" in (e.get("name") or "").lower() else 0
+                passed += 1 if (e.get("dec") or "").lower().startswith("uchwalono") else 0
+            else:
+                votes += 1
+    mine = sum(1 for b, _ in rows if b.get("lewo"))
+    parts = [f'<b>{len(rows)}</b> {plural(len(rows), "projekt ustawy", "projekty ustaw", "projektów ustaw")}']
+    if readings:
+        parts.append(f'{readings} {plural(readings, "czytanie", "czytania", "czytań")}')
+    if passed:
+        parts.append(f'<b>{passed}</b> {plural(passed, "ustawa uchwalona", "ustawy uchwalone", "ustaw uchwalonych")}')
+    if votes:
+        parts.append(f'{votes} {plural(votes, "głosowanie", "głosowania", "głosowań")}')
+    parts.append(f'{mine} {plural(mine, "zmienia", "zmieniają", "zmienia")} ustawy z pełnym tekstem w Lewie'
+                 if mine else "żaden nie zmienia ustaw z pełnym tekstem w Lewie")
+    return f'<p class="sit-sum">{" · ".join(parts)}</p>'
+
+
+def sitting_rows_for(ov: dict, term: int, number: int) -> list:
+    """Projekty rozpatrywane na posiedzeniu: (projekt, zdarzenia), śledzone w Lewie na początku."""
+    from . import site_sejm
+    index = site_sejm.overview_index(ov)
+    rows = []
+    for x in (ov.get("events") or {}).get(str(number)) or []:
+        b = index.get(str(x["n"]))
+        if b:
+            rows.append((b, x["ev"]))
+    rows.sort(key=lambda r: (not r[0].get("lewo"), int(r[0]["n"]) if str(r[0]["n"]).isdigit() else 0))
+    return rows
+
+
+def page_sittings(site: Site, sittings: list, events: dict, today: str, term: int, terms: list,
+                  ov: Optional[dict] = None) -> str:
+    """Posiedzenia jednej kadencji i to, co Sejm na nich zrobił – ze wszystkimi projektami ustaw.
 
     Bieżąca kadencja w całości (widać rytm obrad i terminy zaplanowane), wcześniejsze kadencje
-    tylko z posiedzeniami, na których działo się coś ze śledzonymi ustawami."""
+    tylko z posiedzeniami, na których coś się działo."""
     newest = max(terms) if terms else term
+    full = bool(ov) and int(ov.get("term") or 0) == term          # pełny obraz: wszystkie projekty kadencji
     mine = sorted([s for s in sittings if s["term"] == term], key=lambda s: (s["from"], s["number"]), reverse=True)
     cur = next((s for s in mine if is_now(s, today)), None)
     nxt = next((s for s in reversed(mine) if s["from"] > today), None)
@@ -452,38 +545,106 @@ def page_sittings(site: Site, sittings: list, events: dict, today: str, term: in
         lead_now = f'<p class="banner">Najbliższe: <b>{label}</b> – {_sitting_days(nxt)}.</p>'
     items, skipped = [], 0
     for s in mine:
+        rows = sitting_rows_for(ov, term, s["number"]) if full else []
         ev = events.get((s["term"], s["number"])) or []
-        if not ev and term != newest:                 # starsze kadencje: tylko posiedzenia ze zdarzeniami
+        if not rows and not ev and term != newest:    # starsze kadencje: tylko posiedzenia ze zdarzeniami
             skipped += 1
             continue
         if s["from"] > today:
             badge = chip("fut", "zaplanowane")
         elif is_now(s, today):
             badge = chip("open", "trwa")
+        elif rows:
+            badge = chip("merged", f'{len(rows)} {plural(len(rows), "projekt", "projekty", "projektów")}')
         elif ev:
             badge = chip("merged", f'{len(ev)} {plural(len(ev), "zdarzenie", "zdarzenia", "zdarzeń")}')
         else:
-            badge = '<span class="note">bez zmian w śledzonych ustawach</span>'
+            badge = '<span class="note">bez prac nad ustawami</span>'
         num = f'{s["number"]}. posiedzenie' if s["number"] else "Posiedzenie (planowane)"
-        if len(ev) > 8:
+        if rows:
+            body = sitting_stats(rows) + f'<ul class="sit-bills">{sitting_bills(rows[:SITTING_LIMIT], term)}</ul>'
+            if len(rows) > SITTING_LIMIT:
+                body += (f'<details class="more-votes"><summary>Rozwiń pozostałe projekty ({len(rows) - SITTING_LIMIT})</summary>'
+                         f'<ul class="sit-bills">{sitting_bills(rows[SITTING_LIMIT:], term)}</ul></details>')
+        elif ev:
             body = (f'<ul class="sit-ev">{sitting_rows(ev[:8], s["term"])}</ul>'
-                    f'<details class="more-votes"><summary>Rozwiń pozostałe zdarzenia ({len(ev) - 8})</summary>'
-                    f'<ul class="sit-ev">{sitting_rows(ev[8:], s["term"])}</ul></details>')
+                    + (f'<details class="more-votes"><summary>Rozwiń pozostałe zdarzenia ({len(ev) - 8})</summary>'
+                       f'<ul class="sit-ev">{sitting_rows(ev[8:], s["term"])}</ul></details>' if len(ev) > 8 else ""))
         else:
-            body = f'<ul class="sit-ev">{sitting_rows(ev, s["term"])}</ul>' if ev else ""
+            body = ""
         items.append(f'<li class="sit" id="p{s["term"]}-{s["number"]}"><div class="sit-h"><b>{esc(num)}</b>'
                      f'<span class="d">{_sitting_days(s)}</span>{badge}</div>{body}</li>')
     skip_note = (f'<p class="note">Pominięto {skipped} {plural(skipped, "posiedzenie", "posiedzenia", "posiedzeń")} '
-                 'bez zdarzeń w śledzonych ustawach.</p>' if skipped else "")
+                 'bez prac nad projektami ustaw.</p>' if skipped else "")
     others = " · ".join(f'<a href="/posiedzenia/{t}">{t}. kadencja</a>' if t != term else f'<b>{t}. kadencja</b>'
                         for t in sorted(terms, reverse=True))
+    lead = ('Kiedy Sejm obraduje i co na posiedzeniu zrobił z projektami ustaw: czytania, sprawozdania komisji, '
+            'uchwalenie, rozpatrzenie weta i głosowania z wynikiem. '
+            + ('Pokazujemy <b>wszystkie projekty ustaw</b>, nie tylko te, których pełny tekst ma Lewo – te drugie są oznaczone.'
+               if full else 'Dla wcześniejszych kadencji pokazujemy projekty zmieniające ustawy śledzone w Lewie; '
+                            'pełny wykaz prowadzimy dla bieżącej kadencji.'))
+    src = ('<p class="note">Dane: API Sejmu – lista posiedzeń razem z terminami dopiero zaplanowanymi oraz przebieg każdego '
+           'procesu legislacyjnego. Porządku obrad API nie podaje w postaci danych, tylko jako stronę HTML, więc nie rozpisujemy '
+           'go na punkty – projekt pojawia się na posiedzeniu dopiero wtedy, gdy ma czytanie albo głosowanie. '
+           + (f'Lewo ma pełny tekst i historię {(ov or {}).get("acts") or 11} ustaw podatkowych; przebieg prac w Sejmie '
+               'pokazujemy dla wszystkich projektów.'
+              if full else 'Pełny wykaz wszystkich projektów prowadzimy dla bieżącej kadencji.') + '</p>')
     body = (f'{subnav("/posiedzenia")}<h1>Posiedzenia Sejmu – {term}. kadencja</h1>'
-            '<p class="lead">Kiedy Sejm obraduje i co na posiedzeniu zrobił z ustawami, które śledzi Lewo: czytania, '
-            'sprawozdania komisji, uchwalenie, rozpatrzenie weta i głosowania z wynikiem.</p>'
+            f'<p class="lead">{lead}</p>'
             f'<p class="crumbs">{others}</p>{lead_now}{skip_note}'
-            f'<ol class="sits">{"".join(items)}</ol>'
-            '<p class="note">Lista posiedzeń pochodzi z API Sejmu, razem z terminami dopiero zaplanowanymi. Pokazujemy wyłącznie '
-            'zdarzenia dotyczące śledzonych ustaw. Porządku obrad API nie podaje w postaci danych, tylko jako stronę HTML, '
-            'więc nie rozpisujemy go na punkty – do czasu czytania albo głosowania posiedzenie bywa puste.</p>')
+            f'<ol class="sits">{"".join(items)}</ol>{src}')
     return site.page(f"Posiedzenia Sejmu {term}. kadencji – Lewo", body, cur="proces",
-                     desc=f"Posiedzenia Sejmu {term}. kadencji i to, co na nich zrobiono z ustawami śledzonymi w Lewo.")
+                     desc=f"Posiedzenia Sejmu {term}. kadencji: wszystkie projekty ustaw, czytania i głosowania.")
+
+
+def page_bills(site: Site, ov: dict, today: str) -> str:
+    """Wszystkie projekty ustaw w Sejmie bieżącej kadencji, z oznaczeniem tych, których pełny tekst ma Lewo."""
+    from .site_sejm import TRACK
+    term = int(ov.get("term") or 0)
+    bills = ov.get("bills") or []
+    live = [b for b in bills if not b.get("outcome")]
+    order = {st: i for i, (st, _) in enumerate(TRACK)}
+    labels = dict(TRACK)
+    live.sort(key=lambda b: (order.get(b.get("state"), 99), -(b.get("days") or 0)))
+    by: dict[str, int] = {}
+    for b in live:
+        by[b.get("state") or ""] = by.get(b.get("state") or "", 0) + 1
+    mine = sum(1 for b in live if b.get("lewo"))
+    done: dict[str, int] = {}
+    for b in bills:
+        if b.get("outcome"):
+            done[b["outcome"]] = done.get(b["outcome"], 0) + 1
+    rows = []
+    for b in live:
+        num = str(b["n"])
+        href = f"/pr/{term}-{num}" if b.get("lewo") else (b.get("url") or "#")
+        st = b.get("state") or ""
+        mark = chip("merged", "pełny tekst") if b.get("lewo") else '<span class="note">–</span>'
+        rows.append(f'<tr data-v="{esc(st)}{" lewo" if b.get("lewo") else ""}" data-d="{b.get("days") or 0}">'
+                    f'<td class="num"><a href="{esc(href)}">{esc(num)}</a></td>'
+                    f'<td>{esc(R.cut(b.get("title"), 200))}'
+                    + (f'<div class="why">{esc(b.get("why"))}</div>' if b.get("why") else "") + '</td>'
+                    f'<td>{esc(b.get("ini") or "")}</td>'
+                    f'<td>{esc(labels.get(st, STATE_LABEL.get(st, st)))}</td>'
+                    f'<td class="num">{days_txt(b.get("days"))}</td><td>{mark}</td></tr>')
+    btns = "".join(f'<button type="button" data-f="{esc(st)}">{esc(label)} ({by[st]})</button>'
+                   for st, label in TRACK if by.get(st))
+    flt = ('<div class="filt"><input type="search" placeholder="tytuł albo numer druku" data-filter="#bills" aria-label="Szukaj projektu">'
+           f'<span class="vf" data-for="#bills"><button type="button" data-f="" aria-pressed="true">wszystkie</button>'
+           f'<button type="button" data-f="lewo">w Lewie ({mine})</button>{btns}</span>'
+           f'<span class="note"><b data-count-for="#bills">{len(live)}</b> z {len(live)}</span></div>')
+    fin = " · ".join(f'{OUTCOMES.get(k, k)}: <b>{v}</b>' for k, v in sorted(done.items(), key=lambda kv: -kv[1]))
+    body = (f'{subnav("/projekty")}<h1>Wszystkie projekty ustaw w Sejmie – {term}. kadencja</h1>'
+            f'<p class="lead">Wszystkie projekty ustaw wniesione w tej kadencji: <b>{len(bills)}</b>, z tego '
+            f'<b>{len(live)}</b> {plural(len(live), "czeka", "czekają", "czeka")} na kolejny krok procesu. '
+            f'Pełny tekst i historię zmian Lewo ma dla {ov.get("acts") or 11} ustaw podatkowych – zmienia je <b>{mine}</b> '
+            f'{plural(mine, "z tych projektów", "z tych projektów", "z tych projektów")}. Pozostałe pokazujemy z przebiegu '
+            'prac w Sejmie, bez tekstu ustawy; prowadzą do opisu procesu na stronie Sejmu.</p>'
+            f'<p class="note">Zakończone w tej kadencji – {fin}.</p>{flt}'
+            '<div class="scroll"><table class="ops" id="bills"><thead><tr><th class="num">Druk</th><th>Tytuł</th>'
+            '<th>Wnioskodawca</th><th>Etap</th><th class="num">Dni na etapie</th><th>Lewo</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div>'
+            f'<p class="note">Dane: API Sejmu (api.sejm.gov.pl), stan na {fmt_long(ov.get("today") or today)}. Etap wyznaczamy '
+            'z najdalszego kroku, do którego projekt doszedł; „dni na etapie” liczymy od daty tego kroku.</p>')
+    return site.page(f"Wszystkie projekty ustaw w Sejmie – {term}. kadencja – Lewo", body, cur="proces",
+                     desc=f"Wszystkie projekty ustaw w Sejmie {term}. kadencji: etap, wnioskodawca i czas oczekiwania.")

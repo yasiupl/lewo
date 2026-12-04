@@ -286,7 +286,7 @@ def copy_sejm_pages(prev: pathlib.Path, out: pathlib.Path, site, log=print) -> i
     wejdą przy następnym pełnym buildzie historii.
     """
     rels = []
-    for name in ("proces.html", "zamrazarka.html", "marszalkowie.html", "prezydenci.html", "glosowania.html"):
+    for name in ("proces.html", "projekty.html", "zamrazarka.html", "marszalkowie.html", "prezydenci.html", "glosowania.html"):
         if (prev / name).is_file():
             rels.append(name)
     for folder in ("glosowanie", "komisja"):
@@ -611,6 +611,24 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         prev = reuse_www / "data" / "posiedzenia.json"      # brak sieci: lista z poprzedniego builda
         if prev.is_file():
             sittings = json.loads(prev.read_text(encoding="utf-8")).get("sittings") or []
+    # ---- wszystkie projekty ustaw kadencji (nie tylko śledzone): pełny build liczy z API, lekki czyta plik
+    ov = None
+    if not reuse_www:
+        try:
+            ov = site_sejm.overview(eli.TERM, today, set(pr_data), log=log)
+        except Exception as e:  # noqa: BLE001
+            log(f"  ! przegląd projektów Sejmu: {e}")
+    if ov is None and reuse_www:
+        prev = reuse_www / site_sejm.OVERVIEW_REL
+        if prev.is_file():
+            ov = json.loads(prev.read_text(encoding="utf-8"))
+            log(f"  przegląd projektów Sejmu z poprzedniego builda: {len(ov.get('bills') or [])} projektów (stan {ov.get('today')})")
+    if ov:
+        ov["acts"] = len(acts_index)                       # ile ustaw ma w Lewie pełny tekst – do opisu pokrycia
+        f = out / site_sejm.OVERVIEW_REL
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(json.dumps({**ov, "generated": generated}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        write("projekty.html", RS_mod.page_bills(site, ov, today))
     now = site_sejm.now_in_sejm(pr_data, pr_index, pr_acts, acts_map, commits, today, log=log)
     events = site_sejm.sitting_events(pr_data)
     last_sitting = None                                    # ostatnie zakończone posiedzenie, na którym coś się działo
@@ -622,7 +640,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     sit_terms = sorted({s["term"] for s in sittings})
     if sittings:
         for t in sit_terms:                                   # osobna strona na kadencję: bieżąca jest też pod /posiedzenia
-            html = RS_mod.page_sittings(site, sittings, events, today, t, sit_terms)
+            html = RS_mod.page_sittings(site, sittings, events, today, t, sit_terms, ov=ov)
             write(f"posiedzenia/{t}.html", html)
             if t == sit_terms[-1]:
                 write("posiedzenia/index.html", html)       # bieżąca kadencja pod /posiedzenia
@@ -641,7 +659,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     ex = {"start": str(cfg.get("start")), "commit": ex_commit, "asof": f"{today[:4]}-01-01", "qmin": min(scores, default=None), "qmax": max(scores, default=None)}
     write("index.html", R.page_home(site, acts_index, commits, pr_index, graphs[hero_eli][0], hero_act, ex,
                                     now=now, sittings=[s for s in sittings if s["term"] == sit_terms[-1]] if sittings else [],
-                                    last_sitting=last_sitting))
+                                    last_sitting=last_sitting, ov=ov))
     write("o-projekcie.html", R.page_about(site, str(cfg.get("start")), tex))
 
     index = {

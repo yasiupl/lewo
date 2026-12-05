@@ -1,0 +1,53 @@
+# Lewo – git dla polskiego prawa
+
+> Teksty polskich ustaw z historią każdej zmiany, odtworzone z Dziennika Ustaw, oraz przebieg prac nad projektami w Sejmie.
+> Tekst nieurzędowy: wiążący jest tekst ogłoszony w Dzienniku Ustaw.
+
+Dane są statycznymi plikami JSON. Zmieniają się tylko po buildzie (codziennie).
+
+## Dane
+
+- [https://lewo.yasiu.pl/data/index.json](https://lewo.yasiu.pl/data/index.json): lista ustaw (`acts`), wszystkie zmiany (`commits`: sha, data wejścia w życie, akt zmieniający ELI, zmieniane ustawy) i projekty (`prs`).
+- `https://lewo.yasiu.pl/data/akty/<ELI>.json`: historia ustawy. `base` to lista par [klucz, przepis] w wersji 0. `versions[i].delta` ma `del` (usunięte klucze), `ins` (pary [klucz poprzedzający albo null, lista nowych kluczy] – położenie nowych przepisów) i `set` (klucz → nowe brzmienie). Tekst w wersji i = `base` z kolejno nałożonymi deltami 1..i, w każdej najpierw `del`, potem `ins`, potem `set`. `versions[i].date` to dzień wejścia w życie wersji i.
+- `https://lewo.yasiu.pl/data/pr/<kadencja>-<druk>.json`: projekt ustawy: etapy (`stages`), głosowania (`votings`), komisje, wnioskodawca, commity scalenia.
+
+Przepis: `{"t": typ, "n": numer, "x": tekst, "c": część wspólna, "r": uchylony, "h": nagłówki}`. Klucz przepisu: `art-21/ust-1/pkt-148`.
+
+Pobierając pliki programem, ustaw własny nagłówek `User-Agent`: domyślny `Python-urllib` odbija się od ochrony przed botami (HTTP 403). Z przeglądarki działa bez tego (CORS).
+
+## Adresy stron
+
+- Tekst obowiązujący: `https://lewo.yasiu.pl/akt/<ELI>`; przepis: `https://lewo.yasiu.pl/akt/<ELI>#art-21-ust-1-pkt-148` (klucz z `-` zamiast `/`).
+- Tekst na dzień: `https://lewo.yasiu.pl/akt/<ELI>/stan?d=RRRR-MM-DD#art-21-ust-1`.
+- Zmiana (porównanie przed i po): `https://lewo.yasiu.pl/zmiana/<sha 12 znaków>`.
+- Projekt: `https://lewo.yasiu.pl/pr/<kadencja>-<druk>`; głosowanie: `https://lewo.yasiu.pl/glosowanie/<kadencja>/<posiedzenie>/<nr>`; poseł: `https://lewo.yasiu.pl/posel/<kadencja>/<id>`.
+- Kanały Atom: `https://lewo.yasiu.pl/feed.xml`, `https://lewo.yasiu.pl/pr/feed.xml`, `https://lewo.yasiu.pl/akt/<ELI>/feed.xml`.
+
+## Ustawy
+
+- [Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych](https://lewo.yasiu.pl/akt/DU-1991-350): dane https://lewo.yasiu.pl/data/akty/DU-1991-350.json
+- [Ustawa z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych](https://lewo.yasiu.pl/akt/DU-1992-86): dane https://lewo.yasiu.pl/data/akty/DU-1992-86.json
+- [Ustawa z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne](https://lewo.yasiu.pl/akt/DU-1998-930): dane https://lewo.yasiu.pl/data/akty/DU-1998-930.json
+- [Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa](https://lewo.yasiu.pl/akt/DU-1997-926): dane https://lewo.yasiu.pl/data/akty/DU-1997-926.json
+- [Ustawa z dnia 11 marca 2004 r. o podatku od towarów i usług](https://lewo.yasiu.pl/akt/DU-2004-535): dane https://lewo.yasiu.pl/data/akty/DU-2004-535.json
+- [Ustawa z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej](https://lewo.yasiu.pl/akt/DU-2016-1947): dane https://lewo.yasiu.pl/data/akty/DU-2016-1947.json
+- [Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji](https://lewo.yasiu.pl/akt/DU-1966-151): dane https://lewo.yasiu.pl/data/akty/DU-1966-151.json
+- [Ustawa z dnia 10 września 1999 r. Kodeks karny skarbowy](https://lewo.yasiu.pl/akt/DU-1999-930): dane https://lewo.yasiu.pl/data/akty/DU-1999-930.json
+- [Ustawa z dnia 16 listopada 2006 r. o opłacie skarbowej](https://lewo.yasiu.pl/akt/DU-2006-1635): dane https://lewo.yasiu.pl/data/akty/DU-2006-1635.json
+- [Ustawa z dnia 6 grudnia 2008 r. o podatku akcyzowym](https://lewo.yasiu.pl/akt/DU-2009-11): dane https://lewo.yasiu.pl/data/akty/DU-2009-11.json
+- [Ustawa z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników](https://lewo.yasiu.pl/akt/DU-1995-702): dane https://lewo.yasiu.pl/data/akty/DU-1995-702.json
+
+## Serwer MCP
+
+- `python -m lewo mcp` (transport stdio) daje narzędzia: `ustawy`, `tekst` (brzmienie na dzień, całość albo jeden przepis), `zmiany`, `roznice` (co zmieniło się między dwoma dniami), `projekt` (etapy i głosowania w Sejmie), `szukaj`. Tylko do odczytu, bez klucza; dane te same co w plikach JSON.
+- Instalacja i przykład wywołania: [github.com/yasiupl/lewo/blob/main/docs/mcp.md](https://github.com/yasiupl/lewo/blob/main/docs/mcp.md).
+
+## Cała historia jako jeden plik
+
+- Wydania `zrzut/<data>` w [github.com/yasiupl/lewo/releases](https://github.com/yasiupl/lewo/releases): `lewo-prawo-<data>.bundle` (`git clone <plik>` odtwarza historię z projektami `druk/*`, tagami i notatkami), `lewo-prawo-<data>.tar.gz` (same pliki `.tex`) i `lewo-prawo-<data>.json` (wersja parsera, commit gałęzi `prawo`, zgodność z tekstami jednolitymi, sumy kontrolne).
+- Gałąź `prawo` jest przebudowywana przy każdej poprawce parsera, więc do integracji i cytowania lepiej wskazać zrzut z datą niż bieżący commit.
+
+## Kod
+
+- [github.com/yasiupl/lewo](https://github.com/yasiupl/lewo): kod (gałąź `main`) i historia tekstów jako repozytorium Gita (gałąź `prawo`).
+- Licencja: kod Apache-2.0, dane (teksty, wersje, metadane, pliki JSON) CC0 1.0.

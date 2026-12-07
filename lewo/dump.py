@@ -31,6 +31,17 @@ def git(repo: pathlib.Path, *args: str) -> str:
     return subprocess.run(["git", "-C", str(repo), *args], check=True, capture_output=True, text=True).stdout.strip()
 
 
+def _dates(repo: pathlib.Path, cmd: str, *args: str) -> list[str]:
+    """Daty commitów (RRRR-MM-DD); commit sprzed 1970 r. ma prawdziwą datę w trailerze Data-zdarzenia."""
+    raw = git(repo, cmd, "--format=%(trailers:key=Data-zdarzenia,valueonly,separator=)%x1f%ad",
+              "--date=short", *args)
+    out = []
+    for line in raw.splitlines():
+        real, _, date = line.partition("\x1f")
+        out.append(real.strip() or date)
+    return out
+
+
 def _note(repo: pathlib.Path, rev: str) -> dict:
     try:
         return json.loads(git(repo, "notes", "--ref=lewo", "show", rev))
@@ -47,7 +58,7 @@ def acts_info(repo: pathlib.Path) -> list[dict]:
         if not tag:
             continue
         rev = git(repo, "rev-list", "-1", tag)
-        date = git(repo, "show", "-s", "--format=%ad", "--date=short", rev)
+        date = _dates(repo, "show", "-s", rev)[0]
         for eli, res in (_note(repo, rev).get("acts") or {}).items():
             score = res.get("score")
             if score is None:
@@ -57,7 +68,7 @@ def acts_info(repo: pathlib.Path) -> list[dict]:
     out = []
     for f in sorted(files):
         eli = f.removesuffix(".tex")                      # DU/1991/350.tex → DU/1991/350
-        log = git(repo, "log", "--format=%ad", "--date=short", "prawo", "--", f).splitlines()
+        log = _dates(repo, "log", "prawo", "--", f)
         tj = best.get(eli)
         out.append({"eli": eli, "plik": f, "wersje": len(log),
                     "pierwsza": log[-1] if log else None, "ostatnia": log[0] if log else None,

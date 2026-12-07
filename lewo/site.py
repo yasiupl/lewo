@@ -337,7 +337,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         sha, date, body = chunk.split("\x1f", 2)
         t = trailers(body)
         n = notes(repo, sha)
-        commits.append({"sha": sha, "date": date, "subject": body.splitlines()[0], "body": body,
+        commits.append({"sha": sha, "date": t.get("Data-zdarzenia") or date, "subject": body.splitlines()[0], "body": body,
                         "eli": t.get("ELI"), "kind": t.get("Typ", ""), "acts": [a.strip() for a in t.get("Akty", "").split(",") if a.strip()],
                         "note": n})
     pos = {c["sha"]: i for i, c in enumerate(commits)}

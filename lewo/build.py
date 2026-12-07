@@ -43,6 +43,9 @@ from .entry import parse_entry
 
 PARSER_VERSION = "0.2.0"
 TZ = ZoneInfo("Europe/Warsaw")
+# git nie zapisze daty sprzed epoki Uniksa: Kodeks rodzinny i opiekuńczy wszedł w życie 1.01.1965, a jego
+# bazą jest tekst ogłoszony. Taki commit dostaje datę 1.01.1970, a prawdziwą – trailer Data-zdarzenia.
+GIT_MIN_DATE = dt.datetime(1970, 1, 1, 12, tzinfo=TZ)
 DASHES = re.compile(r"[‐‑‒–—-]")
 
 
@@ -96,6 +99,9 @@ class Git:
 
     def commit(self, message: str, date: str, author: str, allow_empty: bool = True) -> str:
         d = dt.datetime.fromisoformat(date).replace(tzinfo=TZ)
+        if d < GIT_MIN_DATE:
+            message = message.rstrip("\n") + f"\nData-zdarzenia: {d.date().isoformat()}\n"
+            d = GIT_MIN_DATE
         stamp = d.strftime("%Y-%m-%dT%H:%M:%S%z")
         env = {
             "GIT_AUTHOR_NAME": author, "GIT_AUTHOR_EMAIL": "akty@lewo.invalid", "GIT_AUTHOR_DATE": stamp,

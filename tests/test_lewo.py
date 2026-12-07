@@ -256,6 +256,26 @@ def test_git_without_identity(tmp_path, monkeypatch):
     assert g.run("log", "-1", "--format=%cI", "refs/notes/lewo").startswith("2024-01-01")
 
 
+def test_git_commit_before_1970(tmp_path, monkeypatch):
+    """Baza z 1965 r. (KRO): git nie przyjmuje dat sprzed 1970, więc data idzie do trailera."""
+    import subprocess
+    from lewo.build import Git
+    from lewo.dump import _dates
+    from lewo.site import trailers
+    monkeypatch.setenv("GIT_CONFIG_GLOBAL", "/dev/null")
+    repo = tmp_path / "r"
+    subprocess.run(["git", "init", "-q", "-b", "prawo", str(repo)], check=True)
+    g = Git(repo)
+    (repo / "a.tex").write_text("x\n")
+    g.commit("Baza: tekst ogłoszony\n\nELI: DU/1964/59\nTyp: tekst-ogloszony\nAkty: DU/1964/59\n", "1965-01-01", "D")
+    (repo / "a.tex").write_text("y\n")
+    g.commit("Zmiana\n\nELI: DU/1991/1\nAkty: DU/1964/59\n", "1991-12-01", "D")
+    first = g.run("log", "-1", "--format=%B", "HEAD~1")
+    assert trailers(first)["Data-zdarzenia"] == "1965-01-01" and trailers(first)["Akty"] == "DU/1964/59"
+    assert g.run("log", "--reverse", "--format=%ad", "--date=short").split()[0] == "1970-01-01"
+    assert _dates(repo, "log", "prawo", "--", "a.tex") == ["1991-12-01", "1965-01-01"]
+
+
 def test_insert_chapter_in_order():
     ops, unp = ops_of("1) w dziale XIII po rozdziale 1c dodaje się rozdział 1ca w brzmieniu:\n"
                       "„Rozdział 1ca\nPrzepisy epizodyczne\nArt. 145ka. Treść.”.\n")

@@ -111,7 +111,8 @@ jobs:
                       # same dopisane ustawy (nic nie zniknęło, nic innego z danych się nie zmieniło):
                       # historię pozostałych aktów bierzemy z gotowej gałęzi prawo (build przyrostowy)
                       a0, a1 = set(acts_of(before)), set(acts_of(after))
-                      only_akty = [f for f in files if is_data(f)] == ["config/akty.yaml"]
+                      # poza akty.yaml (obsługiwanym tu osobno) nic innego z danych ani parsera
+                      only_akty = not [f for f in files if is_data(f)]
                       przyrost = bool(only_akty and a1 > a0)
               except subprocess.CalledProcessError:
                   data = True

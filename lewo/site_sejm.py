@@ -7,10 +7,42 @@ import sys
 from . import eli, legis, sejm
 from . import render as R
 from . import render_sejm as RS
+from .build import _rss_mb, _trim_memory
 
 
-def prepare(pr_data: dict, log=print) -> dict:
-    """Przed stronami procesów: nazwy komisji i wyniki imienne głosowań (z limitem nowych zapytań)."""
+def _write_mp_pages(site, write, per: dict, vmeta: dict, pv: dict, log=print) -> None:
+    by_term: dict[int, list] = {}
+    for (t, mp), (first, last, rows) in per.items():
+        rows.sort(key=lambda r: (vmeta[(t, r[0], r[1])][0], r[0], r[1]), reverse=True)
+        write(f"posel/{t}/{mp}.html", RS.page_mp(site, t, {"MP": mp, "firstName": first, "lastName": last}, rows, vmeta, pv))
+        by_term.setdefault(t, []).append({"MP": mp, "firstName": first, "lastName": last, "club": rows[0][3],
+                                          "n": len(rows), "k": sum(vmeta[(t, r[0], r[1])][2] for r in rows)})
+    write("poslowie.html", RS.page_mps(site, by_term))
+    log(f"  posłowie: {len(per)} stron")
+
+
+def _collect_mp_votes(k: tuple, v: dict, per: dict, vmeta: dict) -> int:
+    t, s, n = k
+    vmeta[k] = (str(v.get("date") or ""), v.get("topic") or v.get("description") or "",
+                R.is_key_vote(v), R.voting_result(v))
+    nv = 0
+    for x in v.get("votes") or []:
+        if not x.get("MP"):
+            continue
+        m = per.setdefault((t, x["MP"]), [x.get("firstName") or "", x.get("lastName") or "", []])
+        vote = "LIST" if x.get("vote") == "VOTE_VALID" else (x.get("vote") or "")
+        m[2].append((s, n, sys.intern(vote), sys.intern(x.get("club") or "")))
+        nv += 1
+    return nv
+
+
+def prepare(pr_data: dict, log=print, site=None, write=None) -> dict:
+    """Przed stronami procesów: nazwy komisji i wyniki imienne głosowań (z limitem nowych zapytań).
+
+    Gdy przekazano `site` i `write`, głosowania są przetwarzane strumieniowo partiami: strona
+    głosowania jest zapisywana od razu, w pamięci zostają tylko kompaktowe krotki dla stron posłów
+    i rozkład klubowy w `R.STATIC_VOTES` (bez trzymania tysięcy pełnych list głosów w RAM).
+    """
     terms = sorted({int(p["term"]) for p in pr_data.values() if p.get("term")})
     cnames, coms = {}, {}
     for t in terms:
@@ -30,12 +62,42 @@ def prepare(pr_data: dict, log=print) -> dict:
         except Exception as e:  # noqa: BLE001
             log(f"  ! głosowanie {k}: {e}")
             return k, None
+
+    R.STATIC_VOTES.clear()
+    if site is not None and write is not None:
+        pv = _procs_for_vote(pr_data)
+        vmeta: dict[tuple, tuple] = {}
+        per: dict[tuple, list] = {}
+        n_ok, n_votes = 0, 0
+        # partie po 32 głosowania: w RAM naraz tylko mała porcja surowych odpowiedzi z API
+        with cf.ThreadPoolExecutor(8) as ex:
+            for i in range(0, len(keys), 32):
+                for k, v in ex.map(one, keys[i:i + 32]):
+                    if not v:
+                        continue
+                    t, s, n = k
+                    clubs = sejm.club_table(v)
+                    write(f"glosowanie/{t}/{s}/{n}.html", R.page_voting(site, {**v, "term": t}, pv.get(k, []), clubs))
+                    n_votes += _collect_mp_votes(k, v, per, vmeta)
+                    R.STATIC_VOTES[k] = {"clubs": clubs}
+                    n_ok += 1
+        log(f"  głosowania: {n_ok} z {len(keys)} ze stronami wyników imiennych ({n_votes} głosów strumieniowo)")
+        try:
+            _write_mp_pages(site, write, per, vmeta, pv, log=log)
+        except Exception as e:  # noqa: BLE001
+            log(f"  ! strony posłów: {e}")
+        per.clear()
+        vmeta.clear()
+        pv.clear()
+        _trim_memory()
+        log(f"  pamięć po głosowaniach i posłach: szczyt {_rss_mb()} MB")
+        return {"cnames": cnames, "coms": coms, "votes": {}, "votes_written": True}
+
     with cf.ThreadPoolExecutor(8) as ex:
         votes = {k: v for k, v in ex.map(one, keys) if v}
-    R.STATIC_VOTES.clear()
     R.STATIC_VOTES.update(votes)
     log(f"  głosowania: {len(votes)} z {len(keys)} ze stronami wyników imiennych")
-    return {"cnames": cnames, "coms": coms, "votes": votes}
+    return {"cnames": cnames, "coms": coms, "votes": votes, "votes_written": False}
 
 
 def _short(t: str, n: int = 110) -> str:
@@ -58,45 +120,32 @@ def mp_pages(site, write, votes: dict, pv: dict, log=print) -> None:
     na każdą z nich kosztował kilkaset megabajtów pamięci ponad same dane z API."""
     vmeta: dict[tuple, tuple] = {}
     per: dict[tuple, list] = {}
-    for (t, s, n), v in votes.items():
-        vmeta[(t, s, n)] = (str(v.get("date") or ""), v.get("topic") or v.get("description") or "",
-                            R.is_key_vote(v), R.voting_result(v))
-        for x in v.get("votes") or []:
-            if not x.get("MP"):
-                continue
-            m = per.setdefault((t, x["MP"]), [x.get("firstName") or "", x.get("lastName") or "", []])
-            vote = "LIST" if x.get("vote") == "VOTE_VALID" else (x.get("vote") or "")
-            m[2].append((s, n, sys.intern(vote), sys.intern(x.get("club") or "")))
-    by_term: dict[int, list] = {}
-    for (t, mp), (first, last, rows) in per.items():
-        rows.sort(key=lambda r: (vmeta[(t, r[0], r[1])][0], r[0], r[1]), reverse=True)
-        write(f"posel/{t}/{mp}.html", RS.page_mp(site, t, {"MP": mp, "firstName": first, "lastName": last}, rows, vmeta, pv))
-        by_term.setdefault(t, []).append({"MP": mp, "firstName": first, "lastName": last, "club": rows[0][3],
-                                          "n": len(rows), "k": sum(vmeta[(t, r[0], r[1])][2] for r in rows)})
-    write("poslowie.html", RS.page_mps(site, by_term))
-    log(f"  posłowie: {len(per)} stron")
+    for k, v in votes.items():
+        _collect_mp_votes(k, v, per, vmeta)
+    _write_mp_pages(site, write, per, vmeta, pv, log=log)
 
 
 def write_pages(site, write, pr_data: dict, ctx: dict, today: str, log=print) -> None:
-    # ---- wyniki imienne głosowań
-    pv = _procs_for_vote(pr_data)
-    for (t, s, n), v in ctx["votes"].items():
-        v = {**v, "term": t}
-        write(f"glosowanie/{t}/{s}/{n}.html", R.page_voting(site, v, pv.get((t, s, n), []), sejm.club_table(v)))
-    # ---- posłowie: głosy nad projektami z Lewo
-    try:
-        mp_pages(site, write, ctx["votes"], pv, log=log)
-    except Exception as e:  # noqa: BLE001
-        log(f"  ! strony posłów: {e}")
-    # ---- wyniki imienne zrobiły swoje: zostaw sam rozkład klubowy, zwolnij listy głosów (setki MB)
-    nvotes = 0
-    for v in ctx["votes"].values():
-        if v.get("votes") is None:
-            continue
-        nvotes += len(v["votes"])
-        v["clubs"] = sejm.club_table(v)
-        v["votes"] = None
-    log(f"  zwolnione wyniki imienne: {nvotes} głosów z {len(ctx['votes'])} głosowań")
+    if not ctx.get("votes_written"):
+        # ---- wyniki imienne głosowań
+        pv = _procs_for_vote(pr_data)
+        for (t, s, n), v in ctx["votes"].items():
+            v = {**v, "term": t}
+            write(f"glosowanie/{t}/{s}/{n}.html", R.page_voting(site, v, pv.get((t, s, n), []), sejm.club_table(v)))
+        # ---- posłowie: głosy nad projektami z Lewo
+        try:
+            mp_pages(site, write, ctx["votes"], pv, log=log)
+        except Exception as e:  # noqa: BLE001
+            log(f"  ! strony posłów: {e}")
+        # ---- wyniki imienne zrobiły swoje: zostaw sam rozkład klubowy, zwolnij listy głosów (setki MB)
+        nvotes = 0
+        for v in ctx["votes"].values():
+            if v.get("votes") is None:
+                continue
+            nvotes += len(v["votes"])
+            v["clubs"] = sejm.club_table(v)
+            v["votes"] = None
+        log(f"  zwolnione wyniki imienne: {nvotes} głosów z {len(ctx['votes'])} głosowań")
 
     # ---- komisje
     used: dict[tuple, list] = {}

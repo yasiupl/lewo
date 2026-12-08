@@ -179,6 +179,7 @@ pip install -r requirements.txt
 python -m pytest -q tests
 python -m lewo all --config config/akty.yaml     # build/prawo + build/www
 python -m http.server -d build/www               # podgląd strony
+python -m lewo build --acts DU/1997/555          # jedna ustawa: pomiar zgodności przed dopisaniem do konfiguracji
 ```
 
 Zakres (akty, data startu, horyzont, projekty) jest w `config/akty.yaml`.
@@ -193,6 +194,14 @@ a w podsumowaniu joba zapisuje zgodność z tekstami jednolitymi i `range-diff` 
 Zmiana samej strony (katalog `www/`, generator HTML, style, dokumentacja) przebudowuje i wypycha tylko `www`,
 bez ponownego odtwarzania historii prawa (`python -m lewo site --reuse-www` korzysta z istniejącej gałęzi `www` i `prawo`, bez odpytywania API). Kolejne wypchnięcia tego samego rodzaju zderzają się w grupie
 `concurrency` i anulują poprzednie niedokończone uruchomienie (`cancel-in-progress`).
+
+**Build przyrostowy.** Dopisanie ustaw do `config/akty.yaml` (i nic więcej) nie przelicza historii od nowa:
+`python -m lewo build --reuse-prawo <repo z gałęzią prawo>` bierze teksty i metryki aktów już zbudowanych
+z gotowych commitów – jeden do jednego, bez pobierania i bez parsera – i liczy tylko nowe ustawy.
+Odtworzenie całych 41 ustaw (2357 commitów) zajmuje tak ~3 minuty zamiast ~1 godz. 40 min, a wynik jest
+identyczny co do SHA. `--dodaj <ELI>` przelicza wskazany akt, choć jest już w tamtej historii.
+Nocna pełna przebudowa liczy wszystko od zera i scala z powrotem commity, które build przyrostowy
+rozdzielił (nowelizacja zmieniająca akt stary i nowy daje w nim dwa commity tego samego dnia).
 
 Nowe dane w codziennym buildzie:
 

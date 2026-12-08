@@ -23,7 +23,7 @@ import yaml
 from . import eli, latex
 from . import graph as G
 from . import render as R
-from .build import TZ, subject
+from .build import TZ, _rss_mb, _trim_memory, subject
 from .model import Unit
 from .pr import discover_projects, build_pr_branch, merged_pr
 
@@ -215,15 +215,32 @@ def load_from_www(prev: pathlib.Path, repo: pathlib.Path, commits: list, log=pri
     """Wczytaj projekty i powiązania commit → druk z poprzedniej gałęzi www, bez zapytań do API.
 
     Historia w gałęzi `prawo` (i gotowe `druk/*`) zostaje; zmienia się tylko generator strony.
+    Gdy `prawo` było przebudowane nowiej niż `prev` (np. po dodaniu ustaw i przerwaniu strony),
+    powiązania commit → druk i `merge_commits` są przemapowane po `(ELI, data, typ)`.
     """
     index = json.loads((prev / "data" / "index.json").read_text(encoding="utf-8"))
     by_sha = {c["sha"]: c.get("pr") for c in index.get("commits") or [] if c.get("pr")}
+    by_key = {(c.get("eli"), c.get("date"), c.get("kind")): c.get("pr")
+              for c in index.get("commits") or [] if c.get("pr") and c.get("eli")}
     for c in commits:
-        if c["sha"] in by_sha:
-            c["pr"] = by_sha[c["sha"]]
+        pr = by_sha.get(c["sha"]) or by_key.get((c.get("eli"), c.get("date"), c.get("kind")))
+        if pr:
+            c["pr"] = pr
+    commits_by_sha = {c["sha"]: c for c in commits}
+    fresh_mc: dict[str, list[dict]] = {}
+    for c in commits:
+        if c.get("pr"):
+            fresh_mc.setdefault(c["pr"], []).append({"sha": c["sha"], "date": c["date"], "subject": c["subject"]})
     pr_data = {}
+    remapped = 0
     for f in sorted((prev / "data" / "pr").glob("*.json")):
-        pr_data[f.stem] = json.loads(f.read_text(encoding="utf-8"))
+        view = json.loads(f.read_text(encoding="utf-8"))
+        if not view.get("branch"):
+            mcs = view.get("merge_commits") or []
+            if any(m.get("sha") not in commits_by_sha for m in mcs):
+                view["merge_commits"] = fresh_mc.get(f.stem, [])
+                remapped += 1
+        pr_data[f.stem] = view
     pr_index = list(index.get("prs") or [])
     stage_flats: dict = {}
     n_ok = 0
@@ -245,8 +262,9 @@ def load_from_www(prev: pathlib.Path, repo: pathlib.Path, commits: list, log=pri
             if rows:
                 stage_flats.setdefault(key, {})[c["sha"]] = rows
                 n_ok += 1
+    extra = f", przemapowano {remapped} procesów na nowe SHA" if remapped else ""
     log(f"  projekty: {len(pr_data)} wczytane z poprzedniej strony "
-        f"(bez przebudowy gałęzi druk/*, {n_ok} wersji tekstu z istniejących commitów)")
+        f"(bez przebudowy gałęzi druk/*, {n_ok} wersji tekstu z istniejących commitów{extra})")
     return pr_index, pr_data, stage_flats
 
 
@@ -327,20 +345,26 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         path = path.removesuffix("/index") or "/"
         p.write_text(text.replace("__OG_PATH__", "" if path == "/" and rel == "index.html" else path), encoding="utf-8")
 
-    # ---- commity gałęzi prawo
-    raw = git(repo, "log", "--reverse", "--format=%H%x1f%ad%x1f%B%x1e", "--date=short", "prawo")
+    # ---- commity gałęzi prawo (razem z notatkami w jednym wywołaniu git)
+    raw = git(repo, "log", "--reverse", "--notes=lewo", "--format=%H%x1f%ad%x1f%B%x1f%N%x1e", "--date=short", "prawo")
     commits = []
     for chunk in raw.split("\x1e"):
         chunk = chunk.strip()
         if not chunk:
             continue
-        sha, date, body = chunk.split("\x1f", 2)
+        sha, date, body, note_raw = chunk.split("\x1f", 3)
         t = trailers(body)
-        n = notes(repo, sha)
+        note_raw = note_raw.strip()
+        try:
+            n = json.loads(note_raw) if note_raw else {}
+        except json.JSONDecodeError:
+            n = notes(repo, sha)
         commits.append({"sha": sha, "date": t.get("Data-zdarzenia") or date, "subject": body.splitlines()[0], "body": body,
                         "eli": t.get("ELI"), "kind": t.get("Typ", ""), "acts": [a.strip() for a in t.get("Akty", "").split(",") if a.strip()],
                         "note": n})
+    del raw
     pos = {c["sha"]: i for i, c in enumerate(commits)}
+    commits_by_sha = {c["sha"]: c for c in commits}
     tags = {}
     for line in git(repo, "show-ref", "--tags", "-d").splitlines():
         sha, ref = line.split()
@@ -427,11 +451,17 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         (out / "data" / "pr" / f"{key}.json").write_text(json.dumps(p, ensure_ascii=False), encoding="utf-8")
 
     # ---- akty: wersje, delty, strony tekstu i sekcje zmian
-    acts_index, sections, graphs, tex_sample = [], {}, {}, ""
+    acts_index, sections, graph_info, tex_sample = [], {}, {}, ""
+    hero_eli: Optional[str] = None
+    hero_graph = None
+    first_graph = None
     fdiffs: dict = {}
-    act_versions: dict = {}
+    act_shas: dict[str, list[str]] = {}
+    need_fdiff = {m["sha"] for p in pr_data.values() if not p.get("branch") for m in p.get("merge_commits") or [] if m.get("sha")}
+    prs_for = {p["key"]: {"state": p["state"], "title": p["title"], "branch": p.get("branch"), "data": pr_data[p["key"]]}
+               for p in pr_index if p["key"] in pr_data}
     cfg_acts = [x["eli"] for x in cfg["akty"]]
-    for a in cfg_acts:
+    for act_idx, a in enumerate(cfg_acts, 1):
         path = f"{a}.tex"
         shas = git(repo, "log", "--reverse", "--format=%H", "prawo", "--", path).split()
         if not shas:
@@ -451,7 +481,8 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                       f'<a href="/akt/{am["slug"]}">Tekst obowiązujący →</a></p>')
             else:
                 fd = R.file_diff(am, pb, pbo, pa, pao, j)
-                fdiffs[(pv["sha"], a)] = fd
+                if pv["sha"] in need_fdiff:
+                    fdiffs[(pv["sha"], a)] = fd
             sections.setdefault(pv["sha"], []).append(
                 R.commit_section(am, pv, fd, versions[j - 1] if j else None, None if last else versions[j + 1]))
         for i, sha in enumerate(shas):
@@ -459,7 +490,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
             root, meta = latex.parse(src)
             title = meta.get("title", title)
             flat = flatten(root)
-            c = next(x for x in commits if x["sha"] == sha)
+            c = commits_by_sha[sha]
             if prev is None:
                 base, d = flat, None
                 for k, _ in flat:
@@ -489,7 +520,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                 emit(pending.pop(0), title)
         for item in pending:
             emit(item, title, last=True)
-        act_versions[a] = versions
+        act_shas[a] = [v["sha"] for v in versions]
         s = slug_of(a)
         data = {"eli": a, "title": title, "base": base, "versions": versions, "history": history}
         (out / "data" / "akty" / f"{s}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -528,13 +559,21 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
             write(f"akt/{s}/{versions[i]['sha'][:12]}.html",
                   R.page_act_text(site, act, fl, history, versions, pv, planned, is_planned=True, pr_meta=pr_meta))
         write(f"akt/{s}/stan.html", R.page_act_asof(site, act))
-        # graf gałęzi
-        prs_for = {p["key"]: {"state": p["state"], "title": p["title"], "branch": p.get("branch"), "data": pr_data[p["key"]]}
-                   for p in pr_index if p["key"] in pr_data}
+        # graf gałęzi: do pamięci trafia tylko lista info i jeden graf dla strony głównej
         g, info = act_graph(a, versions, pos, commits, prs_for, today)
-        graphs[a] = (g, info)
+        graph_info[a] = info
+        if first_graph is None:
+            first_graph = (a, g)
+        if hero_eli is None and any(x["state"] != "merged" for x in info):
+            hero_eli, hero_graph = a, g
         write(f"akt/{s}/historia.html", R.page_act_graph(site, act, g, info))
         log(f"  strona: {a} – {len(versions)} wersji, {len(g['lanes'])} torów, {g['ncols']} kolumn")
+        if act_idx % 10 == 0:
+            _trim_memory()
+    if hero_eli is None and first_graph is not None:
+        hero_eli, hero_graph = first_graph
+    del first_graph, prs_for
+    log(f"  pamięć po aktach: szczyt {_rss_mb()} MB")
 
     acts_map = {x["eli"]: x for x in acts_index}
     # ---- strony zmian
@@ -543,18 +582,24 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         if not secs:
             secs = [R.note_section(acts_map[a], res) for a, res in (c["note"].get("acts") or {}).items() if a in acts_map]
         write(f"zmiana/{c['sha'][:12]}.html", R.page_commit(site, c, secs, pr_data.get(c.get("pr"))))
-    # ---- dane Sejmu do stron procesów: komisje, głosowania imienne
+    # sekcje zmian i pełne notatki nie są już dalej potrzebne – zwolnij przed głosowaniami Sejmu
+    sections.clear()
+    for c in commits:
+        c["note"] = {}
+    _trim_memory()
+    log(f"  pamięć po zmianach: szczyt {_rss_mb()} MB")
+    # ---- dane Sejmu do stron procesów: komisje, głosowania imienne (strumieniowo)
     from . import site_sejm
     from . import sejm as sejm_mod
     from . import render_sejm as RS_mod
     if reuse_www:
         sctx = {"cnames": {}, "coms": {}, "votes": {}}
     else:
-        sctx = site_sejm.prepare(pr_data, log=log)
+        sctx = site_sejm.prepare(pr_data, log=log, site=site, write=write)
     # ---- strony procesów
     for key, p in pr_data.items():
         links = []
-        for a, (g, info) in graphs.items():
+        for a, info in graph_info.items():
             hit = next((x for x in info if x["key"] == key), None)
             if hit:
                 links.append((R.short_name(acts_map[a]["title"]), f"/akt/{slug_of(a)}/historia#g-{hit['first']}"))
@@ -564,17 +609,23 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
             for st in p.get("stage_diffs") or []:
                 diffs = []
                 for a, fb, bo, fn, no, results in stage_flats.get(key, {}).get(st["sha"], []):
-                    vers = act_versions.get(a) or []
-                    bi = max([i for i, v in enumerate(vers) if bpos is not None and pos[v["sha"]] <= bpos], default=0)
+                    vers_shas = act_shas.get(a) or []
+                    bi = max([i for i, sh in enumerate(vers_shas) if bpos is not None and pos[sh] <= bpos], default=0)
                     diffs.append(R.file_diff(acts_map[a], fb, bo, fn, no, bi) + R.ops_details(results, "jak program odczytał przepisy projektu"))
                 stage_views.append((st, diffs))
         else:
             for m in p.get("merge_commits") or []:
-                mc = next(c for c in commits if c["sha"] == m["sha"])
+                mc = commits_by_sha.get(m["sha"])
+                if not mc:
+                    continue
                 diffs = [fdiffs[(m["sha"], a)] for a in cfg_acts if (m["sha"], a) in fdiffs]
                 merge_views.append((mc, diffs))
         write(f"pr/{key}.html", R.page_pr(site, p, key, acts_map, links, stage_views, merge_views, R.entry_info(p, today),
                                           cnames=sctx["cnames"].get(int(p.get("term") or 0), {})))
+    fdiffs.clear()
+    stage_flats.clear()
+    act_shas.clear()
+    _trim_memory()
     if reuse_www:
         copy_sejm_pages(reuse_www, out, site, log=log)
     else:
@@ -601,7 +652,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     write("404.html", R.page_404(site))
     # ---- posiedzenia Sejmu i stan projektów w toku (działa też bez API: lista posiedzeń z poprzedniego builda)
     pr_acts: dict[str, list] = {}
-    for a, (g, info) in graphs.items():
+    for a, info in graph_info.items():
         for x in info:
             pr_acts.setdefault(x["key"], []).append(a)
     terms = sorted({int(p.get("term") or 0) for p in pr_data.values() if p.get("term")})
@@ -662,7 +713,6 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
         log(f"  posiedzenia Sejmu: {len(sittings)} w {len(sit_terms)} kadencjach")
 
     # ---- strona główna: graf ustawy z najnowszym niescalonym procesem
-    hero_eli = next((a for a, (g, info) in graphs.items() if any(x["state"] != "merged" for x in info)), cfg_acts[0])
     hero_act = acts_map[hero_eli]
     ex_commit = next((c for c in reversed(commits) if c["kind"] == "nowelizacja" and hero_eli in c["acts"] and c["date"] <= today), None)
     scores = [a["checkpoints"][-1]["score"] for a in acts_index if a["checkpoints"]]
@@ -670,7 +720,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     k = next((i for i, l in enumerate(lines) if l.startswith("\\art{27}")), 0)
     tex = "\n".join(l if len(l) <= 92 else l[:91] + "…" for l in lines[k:k + 4])
     ex = {"start": str(cfg.get("start")), "commit": ex_commit, "asof": f"{today[:4]}-01-01", "qmin": min(scores, default=None), "qmax": max(scores, default=None)}
-    write("index.html", R.page_home(site, acts_index, commits, pr_index, graphs[hero_eli][0], hero_act, ex,
+    write("index.html", R.page_home(site, acts_index, commits, pr_index, hero_graph, hero_act, ex,
                                     now=now, sittings=[s for s in sittings if s["term"] == sit_terms[-1]] if sittings else [],
                                     last_sitting=last_sitting, ov=ov))
     write("o-projekcie.html", R.page_about(site, str(cfg.get("start")), tex))

@@ -18,7 +18,21 @@ import urllib.request
 
 API = "https://api.sejm.gov.pl"
 CACHE = pathlib.Path(os.environ.get("LEWO_CACHE", pathlib.Path(__file__).resolve().parents[1] / "data" / "cache"))
-UA = "lewo/0.2 (+https://github.com/yasiupl/lewo)"
+UA = os.environ.get("LEWO_UA") or "lewo/0.2 (+https://github.com/yasiupl/lewo)"
+# api.sejm.gov.pl stoi za zaporą F5, która czasem odrzuca zapytania bez przeglądarki („Request Rejected”
+# z numerem zgłoszenia) albo odpowiada stroną z zagadką JavaScript. Taka odpowiedź ma kod 200, więc bez
+# rozpoznania trafiała do cache jako dane i psuła kolejne buildy. Gdy tak się stanie, ciasteczka TS*
+# z przeglądarki (razem z jej User-Agentem) przepuszczają zapytania: LEWO_COOKIE i LEWO_UA.
+COOKIE = os.environ.get("LEWO_COOKIE", "")
+BLOCKED = (b"<html><head><title>Request Rejected", b"<!DOCTYPE html><html><head>\n<meta http-equiv=\"Pragma\"")
+
+
+def blocked(data: bytes, binary: bool) -> bool:
+    """Czy odpowiedź jest stroną zapory, a nie danymi (tekst aktu w HTML wygląda inaczej)."""
+    head = data[:200].lstrip()
+    if head.startswith(BLOCKED[0]) or b"The requested URL was rejected" in data[:400]:
+        return True
+    return not binary and not head.startswith((b"{", b"["))
 
 
 # Teksty aktów i druków się nie zmieniają, więc cache jest trwały. Zmieniają się metadane aktów (lista aktów
@@ -73,15 +87,23 @@ def _path(api_path: str) -> pathlib.Path:
 def get(api_path: str, binary: bool = False, force: bool = False, retries: int = 7):
     p = _path(api_path)
     stale = TTL > 0 and p.exists() and volatile(api_path) and time.time() - p.stat().st_mtime > TTL
-    if p.exists() and not force and not stale:
-        data = p.read_bytes()
+    cached = p.read_bytes() if p.exists() and not force and not stale else None
+    if cached is not None and not blocked(cached, binary):
+        data = cached
     else:
+        headers = {"User-Agent": UA, "Accept": "*/*", "Accept-Language": "pl-PL,pl;q=0.9,en;q=0.8"}
+        if COOKIE:
+            headers["Cookie"] = COOKIE
         last = None
         for i in range(retries):
             try:
-                req = urllib.request.Request(API + api_path, headers={"User-Agent": UA})
+                req = urllib.request.Request(API + api_path, headers=headers)
                 with urllib.request.urlopen(req, timeout=120, context=SSL_CTX) as r:
                     data = r.read()
+                if blocked(data, binary):
+                    last = RuntimeError("zapora odrzuciła zapytanie (nie zapisuję odpowiedzi w cache)")
+                    time.sleep(min(2 ** i, 30))
+                    continue
                 break
             except urllib.error.HTTPError as e:
                 if e.code == 404:
@@ -95,7 +117,8 @@ def get(api_path: str, binary: bool = False, force: bool = False, retries: int =
                 last = e
             time.sleep(min(2 ** i, 30))
         else:
-            raise RuntimeError(f"GET {api_path}: {last}")
+            hint = "" if COOKIE else " – pomaga LEWO_COOKIE z ciasteczkami TS* przeglądarki i LEWO_UA"
+            raise RuntimeError(f"GET {api_path}: {last}{hint}")
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_bytes(data)
     return data if binary else json.loads(data.decode("utf-8"))

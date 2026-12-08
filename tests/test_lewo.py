@@ -1122,3 +1122,133 @@ def test_site_sejm_prepare_streaming(monkeypatch):
     assert "glosowanie/10/70/5.html" in pages and "posel/10/1.html" in pages and "poslowie.html" in pages
     assert (10, 70, 5) in R.STATIC_VOTES
     assert "clubs" in R.STATIC_VOTES[(10, 70, 5)] and "votes" not in R.STATIC_VOTES[(10, 70, 5)]
+
+
+# ---------------------------------------------------------------- build przyrostowy (--reuse-prawo)
+def _fake_prawo(tmp_path):
+    """Mała gotowa gałąź `prawo`: dwa akty, baza, nowelizacja wspólna i tekst jednolity."""
+    import json
+    from lewo import build as B
+    repo = tmp_path / "prev"
+    repo.mkdir()
+    g = B.Git(repo)
+    g.run("init", "-q", "-b", "prawo")
+    (repo / "lewo.cls").write_text(latex.LEWO_CLS, encoding="utf-8")
+    (repo / "README.md").write_text(B.README, encoding="utf-8")
+
+    def tex(eli, title, body):
+        return ("% Lewo\n\\documentclass{lewo}\n\\begin{document}\n"
+                f"\\akt{{{eli}}}{{{title}}}\n{body}\n\\end{{document}}\n")
+
+    def commit(msg, date, note):
+        sha = g.commit(msg, date, "Dziennik Ustaw RP")
+        g.note(sha, note)
+        return sha
+
+    (repo / "DU/1964").mkdir(parents=True)
+    (repo / "DU/1964/59.tex").write_text(tex("DU/1964/59", "Ustawa z dnia 1 stycznia 1964 r. o A", "\\art{1}{A}"),
+                                         encoding="utf-8")
+    commit("Baza: tekst ogłoszony Dz.U. 1964 poz. 59\n\nUstawa z dnia 1 stycznia 1964 r. o A\n\n"
+           "ELI: DU/1964/59\nTyp: tekst-ogloszony\nAkty: DU/1964/59\n", "1965-01-01",
+           {"parser": "0.2.0", "kind": "base", "eli": "DU/1964/59", "acts": {"DU/1964/59": {"units": 1}}})
+    (repo / "DU/2000").mkdir(parents=True)
+    (repo / "DU/2000/7.tex").write_text(tex("DU/2000/7", "Ustawa z dnia 1 stycznia 2000 r. o B", "\\art{1}{B}"),
+                                        encoding="utf-8")
+    commit("Baza: tekst jednolity Dz.U. 2000 poz. 7\n\nObwieszczenie\n\n"
+           "ELI: DU/2000/7\nTyp: tekst-jednolity\nAkty: DU/2000/7\n", "2000-01-01",
+           {"parser": "0.2.0", "kind": "base", "eli": "DU/2000/7", "acts": {"DU/2000/7": {"units": 1}}})
+    (repo / "DU/1964/59.tex").write_text(tex("DU/1964/59", "Ustawa z dnia 1 stycznia 1964 r. o A", "\\art{1}{A2}"),
+                                         encoding="utf-8")
+    (repo / "DU/2000/7.tex").write_text(tex("DU/2000/7", "Ustawa z dnia 1 stycznia 2000 r. o B", "\\art{1}{B2}"),
+                                        encoding="utf-8")
+    commit("Dz.U. 2001 poz. 9: o zmianie ustaw\n\nUstawa z dnia 1 marca 2001 r. o zmianie ustaw\n\n"
+           "ELI: DU/2001/9\nTyp: nowelizacja\nWchodzi-w-zycie: 2001-04-01\nOgloszono: 2001-03-01\n"
+           "Akty: DU/1964/59, DU/2000/7\n", "2001-04-01",
+           {"parser": "0.2.0", "kind": "amend", "eli": "DU/2001/9",
+            "acts": {"DU/1964/59": {"source": "html", "ops": 1, "ok": 1},
+                     "DU/2000/7": {"source": "html", "ops": 1, "ok": 1}}})
+    (repo / "DU/2000/7.tex").write_text(tex("DU/2000/7", "Ustawa z dnia 1 stycznia 2000 r. o B", "\\art{1}{B3}"),
+                                        encoding="utf-8")
+    sha = commit("Tekst jednolity: Dz.U. 2005 poz. 11 (punkt kontrolny)\n\nObwieszczenie\n\n"
+                 "ELI: DU/2005/11\nTyp: tekst-jednolity\nAkty: DU/2000/7\n", "2005-02-01",
+                 {"parser": "0.2.0", "kind": "checkpoint", "eli": "DU/2005/11",
+                  "acts": {"DU/2000/7": {"score": 0.98, "mismatch_units": 1, "units": 50}}})
+    g.tag("tj/DU/2005/11", sha)
+    assert json.loads(g.run("notes", "--ref=lewo", "show", sha))["kind"] == "checkpoint"
+    return repo
+
+
+def test_read_prev_czyta_zdarzenia_i_notatki(tmp_path):
+    from lewo.build import Blobs, read_prev
+    prev = _fake_prawo(tmp_path)
+    cs = read_prev(prev, {"DU/1964/59", "DU/2000/7"}, log=lambda *a: None)
+    assert [(c.date, c.kind, c.eli) for c in cs] == [
+        ("1965-01-01", "base", "DU/1964/59"),      # data sprzed 1970 r. z trailera Data-zdarzenia
+        ("2000-01-01", "base", "DU/2000/7"),
+        ("2001-04-01", "amend", "DU/2001/9"),
+        ("2005-02-01", "checkpoint", "DU/2005/11"),
+    ]
+    assert cs[2].acts == ["DU/1964/59", "DU/2000/7"] and cs[2].announced == "2001-03-01"
+    assert cs[3].note["acts"]["DU/2000/7"]["score"] == 0.98
+    # akt poza konfiguracją wypada ze zdarzeń
+    only_b = read_prev(prev, {"DU/2000/7"}, log=lambda *a: None)
+    assert [c.acts for c in only_b] == [["DU/2000/7"]] * 3
+    b = Blobs(prev)
+    assert "B3" in b.text(cs[3].sha, "DU/2000/7.tex") and "A2" in b.text(cs[3].sha, "DU/1964/59.tex")
+    b.close()
+
+
+def test_build_przyrostowy_odtwarza_historie_bez_parsowania(tmp_path, monkeypatch):
+    """Akty, które już są w gałęzi prawo, wracają jako identyczne commity – bez API i parsera."""
+    import subprocess
+    from lewo import build as B
+    prev = _fake_prawo(tmp_path)
+    monkeypatch.setattr(B.eli, "prefetch", lambda *a, **k: 0)
+    monkeypatch.setattr(B.eli, "act", lambda *a, **k: (_ for _ in ()).throw(AssertionError("brak API w buildzie przyrostowym")))
+    monkeypatch.setattr("lewo.sejm.terms", lambda: [])
+    out = tmp_path / "out"
+    rep = B.build(["DU/1964/59", "DU/2000/7"], "2023-11-13", "2026-12-31", out,
+                  log=lambda *a: None, reuse=prev)
+
+    def chain(repo):
+        raw = subprocess.check_output(["git", "-C", str(repo), "log", "--reverse", "--notes=lewo",
+                                       "--format=%T%x1f%ad%x1f%B%x1f%N%x1e", "--date=short", "prawo"], text=True)
+        return [c.strip("\n") for c in raw.split("\x1e") if c.strip()]
+
+    assert chain(out) == chain(prev)                      # drzewa, daty, opisy i notatki jeden do jednego
+    assert rep["acts"]["DU/2000/7"]["checkpoints"] == [
+        {"tj": "DU/2005/11", "date": "2005-02-01", "mismatch": 1, "units": 50, "score": 0.98}]
+    assert rep["acts"]["DU/1964/59"]["base"] == "DU/1964/59"
+    assert len(rep["acts"]["DU/2000/7"]["amendments"]) == 1
+    assert subprocess.check_output(["git", "-C", str(out), "tag"], text=True).split() == ["tj/DU/2005/11"]
+
+
+def test_odpowiedz_zapory_nie_trafia_do_cache(tmp_path, monkeypatch):
+    """Strona zapory F5 ma kod 200; bez rozpoznania trafiała do cache jako dane i psuła kolejne buildy."""
+    from lewo import eli
+    rejected = (b"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected."
+                b" Please consult with your administrator.<br><br>Your support ID is: <1>")
+    assert eli.blocked(rejected, binary=False) and eli.blocked(rejected, binary=True)
+    assert not eli.blocked(b'{"title": "Ustawa"}', binary=False)
+    assert not eli.blocked(b"<!DOCTYPE html>\n<html><body>Tekst aktu", binary=True)   # tekst aktu w HTML
+    monkeypatch.setattr(eli, "CACHE", tmp_path)
+    monkeypatch.setattr(eli, "COOKIE", "")
+    monkeypatch.setattr(eli.time, "sleep", lambda *a: None)
+
+    class Resp:
+        def read(self):
+            return rejected
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    monkeypatch.setattr(eli.urllib.request, "urlopen", lambda *a, **k: Resp())
+    try:
+        eli.get("/eli/acts/DU/2000/1", retries=2)
+        raise AssertionError("powinno rzucić wyjątkiem")
+    except RuntimeError as e:
+        assert "LEWO_COOKIE" in str(e)
+    assert not (tmp_path / "eli__acts__DU__2000__1").exists()

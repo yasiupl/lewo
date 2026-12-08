@@ -32,6 +32,10 @@ def main(argv=None):
     ap.add_argument("--dane", default="https://lewo.yasiu.pl", help="serwer MCP: adres strony albo katalog builda")
     ap.add_argument("--zrzut", default="build/zrzut", help="katalog na zrzut historii prawa (git bundle, archiwum, metadane)")
     ap.add_argument("--reuse-www", help="poprzednia gałąź www: weź projekty i strony Sejmu, nie odpytuj API")
+    ap.add_argument("--reuse-prawo", help="build przyrostowy: repo z gotową gałęzią prawo; akty już w niej "
+                                          "zbudowane wracają z gotowych commitów, bez pobierania i parsowania")
+    ap.add_argument("--dodaj", nargs="*", help="z --reuse-prawo: akty (ELI) liczone od nowa, choć są w tamtej "
+                                               "historii; nowe akty z konfiguracji i tak są liczone")
     ap.add_argument("--acts", nargs="*", help="nadpisuje listę aktów z konfiguracji")
     ap.add_argument("--prev", help="sejm-zmiany: plik albo adres poprzedniego data/sejm-projekty.json")
     ap.add_argument("--start", help="nadpisuje datę startu z konfiguracji (RRRR-MM-DD)")
@@ -42,7 +46,8 @@ def main(argv=None):
     acts = [x["eli"] for x in cfg["akty"]]
     until = str(cfg.get("until") or dt.datetime.now(TZ).date().isoformat())
     if a.cmd in ("build", "all"):
-        build(acts, str(a.start or cfg["start"]), until, pathlib.Path(a.repo), pathlib.Path(a.report))
+        build(acts, str(a.start or cfg["start"]), until, pathlib.Path(a.repo), pathlib.Path(a.report),
+              reuse=pathlib.Path(a.reuse_prawo) if a.reuse_prawo else None, add=a.dodaj)
     if a.cmd == "reguly":
         from .rules import markdown, usage
         print(markdown(usage(pathlib.Path(a.repo))))

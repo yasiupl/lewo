@@ -53,12 +53,20 @@ akty:
   - eli: DU/2018/723  # o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terr (2 proj.)
   - eli: DU/1999/549  # o broni i amunicji (2 proj.)
   - eli: DU/2016/2259 # o zasadach zarządzania mieniem państwowym (2 proj.)
+  # etap 3 pokrycia: duże kodeksy i ustawy często zmieniane. Zmierzone lokalnie 8.12.2026 razem z KPC:
+  # 4 akty, 962 commity, 38 min, szczyt 353 MB; zgodność z ostatnim tekstem jednolitym 98,9–100,0%.
+  - eli: DU/1997/555  # Kodeks postępowania karnego (182 nowelizacje, zgodność 99,9%)
+  - eli: DU/1971/114  # Kodeks wykroczeń (120 nowelizacji, zgodność 100,0%)
+  - eli: DU/2004/2135 # o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych
+                      # (281 nowelizacji, zgodność 98,9%)
   # zmierzone, ale odłożone do czasu poprawy parsera (zgodność poniżej progu 97%):
   # DU/2022/583 o pomocy obywatelom Ukrainy (45,3%), DU/2022/2243 o środkach nadzwyczajnych – ceny
-  # energii (82,8%), DU/2024/1572 o dochodach jednostek samorządu terytorialnego (84,1%).
-  # następne w kolejce, gdy zmierzymy czas nocnego builda po powyższych:
-  # DU/1997/555 Kodeks postępowania karnego (173 nowelizacje), DU/1971/114 Kodeks wykroczeń (117),
-  # DU/1964/296 Kodeks postępowania cywilnego (357), DU/2004/2135 o świadczeniach opieki zdrowotnej (243).
+  # energii (82,8%), DU/2024/1572 o dochodach jednostek samorządu terytorialnego (84,1%),
+  # DU/1964/296 Kodeks postępowania cywilnego (82,7% przy t.j. DU/2026/468, 380 nowelizacji):
+  #   artykuły z indeksem (art. 9[1], 35[1], 505[1]…) nie zaczynają nowej jednostki — ani w naszej
+  #   rekonstrukcji z HTML, ani w tekście jednolitym z PDF, gdzie superskrypt ginie („Art. 9 .”);
+  #   w PDF gubią się też nagłówki części, ksiąg i tytułów (wpadają do treści poprzedniego artykułu).
+  #   Wcześniejsze punkty kontrolne z HTML: DU/2021/1805 98,8%, DU/2024/1568 97,0%.
 # Projekty (PR) bez publikacji w Dz.U. – gałęzie druk/<kadencja>/<nr>.
 # projekty_auto: także projekty bieżącej kadencji wyszukane w API Sejmu po tytułach śledzonych aktów
 # (nieogłoszone; w toku – tylko z aktywnością w ostatnich projekty_aktywne_dni dniach).

@@ -11,6 +11,7 @@ import os
 import pathlib
 import re
 import ssl
+import threading
 import time
 import urllib.parse
 import urllib.error
@@ -33,6 +34,44 @@ def blocked(data: bytes, binary: bool) -> bool:
     if head.startswith(BLOCKED[0]) or b"The requested URL was rejected" in data[:400]:
         return True
     return not binary and not head.startswith((b"{", b"["))
+
+
+# Ścieżki, na których zapora już zablokowała odświeżenie i build poszedł dalej ze wpisem z cache.
+# Drugi raz nie czekamy na te same próby: przy blokadzie całej maszyny kosztowałyby godziny.
+STALE: set[str] = set()
+# Kolejne ścieżki, które nie dały się pobrać. Po trzeciej zakładamy, że blokada dotyczy całej
+# maszyny, i skracamy próby: pełne 7 podejść z odczekiwaniem to ponad półtorej minuty na ścieżkę.
+ODMOWY = [0]
+
+
+# Zapora nakłada mitygację DoS warstwy 7 (F5 DOSL7) na pojedyncze adresy – i trafiła dokładnie w te,
+# które build odpytuje najgęściej: listy bieżącej kadencji i roczniki dzienników. Pojedyncze akty
+# przechodzą bez przeszkód. Mitygacja zdejmuje się sama, gdy tempo na danym adresie wróci do normy,
+# więc do tych adresów chodzimy nie częściej niż raz na LEWO_HOT_GAP sekund (0 wyłącza odstęp).
+RX_HOT = re.compile(r"^/sejm/term\d*(/(processes|proceedings|committees|MP|votings|prints|bills|interpellations))?"
+                    r"(\?.*)?$"
+                    r"|^/eli/acts(/[A-Z]+(/\d{4})?)?(\?.*)?$|^/eli/acts/search")
+HOT_GAP = float(os.environ.get("LEWO_HOT_GAP", "1.0"))
+_HOT = threading.Lock()
+_HOT_LAST = [0.0]
+
+
+def _hot_wait(api_path: str) -> None:
+    """Odstęp między zapytaniami do adresów, na których zapora pilnuje tempa."""
+    if HOT_GAP <= 0 or not RX_HOT.match(api_path):
+        return
+    with _HOT:
+        czekaj = HOT_GAP - (time.monotonic() - _HOT_LAST[0])
+        if czekaj > 0:
+            time.sleep(czekaj)
+        _HOT_LAST[0] = time.monotonic()
+
+
+def _stale(api_path: str) -> None:
+    if not STALE:
+        print("  ! zapora Sejmu nie przepuszcza zapytań – odświeżane dane biorę z cache (pomaga LEWO_COOKIE)",
+              flush=True)
+    STALE.add(api_path)
 
 
 # Teksty aktów i druków się nie zmieniają, więc cache jest trwały. Zmieniają się metadane aktów (lista aktów
@@ -86,8 +125,12 @@ def _path(api_path: str) -> pathlib.Path:
 
 def get(api_path: str, binary: bool = False, force: bool = False, retries: int = 7):
     p = _path(api_path)
+    if STALE or ODMOWY[0] >= 3:
+        retries = min(retries, 2)   # zapora blokuje tę maszynę: nie czekamy po 90 s na każdą ścieżkę
     stale = TTL > 0 and p.exists() and volatile(api_path) and time.time() - p.stat().st_mtime > TTL
-    cached = p.read_bytes() if p.exists() and not force and not stale else None
+    # wpis z cache wystarcza, gdy jest świeży – albo gdy zapora już raz zablokowała jego odświeżenie
+    use_cache = p.exists() and (api_path in STALE or (not force and not stale))
+    cached = p.read_bytes() if use_cache else None
     if cached is not None and not blocked(cached, binary):
         data = cached
     else:
@@ -97,6 +140,7 @@ def get(api_path: str, binary: bool = False, force: bool = False, retries: int =
         last = None
         for i in range(retries):
             try:
+                _hot_wait(api_path)
                 req = urllib.request.Request(API + api_path, headers=headers)
                 with urllib.request.urlopen(req, timeout=120, context=SSL_CTX) as r:
                     data = r.read()
@@ -117,8 +161,17 @@ def get(api_path: str, binary: bool = False, force: bool = False, retries: int =
                 last = e
             time.sleep(min(2 ** i, 30))
         else:
+            ODMOWY[0] += 1
+            # Zapora potrafi blokować maszynę godzinami. Dane, które już raz się pobrały, zostają
+            # w cache: lepiej dokończyć build na nieświeżym wpisie niż stracić całą przebudowę.
+            if cached is None and p.exists():
+                cached = p.read_bytes()
+            if cached is not None and not blocked(cached, binary):
+                _stale(api_path)
+                return cached if binary else json.loads(cached.decode("utf-8"))
             hint = "" if COOKIE else " – pomaga LEWO_COOKIE z ciasteczkami TS* przeglądarki i LEWO_UA"
             raise RuntimeError(f"GET {api_path}: {last}{hint}")
+        ODMOWY[0] = 0
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_bytes(data)
     return data if binary else json.loads(data.decode("utf-8"))

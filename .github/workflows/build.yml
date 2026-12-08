@@ -15,6 +15,11 @@ on:
     - cron: "17 4 * * *"      # codziennie – pełna przebudowa historii prawa (nowe pozycje w Dz.U.)
     - cron: "25 6-21 * * *"   # co godzinę w dzień – sama strona, gdy w Sejmie coś drgnęło
   workflow_dispatch:
+    inputs:
+      tylko_strona:
+        description: "Sama strona z gotowej gałęzi prawo (bez przebudowy historii)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -125,7 +130,7 @@ jobs:
     if: |
       always() &&
       !cancelled() &&
-      (github.event_name == 'workflow_dispatch'
+      ((github.event_name == 'workflow_dispatch' && !inputs.tylko_strona)
        || (github.event_name == 'schedule' && github.event.schedule == '17 4 * * *')
        || (github.event_name == 'push' && needs.changes.result == 'success' && needs.changes.outputs.data == 'true'))
     # Build działa na własnym serwerze „blade” (self-hosted runner z etykietą blade): pełny build od 1991 r.
@@ -171,11 +176,26 @@ jobs:
           restore-keys: api-
       - name: Testy
         run: python -m pytest -q tests
+      # Łączność sprawdzamy na /eli/acts – liście dzienników, której zapora nie pilnuje. Dawne
+      # sprawdzenie szło na /sejm/term, czyli jeden z adresów objętych mitygacją DoS warstwy 7:
+      # zapora oddaje tam „Request Rejected” z kodem 200, więc diagnostyka zabijała cały build,
+      # zanim ten zdążył policzyć choć jeden commit (przebiegi #63, #64 i #65 z 8 grudnia).
+      # Krok i tak nie przerywa buildu: teksty aktów i druki są w trwałym cache odpowiedzi API.
       - name: Diagnostyka sieci (pakiety CA i proxy; same nazwy zmiennych)
+        continue-on-error: true
         run: |
           env | grep -oE '^(SSL_CERT_FILE|SSL_CERT_DIR|NIX_SSL_CERT_FILE|REQUESTS_CA_BUNDLE|CURL_CA_BUNDLE|HTTPS?_PROXY|https?_proxy|NO_PROXY)=' || true
           python -c "import ssl; print(ssl.get_default_verify_paths())"
-          python -c "from lewo import eli; print('api.sejm.gov.pl:', eli.get('/sejm/term', force=True)[-1]['num'])"
+          # pusty cache tylko na czas sprawdzenia: inaczej eli.get oddałby starą odpowiedź z dysku
+          # (tak dokończy build przy blokadzie) i diagnostyka nie pokazałaby, że API nie odpowiada
+          if LEWO_CACHE="$(mktemp -d)" python -c "from lewo import eli; print('api.sejm.gov.pl:', len(eli.get('/eli/acts', force=True)), 'dzienników')"; then
+            exit 0
+          fi
+          echo "::warning title=API Sejmu nieosiągalne::api.sejm.gov.pl nie oddaje danych tej maszynie (zwykle zapora F5). Build liczy dalej z cache odpowiedzi API: świeże akty i przebiegi procesów mogą się nie doliczyć."
+          curl -s -o zapora.html -w 'curl /eli/acts: HTTP %{http_code}, %{size_download} B\n' https://api.sejm.gov.pl/eli/acts || true
+          head -c 300 zapora.html || true
+          echo
+          exit 1
       - name: Diagnostyka pamięci (limit cgroup, RAM, swap)
         run: |
           grep -E '^(MemTotal|MemAvailable|SwapTotal|SwapFree):' /proc/meminfo || true
@@ -279,7 +299,8 @@ jobs:
       !cancelled() &&
       ((github.event_name == 'push' && needs.changes.result == 'success'
         && needs.changes.outputs.site == 'true' && needs.changes.outputs.data != 'true')
-       || (github.event_name == 'schedule' && needs.sejm_check.result == 'success' && needs.sejm_check.outputs.go == 'true'))
+       || (github.event_name == 'schedule' && needs.sejm_check.result == 'success' && needs.sejm_check.outputs.go == 'true')
+       || (github.event_name == 'workflow_dispatch' && inputs.tylko_strona))
     # Sama strona: runner GitHuba, żeby nie czekać w kolejce za pełnym buildem na blade.
     runs-on: ubuntu-latest
     timeout-minutes: 90

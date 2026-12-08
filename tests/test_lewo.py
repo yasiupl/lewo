@@ -1252,3 +1252,62 @@ def test_odpowiedz_zapory_nie_trafia_do_cache(tmp_path, monkeypatch):
     except RuntimeError as e:
         assert "LEWO_COOKIE" in str(e)
     assert not (tmp_path / "eli__acts__DU__2000__1").exists()
+
+
+def test_odstep_tylko_na_adresach_pilnowanych_przez_zapore(monkeypatch):
+    """Mitygacja zapory objęła adresy odpytywane najgęściej: do nich chodzimy z odstępem."""
+    from lewo import eli
+    for p in ("/sejm/term", "/sejm/term10", "/sejm/term10/processes?limit=500&offset=0",
+              "/sejm/term10/proceedings", "/eli/acts", "/eli/acts/DU", "/eli/acts/DU/2026",
+              "/eli/acts/search?publisher=DU&year=2026"):
+        assert eli.RX_HOT.match(p), p
+    for p in ("/eli/acts/DU/2026/203", "/eli/acts/DU/2026/203/text.pdf", "/sejm/term10/MP/1"):
+        assert not eli.RX_HOT.match(p), p
+
+    czekano = []
+    monkeypatch.setattr(eli, "HOT_GAP", 1.0)
+    monkeypatch.setattr(eli, "_HOT_LAST", [0.0])
+    monkeypatch.setattr(eli.time, "sleep", lambda s: czekano.append(s))
+    monkeypatch.setattr(eli.time, "monotonic", lambda: 100.0)
+    eli._hot_wait("/eli/acts/DU/2026/203")          # pojedynczy akt – bez odstępu
+    assert czekano == []
+    eli._hot_wait("/sejm/term10/processes?limit=500&offset=0")
+    eli._hot_wait("/eli/acts/DU")                   # zaraz po poprzednim – pełny odstęp
+    assert czekano and abs(czekano[-1] - 1.0) < 0.01
+
+
+def test_blokada_zapory_nie_kasuje_buildu_gdy_dane_sa_w_cache(tmp_path, monkeypatch):
+    """Zapora blokuje odświeżenie, ale wpis z cache jest poprawny: build kończy się na nieświeżych danych."""
+    from lewo import eli
+    rejected = b"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected."
+    monkeypatch.setattr(eli, "CACHE", tmp_path)
+    monkeypatch.setattr(eli, "STALE", set())
+    monkeypatch.setattr(eli.time, "sleep", lambda *a: None)
+    (tmp_path / "sejm__term10__processes").write_bytes(b'[{"number": "1"}]')
+
+    prob = []
+
+    class Resp:
+        def read(self):
+            prob.append(1)
+            return rejected
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    monkeypatch.setattr(eli.urllib.request, "urlopen", lambda *a, **k: Resp())
+    assert eli.get("/sejm/term10/processes", force=True, retries=2) == [{"number": "1"}]
+    assert len(prob) == 2                       # próby sieciowe, potem cofnięcie się do cache
+    assert "/sejm/term10/processes" in eli.STALE
+    # druga prośba o te same dane już nie dobija się do zapory
+    assert eli.get("/sejm/term10/processes", force=True, retries=2) == [{"number": "1"}]
+    assert len(prob) == 2
+    # dane, których nigdy nie pobrano, dalej są błędem – nie udajemy, że build się udał
+    try:
+        eli.get("/sejm/term10/processes/7", force=True, retries=2)
+        raise AssertionError("powinno rzucić wyjątkiem")
+    except RuntimeError:
+        pass

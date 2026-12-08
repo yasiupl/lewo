@@ -296,7 +296,15 @@ jobs:
         run: python -m pytest -q tests
       - name: Zbuduj stronę z istniejącej historii (gałąź prawo)
         working-directory: main
-        run: python -u -m lewo site --config config/akty.yaml --repo ../build/prawo --www ../build/www --reuse-www ../build/www-prev
+        run: |
+          set +e
+          python -u -m lewo site --config config/akty.yaml --repo ../build/prawo --www ../build/www --reuse-www ../build/www-prev 2>&1 | tee site.log
+          status=${PIPESTATUS[0]}
+          [ "$status" -eq 137 ] && echo "::error title=Brak pamięci::proces zabity sygnałem KILL (zwykle limit pamięci, OOM)"
+          if [ "$status" -ne 0 ]; then
+            echo "::error title=Strona Lewo::$(tail -n 40 site.log | cut -c1-300 | sed 's/%/%25/g' | tr '\n' '\r' | sed 's/\r/%0A/g')"
+          fi
+          exit $status
       - name: Zapisz cache odpowiedzi API (także po błędzie)
         if: always()
         uses: actions/cache/save@v4

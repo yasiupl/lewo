@@ -1083,3 +1083,42 @@ def test_pokrycie_czyta_tytul_druku_i_trafia_w_akt_bazowy(monkeypatch):
                        {"n": "101", "title": "Poselski projekt ustawy o zmianie ustawy o ochronie zwierząt"}],
                       {"DU/1997/724"}, "1991-11-25", "2027-12-31", log=lambda m: None)
     assert rows[0]["bills"] == 2 and rows[0]["covered"] and rows[0]["prints"] == ["100", "101"]
+
+
+def test_load_from_www_remaps_rebuilt_prawo(tmp_path):
+    """Gdy gałąź prawo została przebudowana (nowe SHA), lekki build --reuse-www przemapowuje merge_commits."""
+    import json
+    from lewo.site import load_from_www
+    prev = tmp_path / "www-prev"
+    (prev / "data" / "pr").mkdir(parents=True)
+    (prev / "data" / "index.json").write_text(json.dumps({
+        "commits": [{"sha": "old111", "eli": "DU/2025/1", "date": "2025-05-01", "kind": "nowelizacja", "pr": "10-100"}],
+        "prs": [{"key": "10-100", "title": "Test", "state": "merged", "date": "2025-05-01"}],
+    }), encoding="utf-8")
+    (prev / "data" / "pr" / "10-100.json").write_text(json.dumps({
+        "term": 10, "number": "100", "title": "Test", "state": "merged",
+        "merge_commits": [{"sha": "old111", "date": "2025-05-01", "subject": "Stary"}],
+    }), encoding="utf-8")
+    commits = [{"sha": "new222", "eli": "DU/2025/1", "date": "2025-05-01", "kind": "nowelizacja", "subject": "Nowy"}]
+    _, pr_data, _ = load_from_www(prev, tmp_path, commits, log=lambda *a: None)
+    assert commits[0].get("pr") == "10-100"
+    assert [m["sha"] for m in pr_data["10-100"]["merge_commits"]] == ["new222"]
+
+
+def test_site_sejm_prepare_streaming(monkeypatch):
+    """Strumieniowe prepare() zapisuje strony głosowań i posłów, a w STATIC_VOTES zostawia sam rozkład klubowy."""
+    from lewo import render as R, sejm, site_sejm
+    site = R.Site("", "", "2026-12-08", "2026-12-08T00:00:00+00:00", "1991-11-25")
+    sample_vote = {
+        "date": "2026-12-03T12:00:00", "topic": "Głosowanie nad całością projektu", "yes": 1, "no": 0, "abstain": 0,
+        "votes": [{"MP": 1, "firstName": "Jan", "lastName": "Kowalski", "club": "KlubA", "vote": "YES"}],
+    }
+    monkeypatch.setattr(sejm, "committees", lambda t: [])
+    monkeypatch.setattr(sejm, "voting", lambda t, s, n: dict(sample_vote))
+    pages: dict[str, str] = {}
+    pr_data = {"10-100": {"term": 10, "number": "100", "title": "Projekt", "votings": [{"term": 10, "sitting": 70, "num": 5}]}}
+    ctx = site_sejm.prepare(pr_data, log=lambda *a: None, site=site, write=lambda rel, txt: pages.__setitem__(rel, txt))
+    assert ctx["votes_written"] is True and ctx["votes"] == {}
+    assert "glosowanie/10/70/5.html" in pages and "posel/10/1.html" in pages and "poslowie.html" in pages
+    assert (10, 70, 5) in R.STATIC_VOTES
+    assert "clubs" in R.STATIC_VOTES[(10, 70, 5)] and "votes" not in R.STATIC_VOTES[(10, 70, 5)]

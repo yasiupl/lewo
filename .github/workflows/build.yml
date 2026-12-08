@@ -142,7 +142,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
-      # uv pobiera Pythona 3.12 niezależnie od dystrybucji serwera (setup-python obsługuje tylko obrazy GitHuba)
       # Build przyrostowy: push, który tylko dopisał ustawy do config/akty.yaml. Historia aktów już
       # zbudowanych wraca wtedy z gotowych commitów (identycznych), liczone są same nowe ustawy.
       - name: Poprzednia historia prawa (gałąź prawo)
@@ -155,6 +154,7 @@ jobs:
         run: |
           git checkout -B prawo
           git fetch origin refs/notes/lewo:refs/notes/lewo
+      # uv pobiera Pythona 3.12 niezależnie od dystrybucji serwera (setup-python obsługuje tylko obrazy GitHuba)
       - uses: astral-sh/setup-uv@v5
       - name: Python 3.12 i zależności
         run: |

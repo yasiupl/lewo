@@ -25,6 +25,7 @@ import pathlib
 import re
 import subprocess
 import sys
+import time
 import traceback
 from typing import Optional
 from zoneinfo import ZoneInfo
@@ -47,6 +48,39 @@ TZ = ZoneInfo("Europe/Warsaw")
 # bazą jest tekst ogłoszony. Taki commit dostaje datę 1.01.1970, a prawdziwą – trailer Data-zdarzenia.
 GIT_MIN_DATE = dt.datetime(1970, 1, 1, 12, tzinfo=TZ)
 DASHES = re.compile(r"[‐‑‒–—-]")
+
+
+PHASES: dict[str, float] = {}
+
+
+class phase:
+    """Prosty licznik czasu faz builda – pokazuje, co wydłuża nocną przebudowę historii.
+    Nazwa z dwóch spacji na początku to rozbicie fazy nadrzędnej (nie wchodzi do sumy)."""
+
+    def __init__(self, name: str):
+        self.name = name
+
+    def __enter__(self):
+        self.t = time.monotonic()
+        return self
+
+    def __exit__(self, *exc):
+        PHASES[self.name] = PHASES.get(self.name, 0.0) + time.monotonic() - self.t
+        return False
+
+
+def phases_summary(total: float) -> str:
+    """Udział faz w rzeczywistym czasie builda; 'reszta' to czas poza licznikami."""
+    total = max(total, 1e-9)
+    top = {k: v for k, v in PHASES.items() if not k.startswith("  ")}
+    parts = [f"{k} {v / 60:.1f} min ({100 * v / total:.0f}%)"
+             for k, v in sorted(top.items(), key=lambda kv: -kv[1])]
+    rest = max(total - sum(top.values()), 0.0)
+    parts.append(f"reszta {rest / 60:.1f} min ({100 * rest / total:.0f}%)")
+    sub = [f"{k.strip()} {v / 60:.1f} min" for k, v in
+           sorted(((k, v) for k, v in PHASES.items() if k.startswith("  ")), key=lambda kv: -kv[1])]
+    return (f"czas: {total / 60:.1f} min – " + ", ".join(parts)
+            + (" | w tym z parsowania: " + ", ".join(sub) if sub else ""))
 
 
 def norm_title(s: str) -> str:
@@ -491,17 +525,20 @@ def amend_ops(amend_eli: str, parser_cache: dict):
     if amend_eli in parser_cache:
         return parser_cache[amend_eli]
     meta = eli.act(amend_eli)
-    kind, data = eli.act_text(amend_eli, meta)
-    lines = text_to_lines(kind, data)
+    with phase("  tekst nowelizacji"):
+        kind, data = eli.act_text(amend_eli, meta)
+        lines = text_to_lines(kind, data)
     try:
         # nowelizacja nowelizacji (§ 91 ZTP): tekst ustawy zmieniającej w brzmieniu nadanym późniejszymi ustawami
-        lines, patched_by = nested.patch(amend_eli, lines)
+        with phase("  nowelizacje nowelizacji"):
+            lines, patched_by = nested.patch(amend_eli, lines)
     except Exception as e:  # noqa: BLE001
         patched_by = [{"error": f"{type(e).__name__}: {e}"}]
-    p = AmendmentParser()
-    act = p.parse("\n".join(lines), meta["title"])
-    act.patched_by = patched_by
-    rules = parse_entry(lines, meta.get("promulgation") or meta.get("announcementDate"))
+    with phase("  parser zmian"):
+        p = AmendmentParser()
+        act = p.parse("\n".join(lines), meta["title"])
+        act.patched_by = patched_by
+        rules = parse_entry(lines, meta.get("promulgation") or meta.get("announcementDate"))
     parser_cache[amend_eli] = (act, p.unparsed, kind, rules)
     return parser_cache[amend_eli]
 
@@ -559,6 +596,8 @@ def _keys(u: Unit, prefix=""):
 def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_path: Optional[pathlib.Path] = None,
           log=print, reuse: Optional[pathlib.Path] = None, add: Optional[list[str]] = None) -> dict:
     repo.mkdir(parents=True, exist_ok=True)
+    PHASES.clear()                  # licznik faz liczy ten build, nie sumę buildów w procesie
+    t_build = time.monotonic()
     eli.TRACKED.update(acts)        # metadane śledzonych aktów odświeżane w CI (lista aktów zmieniających)
     git = Git(repo)
     if not (repo / ".git").exists():
@@ -575,7 +614,8 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
     replay_set: set[str] = set()
     blobs: Optional[Blobs] = None
     if reuse:
-        prev_commits = read_prev(reuse, set(acts), log=log)
+        with phase("odczyt poprzedniej historii"):
+            prev_commits = read_prev(reuse, set(acts), log=log)
         in_prev = {a for c in prev_commits for a in c.acts}
         again = {a for a in (add or []) if a in in_prev}
         replay_set = in_prev - set(add or [])
@@ -598,16 +638,19 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
         m = eli.act(a)
         level1 += [r["id"] for k in ("Akty zmieniające", "Inf. o tekście jednolitym") for r in eli.refs(m, k)
                    if (r.get("date") or "9999") >= str(int(start[:4]) - 2)]
-    eli.prefetch(level1, log=log)
+    with phase("pobieranie"):
+        eli.prefetch(level1, log=log)
     level2 = []
     for i in dict.fromkeys(level1):
         try:
             level2 += [r["id"] for r in eli.refs(eli.act(i), "Akty zmieniające")]
         except Exception:  # noqa: BLE001
             pass
-    eli.prefetch(level2, text=False, log=log)
+    with phase("pobieranie"):
+        eli.prefetch(level2, text=False, log=log)
     for a in fresh_acts:
-        meta, evs = collect_events(a, start, until)
+        with phase("zdarzenia aktów"):
+            meta, evs = collect_events(a, start, until)
         metas[a] = meta
         states_sig[a] = signature(meta["title"])
         subjects[a] = subject(meta["title"])
@@ -625,7 +668,8 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
     events = [e for e in merged.values() if e.kind != "amend-candidate"]
     for cand in [e for e in merged.values() if e.kind == "amend-candidate"]:
         try:
-            act_obj, unparsed, kind, rules = amend_ops(cand.eli, parser_cache)
+            with phase("parsowanie nowelizacji"):
+                act_obj, unparsed, kind, rules = amend_ops(cand.eli, parser_cache)
         except Exception as ex:  # noqa: BLE001
             log(f"  ! {cand.eli}: {ex}")
             if cand.date > min(base_date[a] for a in cand.acts):
@@ -743,10 +787,11 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
         # akty z poprzedniej historii: tekst wprost z tamtego commita, metryki z tamtej notatki
         rep: dict = getattr(ev, "replay", {})
         for a, nentry in rep.items():
-            text = blobs.text(ev.replay_sha, act_file(a))  # type: ignore[union-attr]
-            p = repo / act_file(a)
-            p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(text, encoding="utf-8")
+            with phase("odtworzone teksty"):
+                text = blobs.text(ev.replay_sha, act_file(a))  # type: ignore[union-attr]
+                p = repo / act_file(a)
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_text(text, encoding="utf-8")
             note["acts"][a] = nentry
             m = RX_TEX_TITLE.search(text)
             replay_report(report, a, ev, latex.unesc(m.group(1)) if m else a, nentry)
@@ -777,19 +822,22 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                     continue
                 futures = []
                 try:
-                    official = load_tj_tree(ev.eli, futures, states[a].root)
+                    with phase("punkty kontrolne"):
+                        official = load_tj_tree(ev.eli, futures, states[a].root)
                     if sum(1 for _ in _keys(official)) < 0.5 * sum(1 for _ in _keys(states[a].root)):
                         raise ValueError("tekst jednolity wczytany niekompletnie (za mało jednostek)")
                 except Exception as e:  # noqa: BLE001
                     log(f"  ! checkpoint {ev.eli} {a}: {e}")
                     note["acts"][a] = {"error": f"{type(e).__name__}: {e}"}
                     continue
-                grafted = graft_current(official, states[a].root, futures)
+                with phase("punkty kontrolne"):
+                    grafted = graft_current(official, states[a].root, futures)
                 # § 106a ZTP także bez odnośników (PDF): zmiany ogłoszone przed t.j., które wejdą w życie później
                 pend = [o for e in queue if e.kind == "amend" and a in e.acts and e.date > ev.date
                         and (e.announced or "") <= ev.date for o in getattr(e, "ops_by_act", {}).get(a, [])]
                 grafted += mask_pending(official, states[a].root, pend)
-                n_bad, n_all, mm = unit_errors(states[a].root, official)
+                with phase("punkty kontrolne"):
+                    n_bad, n_all, mm = unit_errors(states[a].root, official)
                 score = 1 - n_bad / max(n_all, 1)
                 log(f"  checkpoint {ev.eli} {a}: zgodność {score:.1%} ({n_bad}/{n_all} jednostek różnych)")
                 note["acts"][a] = {"mismatch_units": n_bad, "units": n_all, "score": round(score, 4),
@@ -847,7 +895,8 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                 first_part = getattr(ev, "part", (False, 1, 1))[1] == 1
                 found = act_findings(act_obj, unparsed, states_sig[a], subjects[a]) if act_obj and first_part else {}
                 if ops:
-                    st.root, results = apply_all(st.root, ops)
+                    with phase("stosowanie zmian"):
+                        st.root, results = apply_all(st.root, ops)
                     for r in results:
                         res_summary[r.status] += 1
                     note["acts"][a] = {"source": kind, "ops": len(ops), **res_summary,
@@ -877,8 +926,9 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
                       if part[0] else "")
                    + f"ELI: {ev.eli}\nTyp: nowelizacja\nWchodzi-w-zycie: {ev.date}\n"
                    f"Ogloszono: {ev.announced}\nAkty: {', '.join(ev.acts)}\n")
-        sha = git.commit(msg, ev.date, "Dziennik Ustaw RP")
-        git.note(sha, note)
+        with phase("commity git"):
+            sha = git.commit(msg, ev.date, "Dziennik Ustaw RP")
+            git.note(sha, note)
         if ev.kind == "checkpoint":
             git.tag("tj/" + ev.eli, sha)
         if ev.date <= start:
@@ -911,6 +961,9 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
         log(f"  ! tagi kadencji: {e}")
         if kad_sha:
             git.tag("x-kadencja", kad_sha)
+    elapsed = time.monotonic() - t_build
+    log("  " + phases_summary(elapsed))
+    report["phases"] = {"razem": round(elapsed, 1), **{k.strip(): round(v, 1) for k, v in PHASES.items()}}
     if report_path:
         report_path.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
     return report

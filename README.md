@@ -203,11 +203,19 @@ identyczny co do SHA. `--dodaj <ELI>` przelicza wskazany akt, choć jest już w 
 Nocna pełna przebudowa liczy wszystko od zera i scala z powrotem commity, które build przyrostowy
 rozdzielił (nowelizacja zmieniająca akt stary i nowy daje w nim dwa commity tego samego dnia).
 
+Build kończy log rozbiciem czasu na fazy (pobieranie, zdarzenia aktów, parsowanie nowelizacji,
+stosowanie zmian, punkty kontrolne, commity git, odtworzone teksty; „reszta” to czas poza licznikami).
+To samo rozbicie trafia do raportu jako `phases`, więc widać, co wydłużyło daną przebudowę.
+
 Nowe dane w codziennym buildzie:
 
 * Teksty aktów i druków się nie zmieniają, więc cache API (`data/cache`) jest trwały. Metadane aktów
   (lista aktów zmieniających, teksty jednolite) i przebiegi procesów zmieniają się; build w CI
   pobiera je ponownie, gdy są starsze niż `LEWO_TTL_HOURS` godzin.
+* Wydobycie tekstu z PDF-a (akty z 2025–26 i starsze bez wersji HTML) to najdroższy krok builda –
+  jeden numer Dziennika Ustaw zajmuje `pdfplumberowi` kilka sekund. Wynik zależy wyłącznie od bajtów
+  pliku, więc leży w cache (`data/cache/pdftext`; klucz = SHA-1 pliku, próg czcionki i `PDF_TEXT_VERSION`).
+  Zmieniasz reguły ekstrakcji w `lewo/textify.py` – podbij `PDF_TEXT_VERSION`, żeby stary wynik nie przeżył poprawki.
 * Projekty ustaw: oprócz listy `projekty` w `config/akty.yaml` build wyszukuje w API Sejmu projekty
   bieżącej kadencji, które zmieniają śledzone akty i nie są jeszcze ogłoszone (`projekty_auto`,
   `projekty_aktywne_dni`).

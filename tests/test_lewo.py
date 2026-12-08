@@ -1311,3 +1311,52 @@ def test_blokada_zapory_nie_kasuje_buildu_gdy_dane_sa_w_cache(tmp_path, monkeypa
         raise AssertionError("powinno rzucić wyjątkiem")
     except RuntimeError:
         pass
+
+
+def test_cache_tekstu_pdf_omija_powtorna_ekstrakcje(tmp_path, monkeypatch):
+    """Ten sam PDF czytany dwa razy: drugi raz z dysku, bez pdfplumbera (najdroższy krok builda)."""
+    from lewo import textify
+    monkeypatch.setenv("LEWO_CACHE", str(tmp_path))
+    calls = []
+
+    def fake(pdf, min_size=9.5):
+        calls.append((pdf, min_size))
+        return ["Art. 1. Treść", "2. Druga linia"]
+
+    monkeypatch.setattr(textify, "_pdf_to_lines", fake)
+    assert textify.pdf_to_lines(b"%PDF-1.7 aaa") == ["Art. 1. Treść", "2. Druga linia"]
+    assert textify.pdf_to_lines(b"%PDF-1.7 aaa") == ["Art. 1. Treść", "2. Druga linia"]
+    assert len(calls) == 1
+    assert len(list((tmp_path / "pdftext").glob("*.json"))) == 1
+    # inny plik i inny próg czcionki to inny klucz
+    textify.pdf_to_lines(b"%PDF-1.7 bbb")
+    textify.pdf_to_lines(b"%PDF-1.7 aaa", min_size=7.0)
+    assert len(calls) == 3
+
+
+def test_cache_tekstu_pdf_znosi_uszkodzony_plik(tmp_path, monkeypatch):
+    """Uszkodzony albo niezapisywalny cache nie może zatrzymać builda – liczy się tylko wynik."""
+    from lewo import textify
+    monkeypatch.setenv("LEWO_CACHE", str(tmp_path))
+    monkeypatch.setattr(textify, "_pdf_to_lines", lambda pdf, min_size=9.5: ["Art. 1."])
+    assert textify.pdf_to_lines(b"%PDF x") == ["Art. 1."]
+    f = next((tmp_path / "pdftext").glob("*.json"))
+    f.write_text("{to nie jest lista}", encoding="utf-8")
+    assert textify.pdf_to_lines(b"%PDF x") == ["Art. 1."]
+    monkeypatch.setenv("LEWO_CACHE", "/nie/ma/takiego/katalogu")
+    assert textify.pdf_to_lines(b"%PDF y") == ["Art. 1."]
+
+
+def test_podsumowanie_faz_liczy_udzial_w_czasie_builda():
+    """Licznik faz: udziały z rzeczywistego czasu builda, reszta jawnie, podfazy osobno."""
+    from lewo import build as B
+    B.PHASES.clear()
+    B.PHASES.update({"pobieranie": 60.0, "parsowanie nowelizacji": 120.0, "  parser zmian": 90.0})
+    s = B.phases_summary(300.0)
+    assert s.startswith("czas: 5.0 min")
+    assert "parsowanie nowelizacji 2.0 min (40%)" in s
+    assert "pobieranie 1.0 min (20%)" in s
+    assert "reszta 2.0 min (40%)" in s          # 300 s - 180 s w licznikach
+    assert "w tym z parsowania: parser zmian 1.5 min" in s
+    B.PHASES.clear()
+    assert "reszta 1.0 min (100%)" in B.phases_summary(60.0)

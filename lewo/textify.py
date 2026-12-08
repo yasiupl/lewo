@@ -11,7 +11,11 @@ Spacje twarde są zamieniane na zwykłe; odnośniki (przypisy) są usuwane.
 """
 from __future__ import annotations
 
+import hashlib
 import io
+import json
+import os
+import pathlib
 import re
 from typing import Iterable
 
@@ -416,7 +420,41 @@ RX_MARKER = re.compile(
     r"DZIAŁ\s|Rozdział\s+\d|Oddział\s+\d|Załącznik\s+nr\s+\d|@zal\s)")
 
 
+# Wydobycie tekstu z PDF-a to najdroższy krok builda, a jest funkcją samych bajtów pliku –
+# trzymamy więc wynik na dysku w cache API (LEWO_CACHE, w CI leci w artefakcie razem z nim).
+# Numer wersji podbijamy przy każdej zmianie reguł ekstrakcji, żeby stary wynik nie przeżył poprawki.
+PDF_TEXT_VERSION = "1"
+
+
+def _pdf_cache_dir() -> pathlib.Path:
+    """Katalog cache czytany przy wywołaniu, żeby LEWO_CACHE dało się ustawić także w testach."""
+    return pathlib.Path(os.environ.get("LEWO_CACHE",
+                                       pathlib.Path(__file__).resolve().parents[1] / "data" / "cache")) / "pdftext"
+
+
 def pdf_to_lines(pdf: bytes, min_size: float = 9.5) -> list[str]:
+    """Wynik z dysku, gdy ten sam PDF był już czytany (patrz PDF_TEXT_VERSION)."""
+    key = hashlib.sha1(pdf).hexdigest()
+    f = _pdf_cache_dir() / f"{key}-{min_size}-{PDF_TEXT_VERSION}.json"
+    try:
+        if f.is_file():
+            lines = json.loads(f.read_text(encoding="utf-8"))
+            if isinstance(lines, list) and all(isinstance(x, str) for x in lines):
+                return lines
+    except Exception:  # noqa: BLE001 – uszkodzony plik cache nie może zatrzymać builda
+        pass
+    lines = _pdf_to_lines(pdf, min_size)
+    try:
+        f.parent.mkdir(parents=True, exist_ok=True)
+        tmp = f.with_name(f"{f.name}.{os.getpid()}.tmp")   # zapis atomowy: build czyta cache z wielu wątków
+        tmp.write_text(json.dumps(lines, ensure_ascii=False), encoding="utf-8")
+        tmp.replace(f)
+    except Exception:  # noqa: BLE001
+        pass
+    return lines
+
+
+def _pdf_to_lines(pdf: bytes, min_size: float = 9.5) -> list[str]:
     """Ekstrakcja z PDF Dziennika Ustaw: bez przypisów i odnośników (czcionka < 9,5 pt), bez nagłówków
     stron, z połączonymi przeniesieniami i liniami zawiniętymi.
     Część wspólna: linia '– …' na wcięciu znacznika wyliczenia (pkt/lit) – a nie głębiej, jak tiret."""

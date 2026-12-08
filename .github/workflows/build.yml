@@ -29,6 +29,7 @@ jobs:
     outputs:
       data: ${{ steps.filter.outputs.data }}
       site: ${{ steps.filter.outputs.site }}
+      przyrost: ${{ steps.filter.outputs.przyrost }}
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
@@ -46,11 +47,12 @@ jobs:
           site = data = False
           files = []
 
-          def write(data_flag, site_flag, reason):
+          def write(data_flag, site_flag, reason, przyrost=False):
               with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
                   fh.write(f"data={'true' if data_flag else 'false'}\n")
                   fh.write(f"site={'true' if site_flag else 'false'}\n")
-              print(f"data={data_flag} site={site_flag} ({reason})")
+                  fh.write(f"przyrost={'true' if przyrost else 'false'}\n")
+              print(f"data={data_flag} site={site_flag} przyrost={przyrost} ({reason})")
               if files:
                   print("pliki:")
                   for f in files:
@@ -90,6 +92,7 @@ jobs:
           site = any(is_site(p) for p in files)
           data = any(is_data(p) for p in files)
 
+          przyrost = False
           if "config/akty.yaml" in files:
               site = True
               def norm(rev: str) -> str:
@@ -98,13 +101,22 @@ jobs:
                       line for line in raw.splitlines()
                       if not line.strip().startswith(("adres:", "plausible:"))
                   )
+              def acts_of(rev: str) -> list:
+                  import re
+                  raw = subprocess.check_output(["git", "show", f"{rev}:config/akty.yaml"], text=True)
+                  return re.findall(r"(?m)^\s*-\s*(?:\{\s*)?eli:\s*([A-Z]+/\d+/\d+)", raw)
               try:
                   if norm(before) != norm(after):
                       data = True
+                      # same dopisane ustawy (nic nie zniknęło, nic innego z danych się nie zmieniło):
+                      # historię pozostałych aktów bierzemy z gotowej gałęzi prawo (build przyrostowy)
+                      a0, a1 = set(acts_of(before)), set(acts_of(after))
+                      only_akty = [f for f in files if is_data(f)] == ["config/akty.yaml"]
+                      przyrost = bool(only_akty and a1 > a0)
               except subprocess.CalledProcessError:
                   data = True
 
-          write(data, site, "różnica " + before[:12] + "…" + after[:12])
+          write(data, site, "różnica " + before[:12] + "…" + after[:12], przyrost)
           PY
 
   build:
@@ -131,6 +143,18 @@ jobs:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
       # uv pobiera Pythona 3.12 niezależnie od dystrybucji serwera (setup-python obsługuje tylko obrazy GitHuba)
+      # Build przyrostowy: push, który tylko dopisał ustawy do config/akty.yaml. Historia aktów już
+      # zbudowanych wraca wtedy z gotowych commitów (identycznych), liczone są same nowe ustawy.
+      - name: Poprzednia historia prawa (gałąź prawo)
+        if: needs.changes.outputs.przyrost == 'true'
+        uses: actions/checkout@v4
+        with: { ref: prawo, path: build/prawo-prev, fetch-depth: 0 }
+      - name: Notatki builda do poprzedniej historii
+        if: needs.changes.outputs.przyrost == 'true'
+        working-directory: build/prawo-prev
+        run: |
+          git checkout -B prawo
+          git fetch origin refs/notes/lewo:refs/notes/lewo
       - uses: astral-sh/setup-uv@v5
       - name: Python 3.12 i zależności
         run: |
@@ -166,7 +190,9 @@ jobs:
           set +e
           # historia i strona w osobnych krokach: pamięć buildu historii zwalnia się przed budową strony,
           # a gotowa historia jest wypychana zanim ruszy strona – pad strony nie wstrzymuje danych
-          python -u -m lewo build --config config/akty.yaml --repo build/prawo 2>&1 | tee build.log
+          REUSE=""
+          [ -d build/prawo-prev/.git ] && REUSE="--reuse-prawo build/prawo-prev"
+          python -u -m lewo build --config config/akty.yaml --repo build/prawo $REUSE 2>&1 | tee build.log
           status=${PIPESTATUS[0]}
           [ "$status" -eq 137 ] && echo "::error title=Brak pamięci::proces zabity sygnałem KILL (zwykle limit pamięci, OOM)"
           if [ "$status" -ne 0 ]; then

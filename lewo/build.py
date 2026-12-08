@@ -129,6 +129,118 @@ class Git:
         self.run("tag", "-f", name, sha)
 
 
+# ------------------------------------------------------------------ poprzednia historia (build przyrostowy)
+
+@dataclasses.dataclass
+class PrevCommit:
+    """Jedno zdarzenie z gotowej gałęzi `prawo`: skąd wziąć tekst aktów, bez ponownego parsowania."""
+    sha: str
+    date: str
+    kind: str
+    eli: str
+    title: str
+    acts: list[str]
+    announced: str
+    msg: str
+    note: dict
+
+
+KIND_OF_TYPE = {"tekst-ogloszony": "base", "tekst-jednolity": "checkpoint",
+                "brzmienie-odroczone": "future", "nowelizacja": "amend"}
+RX_TRAILER = re.compile(r"^([A-Z][A-Za-z-]*): (.*)$")
+RX_TEX_TITLE = re.compile(r"\\akt\{[^}]*\}\{(.*)\}")
+
+
+def msg_trailers(body: str) -> dict:
+    out = {}
+    for line in body.splitlines():
+        m = RX_TRAILER.match(line.strip())
+        if m:
+            out[m.group(1)] = m.group(2).strip()
+    return out
+
+
+def read_prev(path: pathlib.Path, acts: set[str], log=print) -> list[PrevCommit]:
+    """Zdarzenia z gałęzi `prawo` w podanym repo, razem z notatkami builda (refs/notes/lewo)."""
+    g = Git(path)
+    try:
+        g.run("rev-parse", "--verify", "prawo")
+    except RuntimeError as e:
+        raise RuntimeError(f"{path}: brak gałęzi prawo do ponownego użycia ({e})") from None
+    raw = g.run("log", "--reverse", "--notes=lewo", "--format=%H%x1f%ad%x1f%B%x1f%N%x1e", "--date=short", "prawo")
+    out, no_note = [], 0
+    for chunk in raw.split("\x1e"):
+        if not chunk.strip():
+            continue
+        sha, date, body, note_raw = chunk.strip("\n").split("\x1f", 3)
+        t = msg_trailers(body)
+        if not t.get("Typ") or not t.get("Akty"):
+            continue
+        paras = body.strip().split("\n\n")
+        kind = "base" if paras[0].startswith("Baza:") else KIND_OF_TYPE.get(t["Typ"], "amend")
+        keep = [a for a in (x.strip() for x in t["Akty"].split(",")) if a in acts]
+        if not keep:
+            continue
+        note_raw = note_raw.strip()
+        if not note_raw:
+            no_note += 1
+        try:
+            note = json.loads(note_raw) if note_raw else {}
+        except json.JSONDecodeError:
+            note = {}
+        out.append(PrevCommit(sha=sha, date=t.get("Data-zdarzenia") or date, kind=kind, eli=t.get("ELI", ""),
+                              title=paras[1] if len(paras) > 1 else "", acts=keep, announced=t.get("Ogloszono", ""),
+                              msg=body.rstrip("\n") + "\n", note=note))
+    if no_note:
+        log(f"  ! poprzednia historia: {no_note} commitów bez notatki builda "
+            f"(czy pobrano refs/notes/lewo?) – zabraknie w nich metryk jakości")
+    log(f"  poprzednia historia: {len(out)} zdarzeń dla {len({a for c in out for a in c.acts})} aktów")
+    return out
+
+
+class Blobs:
+    """Pliki z poprzedniej historii – jeden proces `git cat-file --batch` na cały build."""
+
+    def __init__(self, path: pathlib.Path):
+        self.proc = subprocess.Popen(["git", "-C", str(path), "cat-file", "--batch"],
+                                     stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+
+    def text(self, sha: str, path: str) -> str:
+        assert self.proc.stdin and self.proc.stdout
+        self.proc.stdin.write(f"{sha}:{path}\n".encode())
+        self.proc.stdin.flush()
+        head = self.proc.stdout.readline().decode().split()
+        if len(head) < 3:
+            raise KeyError(f"{sha}:{path}: {' '.join(head) or 'brak odpowiedzi git cat-file'}")
+        size, buf = int(head[2]), bytearray()
+        while len(buf) < size + 1:
+            part = self.proc.stdout.read(size + 1 - len(buf))
+            if not part:
+                break
+            buf += part
+        return bytes(buf[:size]).decode("utf-8")
+
+    def close(self) -> None:
+        if self.proc.stdin:
+            self.proc.stdin.close()
+        self.proc.wait(timeout=30)
+
+
+def replay_report(report: dict, a: str, ev: Event, title: str, nentry: dict) -> None:
+    """Raport (metryki jakości) dla aktu wziętego z poprzedniej historii – z notatki tamtego commita."""
+    r = report["acts"].setdefault(a, {"title": title, "base": "", "checkpoints": [], "amendments": []})
+    if ev.kind == "base":
+        r["base"] = ev.eli
+    elif ev.kind == "checkpoint" and "score" in nentry:
+        r["checkpoints"].append({"tj": ev.eli, "date": ev.date, "mismatch": nentry.get("mismatch_units", 0),
+                                 "units": nentry.get("units", 0), "score": nentry.get("score")})
+    elif ev.kind == "amend":
+        r["amendments"].append({"eli": ev.eli, "date": ev.date, "ops": nentry.get("ops", 0),
+                                **{k: nentry.get(k, 0) for k in ("ok", "fuzzy", "conflict", "skip")},
+                                "source": nentry.get("source", "?"), "unparsed": len(nentry.get("unparsed", [])),
+                                "nested": len(nentry.get("nested", []))})
+
+
 # ------------------------------------------------------------------ dane
 
 def act_file(eli_id: str) -> str:
@@ -445,14 +557,35 @@ def _keys(u: Unit, prefix=""):
 
 
 def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_path: Optional[pathlib.Path] = None,
-          log=print) -> dict:
+          log=print, reuse: Optional[pathlib.Path] = None, add: Optional[list[str]] = None) -> dict:
     repo.mkdir(parents=True, exist_ok=True)
     eli.TRACKED.update(acts)        # metadane śledzonych aktów odświeżane w CI (lista aktów zmieniających)
     git = Git(repo)
     if not (repo / ".git").exists():
         git.run("init", "-q", "-b", "prawo")
+    # Bez automatycznego gc/maintenance: git od 2.54 uruchamia je w tle po commitach, a przy tysiącach
+    # commitów w jednym buildzie potrafi usunąć świeże obiekty („invalid object … Error building trees”).
+    for k, v in (("gc.auto", "0"), ("maintenance.auto", "false"), ("core.logAllRefUpdates", "false")):
+        git.run("config", k, v)
     (repo / "lewo.cls").write_text(latex.LEWO_CLS, encoding="utf-8")
     (repo / "README.md").write_text(README, encoding="utf-8")
+
+    # ---- build przyrostowy: akty już zbudowane wracają z gotowych commitów, bez pobierania i parsowania
+    prev_commits: list[PrevCommit] = []
+    replay_set: set[str] = set()
+    blobs: Optional[Blobs] = None
+    if reuse:
+        prev_commits = read_prev(reuse, set(acts), log=log)
+        in_prev = {a for c in prev_commits for a in c.acts}
+        again = {a for a in (add or []) if a in in_prev}
+        replay_set = in_prev - set(add or [])
+        blobs = Blobs(reuse)
+        new = [a for a in acts if a not in in_prev]
+        log(f"  przeliczane od nowa: {len(acts) - len(replay_set)} aktów"
+            + (f" (nowe: {', '.join(new)})" if new else "")
+            + (f" (na żądanie: {', '.join(sorted(again))})" if again else "")
+            + f"; z poprzedniej historii: {len(replay_set)}")
+    fresh_acts = [a for a in acts if a not in replay_set]
 
     states: dict[str, ActState] = {}
     all_events: list[Event] = []
@@ -461,7 +594,7 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
     subjects = {}
     # równoległe pobranie aktów zmieniających, tekstów jednolitych i nowelizacji nowelizacji (zimny cache)
     level1 = []
-    for a in acts:
+    for a in fresh_acts:
         m = eli.act(a)
         level1 += [r["id"] for k in ("Akty zmieniające", "Inf. o tekście jednolitym") for r in eli.refs(m, k)
                    if (r.get("date") or "9999") >= str(int(start[:4]) - 2)]
@@ -473,7 +606,7 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
         except Exception:  # noqa: BLE001
             pass
     eli.prefetch(level2, text=False, log=log)
-    for a in acts:
+    for a in fresh_acts:
         meta, evs = collect_events(a, start, until)
         metas[a] = meta
         states_sig[a] = signature(meta["title"])
@@ -487,7 +620,7 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
             merged[k].acts = sorted(set(merged[k].acts + e.acts))
         else:
             merged[k] = copy.deepcopy(e)
-    base_date = {a: next(e.date for e in all_events if e.kind == "base" and a in e.acts) for a in acts}
+    base_date = {a: next(e.date for e in all_events if e.kind == "base" and a in e.acts) for a in fresh_acts}
     parser_cache: dict = {}
     events = [e for e in merged.values() if e.kind != "amend-candidate"]
     for cand in [e for e in merged.values() if e.kind == "amend-candidate"]:
@@ -523,13 +656,28 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
             ev.rules_main = rules.main  # type: ignore[attr-defined]
             events.append(ev)
     events = sorted(events, key=lambda e: (e.date, {"base": 0, "checkpoint": 1, "amend": 3}[e.kind], e.eli))
+    # Zdarzenia aktów branych z poprzedniej historii wracają jako osobne commity – jeden do jednego z tamtymi,
+    # żeby część historii, której nie przeliczamy, wyszła identyczna (pusty diff wobec poprzedniej gałęzi).
+    # Nowelizacja, która zmienia i akt stary, i nowo dodany, daje wtedy dwa commity tego samego dnia; pełna
+    # nocna przebudowa scala je z powrotem w jeden.
+    for c in prev_commits:
+        keep = [a for a in c.acts if a in replay_set]
+        if not keep:
+            continue
+        ev = Event(c.date, c.kind, c.eli, c.title, keep, c.announced)
+        ev.replay = {a: c.note.get("acts", {}).get(a, {}) for a in keep}   # type: ignore[attr-defined]
+        ev.replay_sha = c.sha                                   # type: ignore[attr-defined]
+        ev.msg_prev = c.msg                                     # type: ignore[attr-defined]
+        ev.note_prev = c.note                                   # type: ignore[attr-defined]
+        events.append(ev)
+    del prev_commits
 
-    applied_log: dict[str, list[tuple[str, str]]] = {a: [] for a in acts}   # (eli, announced)
-    applied_ops: dict[str, dict[str, list]] = {a: {} for a in acts}
+    applied_log: dict[str, list[tuple[str, str]]] = {a: [] for a in fresh_acts}   # (eli, announced)
+    applied_ops: dict[str, dict[str, list]] = {a: {} for a in fresh_acts}
     report = {"parser": PARSER_VERSION, "start": start, "until": until, "acts": {}, "commits": []}
     kad_sha = None
     order = {"base": 0, "checkpoint": 1, "future": 2, "amend": 3}
-    queue = list(events)
+    queue = sorted(events, key=lambda e: (e.date, order[e.kind], e.eli))
     n_done = 0
     _trim_memory()
 
@@ -592,8 +740,26 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
     while queue:
         ev = queue.pop(0)
         note = {"parser": PARSER_VERSION, "kind": ev.kind, "eli": ev.eli, "acts": {}}
-        if ev.kind == "base":
+        # akty z poprzedniej historii: tekst wprost z tamtego commita, metryki z tamtej notatki
+        rep: dict = getattr(ev, "replay", {})
+        for a, nentry in rep.items():
+            text = blobs.text(ev.replay_sha, act_file(a))  # type: ignore[union-attr]
+            p = repo / act_file(a)
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(text, encoding="utf-8")
+            note["acts"][a] = nentry
+            m = RX_TEX_TITLE.search(text)
+            replay_report(report, a, ev, latex.unesc(m.group(1)) if m else a, nentry)
+        if rep and getattr(ev, "msg_prev", "") and not any(a in states for a in ev.acts):
+            # całe zdarzenie wraca z poprzedniej historii: nic nie parsujemy, opis bierzemy tamten
+            msg = re.sub(r"(?m)^Akty: .*$", "Akty: " + ", ".join(ev.acts), ev.msg_prev)
+            msg = re.sub(r"(?m)^Data-zdarzenia: .*\n?", "", msg)   # dopisze ją z powrotem Git.commit
+            note = {**{k: v for k, v in getattr(ev, "note_prev", {}).items() if k != "acts"},
+                    "acts": note["acts"]}
+        elif ev.kind == "base":
             for a in ev.acts:
+                if a in rep:
+                    continue
                 futures: list = []
                 root = load_tj_tree(ev.eli, futures)
                 m = metas[a]
@@ -728,6 +894,8 @@ def build(acts: list[str], start: str, until: str, repo: pathlib.Path, report_pa
             _trim_memory()
             if ev.kind == "checkpoint":
                 log(f"  pamięć: szczyt {_rss_mb()} MB")
+    if blobs:
+        blobs.close()
     # tagi kadencja/N: stan prawa w dniu pierwszego posiedzenia Sejmu N-tej kadencji
     try:
         from .sejm import terms as sejm_terms

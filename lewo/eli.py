@@ -67,6 +67,23 @@ def _hot_wait(api_path: str) -> None:
         _HOT_LAST[0] = time.monotonic()
 
 
+# Wspólne tempo dla wszystkich wątków i wszystkich adresów: najwyżej jedno zapytanie na LEWO_MIN_GAP sekund
+# (domyślnie 2 na sekundę). Publicznego limitu API nie ma; to ostrożna wartość, do zmiany przez zmienną.
+MIN_GAP = float(os.environ.get("LEWO_MIN_GAP", "0.5"))
+_PACE = threading.Lock()
+_PACE_LAST = [0.0]
+
+
+def _pace() -> None:
+    if MIN_GAP <= 0:
+        return
+    with _PACE:
+        czekaj = MIN_GAP - (time.monotonic() - _PACE_LAST[0])
+        if czekaj > 0:
+            time.sleep(czekaj)
+        _PACE_LAST[0] = time.monotonic()
+
+
 def _stale(api_path: str) -> None:
     if not STALE:
         print("  ! zapora Sejmu nie przepuszcza zapytań – odświeżane dane biorę z cache (pomaga LEWO_COOKIE)",
@@ -76,7 +93,12 @@ def _stale(api_path: str) -> None:
 
 # Teksty aktów i druków się nie zmieniają, więc cache jest trwały. Zmieniają się metadane aktów (lista aktów
 # zmieniających, teksty jednolite) i przebiegi procesów; w CI odświeżamy je co LEWO_TTL_HOURS godzin.
-TTL = float(os.environ.get("LEWO_TTL_HOURS", "0")) * 3600
+_TTL_H = float(os.environ.get("LEWO_TTL_HOURS", "0"))
+TTL = _TTL_H * 3600                                    # wspólny czas dla dynamicznych ścieżek Sejmu
+TTL_OBECNE = (_TTL_H or 24.0) * 3600                   # metadane aktów z ostatnich dwóch lat
+TTL_INDEKS = float(os.environ.get("LEWO_INDEX_HOURS", "12")) * 3600   # listy roczników
+TTL_HISTORIA = float(os.environ.get("LEWO_HIST_DAYS", "30")) * 86400  # akty starsze: co najmniej miesiąc
+_ROK = time.gmtime().tm_year
 TERM = int(os.environ.get("LEWO_TERM", "10"))
 TRACKED: set[str] = set()          # akty śledzone (rejestruje build)
 RX_META = re.compile(r"^/eli/acts/(?P<eli>(?:DU|MP)/(?P<y>\d{4})/\d+)$")
@@ -123,11 +145,28 @@ def _path(api_path: str) -> pathlib.Path:
     return CACHE / safe
 
 
+RX_INDEKS = re.compile(r"^/eli/acts/(?:DU|MP)/(?P<y>\d{4})$")
+
+
+def _ttl(api_path: str) -> float | None:
+    """Po ilu sekundach wpis z cache trzeba pobrać ponownie. None: nigdy (teksty aktów się nie zmieniają)."""
+    m = RX_META.match(api_path)
+    if m:
+        return TTL_OBECNE if int(m.group("y")) >= _ROK - 1 else TTL_HISTORIA
+    m = RX_INDEKS.match(api_path)
+    if m:
+        return TTL_INDEKS if int(m.group("y")) >= _ROK - 1 else TTL_HISTORIA
+    if TTL > 0 and volatile(api_path):
+        return TTL
+    return None
+
+
 def get(api_path: str, binary: bool = False, force: bool = False, retries: int = 7):
     p = _path(api_path)
     if STALE or ODMOWY[0] >= 3:
         retries = min(retries, 2)   # zapora blokuje tę maszynę: nie czekamy po 90 s na każdą ścieżkę
-    stale = TTL > 0 and p.exists() and volatile(api_path) and time.time() - p.stat().st_mtime > TTL
+    ttl = _ttl(api_path)
+    stale = ttl is not None and p.exists() and time.time() - p.stat().st_mtime > ttl
     # wpis z cache wystarcza, gdy jest świeży – albo gdy zapora już raz zablokowała jego odświeżenie
     use_cache = p.exists() and (api_path in STALE or (not force and not stale))
     cached = p.read_bytes() if use_cache else None
@@ -140,6 +179,7 @@ def get(api_path: str, binary: bool = False, force: bool = False, retries: int =
         last = None
         for i in range(retries):
             try:
+                _pace()
                 _hot_wait(api_path)
                 req = urllib.request.Request(API + api_path, headers=headers)
                 with urllib.request.urlopen(req, timeout=120, context=SSL_CTX) as r:
@@ -182,7 +222,45 @@ def eli_slug(eli: str) -> str:
     return eli.replace("/", "_")
 
 
+_INDEKS: dict[tuple[str, int], dict] = {}
+_INDEKS_LOCK = threading.Lock()
+
+
+def index(publisher: str, year: int) -> dict[str, dict]:
+    """Lista aktów wydawnictwa za rok: ELI -> pozycja z listy (z changeDate, tytułem, statusem).
+    Jedno zapytanie na rok zamiast jednego na akt; zostaje w cache jak każda ścieżka API."""
+    klucz = (publisher, year)
+    with _INDEKS_LOCK:
+        if klucz not in _INDEKS:
+            items = get(f"/eli/acts/{publisher}/{year}").get("items", [])
+            _INDEKS[klucz] = {i["ELI"]: i for i in items if i.get("ELI")}
+        return _INDEKS[klucz]
+
+
+def change_date(eli: str) -> str | None:
+    """changeDate aktu według listy jego roku; None, gdy listy nie da się pobrać albo aktu na niej nie ma."""
+    try:
+        pub, rok, _ = eli.split("/")
+        poz = index(pub, int(rok)).get(eli)
+    except Exception:  # noqa: BLE001 - brak listy nie może zatrzymać builda
+        return None
+    return poz.get("changeDate") if poz else None
+
+
 def act(eli: str, force: bool = False) -> dict:
+    """Metadane aktu. Gdy lista roku podaje ten sam changeDate co wpis w cache, akt się nie zmienił
+    i nie pytamy o niego ponownie (zero zapytań dla aktów z niezmienioną datą)."""
+    p = _path(f"/eli/acts/{eli}")
+    if not force and p.exists():
+        ch = change_date(eli)
+        if ch is not None:
+            try:
+                wpis = json.loads(p.read_bytes())
+            except (ValueError, OSError):
+                wpis = None
+            if isinstance(wpis, dict) and wpis.get("changeDate") == ch:
+                return wpis
+            force = True            # lista mówi o zmianie: omijamy wpis z cache, pobieramy świeży akt
     return get(f"/eli/acts/{eli}", force=force)
 
 

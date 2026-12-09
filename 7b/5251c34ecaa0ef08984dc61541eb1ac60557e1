@@ -1,0 +1,87 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-12-10",
+     "kind": "insert_unit",
+     "message": "dodano pkt 114a",
+     "ref": "Art. 109",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 po pkt 114 dodaje się pkt 114a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2026-12-10",
+     "kind": "insert_unit",
+     "message": "dodano pkt 23a",
+     "ref": "Art. 113 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 1 po pkt 23 dodaje się pkt 23a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 43 ust. 1"
+    },
+    {
+     "effective": "2026-12-10",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 113 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 17a po wyrazie „23” dodaje się wyraz „ , 23a”.",
+     "status": "ok",
+     "target": "art. 43 ust. 17a"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2026-12-10",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 116",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 9 kropkę zastępuje się przecinkiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 9"
+    },
+    {
+     "effective": "2026-12-10",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10",
+     "ref": "Art. 116",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 w pkt 9 kropkę zastępuje się przecinkiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/1556",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

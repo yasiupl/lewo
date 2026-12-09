@@ -158,6 +158,15 @@ Narzędzia: `ustawy`, `tekst` (brzmienie na dzień, całość albo jeden przepis
 `szukaj`. Tylko do odczytu, bez klucza; każda odpowiedź ma link do strony.
 Opis i przykład wywołania: [docs/mcp.md](docs/mcp.md).
 
+### Dane ELI bez własnego scrapowania (lokalny serwer MCP)
+
+`python -m lewo.eli_mcp` – narzędzia `lewo_rok` (akty wydawnictwa za rok), `lewo_akt` (metadane po ELI),
+`lewo_tekst` (tekst jednolity jako zwykły tekst) i `lewo_stan`. Działa u użytkownika, na jego komputerze;
+nic nie przechodzi przez serwer projektu. Zapytania do API Sejmu idą wspólnym tempem (`LEWO_MIN_GAP`,
+domyślnie 0,5 s między zapytaniami), a wpisy trafiają do cache (`LEWO_CACHE`, domyślnie `~/.cache/lewo`).
+Lista roku to jedno zapytanie; akt pobierany ponownie tylko wtedy, gdy jego `changeDate` się zmienił.
+Akty starsze niż dwa lata: wpis w cache ważny co najmniej 30 dni (`LEWO_HIST_DAYS`); teksty raz na zawsze.
+
 ### Zrzut całej historii do pobrania
 
 Gałąź `prawo` jest przebudowywana od zera przy każdej poprawce parsera, więc SHA części commitów

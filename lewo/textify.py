@@ -33,6 +33,9 @@ UNIT_KIND = {"arti": "art", "para": "par", "pass": "ust", "pint": "pkt", "lett":
 def clean(s: str) -> str:
     s = WS.sub(" ", NBSP.sub(" ", s)).strip()
     s = re.sub(r"\]\s*\[", "", s)            # [1][a] -> [1a]
+    # „Art. 112 [1].” (get_text(" ") wokół <sup>) -> „Art. 112[1].”: inaczej art. 112[1]–112[8] zlewają się
+    # z art. 112, a odesłania „art. 112 [1]” różnią się od tekstu z PDF
+    s = re.sub(r"(?<=\d)\s+(\[\d{1,3}[a-z]{0,2}\])", r"\1", s)
     s = re.sub(r"([(„])\s+", r"\1", s)
     s = re.sub(r"\s+([),;:”])", r"\1", s)
     s = re.sub(r"\s+\.(?=\s|$)", ".", s)
@@ -415,15 +418,71 @@ def html_id_to_address(hid: str) -> str:
 # ======================================================================= PDF
 
 RX_PAGE_HEAD = re.compile(r"^Dziennik Ustaw\s*[–-]\s*\d+\s*[–-]\s*Poz\.\s*\d+\s*$")
+# indeks górny w numerze jednostki (art. 9[1], § 2[1a]) – w PDF złożony mniejszą czcionką, patrz _keep_indices
+IDX = r"(?:\[\d+[a-z]{0,2}\])?"
+# liczebnik słowny w nagłówkach kodeksów: „KSIĘGA PIERWSZA”, „TYTUŁ WSTĘPNY”, „CZĘŚĆ OGÓLNA” (tree.ORDINAL)
+from .tree import ORDINAL  # noqa: E402
 RX_MARKER = re.compile(
-    r"^(?:„)?(?:Art\.\s*\d+[a-ząćęłńóśźż]*\.|§\s*\d+[a-ząćęłńóśźż]*\.|\d+[a-ząćęłńóśźż]{0,3}\.\s|\d+[a-ząćęłńóśźż]{0,3}\)|[a-z]{1,3}\)|[–-]\s|"
-    r"DZIAŁ\s|Rozdział\s+\d|Oddział\s+\d|Załącznik\s+nr\s+\d|@zal\s)")
+    rf"^(?:„)?(?:Art\.\s*\d+[a-ząćęłńóśźż]*{IDX}\.|§\s*\d+[a-ząćęłńóśźż]*{IDX}\.|\d+[a-ząćęłńóśźż]{{0,3}}{IDX}\.\s|"
+    rf"\d+[a-ząćęłńóśźż]{{0,3}}{IDX}\)|[a-z]{{1,3}}\)|[–-]\s|"
+    rf"DZIAŁ\s|Rozdział\s+\d|Oddział\s+\d|(?:KSIĘGA|TYTUŁ|CZĘŚĆ)\s+(?:[IVXLC]+\b|\d|{ORDINAL})|"
+    rf"Załącznik\s+nr\s+\d|@zal\s)")
+# grupa drobnych znaków będąca indeksem górnym: „[1]”, „[12a]” albo (starsze PDF-y) gołe „1” tuż za cyfrą
+RX_IDX_GROUP = re.compile(r"^\[\d{1,3}[a-z]{0,2}\]$")
+RX_IDX_BARE = re.compile(r"^\d{1,3}[a-z]{0,2}$")
+
+
+def _keep_indices(chars: list[dict], min_size: float) -> set[int]:
+    """Znaki indeksu górnego, które przeżywają filtr drobnej czcionki.
+
+    Przypisy (odnośniki „2)”, treść przypisu) są złożone poniżej min_size i wypadają, ale tą samą
+    drobną czcionką Dziennik Ustaw składa indeks górny w numerach jednostek: „Art. 9[1].”, „§ 2[1].”,
+    „art. 505[1]”. Bez niego art. 9[1] zlewa się z art. 9 – w KPC to setki jednostek.
+    Grupa drobnych znaków w jednej linii jest indeksem, gdy ma postać „[1]”, albo gdy jest gołą liczbą
+    („1”, „1a”) doklejoną do cyfry pełnej wielkości i nie kończy się nawiasem odnośnika – wtedy
+    dopisujemy nawiasy (zapis § 89 ZTP)."""
+    keep: set[int] = set()
+    # kolejność znaków w strumieniu PDF nie zawsze jest wzrokowa: składamy linie (tolerancja 3 pt jak
+    # w pdfplumber) i porządkujemy je od lewej
+    rows: list[list[dict]] = []
+    for ch in sorted(chars, key=lambda x: x["top"]):
+        if rows and abs(ch["top"] - rows[-1][0]["top"]) <= 3:
+            rows[-1].append(ch)
+        else:
+            rows.append([ch])
+    for row in rows:
+        row.sort(key=lambda x: x["x0"])
+        n = len(row)
+        i = 0
+        while i < n:
+            c = row[i]
+            if c.get("size", 10) >= min_size:
+                i += 1
+                continue
+            j = i
+            while j + 1 < n and row[j + 1].get("size", 10) < min_size and row[j + 1]["x0"] - row[j]["x1"] < 1.5:
+                j += 1
+            grp = row[i:j + 1]
+            txt = "".join(x["text"] for x in grp).strip()   # drobna spacja za indeksem należy do grupy
+            prev = row[i - 1] if i > 0 else None
+            nxt = row[j + 1] if j + 1 < n else None
+            glued = (prev is not None and prev.get("size", 10) >= min_size and prev["text"].isdigit()
+                     and c["x0"] - prev["x1"] < 1.0)
+            if RX_IDX_GROUP.match(txt):
+                keep.update(id(x) for x in grp)
+            elif glued and RX_IDX_BARE.match(txt) and not (nxt is not None and nxt["text"] == ")"):
+                body = [x for x in grp if x["text"].strip()]
+                body[0]["text"] = "[" + body[0]["text"]
+                body[-1]["text"] = body[-1]["text"] + "]"
+                keep.update(id(x) for x in grp)
+            i = j + 1
+    return keep
 
 
 # Wydobycie tekstu z PDF-a to najdroższy krok builda, a jest funkcją samych bajtów pliku –
 # trzymamy więc wynik na dysku w cache API (LEWO_CACHE, w CI leci w artefakcie razem z nim).
 # Numer wersji podbijamy przy każdej zmianie reguł ekstrakcji, żeby stary wynik nie przeżył poprawki.
-PDF_TEXT_VERSION = "1"
+PDF_TEXT_VERSION = "2"   # 2: indeksy górne „[1]” i nagłówki KSIĘGA/TYTUŁ/CZĘŚĆ
 
 
 def _pdf_cache_dir() -> pathlib.Path:
@@ -465,7 +524,9 @@ def _pdf_to_lines(pdf: bytes, min_size: float = 9.5) -> list[str]:
     rx_zal = re.compile(r"^Załącznik\s+(?:nr\s+(\d+[a-z]*)$|do\s+ustawy\s+z\s+dnia\b)")
     with pdfplumber.open(io.BytesIO(pdf)) as doc:
         for page in doc.pages:
-            p = page.filter(lambda o: o.get("object_type") != "char" or o.get("size", 10) >= min_size)
+            keep = _keep_indices(page.chars, min_size)
+            p = page.filter(lambda o: o.get("object_type") != "char" or o.get("size", 10) >= min_size
+                            or id(o) in keep)
             lines = [(ln["top"], ln["x0"], NBSP.sub(" ", ln["text"]).strip())
                      for ln in p.extract_text_lines(layout=False, strip=True)]
             # nagłówki załączników bywają złożone mniejszą czcionką (9 pt) – dodajemy je wprost
@@ -510,7 +571,7 @@ def _pdf_to_lines(pdf: bytes, min_size: float = 9.5) -> list[str]:
         elif re.match(r"^(?:„)?\d+[a-z]{0,3}\)", t):
             x_of["pkt"] = x0
             x_of.pop("lit", None)
-        elif re.match(r"^(?:„)?(?:Art\.|\d+[a-z]{0,3}\.\s)", t):
+        elif re.match(r"^(?:„)?(?:Art\.|\d+[a-z]{0,3}(?:\[\d+[a-z]{0,2}\])?\.\s)", t):
             x_of.clear()
         out.append(t)
     return out

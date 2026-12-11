@@ -1,0 +1,65 @@
+% Lewo – tekst aktu w postaci źródłowej. Wygenerowane automatycznie; nie edytować ręcznie.
+% Jedna jednostka redakcyjna na linię. Tekst nieurzędowy – urzędowy jest w Dzienniku Ustaw.
+% typ: Rozporządzenie
+% status: obowiązujący
+% wariant: O
+% zmiana w ELI: 2024-03-14T12:55:39
+\documentclass{lewo}
+\begin{document}
+\akt{DU/2023/2774}{Rozporządzenie Ministra Finansów z dnia 9 grudnia 2023 r. w sprawie elektronicznej wymiany danych z Systemu Informacji Finansowej}
+\paragraf{1}{Rozporządzenie określa:}
+\pkt{1}{minimalne wymogi techniczne, których spełnienie jest niezbędne w celu prowadzenia elektronicznej wymiany informacji;}
+\pkt{2}{sposób udostępniania podmiotom uprawnionym informacji rejestrowanych;}
+\pkt{3}{format danych przekazywanych podmiotom uprawnionym;}
+\pkt{4}{sposób i tryb przekazywania informacji o unikalnym identyfikatorze dostępu do Systemu Informacji Finansowej, zwanego dalej „SInF”, dacie nadania upoważnienia do dostępu do SInF oraz o utracie upoważnienia do dostępu do SInF.}
+\paragraf{2}{Ilekroć w rozporządzeniu jest mowa o:}
+\pkt{1}{API - należy przez to rozumieć oprogramowanie umożliwiające łączenie i wymianę danych w komunikacji pomiędzy systemami teleinformatycznymi;}
+\pkt{2}{GUI - należy przez to rozumieć graficzny interfejs użytkownika aplikacji służącej komunikacji z SInF;}
+\pkt{3}{organie właściwym - należy przez to rozumieć organ, o którym mowa w art. 5 ustawy z dnia 1 grudnia 2022 r. o Systemie Informacji Finansowej, zwanej dalej „ustawą”;}
+\pkt{4}{podmiocie uprawnionym - należy przez to rozumieć podmiot, o którym mowa w art. 19 ust. 2 ustawy;}
+\pkt{5}{wymianie danych - należy przez to rozumieć elektroniczną wymianę informacji pomiędzy podmiotem uprawnionym a SInF;}
+\pkt{6}{zapytaniu - należy przez to rozumieć wprowadzenie do SInF przez podmiot uprawniony lub osobę upoważnioną do dostępu do SInF przez taki podmiot danych identyfikacyjnych osoby fizycznej, osoby prawnej, jednostki organizacyjnej nieposiadającej osobowości prawnej lub rachunku w celu uzyskania informacji rejestrowanych dotyczących takiej osoby fizycznej, osoby prawnej, jednostki organizacyjnej nieposiadającej osobowości prawnej lub takiego rachunku.}
+\paragraf{3}{}
+\ust{1}{Podmiot uprawniony prowadzi wymianę danych z użyciem protokołu HTTPS oraz bezpiecznego połączenia VPN.}
+\ust{2}{Podmioty uprawnione zapewniają używanie rozwiązań technicznych, które gwarantują ochronę przed nieuprawnionym dostępem do informacji rejestrowanych oraz przed ich nieuprawnionym ujawnianiem, a także zapewniają rejestrowanie wszelkich działań związanych z uzyskiwaniem informacji rejestrowanych przez te podmioty.}
+\paragraf{4}{}
+\ust{1}{Udostępnianie informacji rejestrowanych podmiotom uprawnionym odbywa się za pośrednictwem:}
+\pkt{1}{GUI;}
+\pkt{2}{API.}
+\ust{2}{GUI umożliwia podmiotowi uprawnionemu:}
+\pkt{1}{wystąpienie z zapytaniem;}
+\pkt{2}{wyświetlenie danych zawierających informacje rejestrowane;}
+\pkt{3}{zapisanie danych zawierających informacje rejestrowane w postaci pliku w formacie XLSX.}
+\ust{3}{API umożliwia podmiotowi uprawnionemu:}
+\pkt{1}{wystąpienie z zapytaniem;}
+\pkt{2}{pobranie danych zawierających informacje rejestrowane;}
+\pkt{3}{wymianę danych w formacie JSON.}
+\paragraf{5}{}
+\ust{1}{GUI umożliwia podmiotowi uprawnionemu dostęp do danych zawierających:}
+\pkt{1}{niepowtarzalne oznaczenie uzyskanego przez podmiot uprawniony dostępu do SInF;}
+\pkt{2}{datę i godzinę udostępnienia informacji rejestrowanych;}
+\pkt{3}{niepowtarzalny identyfikator wyników wyszukania.}
+\ust{2}{GUI umożliwia pobranie danych, o których mowa w ust. 1, w postaci pliku w formacie XLSX.}
+\paragraf{6}{}
+\ust{1}{Udostępnienie informacji rejestrowanej następuje na podstawie:}
+\pkt{1}{wprowadzonego w zapytaniu:}
+\lit{a}{numeru Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL) osoby fizycznej, której dotyczy zapytanie,}
+\lit{b}{numeru identyfikacji podatkowej (NIP) osoby prawnej, jednostki organizacyjnej nieposiadającej osobowości prawnej lub osoby fizycznej prowadzącej działalność gospodarczą, której dotyczy zapytanie,}
+\lit{c}{numeru rachunku;}
+\pkt{2}{zapytania z wykorzystaniem co najmniej trzech danych osoby fizycznej, osoby prawnej lub jednostki organizacyjnej nieposiadającej osobowości prawnej, której dotyczy zapytanie, spośród odpowiednio:}
+\lit{a}{danych adresowych,}
+\lit{b}{imienia osoby fizycznej,}
+\lit{c}{nazwiska osoby fizycznej,}
+\lit{d}{daty urodzenia osoby fizycznej,}
+\lit{e}{numeru i serii dokumentu stwierdzającego tożsamość osoby fizycznej,}
+\lit{f}{nazwy (firmy) podmiotu,}
+\lit{g}{numeru telefonu,}
+\lit{h}{adresu poczty elektronicznej.}
+\ust{2}{Każdorazowe zapytanie obejmuje okres, za jaki informacje rejestrowane mają być udostępnione.}
+\paragraf{7}{}
+\ust{1}{Zapytanie od osoby upoważnionej na podstawie art. 21 ust. 1 ustawy uzupełnia się o dane zawierające:}
+\pkt{1}{unikalny identyfikator dostępu do SInF nadany użytkownikowi przez podmiot uprawniony;}
+\pkt{2}{informację o dacie nadania upoważnienia do dostępu do SInF osobie posługującej się unikalnym identyfikatorem dostępu do SInF.}
+\ust{2}{Informację o utracie upoważnienia do dostępu do SInF przez osobę posługującą się unikalnym identyfikatorem dostępu do SInF podmiot uprawniony przekazuje do organu właściwego za pośrednictwem kanału łączności, o którym mowa w § 4 ust. 1.}
+\paragraf{8}{Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.}
+\end{document}

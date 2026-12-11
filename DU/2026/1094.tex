@@ -1,0 +1,61 @@
+% Lewo – tekst aktu w postaci źródłowej. Wygenerowane automatycznie; nie edytować ręcznie.
+% Jedna jednostka redakcyjna na linię. Tekst nieurzędowy – urzędowy jest w Dzienniku Ustaw.
+% typ: Rozporządzenie
+% status: obowiązujący
+% wariant: O
+% zmiana w ELI: 2026-10-26T10:02:14
+\documentclass{lewo}
+\begin{document}
+\akt{DU/2026/1094}{Rozporządzenie Ministra Finansów i Gospodarki z dnia 6 sierpnia 2026 r. zmieniające rozporządzenie w sprawie ewidencji gruntów i budynków}
+\wstep{DZIENNIK USTAW RZECZYPOSPOLITEJ POLSKIEJ Warszawa, dnia 13 sierpnia 2026 r. Poz. 11009944 ROZPORZĄDZENIE MINISTRA FINANSÓW I GOSPODARKI z dnia 6 sierpnia 2026 r. zmieniające rozporządzenie w sprawie ewidencji gruntów i budynków Na podstawie art. 26 ust. 2 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792) zarządza się, co następuje:}
+\paragraf{1}{W rozporządzeniu Ministra Rozwoju, Pracy i Technologii z dnia 27 lipca 2021 r. w sprawie ewidencji gruntów i budynków (Dz. U. z 2024 r. poz. 219 i 1954) wprowadza się następujące zmiany:}
+\pkt{1}{w § 40 w ust. 11 wyrazy „lub wyciągów w postaci papierowej” zastępuje się wyrazami „oraz zarchiwizowanych plików GML w formacie kompresji ZIP udostępnianych w portalach internetowych, w szczególności w portalu danych w rozumieniu art. 2 pkt 13 ustawy z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego (Dz. U. z 2023 r. poz. 1524)”;}
+\pkt{2}{załącznik nr 9 do rozporządzenia otrzymuje brzmienie określone w załączniku nr 1 do niniejszego rozporządzenia;}
+\pkt{3}{załącznik nr 10 do rozporządzenia otrzymuje brzmienie określone w załączniku nr 2 do niniejszego rozporządzenia.}
+\paragraf{2}{Organ prowadzący rejestr cen nieruchomości dostosuje sposób udostępniania danych z rejestru cen nieruchomości do przepisów rozporządzenia zmienianego w § 1 w brzmieniu nadanym niniejszym rozporządzeniem do dnia 30 września 2026 r.}
+\paragraf{3}{Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Minister Finansów i Gospodarki: wz. M. Jaros Dziennik Ustaw – 2 – Załączniki do rozporządzenia Poz. 1094 Ministra Finansów i Gospodarki z dnia 6 sierpnia 2026 r. (poz. …) \par Załącznik nr 1 SPECSYPEFCIKYAFCIKJAA CPJOAJ ĘPCOIJOĘWCIEOGWOE MGOOD MEOLUD EDLAUN DYACNHY RCEHJE RSETJREUS TCREUN CNEIENR NUICEHROUMCHOOŚCMIO (RŚCCNI ()R CN)}
+\ust{1}{Model pojęciowy danych rejestru cen nieruchomości}
+\ust{2}{Ograniczenia nałożone na atrybuty Klasa RCN\_Nieruchomosc Ograniczenie: Nazwa: polePowierzchniNieruchomosciGruntowej Język naturalny: Atrybut pole powierzchni nieruchomości gruntowej jest sumą powierzchni działek będących przedmiotem transakcji. Nazwa: cenaNieruchomosciBrutto Język naturalny: Cena nieruchomości brutto nie może być wyższa niż cena transakcji brutto, a także mniejsza niż suma cen brutto działek, budynków i lokali wchodzących w skład nieruchomości. Klasa RCN\_Dzialka Ograniczenie: Nazwa: wymagalnoscGeometria Język naturalny: Atrybut wymagany dla wszystkich działek:}
+\pkt{1}{które posiadają geometrię w bazie danych ewidencji gruntów i budynków,}
+\pkt{2}{dla których transakcja obejmująca działkę jest wykazywana w RCN po wejściu w życie niniejszego modelu danych RCN. Klasa RCN\_Budynek Ograniczenie: Nazwa: wymagalnoscGeometria Język naturalny: Atrybut wymagany dla wszystkich budynków:}
+\pkt{1}{które posiadają geometrię w bazie danych ewidencji gruntów i budynków,}
+\pkt{2}{dla których transakcja obejmująca budynek jest wykazywana w RCN po wejściu w życie niniejszego modelu danych RCN. Klasa RCN\_Lokal Ograniczenie: Nazwa: wymagalnoscGeoreferencja Język naturalny: Atrybut wymagany dla wszystkich lokali:}
+\pkt{1}{które są zlokalizowane w budynku, który posiada geometrię w bazie danych ewidencji gruntów i budynków,}
+\pkt{2}{dla których transakcja obejmująca lokal jest wykazywana w RCN po wejściu w życie niniejszego modelu danych RCN. Dziennik Ustaw – 4 – Załącznik nrP o2z . 1094 SPECYFIKACJA USŁUG SIECIOWYCH DOTYCZĄCYCH UDOSTĘPNIANIA DANYCH SPECYFIKACJA USŁUZG RSEIEJECSIOTRWUY CCEHN D NOITEYRCUZCĄHCOYMCOHŚ UCDI OSTĘPNIANIA DANYCH Z REJESTRU CEN NIERUCHOMOŚCI}
+\ust{1}{Usługi publikujące dane dotyczące rejestru cen nieruchomości są zgodne ze standardem Web Map Service (WMS) i Web Feature Service (WFS).}
+\ust{2}{Usługi publikują dane w podziale na warstwy i obiekty:}
+\pkt{1}{ziałki,}
+\pkt{2}{udynki,}
+\pkt{3}{okale.}
+\ust{3}{Warstwy, o których mowa w pkt 2, prezentują lokalizację przestrzenną przedmiotów transakcji z rejestru cen nieruchomości zgodnie z geometrią określoną w schemacie aplikacyjnym w załączniku nr 9 do rozporządzenia Ministra Rozwoju, Pracy i Technologii z dnia 27 lipca 2021 r. w sprawie ewidencji gruntów i budynków (Dz. U. z 2024 r. poz. 219, z późn. zm.) oraz dane opisowe tych obiektów zwracane przez funkcję GetFeatureInfo (GFI).}
+\ust{4}{Skala mapy jest rozumiana jako wartość ScaleDenominator stosowana w standardach Open Geospatial Consortium (OGC) i jest wyznaczana przy założeniu znormalizowanego rozmiaru piksela renderowania wynoszącego 0,28 mm, co odpowiada zależności: skala mapy = rozdzielczość mapy (metry na piksel) / 0,00028.}
+\ust{5}{Szczegółową charakterystykę publikowanych warstw i stosowanych symboli graficznych określa tabela nr 1.}
+\ust{6}{Zasady prezentacji warstw w zależności od skali generowanej mapy określa tabela nr 2.}
+\ust{7}{Szczegółową charakterystykę parametrów funkcji GetMap usługi WMS określa tabela nr 3.}
+\ust{8}{Podstawowe parametry funkcji GetFeatureInfo usługi WMS określa tabela nr 4, przy czym pozostałe parametry są tożsame z parametrami funkcji GetMap.}
+\ust{9}{Zasady ogólne odpowiedzi GetFeatureInfo.}
+\pkt{1}{Funkcja GetFeatureInfo dla warstw: dzialki, budynki, lokale zwraca odpowiedź w formacie text/xml zgodnie ze schematem aplikacyjnym, z uwzględnieniem modelu określonego w tabelach nr 5–8.}
+\pkt{2}{Jeżeli identyfikacja wskazuje na więcej niż jeden obiekt, funkcja GetFeatureInfo zwraca wszystkie obiekty w ramach jednej odpowiedzi.}
+\pkt{3}{Elementy o krotności 0..* w modelu (np. DZI\_PRZEZN\_WMPZP, DZI\_ADRES) w odpowiedzi GetFeatureInfo są przekazywane do postaci pojedynczego elementu (0..1), którego wartość jest listą wartości zakodowaną w postaci tekstowej.}
+\ust{10}{Zasady zapisu adresu w odpowiedzi GetFeatureInfo.}
+\pkt{1}{W odpowiedzi GetFeatureInfo element adres występuje co najwyżej raz (0..1).}
+\pkt{2}{Jeżeli obiekt posiada więcej niż jeden adres, wszystkie adresy są przekazywane w jednej wartości elementu adres jako lista rozdzielona separatorem pionowym |.}
+\pkt{3}{Format pojedynczego adresu:}
+\tir{składowe adresu oddziela się średnikami,}
+\tir{składowe zapisuje się w postaci SKRÓT: Wartość,}
+\tir{dopuszcza się pomijanie składowych opcjonalnych, dla których brak wartości.}
+\pkt{4}{Skróty i znaczenie składowych:}
+\tir{MSC: miejscowość,}
+\tir{UL: ulica,}
+\tir{NR\_PORZ: numer porządkowy.}
+\pkt{5}{Wzorzec zapisu wartości elementu adres (wyrażenie regularne): \textasciicircum{}MSC:[\textasciicircum{};<>|\&"]+(?:;UL:[\textasciicircum{};<>|\&"]+)?(?:;NR\_PORZ:[\textasciicircum{};<>|\&"]+)?(?:\textbackslash{}|MSC:[\textasciicircum{};<>|\&"]+(?:;UL:[\textasciicircum{};<>| \&"]+)?(?:;NR\_PORZ:[\textasciicircum{};<>|\&"]+)?)*\$}
+\ust{11}{Zasady zapisu przeznaczenia w MPZP w odpowiedzi GetFeatureInfo.}
+\pkt{1}{W odpowiedzi GetFeatureInfo element DZI\_PRZEZN\_WMPZP występuje co najwyżej raz (0..1).}
+\pkt{2}{Jeżeli dla działki występuje więcej niż jedno przeznaczenie w MPZP, wartości są przekazywane w jednej wartości elementu DZI\_PRZEZN\_WMPZP rozdzielone średnikiem.}
+\pkt{3}{Wzorzec zapisu wartości elementu DZI\_PRZEZN\_WMPZP: \textasciicircum{}[A-Za-z]+(?:;[A-Za-z]+)*\$}
+\ust{12}{Wspólne dane zwracane dla obiektów DZIALKA, BUDYNEK i LOKAL określa tabela nr 5.}
+\ust{13}{Funkcja GetFeatureInfo dla warstwy „dzialki” zwraca obiekt typu DZIALKA z atrybutami określonymi w tabeli nr 6.}
+\ust{14}{Funkcja GetFeatureInfo dla warstwy „budynki” zwraca obiekt typu BUDYNEK z atrybutami określonymi w tabeli nr 7.}
+\ust{15}{Funkcja GetFeatureInfo dla warstwy „lokale” zwraca obiekt typu LOKAL z atrybutami określonymi w tabeli nr 8.}
+\ust{16}{Strukturę odpowiedzi GetFeatureInfo w formacie XML określa poniższy schemat aplikacyjny. Struktura odpowiedzi GetFeature dla usługi WFS zawiera wszystkie elementy odpowiedzi GetFeatureInfo usługi WMS oraz jest uzupełniona o atrybut GEOMETRIA zawierający geometrię zwracanego obiektu w formacie GML.}
+\end{document}

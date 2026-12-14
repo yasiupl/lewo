@@ -1360,3 +1360,68 @@ def test_podsumowanie_faz_liczy_udzial_w_czasie_builda():
     assert "w tym z parsowania: parser zmian 1.5 min" in s
     B.PHASES.clear()
     assert "reszta 1.0 min (100%)" in B.phases_summary(60.0)
+
+
+def _ch(text, x0, size=10.0, top=100.0):
+    w = 2.0 if size < 9.5 else 5.0
+    return {"text": text, "x0": x0, "x1": x0 + w, "top": top, "size": size, "object_type": "char"}
+
+
+def _row(*parts, top=100.0):
+    """Linia PDF z kawałków (tekst, rozmiar) składanych od lewej, bez odstępów."""
+    out, x = [], 50.0
+    for text, size in parts:
+        for t in text:
+            c = _ch(t, x, size, top if size >= 9.5 else top - 0.7)
+            out.append(c)
+            x = c["x1"]
+    return out
+
+
+def test_pdf_indeks_gorny_w_nawiasie_przezywa_filtr_przypisow():
+    """„Art. 9[1].” – indeks złożony drobną czcionką zostaje, odnośnik przypisu „2)” wypada."""
+    from lewo import textify
+    chars = _row(("Art. 9", 10.0), ("[1]", 6.5), (".", 10.0), ("2)", 6.5), (" Treść", 10.0))
+    keep = textify._keep_indices(chars, 9.5)
+    assert "".join(c["text"] for c in chars if c["size"] >= 9.5 or id(c) in keep) == "Art. 9[1]. Treść"
+
+
+def test_pdf_gola_liczba_za_cyfra_to_indeks_ale_nie_odnosnik():
+    """Starsze PDF-y: gołe „1” doklejone do numeru dostaje nawiasy; „1)” za słowem to przypis."""
+    from lewo import textify
+    chars = _row(("art. 387", 10.0), ("1", 6.5), (" § 2", 10.0), (" cywilnego", 10.0), ("1)", 6.5))
+    keep = textify._keep_indices(chars, 9.5)
+    assert "".join(c["text"] for c in chars if c["size"] >= 9.5 or id(c) in keep) == "art. 387[1] § 2 cywilnego"
+
+
+def test_pdf_indeks_z_drobna_spacja_i_kolejnosc_strumienia():
+    """Drobna spacja za „[27]” należy do grupy, a znaki w strumieniu mogą iść nie po kolei."""
+    from lewo import textify
+    chars = _row(("479", 10.0), ("[27] ", 6.5), ("– uchylony", 10.0))
+    chars.reverse()
+    keep = textify._keep_indices(chars, 9.5)
+    kept = sorted((c for c in chars if c["size"] >= 9.5 or id(c) in keep), key=lambda c: c["x0"])
+    assert "".join(c["text"] for c in kept) == "479[27] – uchylony"
+
+
+def test_naglowki_kodeksow_z_liczebnikiem_slownym():
+    """KSIĘGA PIERWSZA, TYTUŁ WSTĘPNY, CZĘŚĆ DRUGA to nagłówki, nie treść poprzedniego artykułu."""
+    from lewo import tree, textify
+    lines = ["Art. 1. Treść.", "TYTUŁ WSTĘPNY Przepisy ogólne", "Art. 2. (uchylony)",
+             "CZĘŚĆ PIERWSZA POSTĘPOWANIE ROZPOZNAWCZE", "KSIĘGA pierwsza | Proces", "Art. 2[1]. § 1. Nowy."]
+    units = tree.parse_units(lines)
+    assert [u.seg.num for u in units] == ["1", "2", "2[1]"]
+    assert units[0].text == "Treść."
+    assert units[2].heading == ["CZĘŚĆ PIERWSZA | POSTĘPOWANIE ROZPOZNAWCZE", "KSIĘGA pierwsza | Proces"]
+    for t in ("KSIĘGA DRUGA POSTĘPOWANIE NIEPROCESOWE", "TYTUŁ IV Strony", "Art. 505[1]. § 1. W", "§ 2[1]. Tekst"):
+        assert textify.RX_MARKER.match(t), t
+    # „pierwszy” w zwykłym zdaniu nie jest liczebnikiem nagłówka
+    assert not tree.RX_HEAD.match("Rozdział pierwszeństwa nie ma")
+
+
+def test_html_indeks_gorny_bez_spacji_przed_nawiasem():
+    """<h3>Art. 112<sup>1</sup>.</h3> czytane przez get_text(" ") daje „Art. 112 [1].” – numer bez spacji."""
+    from lewo import textify
+    assert textify.clean("Art. 112 [1] .") == "Art. 112[1]."
+    assert textify.clean("o którym mowa w art. 505 [1] § 2") == "o którym mowa w art. 505[1] § 2"
+    assert textify.clean("w latach 2020 [r.]") == "w latach 2020 [r.]"

@@ -59,14 +59,12 @@ akty:
   - eli: DU/1971/114  # Kodeks wykroczeń (120 nowelizacji, zgodność 100,0%)
   - eli: DU/2004/2135 # o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych
                       # (281 nowelizacji, zgodność 98,9%)
+  # KPC po poprawce indeksów górnych (art. 9[1]) w PDF i HTML oraz nagłówków KSIĘGA/TYTUŁ/CZĘŚĆ:
+  # zmierzony lokalnie 10.12.2026 – 15,5 min, szczyt 470 MB, zgodność z t.j. DU/2026/468 98,3% (wcześniej 82,7%)
+  - eli: DU/1964/296  # Kodeks postępowania cywilnego (380 nowelizacji)
   # zmierzone, ale odłożone do czasu poprawy parsera (zgodność poniżej progu 97%):
   # DU/2022/583 o pomocy obywatelom Ukrainy (45,3%), DU/2022/2243 o środkach nadzwyczajnych – ceny
-  # energii (82,8%), DU/2024/1572 o dochodach jednostek samorządu terytorialnego (84,1%),
-  # DU/1964/296 Kodeks postępowania cywilnego (82,7% przy t.j. DU/2026/468, 380 nowelizacji):
-  #   artykuły z indeksem (art. 9[1], 35[1], 505[1]…) nie zaczynają nowej jednostki — ani w naszej
-  #   rekonstrukcji z HTML, ani w tekście jednolitym z PDF, gdzie superskrypt ginie („Art. 9 .”);
-  #   w PDF gubią się też nagłówki części, ksiąg i tytułów (wpadają do treści poprzedniego artykułu).
-  #   Wcześniejsze punkty kontrolne z HTML: DU/2021/1805 98,8%, DU/2024/1568 97,0%.
+  # energii (82,8%), DU/2024/1572 o dochodach jednostek samorządu terytorialnego (84,1%).
 # Projekty (PR) bez publikacji w Dz.U. – gałęzie druk/<kadencja>/<nr>.
 # projekty_auto: także projekty bieżącej kadencji wyszukane w API Sejmu po tytułach śledzonych aktów
 # (nieogłoszone; w toku – tylko z aktywnością w ostatnich projekty_aktywne_dni dniach).

@@ -31,7 +31,12 @@ RX_LIT = re.compile(r"^([a-z]{1,3}(?:\[\d+\])?)\)\s*(.*)$")
 RX_TIR2 = re.compile(r"^[–-]\s+[–-]\s+(.*)$")
 RX_TIR = re.compile(r"^[–-]\s+(.*)$")
 
-RX_HEAD = re.compile(r"^(DZIAŁ|Dział|Rozdział|Oddział|KSIĘGA|Księga|TYTUŁ|Tytuł)\s+([0-9IVXLC]+[a-z]*)\b\s*(?:\|\s*)?(.*)$")
+# liczebnik słowny w nagłówkach kodeksów (KSIĘGA PIERWSZA, TYTUŁ WSTĘPNY, CZĘŚĆ OGÓLNA, DZIAŁ DRUGI)
+ORDINAL = (r"(?i:wstępn[ya]|ogóln[ay]|szczególn[ay]|wojskow[ay]|końcow[ya]|pierwsz[ya]|drug[ia]|trzeci[a]?|"
+           r"czwart[ya]|piąt[ya]|szóst[ya]|siódm[ya]|ósm[ya]|dziewiąt[ya]|dziesiąt[ya]|jedenast[ya]|dwunast[ya]|"
+           r"trzynast[ya]|czternast[ya]|piętnast[ya])(?![a-ząćęłńóśźż])")
+RX_HEAD = re.compile(r"^(DZIAŁ|Dział|Rozdział|Oddział|KSIĘGA|Księga|TYTUŁ|Tytuł|CZĘŚĆ|Część)\s+"
+                     rf"([0-9IVXLC]+[a-z]*\b|{ORDINAL})\s*(?:\|\s*)?(.*)$")
 RX_CW = re.compile(r"^@cw(?:\[(\^?\w+)\])?\s*(.*)$")
 REPEALED = re.compile(r"^\((?:uchylony|uchylona|uchylone|skreślony)\)$")
 

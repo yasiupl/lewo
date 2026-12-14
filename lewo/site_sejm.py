@@ -1,8 +1,8 @@
 """Strony o Sejmie w buildzie strony: głosowania i komisje projektów z Lewo, zamrażarka, marszałkowie, prezydenci."""
 from __future__ import annotations
 
+import array
 import concurrent.futures as cf
-import sys
 
 from . import eli, legis, sejm
 from . import render as R
@@ -10,18 +10,57 @@ from . import render_sejm as RS
 from .build import _rss_mb, _trim_memory
 
 
-def _write_mp_pages(site, write, per: dict, vmeta: dict, pv: dict, log=print) -> None:
+class _MpVotes(dict):
+    """Głosy posłów do ich stron: (kadencja, poseł) -> [imię, nazwisko, array('q')].
+
+    Głos to jedna liczba 64-bit: posiedzenie, numer głosowania, indeks głosu i indeks klubu
+    (wspólny słownik napisów obok). Przy ~3,3 mln głosów krotka na głos kosztowała ~300 MB RAM,
+    liczba w tablicy ~26 MB – a liczba głosowań rośnie z każdym posiedzeniem, na runnerze bez swapu."""
+
+    def __init__(self):
+        super().__init__()
+        self.names: list[str] = []
+        self._idx: dict[str, int] = {}
+
+    def code(self, s: str) -> int:
+        i = self._idx.get(s)
+        if i is None:
+            if len(self.names) >= 1024:
+                raise ValueError("ponad 1024 różnych głosów i klubów – za mało bitów w kodzie głosu")
+            i = self._idx[s] = len(self.names)
+            self.names.append(s)
+        return i
+
+    def add(self, t: int, mp, first: str, last: str, s: int, n: int, vote: str, club: str) -> None:
+        if not (0 <= s < 1 << 23 and 0 <= n < 1 << 20):
+            raise ValueError(f"głosowanie poza zakresem kodu: posiedzenie {s}, nr {n}")
+        m = self.get((t, mp))
+        if m is None:
+            m = self[(t, mp)] = [first, last, array.array("q")]
+        m[2].append((s << 40) | (n << 20) | (self.code(vote) << 10) | self.code(club))
+
+    def rows(self, packed) -> list[tuple]:
+        nm = self.names
+        return [(c >> 40, (c >> 20) & 0xFFFFF, nm[(c >> 10) & 0x3FF], nm[c & 0x3FF]) for c in packed]
+
+
+def _write_mp_pages(site, write, per: _MpVotes, vmeta: dict, pv: dict, log=print) -> None:
     by_term: dict[int, list] = {}
-    for (t, mp), (first, last, rows) in per.items():
+    n_pages = len(per)
+    for key in list(per):
+        t, mp = key
+        first, last, packed = per.pop(key)                 # dane posła zwalniane strona po stronie
+        rows = per.rows(packed)
+        del packed
         rows.sort(key=lambda r: (vmeta[(t, r[0], r[1])][0], r[0], r[1]), reverse=True)
         write(f"posel/{t}/{mp}.html", RS.page_mp(site, t, {"MP": mp, "firstName": first, "lastName": last}, rows, vmeta, pv))
         by_term.setdefault(t, []).append({"MP": mp, "firstName": first, "lastName": last, "club": rows[0][3],
                                           "n": len(rows), "k": sum(vmeta[(t, r[0], r[1])][2] for r in rows)})
     write("poslowie.html", RS.page_mps(site, by_term))
-    log(f"  posłowie: {len(per)} stron")
+    log(f"  posłowie: {n_pages} stron")
 
 
-def _collect_mp_votes(k: tuple, v: dict, per: dict, vmeta: dict) -> int:
+def _collect_mp_votes(k: tuple, v: dict, per: _MpVotes, vmeta: dict) -> int:
     t, s, n = k
     vmeta[k] = (str(v.get("date") or ""), v.get("topic") or v.get("description") or "",
                 R.is_key_vote(v), R.voting_result(v))
@@ -29,9 +68,8 @@ def _collect_mp_votes(k: tuple, v: dict, per: dict, vmeta: dict) -> int:
     for x in v.get("votes") or []:
         if not x.get("MP"):
             continue
-        m = per.setdefault((t, x["MP"]), [x.get("firstName") or "", x.get("lastName") or "", []])
         vote = "LIST" if x.get("vote") == "VOTE_VALID" else (x.get("vote") or "")
-        m[2].append((s, n, sys.intern(vote), sys.intern(x.get("club") or "")))
+        per.add(t, x["MP"], x.get("firstName") or "", x.get("lastName") or "", s, n, vote, x.get("club") or "")
         nv += 1
     return nv
 
@@ -67,7 +105,7 @@ def prepare(pr_data: dict, log=print, site=None, write=None) -> dict:
     if site is not None and write is not None:
         pv = _procs_for_vote(pr_data)
         vmeta: dict[tuple, tuple] = {}
-        per: dict[tuple, list] = {}
+        per = _MpVotes()
         n_ok, n_votes = 0, 0
         # partie po 32 głosowania: w RAM naraz tylko mała porcja surowych odpowiedzi z API
         with cf.ThreadPoolExecutor(8) as ex:
@@ -119,7 +157,7 @@ def mp_pages(site, write, votes: dict, pv: dict, log=print) -> None:
     głosowania leżą raz w `vmeta`. Przy 4 tys. głosowań i 460 posłach to ~2 mln pozycji, więc słownik
     na każdą z nich kosztował kilkaset megabajtów pamięci ponad same dane z API."""
     vmeta: dict[tuple, tuple] = {}
-    per: dict[tuple, list] = {}
+    per = _MpVotes()
     for k, v in votes.items():
         _collect_mp_votes(k, v, per, vmeta)
     _write_mp_pages(site, write, per, vmeta, pv, log=log)

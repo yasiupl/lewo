@@ -1440,3 +1440,45 @@ def test_html_indeks_gorny_bez_spacji_przed_nawiasem():
     assert textify.clean("Art. 112 [1] .") == "Art. 112[1]."
     assert textify.clean("o którym mowa w art. 505 [1] § 2") == "o którym mowa w art. 505[1] § 2"
     assert textify.clean("w latach 2020 [r.]") == "w latach 2020 [r.]"
+
+
+def test_act_outline_nests_headings_and_ranges():
+    """Systematyka z nagłówków przy artykułach: część > dział > rozdział, zakresy artykułów."""
+    from lewo.render import act_outline
+    flat = [("art-1", {"t": "art", "n": "1", "h": ["CZĘŚĆ OGÓLNA", "Rozdział I | Zasady"]}),
+            ("art-1/par-1", {"t": "par", "n": "1"}),
+            ("art-2", {"t": "art", "n": "2"}),
+            ("art-3", {"t": "art", "n": "3", "h": ["Rozdział II | Formy"]}),
+            ("art-3[1]", {"t": "art", "n": "3[1]"}),
+            ("art-4", {"t": "art", "n": "4", "h": ["CZĘŚĆ SZCZEGÓLNA"]})]
+    out = act_outline(flat)
+    assert [(n["k"], n["n"], n["a"], n["z"]) for n in out] == [("CZĘŚĆ", "OGÓLNA", "1", "3[1]"), ("CZĘŚĆ", "SZCZEGÓLNA", "4", "4")]
+    assert [(c["n"], c["t"], c["a"], c["z"]) for c in out[0]["c"]] == [("I", "Zasady", "1", "2"), ("II", "Formy", "3", "3[1]")]
+
+
+def test_act_label():
+    from lewo.render import act_label
+    assert act_label("Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych") == \
+        ("PIT", "o podatku dochodowym od osób fizycznych")
+    assert act_label("Ustawa z dnia 21 maja 1999 r. o broni i amunicji") == ("o broni i amunicji", "")
+    assert act_label("Ustawa z dnia 6 czerwca 1997 r. - Kodeks postępowania karnego") == ("Kodeks postępowania karnego", "")
+
+
+def test_law_tree_groups_by_journal_and_year():
+    from lewo.render import law_tree
+    acts = [{"eli": "DU/1991/350", "slug": "DU-1991-350", "title": "Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych",
+             "versions": 3, "last": "2026-12-01", "future": 1, "units": 10,
+             "checkpoints": [{"date": "2025-01-10", "eli": "DU/2025/163", "score": 0.987, "mismatch": 4, "units": 300}]},
+            {"eli": "DU/1997/553", "slug": "DU-1997-553", "title": "Ustawa z dnia 6 czerwca 1997 r. - Kodeks karny",
+             "versions": 2, "last": "2026-11-21", "future": 0, "units": 5, "checkpoints": []}]
+    outlines = {"DU/1991/350": [{"k": "Rozdział", "n": "1", "t": "Przepisy ogólne", "a": "1", "z": "5", "r": 4, "c": [], "u": "art"}]}
+    now = [{"state": "sejm", "items": [{"number": "1", "acts": ["DU/1997/553"]}]}]
+    html = law_tree(acts, outlines, now, "2026-12-14")
+    assert html.count('class="t-dir"') == 3                    # DU, 1991, 1997
+    assert "350.tex" in html and "553.tex" in html
+    assert 'href="/akt/DU-1991-350#art-1"' in html and "art. 1–5" in html
+    assert "+1 czeka" in html and "1 w Sejmie" in html
+    assert "Ustawa bez podziału na rozdziały" in html          # KK bez systematyki w tym przykładzie
+    assert 'class="tq q-mid"' in html and "98,7%" in html and "różni się 4 z 300" in html
+    assert 'class="tq q-na"' in html                          # bez tekstu jednolitego: kreska, nie 0%
+    assert 'href="/jakosc#DU-1991-350"' in html

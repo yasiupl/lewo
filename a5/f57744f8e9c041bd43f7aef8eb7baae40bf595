@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/2005/141": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2026-12-16",
+     "kind": "insert_unit",
+     "message": "dodano pkt 2a",
+     "ref": "Art. 1 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 2 po pkt 2 dodaje się pkt 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 2"
+    },
+    {
+     "effective": "2026-12-16",
+     "kind": "insert_unit",
+     "message": "dodano lit. ba",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 24 w ust. 1 w pkt 2 po lit. b dodaje się lit. ba w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24 ust. 1 pkt 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/780",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

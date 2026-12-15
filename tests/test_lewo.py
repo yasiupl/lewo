@@ -762,6 +762,21 @@ def test_mp_pages_rows_without_dict_per_vote():
     assert "Nazwisko1" in pages["poslowie.html"] and "Nazwisko2" in pages["poslowie.html"]
 
 
+def test_mp_votes_packed_roundtrip():
+    """Głos posła upakowany w jedną liczbę: posiedzenie, nr głosowania, głos i klub wracają bez zmian."""
+    from lewo.site_sejm import _MpVotes
+    per = _MpVotes()
+    per.add(10, 7, "Jan", "Kowalski", 1, 1, "YES", "KO")
+    per.add(10, 7, "Jan", "Kowalski", 999, 1048575, "LIST", "")
+    per.add(10, 8, "Anna", "Nowak", 54, 312, "ABSENT", "Polska2050-TD")
+    assert per.rows(per[(10, 7)][2]) == [(1, 1, "YES", "KO"), (999, 1048575, "LIST", "")]
+    assert per.rows(per[(10, 8)][2]) == [(54, 312, "ABSENT", "Polska2050-TD")]
+    assert per[(10, 8)][:2] == ["Anna", "Nowak"]
+    import pytest
+    with pytest.raises(ValueError):
+        per.add(10, 7, "Jan", "Kowalski", 1, 1 << 20, "YES", "KO")
+
+
 def test_club_mini_uses_saved_club_table_after_votes_freed():
     """Po stronach posłów listy imienne są zwalniane; rozkład klubowy zostaje zapisany w głosowaniu."""
     from lewo import sejm

@@ -433,3 +433,45 @@ document.addEventListener("DOMContentLoaded", function () { window.lewoFilters()
     if (q.value) apply();
   }
 }
+
+// strona główna: filtr i rozwijanie drzewa prawa
+(() => {
+  const q = document.querySelector('input[data-tree-find]');
+  const tree = document.getElementById('drzewo');
+  if (!q || !tree) return;
+  const acts = [...tree.querySelectorAll('.t-act')];
+  const dirs = [...tree.querySelectorAll('.t-dir')];
+  const empty = tree.querySelector('[data-tree-empty]');
+  const norm = s => s.toLowerCase().replace(/[.„”"'/]/g, ' ').replace(/\s+/g, ' ').trim();
+  const apply = () => {
+    const terms = norm(q.value).split(' ').filter(Boolean);
+    let n = 0;
+    acts.forEach(li => {
+      const ok = terms.every(t => norm(li.dataset.q || li.textContent).includes(t));
+      li.hidden = !ok;
+      if (ok) n++;
+    });
+    dirs.slice().reverse().forEach(d => {
+      d.hidden = !d.querySelector('.t-act:not([hidden])');
+      if (terms.length && !d.hidden) d.querySelector('details').open = true;
+    });
+    if (empty) empty.hidden = n > 0;
+  };
+  q.addEventListener('input', apply);
+  const tog = tree.querySelector('[data-tree-toggle]');
+  if (tog) tog.addEventListener('click', () => {
+    const open = tog.dataset.open !== '1';
+    tree.querySelectorAll('.t-act details, .t-out details').forEach(d => { d.open = open; });
+    tog.dataset.open = open ? '1' : '';
+    tog.textContent = open ? 'Zwiń wszystko' : 'Rozwiń wszystko';
+  });
+})();
+
+// graf gałęzi prawo na stronie głównej: otwórz przewinięty do „dziś” (dwie zaplanowane zmiany nad linią)
+(() => {
+  const box = document.querySelector('.lgraph');
+  const today = box && box.querySelector('li.today');
+  if (!today) return;
+  const row = today.offsetHeight || 34;
+  box.scrollTop = Math.max(0, today.getBoundingClientRect().top - box.getBoundingClientRect().top - 2 * row);
+})();

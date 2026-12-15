@@ -114,11 +114,13 @@ def _lane_nodes_merged(key: str, pr: dict) -> list[dict]:
     return out
 
 
-def _lane_nodes_branch(key: str, view: dict, act: str) -> list[dict]:
-    """Proces z gałęzią druk/*: commity wersji tekstu dotykające aktu + Senat i koniec (weto, zastąpienie)."""
+def _lane_nodes_branch(key: str, view: dict, act) -> list[dict]:
+    """Proces z gałęzią druk/*: commity wersji tekstu dotykające aktu (albo któregoś z zestawu aktów)
+    + Senat i koniec (weto, zastąpienie)."""
     num = key.split("-")[1]
+    acts = {act} if isinstance(act, str) else set(act)
     out = [{"date": c["date"], "label": f"druk {num} · {c['label']}", "href": f"/pr/{key}#v-{c['sha'][:12]}", "kind": "stage"}
-           for c in view.get("commits") or [] if any(t["act"] == act for t in c["acts"])]
+           for c in view.get("commits") or [] if any(t["act"] in acts for t in c["acts"])]
     if not out:
         return []
     last = out[-1]["date"]
@@ -209,6 +211,66 @@ def act_graph(act: str, versions: list, pos: dict, commits: list, prs: dict, tod
         info.append({"key": key, "state": p["state"], "title": p["title"], "first": ids[-1]})
     return G.build(main, lanes, extra, today), info
 
+
+
+def law_graph(commits: list, acts_map: dict, pr_index: list, pr_data: dict, today: str,
+              back: int = 120, ahead: int = 60, max_lanes: int = 8) -> dict:
+    """Graf gałęzi całego prawa na stronę główną: gałąź prawo z ostatnich `back` dni (i zaplanowanymi
+    zmianami na `ahead` dni) oraz najświeższe procesy w Sejmie jako tory – odchodzą od tekstu z dnia
+    wniesienia i wracają w dniu wejścia w życie albo kończą się wetem."""
+    d0 = dt.date.fromisoformat(today)
+    lo, hi = (d0 - dt.timedelta(days=back)).isoformat(), (d0 + dt.timedelta(days=ahead)).isoformat()
+    real = [c for c in commits if c["kind"] in ("nowelizacja", "tekst-ogloszony") and lo <= c["date"] <= hi
+            and any(a in acts_map for a in c["acts"])]
+    main = []
+    for c in real:
+        sh = c["sha"][:12]
+        names = ", ".join(dict.fromkeys(R.act_label(acts_map[a]["title"])[0] for a in c["acts"] if a in acts_map))
+        chips = [("druk", f"druk {c['pr'].split('-')[1]}", f"/pr/{c['pr']}")] if c.get("pr") else []
+        if c["date"] > today:
+            chips.append(("fut", "zaplanowana", None))
+        main.append(G.Node(f"m{sh}", c["date"], None, f"{names} · {c['subject']}", f"/zmiana/{sh}",
+                           kind="planned" if c["date"] > today else "commit", chips=chips))
+    idx = {n.id: i for i, n in enumerate(main)}
+    merged_in: dict = {}
+    for c in real:
+        if c.get("pr"):
+            merged_in.setdefault(c["pr"], f"m{c['sha'][:12]}")
+    cands = []
+    for p in pr_index:
+        key, data = p["key"], pr_data.get(p["key"])
+        if not data:
+            continue
+        if p.get("branch"):
+            pts, merge = _lane_nodes_branch(key, data, set(acts_map)), None
+        elif key in merged_in:
+            pts, merge = _lane_nodes_merged(key, data), merged_in[key]
+        else:
+            continue
+        pts = sorted((x for x in pts if lo <= x["date"] <= hi), key=lambda x: x["date"])
+        if not pts:
+            continue
+        if merge and pts[-1]["date"] > main[idx[merge]].date:
+            merge = None
+        cands.append((pts[-1]["date"], key, p, pts, merge))
+    cands.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    # pół na pół: projekty, które wróciły do gałęzi prawo (widać odejście i scalenie), i te wciąż w toku
+    merged = [x for x in cands if x[4]][:max_lanes // 2]
+    pick = merged + [x for x in cands if not x[4]][:max_lanes - len(merged)]
+    lanes, extra = [], {}
+    for _, key, p, pts, merge in sorted(pick, key=lambda x: (x[0], x[1]), reverse=True):
+        ids = []
+        for j, x in enumerate(pts):
+            nid = f"p{key}-{j}"
+            extra[nid] = G.Node(nid, x["date"], key, x["label"], x["href"], kind=x["kind"])
+            ids.append(nid)
+        stop = idx[merge] if merge else len(main)
+        base = None
+        for n in main[:stop]:
+            if n.date <= pts[0]["date"]:
+                base = n.id
+        lanes.append(G.Lane(key, p["state"], p["title"], ids, base, merge))
+    return G.build(main, lanes, extra, today)
 
 
 def load_from_www(prev: pathlib.Path, repo: pathlib.Path, commits: list, log=print) -> tuple[list, dict, dict]:
@@ -338,6 +400,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                   "".join((assets / f).read_text(encoding="utf-8") for f in ("lewo.js", "link.js", "stan.js", "ztp.js")), today, generated,
                   str(cfg.get("start") or ""), str(cfg.get("adres") or R.SITE_URL), str(cfg.get("plausible") or ""))
 
+    outlines: dict = {}                                  # systematyka ustaw do drzewa na /ustawy
     def write(rel: str, text: str):
         p = out / rel
         p.parent.mkdir(parents=True, exist_ok=True)
@@ -531,6 +594,8 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                "last": current[-1]["date"] if current else None, "future": len(versions) - len(current),
                "checkpoints": checkpoints, "units": len(prev or [])}
         acts_index.append(act)
+        if cur_flat is not None:
+            outlines[a] = R.act_outline(cur_flat)
         # strony tekstu: obowiązujący i zaplanowane
         planned = [versions[i] for i in sorted(planned_flats)]
         # projekty, z których pochodzą kolejne brzmienia przepisów (blame przepisu na stronie tekstu)
@@ -636,7 +701,6 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
             log(f"  ! strony Sejmu: {e}\n{traceback.format_exc()}")
     write("pr.html", R.page_prs(site, pr_index))
     write("historia.html", R.page_history(site, commits, acts_map))
-    write("ustawy.html", R.page_acts(site, acts_index))
     write("jakosc/index.html", R.page_quality(site, acts_index, commits))   # obok katalogu jakosc/
     rule_usage = None
     try:
@@ -720,9 +784,13 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     k = next((i for i, l in enumerate(lines) if l.startswith("\\art{27}")), 0)
     tex = "\n".join(l if len(l) <= 92 else l[:91] + "…" for l in lines[k:k + 4])
     ex = {"start": str(cfg.get("start")), "commit": ex_commit, "asof": f"{today[:4]}-01-01", "qmin": min(scores, default=None), "qmax": max(scores, default=None)}
-    write("index.html", R.page_home(site, acts_index, commits, pr_index, hero_graph, hero_act, ex,
+    lg = law_graph(commits, acts_map, pr_index, pr_data, today)
+    log(f"  graf prawa na stronę główną: {len(lg['rows'])} wierszy, {len(lg['lanes'])} torów, {lg['ncols']} kolumn")
+    write("index.html", R.page_home(site, acts_index, commits, pr_index, lg, hero_act, ex,
                                     now=now, sittings=[s for s in sittings if s["term"] == sit_terms[-1]] if sittings else [],
-                                    last_sitting=last_sitting, ov=ov))
+                                    last_sitting=last_sitting, ov=ov, outlines=outlines))
+    write("ustawy.html", R.page_acts(site, acts_index, commits, outlines, now=now, ov=ov,
+                                     sittings=[s for s in sittings if s["term"] == sit_terms[-1]] if sittings else []))
     write("o-projekcie.html", R.page_about(site, str(cfg.get("start")), tex))
 
     index = {
@@ -738,7 +806,7 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
                            commits, pr_data, acts_index, site.base, today)
     log(f"  kanały RSS: {len(made)}")
     write("llms.txt", llms_txt(site.base, acts_index))
-    shutil.copytree(assets, out / "assets")
+    shutil.copytree(assets, out / "assets", dirs_exist_ok=True)
     shutil.copy(ROOT / "www" / "vercel.json", out / "vercel.json")
     # aplikacja (PWA) i funkcja formularza uwag
     for f in ("sw.js", "manifest.webmanifest"):

@@ -258,13 +258,17 @@ def append_at_end(text: str, new: str) -> str:
 
 def _repeal_syst(root: Unit, op: Operation) -> Result:
     """„w dziale II uchyla się rozdział 3a”: artykuły od nagłówka do następnego nagłówka tego samego
-    lub wyższego stopnia stają się uchylone, nagłówek dostaje tytuł „(uchylony)”."""
+    lub wyższego stopnia stają się uchylone, nagłówek dostaje tytuł „(uchylony)”.
+    Zakres „w dziale III uchyla się rozdziały 1a–1c” obejmuje kolejne nagłówki tego stopnia od pierwszego
+    do ostatniego z zakresu, w kolejności tekstu (bez zgadywania numeracji pośredniej)."""
     path = [p.split(" ", 1) for p in op.scope.split("/")]
     label, num = path[-1]
+    lo, _, hi = (x.strip() for x in re.sub(r"\s*[–-]\s*", "-", num).partition("-"))
+    hi = hi or lo
     within = path[:-1]
     lvl = SYST_ORDER.get(label, 9)
     cur: dict[str, str] = {}
-    hit, n = False, 0
+    hit, open_, n = False, False, 0
     for u in root.children:
         for i, h in enumerate(u.heading or []):
             m = re.match(r"^(KSIĘGA|TYTUŁ|DZIAŁ|Dział|Rozdział|Oddział)\s+(\S+)", h)
@@ -274,11 +278,12 @@ def _repeal_syst(root: Unit, op: Operation) -> Result:
             cur[lab] = m.group(2)
             for k in [k for k in cur if SYST_ORDER.get(k, 9) > SYST_ORDER.get(lab, 9)]:
                 cur.pop(k)
-            if hit and SYST_ORDER.get(lab, 9) <= lvl:
-                hit = False
-            if lab == label and m.group(2) == num and all(cur.get(l2) == n2 for l2, n2 in within):
-                hit = True
-                u.heading[i] = f"{m.group(1)} {num} | (uchylony)"
+            same = lab == label and all(cur.get(l2) == n2 for l2, n2 in within)
+            if hit and SYST_ORDER.get(lab, 9) <= lvl and not (same and open_):
+                hit = open_ = False
+            if same and (m.group(2) == lo or hit):
+                hit, open_ = True, m.group(2) != hi
+                u.heading[i] = f"{m.group(1)} {m.group(2)} | (uchylony)"
         if hit and u.seg is not None and u.seg.type is UnitType.ART:
             if not u.repealed:
                 u.repealed, u.text, u.children, u.tail = True, "", [], ""

@@ -10,6 +10,7 @@
 \newcommand{\dzial}[2]{\bigskip{\centering\bfseries DZIAŁ #1\\ #2\par}\medskip}
 \newcommand{\rozdzial}[2]{\bigskip{\centering\bfseries Rozdział #1\\ #2\par}\medskip}
 \newcommand{\oddzial}[2]{\medskip{\centering Oddział #1\\ \textit{#2}\par}\smallskip}
+\newcommand{\czesc}[2]{\bigskip{\centering\bfseries CZĘŚĆ #1\\ #2\par}\medskip}
 \newcommand{\ksiega}[2]{\bigskip{\centering\bfseries KSIĘGA #1\\ #2\par}\medskip}
 \newcommand{\tytul}[2]{\bigskip{\centering\bfseries TYTUŁ #1\\ #2\par}\medskip}
 \newcommand{\art}[2]{\par\smallskip\textbf{Art.~#1.} #2\par}

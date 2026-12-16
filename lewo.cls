@@ -13,6 +13,7 @@
 \newcommand{\czesc}[2]{\bigskip{\centering\bfseries CZĘŚĆ #1\\ #2\par}\medskip}
 \newcommand{\ksiega}[2]{\bigskip{\centering\bfseries KSIĘGA #1\\ #2\par}\medskip}
 \newcommand{\tytul}[2]{\bigskip{\centering\bfseries TYTUŁ #1\\ #2\par}\medskip}
+\newcommand{\naglowek}[1]{\medskip{\centering\bfseries #1\par}\smallskip}
 \newcommand{\art}[2]{\par\smallskip\textbf{Art.~#1.} #2\par}
 \newcommand{\paragraf}[2]{\par\hangindent=1em \S~#1. #2\par}
 \newcommand{\ust}[2]{\par\hangindent=1em #1. #2\par}

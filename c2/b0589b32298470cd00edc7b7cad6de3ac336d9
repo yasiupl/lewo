@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2026-12-18",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 11",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 21 w ust. 1 w pkt 160 kropkę zastępuje się średnikiem i dodaje się pkt 161 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 160"
+    },
+    {
+     "effective": "2026-12-18",
+     "kind": "insert_unit",
+     "message": "dodano pkt 161",
+     "ref": "Art. 11",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 21 w ust. 1 w pkt 160 kropkę zastępuje się średnikiem i dodaje się pkt 161 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 21 ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/1609",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

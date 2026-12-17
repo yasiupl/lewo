@@ -25,4 +25,5 @@
 \newcommand{\uchylony}{(uchylony)}
 \newcommand{\wstep}[1]{#1\par\medskip}
 \newcommand{\zalacznik}[2]{\clearpage{\bfseries Załącznik nr #1}\par #2\par}
+\newcommand{\wersja}[2]{\clearpage{\bfseries Wersja językowa: #1}\par #2\par}
 \newcommand{\tabela}[1]{\par\smallskip{\small\begin{tabular}{|l|l|l|l|}\hline #1\\\hline\end{tabular}}\par\smallskip}

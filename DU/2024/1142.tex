@@ -7,7 +7,7 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2024/1142/text.html (pobrano 2026-12-10)
 % sha256 źródła: cd4bdcc05b9b8f60d02e5e31527988aebd8970cbe36f2416b6e38cc664d297b0
 % tekst: HTML z API ELI
-% ekstrakcja: html1; kod lewo 4fe3637a94e8
+% ekstrakcja: html2; kod lewo 43e32accf0e8
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2024/1142}{Rozporządzenie Ministra Finansów z dnia 23 lipca 2024 r. w sprawie identyfikatorów i numerów rozliczeniowych nadawanych niektórym dostawcom usług płatniczych oraz unikatowych identyfikatorów nadawanych rachunkom płatniczym prowadzonym przez tych dostawców}
@@ -87,4 +87,52 @@
 \lit{b}{pkt 8 ustawy, określa załącznik nr 5 do rozporządzenia.}
 \paragraf{14}{NBP publikuje na stronie internetowej www.ewib.nbp.pl wykaz identyfikatorów działających dostawców oraz aktywnych numerów rozliczeniowych.}
 \paragraf{15}{Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.}
+\zalacznik{1}{Zakres danych przekazywanych w zgłoszeniu do EWIB 2.0}
+\ust{1}{Adres korespondencyjny - dane adresowe dostawcy, inne niż dane zawarte w rejestrze sądowym lub rejestrze działalności gospodarczej służące do przesyłania korespondencji, wraz z dodatkową informacją dotyczącą lokalizacji dostawcy.}
+\ust{2}{Adres pocztowy - dane adresowe dostawcy zgodne z adresem siedziby dostawcy, według danych zawartych w rejestrze sądowym lub rejestrze działalności gospodarczej.}
+\ust{3}{E-mail - ogólnie dostępny adres e-mail wskazany jako adres do kontaktu z dostawcą.}
+\ust{4}{Adres strony internetowej - kod w formacie URL umożliwiający dostęp do oficjalnej strony internetowej dostawcy.}
+\ust{5}{BIC* - Kod Identyfikujący Instytucję nadany przez Stowarzyszenie na rzecz Światowej Międzybankowej Telekomunikacji Finansowej (SWIFT), przypisany do numeru rozliczeniowego i stosowany przez dostawcę w rozliczeniach płatniczych.}
+\ust{6}{BIC SEPA* - BIC przypisany do numeru rozliczeniowego stosowany przez dostawcę zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającym wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającym rozporządzenie (WE) nr 924/2009 (Dz. Urz. UE L 94 z 30.03.2012, str. 22, z późn. zm.).}
+\ust{7}{BIC TARGET2* - BIC przypisany do numeru rozliczeniowego stosowany przez dostawcę w systemie TARGET2 (Transeuropejski Zautomatyzowany Błyskawiczny System Rozrachunku Brutto w Czasie Rzeczywistym).}
+\ust{8}{BIC SORBNET2* - BIC przypisany do numeru rozliczeniowego stosowany przez dostawcę w systemie SORBNET2.}
+\ust{9}{Data początkowa wspólnego korzystania z numeru rozliczeniowego (współdzielenia) - data rozpoczęcia okresu wspólnego korzystania przez podmioty z tego samego numeru rozliczeniowego w rozliczeniach międzybankowych.}
+\ust{10}{Data końcowa współdzielenia - data zakończenia okresu wspólnego korzystania przez podmioty z tego samego numeru rozliczeniowego w rozliczeniach międzybankowych.}
+\ust{11}{Data przejęcia - wskazany przez dostawcę dzień, z którym nastąpiło połączenie podmiotów, lub dzień przejęcia numeru rozliczeniowego (dzień, na który podmioty uzgodniły przejęcie numeru).}
+\ust{12}{Data odwieszenia numeru rozliczeniowego - data rozpoczęcia korzystania z numeru rozliczeniowego w rozliczeniach międzybankowych po okresie czasowego zaniechania korzystania z danego numeru rozliczeniowego w tych rozliczeniach.}
+\ust{13}{Data rejestracji w rejestrze - data pierwszego wpisu dostawcy w rejestrze sądowym lub rejestrze działalności gospodarczej.}
+\ust{14}{Data rozpoczęcia działalności - data określona przez dostawcę, od której dostawca rozpoczyna relacje operacyjne z klientami.}
+\ust{15}{Data zakończenia działalności - data określona przez dostawcę, od której dostawca kończy relacje operacyjne z klientami.}
+\ust{16}{Data zakończenia korzystania z numeru rozliczeniowego - data wykreślenia numeru rozliczeniowego z wykazu i zakończenia jego wykorzystywania w rozliczeniach międzybankowych.}
+\ust{17}{Data zawieszenia numeru rozliczeniowego - data rozpoczęcia okresu czasowego zaniechania korzystania z numeru rozliczeniowego w rozliczeniach międzybankowych.}
+\ust{18}{Identyfikator dostawcy - identyfikator nadany przez NBP.}
+\ust{19}{Identyfikator dostawcy zrzeszającego.}
+\ust{20}{Kody BIN - Numer Identyfikujący Bank - sześciocyfrowe numery identyfikujące dostawcę jako wydawcę karty płatniczej w ramach schematu płatniczego (np. BIN VISA, BIN MasterCard).}
+\ust{21}{Kraj - państwo, w którym dany dostawca prowadzi działalność, a w przypadku oddziału - państwo pochodzenia jednostki macierzystej.}
+\ust{22}{Logo - graficzny znak dostawcy lub nazwy handlowej.}
+\ust{23}{Miejscowość - miejscowość, w której dostawca ma siedzibę.}
+\ust{24}{Nazwa dostawcy - nazwa (firma), pod którą dostawca prowadzi działalność, zgodna z wpisem w rejestrze sądowym lub rejestrze działalności gospodarczej; w przypadku gdy nazwa (firma) wpisana do rejestru sądowego lub rejestru działalności gospodarczej różni się od nazwy (firmy) wskazanej w zezwoleniu właściwego organu nadzoru (np. Komisji Nadzoru Finansowego) - nazwa (firma) dostawcy zgodna z tym zezwoleniem, z zachowaniem znaków pisarskich.}
+\ust{25}{Nazwa handlowa - prawnie zastrzeżone określenie identyfikujące dostawcę, inne niż nazwa (firma) zamieszczona w rejestrze sądowym lub rejestrze działalności gospodarczej, w postaci np. skrótu nazwy (firmy) dostawcy, nazwy produktu lub usługi, używana przede wszystkim w celach marketingowych.}
+\ust{26}{Nazwa jednostki organizacyjnej - nazwa jednostki organizacyjnej dostawcy właściwej dla jego siedziby, np. centrala.}
+\ust{27}{Nazwa jednostki macierzystej - nazwa instytucji zagranicznej, w imieniu której działa oddział**.}
+\ust{28}{Nazwa numeru rozliczeniowego - nazwa numeru rozliczeniowego, inna niż nazwa jednostki organizacyjnej dostawcy korzystającej z tego numeru.}
+\ust{29}{Numer ewidencyjny - numer techniczny nadany przez EWIB 2.0 jednostce organizacyjnej dostawcy w celu nadania numeru rozliczeniowego.}
+\ust{30}{Numer GIIN - Globalny Numer Identyfikujący Pośrednika - numer identyfikacyjny raportującej polskiej instytucji finansowej, o której mowa w ustawie z dnia 9 października 2015 r. o wykonywaniu Umowy między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych Ameryki w sprawie poprawy wypełniania międzynarodowych obowiązków podatkowych oraz wdrożenia ustawodawstwa FATCA (Dz. U. z 2023 r. poz. 41, z późn. zm.), uzyskiwany w ramach rejestracji w Internal Revenue Service - urzędzie podatkowym w USA.}
+\ust{31}{Numer LEI - Identyfikator Podmiotu Prawnego - międzynarodowy numer rejestracyjny identyfikujący podmioty będące stronami transakcji zawieranych na rynkach finansowych.}
+\ust{32}{NIP - numer ewidencji podatkowej dostawcy.}
+\ust{33}{Numer rozliczeniowy - numer służący do identyfikacji dostawcy w rozliczeniach międzybankowych.}
+\ust{34}{Numery telefonów kierownictwa dostawcy - ogólnie dostępne numery telefonów kontaktowych do kierownictwa (np. zarządu) dostawcy.}
+\ust{35}{Numer organu nadzorczego - numer dostawcy nadany przez właściwy organ nadzoru (np. Komisję Nadzoru Finansowego) lub informacja o podstawie prawnej działania dostawcy w przypadku, gdy dostawca nie podlega wpisowi do rejestru usług płatniczych.}
+\ust{36}{Numer wpisu w rejestrze - numer nadany dostawcy w rejestrze sądowym lub rejestrze działalności gospodarczej.}
+\ust{37}{Numery telefonów, faksów - ogólnie dostępne numery telefonów i faksów wskazane jako numery do kontaktu z dostawcą.}
+\ust{38}{Symbol literowy - unikatowy symbol określony przez dostawcę, wykorzystywany na potrzeby identyfikacji dostawcy w EWIB 2.0, składający się z maksymalnie sześciu znaków (małe i wielkie litery).}
+\ust{39}{Typ jednostki organizacyjnej - rodzaj jednostki organizacyjnej dostawcy realizującej zadania dostawcy związane z przeprowadzaniem rozliczeń pieniężnych (np. jednostka centralna dostawcy).}
+\ust{40}{Zrzeszenie - informacja dotycząca funkcji dostawcy w zrzeszeniu („zrzeszony”, „zrzeszający” lub „nie dotyczy”). \par * W przypadku gdy numer rozliczeniowy jest wykorzystywany w różnych systemach płatności z tym samym kodem BIC, należy stosować ten kod w każdym systemie płatności. \par ** Dotyczy dostawców, którzy podejmują na terytorium Rzeczypospolitej Polskiej działalność transgraniczną w formie oddziału lub za pośrednictwem agenta.}
+\zalacznik{2}{Sposób wyliczenia cyfry kontrolnej numeru rozliczeniowego \par patrz oryginał}
+\zalacznik{3}{Wniosek o nadanie numeru rozliczeniowego}
+\ust{1}{Cyfrą kontrolną jest wynik przekształcenia matematycznego poprzednich cyfr numeru metodą modulo 10, tj. metodą \par powiązania numeru jednostki organizacyjnej z systemem cyfr kontrolnych, polegającą na stosowaniu mnożników pozycyjnych (wag) w wielokrotnej kolejności 3, 9, 7, i 1 przy dzieleniu przez (modulo) 10 dla reszty 0, dokonanego według wzoru: \par \textbackslash{}(K = (10 - (\textbackslash{}sum\textbackslash{}limits\_\{i = 1\}\textasciicircum{}7 \{x\_i y\_i)\textbackslash{}bmod 10)\textbackslash{}bmod 10\} \textbackslash{})}
+\ust{2}{Układ wag: \par Numer rozliczeniowy: \par \tabela{Pozycja (i) & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\ Cyfra (x) & W & W & W & W & W & J & J & K \\ Waga (y) & 3 & 9 & 7 & 1 & 3 & 9 & 7 & 1} \par gdzie: \par W - oznacza cyfrę symbolu wyróżniającego (wyróżnika), \par J - oznacza cyfrę oznaczenia porządkowego, \par K - oznacza cyfrę kontrolną.}
+\ust{3}{Weryfikacja poprawności cyfry kontrolnej jest dokonywana według wzoru: \par \textbackslash{}((\textbackslash{}sum\textbackslash{}limits\_\{i = 1\}\textasciicircum{}8 \{x\_i y\_i)\textbackslash{}bmod 10 = 0\} \textbackslash{})}
+\zalacznik{4}{Wniosek o nadanie identyfikatora dostawcy, o którym mowa w art. 4 ust. 2 pkt 4-6 i 9 ustawy (wzór) \par patrz oryginał}
+\zalacznik{5}{Wniosek o nadanie identyfikatora dostawcy, o którym mowa w art. 4 ust. 2 pkt 8 ustawy (wzór) \par patrz oryginał}
 \end{document}

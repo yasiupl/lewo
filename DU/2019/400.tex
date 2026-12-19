@@ -7,7 +7,7 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2019/400/text.html (pobrano 2026-12-10)
 % sha256 źródła: cf4b643e30dc2371bc6fd0fbe541be7f28d773f9c83449b91aeeb9be28b1a2ce
 % tekst: HTML z API ELI
-% ekstrakcja: html1; kod lewo 4fe3637a94e8
+% ekstrakcja: html2; kod lewo 43e32accf0e8
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2019/400}{Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 26 lutego 2019 r. w sprawie warstwy elektronicznej dowodu osobistego}
@@ -77,4 +77,79 @@
 \paragraf{24}{Unieważnienie dowodu osobistego w Rejestrze Dowodów Osobistych powoduje unieważnienie certyfikatów zamieszczonych w warstwie elektronicznej dowodu osobistego. Dane o unieważnieniu dowodu osobistego są przekazywane z Rejestru Dowodów Osobistych do systemu teleinformatycznego, o którym mowa w § 21.}
 \rozdzial{6}{Przepis końcowy}
 \paragraf{25}{Rozporządzenie wchodzi w życie z dniem 4 marca 2019 r.}
+\zalacznik{1}{Wymagania techniczne dla warstwy elektronicznej dowodu osobistego \par I.}
+\ust{1}{Warstwę elektroniczną dowodu osobistego stanowią:}
+\pkt{1}{mikroprocesor;}
+\pkt{2}{biblioteka kryptograficzna;}
+\pkt{3}{platforma operacyjna, w tym środowisko oprogramowania Java oraz dedykowane oprogramowanie;}
+\pkt{4}{interfejs bezstykowy zgodny z normą ISO/IEC 14443 typ A lub B;}
+\pkt{5}{aplet lub aplety Java, odpowiadające za funkcjonalności określone w art. 12a ustawy z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2017 r. poz. 1464, z 2018 r. poz. 730 oraz z 2019 r. poz. 53 i 60), zwanej dalej „ustawą”.}
+\ust{2}{Warstwa elektroniczna dowodu osobistego może być zbudowana z komponentów w innej konfiguracji niż określona w pkt 1, które łącznie spełniają takie same wymagania bezpieczeństwa i poziomu uzasadnienia zaufania.}
+\ust{3}{Warstwa elektroniczna dowodu osobistego wraz z dokumentacją ją opisującą stanowi łącznie przedmiot oceny w rozumieniu normy PN ISO/IEC 15408 lub normy równoważnej. \par II.}
+\ust{1}{Warstwa elektroniczna dowodu osobistego podlega ocenie bezpieczeństwa i certyfikacji zgodnie z wymaganiami normy PN ISO/IEC 15408 lub normy równoważnej.}
+\ust{2}{Oceny bezpieczeństwa i certyfikacji dokonuje się na zgodność z profilem zabezpieczeń (ang. Protection Profile) lub na zgodność ze specyfikacją techniczną (ang. Security Target) warstwy elektronicznej dowodu osobistego.}
+\ust{3}{Certyfikacji dokonuje jednostka certyfikująca, która zapewnia uznanie certyfikatu zgodnie z porozumieniami międzynarodowymi: Porozumieniem o wzajemnym respektowaniu rezultatów oceny i certyfikacji bezpiecznych produktów informatycznych - CCRA lub umową w sprawie uznawania certyfikatów Common Criteria - SOGIS-MRA. \par III.}
+\ust{1}{Profil zabezpieczeń, o którym mowa w pkt II. 2, jest dokumentem publicznie dostępnym, publikowanym przez niezależne od producenta warstwy elektronicznej jednostki zajmujące się certyfikacją.}
+\ust{2}{Specyfikacja techniczna warstwy elektronicznej dowodu osobistego jest zgodna z profilem zabezpieczeń, o którym mowa w pkt 1, jeśli ten profil zabezpieczeń został opracowany.}
+\ust{3}{Specyfikacja techniczna warstwy elektronicznej dowodu osobistego w części, w której opisano szczegółowy sposób realizacji wymagań bezpieczeństwa, może stanowić tajemnicę przedsiębiorstwa w rozumieniu przepisu art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2018 r. poz. 419 i 1637). \par IV.}
+\ust{1}{W przypadku gdy ocena bezpieczeństwa warstwy elektronicznej prowadzona jest jako ocena złożona (ang. Composite Evaluation), wymagane jest, aby specyfikacja techniczna zawierała opisy:}
+\pkt{1}{spójności polityki bezpieczeństwa produktu złożonego;}
+\pkt{2}{sposobu integracji poszczególnych komponentów tego produktu;}
+\pkt{3}{procedur dostaw poszczególnych komponentów;}
+\pkt{4}{spójności wewnętrznej projektu produktu złożonego;}
+\pkt{5}{testów funkcjonalnych produktu złożonego;}
+\pkt{6}{oceny podatności na zagrożenia.}
+\ust{2}{Dopuszcza się, że poszczególne komponenty warstwy elektronicznej dowodu osobistego będącego przedmiotem oceny bezpieczeństwa mogą mieć certyfikaty uprzednio wydane przez jednostkę certyfikującą, o której mowa w pkt II. 3. \par V.}
+\ust{1}{Ocena bezpieczeństwa mikroprocesora jest dokonywana na poziomie uzasadnionego zaufania do zgodności z wymaganiami na poziomie nie niższym niż EAL5, rozszerzonym o komponenty uzasadnienia zaufania zgodnie z normą PN-ISO/IEC 14508-3 lub równoważną, obejmujące co najmniej AVA\_VAN.5, ALC\_DVS.2, ASE\_TSS.2.}
+\ust{2}{Ocena bezpieczeństwa platformy operacyjnej jest dokonywana na poziomie uzasadnionego zaufania do zabezpieczeń nie niższym niż poziom EAL5, rozszerzonym o odpowiednie komponenty AVA\_VAN.5, ALC\_DVS.2, ALC\_FLR.1, ASE\_TSS.2.}
+\ust{3}{Ocena bezpieczeństwa apletu jest dokonywana na poziomie uzasadnionego zaufania do zabezpieczeń nie niższym niż poziom EAL4, rozszerzonym o odpowiednie komponenty ALC\_DVS.2, ATE\_DPT.1, AVA\_VAN.5. \par VI. Mikroprocesor spełnia następujące minimalne wymagania:}
+\pkt{1}{utrzymanie integralności danych użytkownika, które są przetwarzane i przechowywane w pamięci mikroprocesora;}
+\pkt{2}{utrzymanie poufności danych użytkownika, które są przetwarzane i przechowywane w pamięci mikroprocesora;}
+\pkt{3}{zapewnienie poprawności wszystkich funkcji bezpieczeństwa realizowanych przez mikroprocesor;}
+\pkt{4}{zapewnienie losowego generowania liczb w celu realizacji funkcji kryptograficznych;}
+\pkt{5}{zapewnienie ochrony przed wyciekiem informacji wynikającym zarówno z realizacji wewnętrznych operacji mikroprocesora, jak i umyślnych działań atakującego;}
+\pkt{6}{zapewnienie ochrony przed fizyczną ingerencją umożliwiającą odczytanie danych użytkownika przechowywanych w pamięci mikroprocesora;}
+\pkt{7}{zapewnienie wykrywania prób wymuszenia realizacji operacji mikroprocesora oraz przeciwdziałania takim próbom w sytuacjach, w których niezawodność i bezpieczeństwo tych operacji nie były testowane lub udowodnione;}
+\pkt{8}{zapewnienie ochrony przed fizycznymi manipulacjami wpływającymi na operacje mikroprocesora, w tym na oprogramowanie mikroprocesora, dane wykorzystywane do realizacji funkcji bezpieczeństwa oraz dane użytkownika;}
+\pkt{9}{zapewnienie ochrony przed nieuprawnionym użyciem funkcji dedykowanych do testowania mikroprocesora oraz innych komponentów, blokowanych po zakończeniu fazy testowania urządzenia;}
+\pkt{10}{zapewnienie identyfikacji mikroprocesora, tzn. umieszczenie danych inicjujących oraz danych przed personalizacją w nieulotnej pamięci mikroprocesora. \par VII. Mikroprocesor lub mikroprocesor wraz z implementacją bibliotek kryptograficznych spełnia następujące wymagania:}
+\pkt{1}{realizuje sprzętowe funkcje szyfrowania Triple-DES oraz AES;}
+\pkt{2}{obsługuje następujące algorytmy kryptograficzne:}
+\lit{a}{symetryczne: AES, DES,}
+\lit{b}{asymetryczne: RSA, ECDSA, w tym generowania lub obliczania par kluczy,}
+\lit{c}{wymianę kluczy: DHKE,}
+\lit{d}{funkcję skrótu: SHA-224, SHA-256, SHA-384, i SHA-512;}
+\pkt{3}{w odniesieniu do algorytmów kryptograficznych ECDSA i RSA - zapewnia składanie i weryfikację podpisu;}
+\pkt{4}{realizuje funkcje kryptograficzne wymagające kopiowania, porównywania, powtórnego użycia określonych obszarów pamięci operacyjnej, zapewnia ochronę przed podatnościami znanymi w momencie wykonania oceny bezpieczeństwa;}
+\pkt{5}{zapewnia środki bezpieczeństwa przed pozostawieniem informacji szczątkowych w pamięci operacyjnej po zrealizowaniu funkcji kryptograficznej. \par VIII. Platforma operacyjna warstwy elektronicznej dowodu osobistego spełnia wymagania funkcjonalne i wymagania bezpieczeństwa określone w profilu zabezpieczeń, zawarte w dokumencie „Java Card Protection Profile - Open Configuration, Version 3.0, May 2012” (ANSSI-PP-2010/03-M01) lub nowszym. \par IX.}
+\ust{1}{Aplet w części realizującej funkcję bezpiecznego urządzenia do składania kwalifikowanego podpisu elektronicznego albo urządzenia do składania podpisu osobistego spełnia wymagania bezpieczeństwa określone w normie PN-EN 419211-2 albo w normie PN-EN 419211-3 lub normach je zastępujących.}
+\ust{2}{Aplet w części realizującej funkcję dokumentu uznawanego zgodnie z odrębnymi przepisami za dokument podróży spełnia wymagania bezpieczeństwa określone w profilu zabezpieczeń BSI-CC-PP-0068-V2-2011.}
+\ust{3}{Aplet w części realizującej funkcje wskazane w art. 12a ust. 1 pkt 2-5 ustawy spełnia następujące wymagania bezpieczeństwa lub korzysta ze środków ochrony zapewnianych przez inne komponenty warstwy elektronicznej dowodu osobistego w celu spełnienia tych wymagań:}
+\pkt{1}{zapewnia integralność danych użytkownika oraz danych służących do realizacji funkcji bezpieczeństwa podczas:}
+\lit{a}{przechowywania, tzn. zapewnienia ochrony tych danych przed nieuprawnioną modyfikacją lub manipulacją,}
+\lit{b}{wymiany danych między apletem a dostawcą usługi zewnętrznej, po uwierzytelnieniu terminala oraz warstwy elektronicznej dowodu osobistego;}
+\pkt{2}{zapewnia autentyczność:}
+\lit{a}{danych użytkownika oraz danych służących do realizacji funkcji bezpieczeństwa podczas przechowywania, przez umożliwienie weryfikacji ich autentyczności po stronie terminala,}
+\lit{b}{danych użytkownika podczas ich wymiany między apletem a dostawcą usługi zewnętrznej, po uwierzytelnieniu terminala oraz warstwy elektronicznej dowodu osobistego;}
+\pkt{3}{zapewnia poufność danych użytkownika oraz danych służących do realizacji funkcji bezpieczeństwa:}
+\lit{a}{przez nadanie praw do odczytu jedynie poprawnie uwierzytelnionym terminalom, z określonym poziomem ich autoryzacji,}
+\lit{b}{podczas wymiany danych między apletem a dostawcą usługi zewnętrznej, po uwierzytelnieniu terminala oraz warstwy elektronicznej dowodu osobistego;}
+\pkt{4}{zapewnia ochronę przed śledzeniem identyfikatora warstwy elektronicznej dowodu osobistego za pośrednictwem monitorowania interfejsu bezstykowego, w sytuacji gdy nie posiadał uprzednio informacji o poprawnych wartościach współdzielonych kodów (minimum CAN lub MRZ);}
+\pkt{5}{zapewnia terminalowi, z którym nawiązywane jest połączenie, możliwość weryfikacji swojej autentyczności jako całego urządzenia dostarczonego przez wydawcę warstwy elektronicznej dowodu osobistego, za pomocą kryptograficznie potwierdzanych danych;}
+\pkt{6}{zapewnia ochronę funkcji, które nie są używane w fazie operacyjnej, przed ich nadużywaniem w celu:}
+\lit{a}{zmanipulowania lub ujawnienia danych użytkownika lub danych służących do realizacji funkcji bezpieczeństwa, przechowywanych w warstwie elektronicznej dowodu osobistego,}
+\lit{b}{zmanipulowania (obejścia, zablokowania lub zmodyfikowania) funkcji bezpieczeństwa realizowanych programowo;}
+\pkt{7}{zapewnia ochronę przed ujawnieniem danych użytkownika oraz danych służących do realizacji funkcji bezpieczeństwa, przechowywanych lub przetwarzanych, za pomocą:}
+\lit{a}{monitorowania i analizy poprawności operacji na poziomie sygnałowym, zarówno w odniesieniu do operacji wewnętrznych, jak i na interfejsach zewnętrznych,}
+\lit{b}{wymuszania niepoprawnego działania funkcji w warunkach wykrycia ataku,}
+\lit{c}{wykrywania i reakcji na próby fizycznej manipulacji;}
+\pkt{8}{zapewnia poufność i integralność danych użytkownika, danych służących do realizacji funkcji bezpieczeństwa oraz wbudowanego oprogramowania warstwy elektronicznej dowodu osobistego przed naruszeniem bezpieczeństwa fizycznego przez zastosowanie środków chroniących przed atakami polegającymi na:}
+\lit{a}{pomiarze napięcia lub natężenia prądu na stykach galwanicznych powierzchni układu scalonego, z wyłączeniem obwodów połączonych (z użyciem standardowych narzędzi pomiaru napięcia lub natężenia prądu),}
+\lit{b}{wykorzystaniu innych rodzajów fizycznego współdziałania ładunków elektrycznych,}
+\lit{c}{kontrolowanej manipulacji zawartością pamięci w celu pozyskania danych użytkownika lub danych służących do realizacji funkcji bezpieczeństwa}
+\cw{pkt}{bazując na uprzednim wykonaniu inżynierii wstecznej uzyskanego kodu binarnego.}
+\zalacznik{2}{Zgłoszenie zawieszenia certyfikatów w dowodzie osobistym (wzór) \par patrz oryginał}
+\zalacznik{3}{Zgłoszenie cofnięcia zawieszenia certyfikatów w dowodzie osobistym (wzór) \par patrz oryginał}
+\zalacznik{4}{Zaświadczenie o zgłoszeniu zawieszenia certyfikatów w dowodzie osobistym (wzór) \par patrz oryginał}
+\zalacznik{5}{Zaświadczenie o zgłoszeniu cofnięcia zawieszenia certyfikatów w dowodzie osobistym (wzór) \par patrz oryginał}
 \end{document}

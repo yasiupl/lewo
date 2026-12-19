@@ -7,7 +7,7 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2023/1040/text.html (pobrano 2026-12-10)
 % sha256 źródła: 42219044001951e8024d8df48142a513f5feab6239165dbd6f867a77fbad1381
 % tekst: HTML z API ELI
-% ekstrakcja: html1; kod lewo 4fe3637a94e8
+% ekstrakcja: html2; kod lewo 43e32accf0e8
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2023/1040}{Rozporządzenie Ministra Cyfryzacji z dnia 26 maja 2023 r. w sprawie warunków technicznych, jakim powinny odpowiadać telekomunikacyjne obiekty budowlane i ich usytuowanie}
@@ -84,4 +84,67 @@
 \ust{2}{Do zamierzeń inwestycyjnych niewymagających uzyskania decyzji o pozwoleniu na budowę lub niewymagających dokonania zgłoszenia, których realizacja rozpoczęła się przed dniem wejścia w życie rozporządzenia, stosuje się przepisy dotychczasowe.}
 \ust{3}{Do postępowań w sprawie istotnego odstąpienia od zatwierdzonego projektu zagospodarowania działki lub terenu oraz projektu architektoniczno-budowlanego lub innych warunków decyzji o pozwoleniu na budowę stosuje się przepisy, na podstawie których wydana została decyzja o pozwoleniu na budowę lub decyzja o zatwierdzeniu projektu budowlanego.}
 \paragraf{12}{Rozporządzenie wchodzi w życie z dniem 1 czerwca 2023 r.}
+\zalacznik{1}{Usytuowanie i warunki techniczne telekomunikacyjnych obiektów budowlanych w przypadku współwykorzystania oraz zbliżeń telekomunikacyjnego obiektu budowlanego i skrzyżowań telekomunikacyjnego obiektu budowlanego z innymi obiektami budowlanymi \par patrz oryginał}
+\zalacznik{2}{Wymagania techniczne dotyczące ochrony telekomunikacyjnych linii kablowych i urządzeń telekomunikacyjnych przed przepięciami i przetężeniami}
+\ust{1}{Określenia użyte w załączniku oznaczają:}
+\pkt{1}{dynamiczne napięcie zadziałania ogranicznika przepięć - maksymalne napięcie na wyjściu ogranicznika przy dołączeniu na jego wejściu układu napięcia narastającego od wartości 0 V, ze stromością 1 kV/μs;}
+\pkt{2}{linia napowietrzna - linię zbudowaną z dwóch położonych obok siebie i odizolowanych od siebie przewodów metalowych umieszczonych na podbudowie słupowej;}
+\pkt{3}{ogranicznik przepięć - układ zawierający dwa pojedyncze lub jeden trójelektrodowy element ograniczający napięcie w obu przewodach toru kablowego w stosunku do przewodu połączonego z uziemieniem (układ jednostopniowy) albo układ zawierający więcej elementów ograniczających napięcie niż układ jednostopniowy (układ wielostopniowy);}
+\pkt{4}{ogranicznik przepięć typu POP - ogranicznik iskiernikowy, którego elektrody wyładowcze mogą być utworzone przez dwa końce przewodów zbliżonych do siebie na określoną odległość;}
+\pkt{5}{przepięcie - napięcie przekraczające co najmniej o 20 \% maksymalne napięcie, jakie może wystąpić w czasie normalnej pracy telekomunikacyjnych linii kablowych lub urządzenia telekomunikacyjnego;}
+\pkt{6}{przetężenie - prąd przekraczający co najmniej o 20 \% wartość maksymalnego prądu, jaki może wystąpić w czasie normalnej pracy telekomunikacyjnych linii kablowych lub urządzenia telekomunikacyjnego;}
+\pkt{7}{termistor PTC (Positive Temperature Coefficient) - rezystor o dodatnim współczynniku temperaturowym;}
+\pkt{8}{tor kablowy - parę żył miedzianych w kablach połączonych wzdłużnie zawartą między łączówką przełącznicy głównej a gniazdkiem abonenckim lub między łączówkami przełącznicy głównej dwóch central lub centrali i koncentratora lub centrali abonenckiej.}
+\ust{2}{Ochrona telekomunikacyjnych linii kablowych nadziemnych: \par Ochrona ta składa się z systemów uziemiających oraz ograniczników przepięć, przy czym:}
+\pkt{1}{w telekomunikacyjnych liniach kablowych nadziemnych element nośny kabla jest uziemiony na początku i na końcu tych linii oraz na co piątym słupie oraz na każdym słupie posiadającym uziom; rezystancja uziemienia uziomu jest nie mniejsza niż 25 Ω;}
+\pkt{2}{na obydwu końcach kabla uziemia się zaporę przeciwwilgociową kabla;}
+\pkt{3}{połączenie uziemienia z elementem nośnym oraz z zaporą przeciwwilgociową wykonuje się przewodem o przekroju co najmniej 16 mm[2] Cu; sposób dołączenia zapewnia wartość rezystancji stykowej poniżej 0,01 Ω;}
+\pkt{4}{miejsca dołączenia uziemienia do elementu nośnego oraz do zapory przeciwwilgociowej zabezpiecza się przed wpływami atmosferycznymi;}
+\pkt{5}{w miejscu przejścia telekomunikacyjnej linii kablowej nadziemnej w telekomunikacyjną linię kablową podziemną lub w linię kablową ułożoną w kanalizacji kablowej na wszystkich torach kablowych instaluje się ograniczniki przepięć o znamionowym prądzie wyładowczym nie mniejszym niż 10 kA (8/20 μs) oraz o dynamicznym napięciu zadziałania poniżej 800 V (1 kV/μs); rezystancja uziemienia uziomu nie może być większa niż 10 Ω;}
+\pkt{6}{ograniczniki przepięć zabezpiecza się przed wpływami atmosferycznymi oraz zabezpiecza się przed dostępem do nich osób nieuprawnionych;}
+\pkt{7}{tory kablowe bezpośrednio dołącza się do opraw (łączówek) ograniczników przepięć; dołączenie uziemienia wykonuje się przewodem o przekroju co najmniej 16 mm[2].}
+\ust{3}{Ochrona linii napowietrznych:}
+\pkt{1}{w miejscu przejścia linii napowietrznych w telekomunikacyjną linię kablową nadziemną lub podziemną, lub telekomunikacyjną linię kablową ułożoną w kanalizacji kablowej instaluje się zespoły zabezpieczające składające się z bezpiecznika zwłocznego (o wartości prądu znamionowego zależnej od przeznaczenia) oraz ogranicznika przepięć o znamionowym prądzie wyładowczym nie mniejszym niż 15 kA (8/20 μs) oraz o dynamicznym napięciu zadziałania poniżej 800 V (1 kV/μs);}
+\pkt{2}{stosuje się bezpieczniki odporne (nieulegające przepaleniu) na wielokrotne udary o napięciu 5 kV i prądzie maksymalnym 50 A (10/700 μs);}
+\pkt{3}{zespoły zabezpieczające zabezpiecza się przed wpływami atmosferycznymi oraz przed dostępem osób nieuprawnionych;}
+\pkt{4}{wartość rezystancji uziemienia jest nie większa niż 10 Ω, a dołączenie uziemienia wykonuje się przewodem o przekroju co najmniej 16 mm[2] Cu;}
+\pkt{5}{tory kablowe bezpośrednio dołącza się do opraw (łączówek) zespołów zabezpieczających; dołączenie linii napowietrznych do zespołów zabezpieczających wykonuje się przewodem o maksymalnym przekroju;}
+\pkt{6}{w odległości około 150 m (3 przęsła) przed słupem kablowym instaluje się ograniczniki przepięć typu POP z przerwą iskrową około 5 mm;}
+\pkt{7}{rezystancja uziemienia uziomu odgromnika typu POP jest nie większa niż 20 Ω; dołączenie uziemienia wykonuje się przewodem o przekroju co najmniej 50 mm[2];}
+\pkt{8}{zabezpieczenie telekomunikacyjnej linii kablowej nadziemnej umiejscowionej między liniami napowietrznymi jest zgodne z wymaganiami, o których mowa w ppkt 7 i pkt 2 ppkt 5.}
+\ust{4}{Zabezpieczenie torów kablowych telekomunikacyjnych linii kablowych nadziemnych, linii napowietrznych oraz torów kablowych telekomunikacyjnych linii kablowych podziemnych współpracujących z urządzeniami telekomunikacyjnymi:}
+\pkt{1}{tory kablowe telekomunikacyjnych linii kablowych i linie napowietrzne, współpracujące z urządzeniami telekomunikacyjnymi znajdującymi się w obiekcie budowlanym lub szafie telekomunikacyjnej, zabezpiecza się przed przepięciami i przetężeniami;}
+\pkt{2}{układy zabezpieczające instaluje się na przełącznicy, na której są zakończone tory kablowe;}
+\pkt{3}{dopuszcza się zainstalowanie zabezpieczeń poza przełącznicą w oddzielnym pomieszczeniu lub na oddzielnym stojaku (szafie);}
+\pkt{4}{w przypadku toru kablowego umiejscowionego w telekomunikacyjnej linii kablowej podziemnej, połączonego z linią napowietrzną zabezpieczoną zgodnie z pkt 2 ppkt 5 i pkt 3 ppkt 7, dopuszcza się stosowanie tylko ochrony przed przepięciami;}
+\pkt{5}{do zabezpieczeń przed przepięciami stosuje się dla każdej żyły kabla ograniczniki przepięć o znamionowym prądzie wyładowczym nie mniejszym niż 5 kA (8/20 μs) oraz o dynamicznym napięciu zadziałania poniżej 800 V;}
+\pkt{6}{w przypadku gdy w pobliżu obiektu budowlanego, w którym znajdują się urządzenia telekomunikacyjne, w odległości mniejszej niż 500 m (odniesionej do długości kabla) występują linie napowietrzne współpracujące z tym obiektem lub znajdują się inne obiekty wysokościowe mogące być przyczyną zagrożenia przepięciowego (wysokie maszty, linie energetyczne wysokiego napięcia itp.), w zagrożonych przepięciem liniach napowietrznych instaluje się ograniczniki przepięć o wartości znamionowego prądu wyładowczego nie mniejszym niż 10 kA (8/20 μs);}
+\pkt{7}{do zabezpieczeń przed przetężeniami stosuje się bezpieczniki zwłoczne lub elementy ograniczające wartość prądu (termistory PTC);}
+\pkt{8}{w przypadku zastosowania odpowiedniego zabezpieczenia jedno- lub wielostopniowego bierze się pod uwagę następujące czynniki:}
+\lit{a}{rodzaj chronionych urządzeń telekomunikacyjnych,}
+\lit{b}{wymagania określone przez producenta urządzeń telekomunikacyjnych,}
+\lit{c}{rodzaj pomieszczenia, w którym są instalowane urządzenia telekomunikacyjne (ekranowanie),}
+\lit{d}{częstość wyładowań atmosferycznych w terenie, na którym jest usytuowana sieć telekomunikacyjna współpracująca z urządzeniami telekomunikacyjnymi,}
+\lit{e}{rodzaj gruntu (rezystywność gruntu),}
+\lit{f}{inne czynniki, które mogą mieć wpływ na stopień zagrożenia sieci i urządzeń telekomunikacyjnych.}
+\ust{5}{Zabezpieczenie toru kablowego lub linii napowietrznej:}
+\pkt{1}{w przypadku doprowadzenia toru kablowego do abonenta telekomunikacyjną linią kablową nadziemną stosuje się ogranicznik przepięć wyposażony w układ o wartości znamionowego prądu wyładowczego 10 kA przy impulsie 8/20 μs oraz o dynamicznym napięciu zadziałania poniżej 800 V;}
+\pkt{2}{w przypadku doprowadzenia toru kablowego do abonenta linią napowietrzną stosuje się ogranicznik przepięć wyposażony w wielostopniowy układ ogranicznika przepięć i zabezpieczenie przetężeniowe (bezpieczniki zwłoczne, termistory PTC); układ ogranicznika przepięć charakteryzuje się znamionowym prądem wyładowczym nie mniejszym niż 10 kA (8/20 μs) oraz dynamicznym napięciem zadziałania poniżej 500 V;}
+\pkt{3}{w odległości około 150 m od zakończenia toru kablowego wykonanego nieizolowanymi przewodami instaluje się ograniczniki przepięć typu POP z przerwą iskrową około 5 mm; rezystancja uziemienia ogranicznika przepięć typu POP jest nie większa niż 20 Ω;}
+\pkt{4}{w przypadku prowadzenia toru kablowego w telekomunikacyjnej linii kablowej podziemnej lub w telekomunikacyjnej linii kablowej ułożonej w kanalizacji kablowej nie wymaga się stosowania zabezpieczeń, o ile instrukcja zainstalowanego urządzenia telekomunikacyjnego nie wskazuje inaczej;}
+\pkt{5}{ogranicznik przepięć jest wyposażony w zworę termiczną, a konstrukcja ogranicznika i użyte materiały zabezpieczają przed możliwością porażenia użytkownika oraz przed pożarem.}
+\ust{6}{Rezystancja sieci uziemiającej. \par Dopuszczalne wartości rezystancji sieci uziemiającej względem ziemi odniesienia, w zależności od rodzaju telekomunikacyjnego obiektu budowlanego:}
+\pkt{1}{nie mogą być większe niż 10 Ω - dla urządzeń telekomunikacyjnych, dla elementów sieci stacjonarnej (kontenery, szafy kablowe wszystkich typów, konstrukcje wsporcze obudów zakończeń kablowych miedzianych), dla obiektów dostępowej sieci ruchomej (wszystkie typy ze stacjami bazowymi lub bez);}
+\pkt{2}{według dokumentacji technicznej producenta - dla obiektów, w których są zainstalowane urządzenia telekomunikacyjne wymagające wartości rezystancji uziemienia mniejszej niż 10 Ω.}
+\ust{7}{Rezystancja uziemienia urządzeń ochrony odgromowej. \par Wartość rezystancji uziemienia telekomunikacyjnych obiektów budowlanych posiadających urządzenie piorunochronne jest co najmniej zgodna z wymaganiami zawartymi w normie PN-EN 62305-3:2011 Ochrona odgromowa - Część 3: Uszkodzenia fizyczne obiektów i zagrożenie życia w pkt 5.4. Jeżeli w tych obiektach zainstalowano urządzenia telekomunikacyjne, to dopuszczalna wartość rezystancji uziemienia nie przekracza wartości:}
+\pkt{1}{10 Ω - dla słupów kablowych lub słupów z odgromnikami gazowymi;}
+\pkt{2}{20 Ω - dla słupów ograniczających przęsła skrzyżowania z torami kolejowymi i drogami I i II klasy, dla słupów badaniowych lub słupów z odgromnikami metalowymi;}
+\pkt{3}{100 Ω - dla słupów ograniczających przęsła skrzyżowania z liniami elektroenergetycznymi powyżej 1 kV, dla słupów oporowych (odporowych), słupów narożnych lub słupów odgałęźnych.}
+\ust{8}{Odległości uziomów od uziemień sieci elektroenergetycznej. \par Uziomy naturalne i sztuczne uziemień telekomunikacyjnych obiektów budowlanych umieszcza się w odległości nie mniejszej niż:}
+\pkt{1}{50 m od uziemień podstacji trakcji energetycznej;}
+\pkt{2}{50 m od uziemień ochronnych słupów linii elektroenergetycznej o napięciu 110 kV lub wyższym;}
+\pkt{3}{20 m od uziemień ochronnych słupów linii elektroenergetycznej o napięciu od 30 kV do 110 kV;}
+\pkt{4}{20 m od szyn lub słupów sieci trakcyjnej.}
+\cw{ust}{Te same odległości dotyczą uziomów słupów telekomunikacyjnych linii kablowych nadziemnych.}
+\zalacznik{3}{Wykaz polskich norm powołanych w rozporządzeniu \par patrz oryginał}
 \end{document}

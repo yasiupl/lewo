@@ -7,7 +7,7 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2021/1341/text.html (pobrano 2026-12-10)
 % sha256 źródła: d0eadf42e1c00482b5576419ddfbb80792ae1a75e4a30f39c92bd7109451adbe
 % tekst: HTML z API ELI
-% ekstrakcja: html1; kod lewo 4fe3637a94e8
+% ekstrakcja: html2; kod lewo 43e32accf0e8
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2021/1341}{Rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 6 lipca 2021 r. w sprawie osnów geodezyjnych, grawimetrycznych i magnetycznych}
@@ -89,4 +89,280 @@
 \ust{2}{Bazy danych szczegółowych osnów geodezyjnych utworzone na podstawie dotychczasowych przepisów stają się bazami danych, o których mowa w § 15 ust. 2, z zachowaniem dotychczasowej numeracji punktów.}
 \paragraf{21}{Właściwy organ Służby Geodezyjnej i Kartograficznej w ciągu 3 miesięcy od dnia wejścia w życie rozporządzenia dostosowuje dane w zakresie typu stabilizacji do wymagań określonych w załączniku nr 1 do rozporządzenia.}
 \paragraf{22}{Rozporządzenie wchodzi w życie z dniem 31 lipca 2021 r.}
+\zalacznik{1}{Standardy techniczne zakładania i utrzymywania podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych oraz szczegółowych osnów geodezyjnych \par Rozdział 1 Wytyczne ogólne}
+\ust{1}{Zagęszczenie punktów podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych \par \tabela{Klasa osnowy & Zagęszczenie punktów: \\ podstawowej osnowy geodezyjnej poziomej & podstawowej osnowy geodezyjnej wysokościowej & osnowy grawimetrycznej & osnowy magnetycznej \\ Fundamentalna & 1 pkt/5000 km[2] & 1 pkt/2000 km[2] & 1 pkt/15 000 km[2] & 1 pkt/20 000 km[2] \\ Bazowa[1)] & 1 pkt/500 km[2] & 1 pkt/20 km[2] & 1 pkt/2500 km[2] & 1 pkt/750 km[2]} \par [1)] łącznie z punktami osnowy fundamentalnej.}
+\ust{2}{Terminy okresowego przeglądu podstawowych osnów geodezyjnych, grawimetrycznych i magnetycznych \par \tabela{Klasa osnowy & Maksymalny okres między przeglądami: \\ podstawowej osnowy geodezyjnej poziomej & podstawowej osnowy geodezyjnej wysokościowej & osnowy grawimetrycznej & osnowy magnetycznej \\ Fundamentalna & 10 lat & 30 lat & 5 lat & 4 lata \\ Bazowa & 30 lat & 30 lat & 10 lat & 15 lat}}
+\ust{3}{Zagęszczenie punktów szczegółowej osnowy geodezyjnej \par \tabela{ & Zagęszczenie punktów osnowy[1)]: \\ dla osnowy poziomej & dla osnowy wysokościowej \\ Teren istniejącej lub projektowanej zwartej zabudowy & 1 pkt/0,2 km[2] & 1 pkt/2 km[2] \\ Pozostałe tereny & 1 pkt/1 km[2] & 1 pkt/5 km[2]} \par [1)] łącznie z punktami osnowy podstawowej.}
+\ust{4}{Typy stabilizacji punktów osnowy \par \tabela{Kod & Typ znaku & Szczegółowy opis typu znaku & Dotychczasowy kod znaku \\ 1 & Naziemny & Znak z trwałego materiału stabilizowany w gruncie lub na litym podłożu & 2, 4, 8 \\ 2 & Naziemny z częścią podziemną & Znak z trwałego materiału stabilizowany w gruncie, zawierający elementy podziemne umieszczone centrycznie pod znakiem naziemnym & 5 \\ 3 & Podziemny & Znak stabilizowany pod powierzchnią ziemi & 6 \\ 4 & Ścienny & Znak stabilizowany w ścianie budynku & 3 \\ 5 & Na budowli & Znak zakładany na elementach stałych budowli np. trwale osadzony bolec, śruba, maszt anteny stacji referencyjnej & 1, 7 \\ 6 & Element budowli & Element budowli stałej np. podstawa krzyża lub środek gałki na wieżach budowli & 0 \\ 7 & Znak specjalny & Pozostałe typy znaków & 9}}
+\ust{5}{Oznaczenia stanu znaku \par \tabela{Kod & Stan znaku \\ 0 & Brak danych \\ 1 & Dobry \\ 2 & Uszkodzony \\ 3 & Zniszczony} \par Rozdział 2 Podstawowa osnowa geodezyjna pozioma}
+\ust{1}{Klasę fundamentalną podstawowej osnowy geodezyjnej poziomej tworzą punkty włączone do sieci stacji referencyjnych systemu ASG-EUPOS, których średni błąd położenia poziomego nie przekracza 0,01 m oraz średni błąd wysokości elipsoidalnej nie przekracza 0,02 m. Błąd wysokości normalnej nie powinien przekraczać 0,01 m w nawiązaniu do podstawowej osnowy geodezyjnej wysokościowej.}
+\ust{2}{Klasę bazową podstawowej osnowy geodezyjnej poziomej tworzą punkty, których średni błąd położenia poziomego punktu nie przekracza 0,02 m oraz średni błąd wysokości elipsoidalnej tego punktu nie przekracza 0,02 m, względem klasy fundamentalnej podstawowej osnowy geodezyjnej poziomej. Błąd wysokości normalnej nie powinien przekraczać 0,05 m w nawiązaniu do geodezyjnej osnowy wysokościowej. \par Rozdział 3 Podstawowa osnowa geodezyjna wysokościowa}
+\ust{1}{Klasę fundamentalną podstawowej osnowy geodezyjnej wysokościowej tworzą punkty węzłowe krajowej części sieci niwelacyjnej Europy.}
+\ust{2}{Klasę bazową podstawowej osnowy geodezyjnej wysokościowej tworzą:}
+\pkt{1}{punkty krajowej części sieci niwelacyjnej Europy niewłączone do klasy fundamentalnej;}
+\pkt{2}{punkty wyznaczone techniką precyzyjnej niwelacji geometrycznej;}
+\pkt{3}{punkty wyznaczone metodą niwelacji satelitarnej.}
+\ust{3}{Klasy fundamentalna i bazowa podstawowej osnowy geodezyjnej wysokościowej charakteryzują się dokładnością wyznaczenia wysokości punktu nie mniejszą niż 0,01 m.}
+\ust{4}{Współrzędne poziome punktów podstawowej osnowy geodezyjnej wysokościowej wyznacza się z dokładnością zapewniającą średni błąd położenia nieprzekraczający 0,1 m względem osnowy geodezyjnej poziomej.}
+\ust{5}{Dla sieci realizowanych metodą precyzyjnej niwelacji geometrycznej włączonych do podstawowej osnowy geodezyjnej wysokościowej średni błąd pomiaru nie powinien być większy niż 1,5 mm/km.}
+\ust{6}{Wyrównanie wyników pomiarów sieci niwelacji geometrycznej wykonuje się metodą najmniejszych kwadratów z uwzględnieniem poprawek: komparacyjnej, termicznej, lunisolarnej oraz poprawki normalnej.}
+\ust{7}{Wyrównanie wyników pomiarów niwelacji satelitarnej wykonuje się, wykorzystując różnice wysokości normalnych uzyskane z przeliczenia wysokości elipsoidalnych, z uwzględnieniem obowiązującego modelu quasigeoidy lub informacji o ziemskim polu siły ciężkości.}
+\ust{8}{Instrumenty i przymiary używane przy zakładaniu i utrzymaniu podstawowej osnowy geodezyjnej wysokościowej powinny mieć przeprowadzone podstawowe i okresowe badania techniczne i wyznaczone poprawki komparacyjne. \par Rozdział 4 Osnowa grawimetryczna}
+\ust{1}{Osnowę grawimetryczną tworzą punkty wyznaczeń absolutnych, dla których wartość przyspieszenia siły ciężkości została określona z błędem średnim nie większym niż:}
+\pkt{1}{4,0 x 10[-8] m/s[2] - dla punktów klasy fundamentalnej osnowy grawimetrycznej;}
+\pkt{2}{1,0 x 10[-7] m/s[2] - dla punktów klasy bazowej osnowy grawimetrycznej.}
+\ust{2}{Punkty osnowy grawimetrycznej stabilizuje się trwałym znakiem, którego dolna część znajduje się poniżej strefy przemarzania gruntu.}
+\ust{3}{Współrzędne poziome punktu osnowy grawimetrycznej wyznacza się z dokładnością zapewniającą średni błąd położenia nieprzekraczający 0,1 m względem osnowy geodezyjnej poziomej.}
+\ust{4}{Wysokość punktu osnowy grawimetrycznej wyznacza się z dokładnością nie mniejszą niż 0,01 m względem podstawowej osnowy geodezyjnej wysokościowej.}
+\ust{5}{Pomiary przyspieszenia siły ciężkości redukuje się na poziom znaku pomiarowego z wykorzystaniem rzeczywistego gradientu pionowego, uwzględniając poprawki: pływową litosferyczną, pływową oceaniczną, barometryczną, ze względu na zmiany położenia bieguna ziemskiego oraz poprawki instrumentalne.}
+\ust{6}{Przy wykonywaniu pomiarów statycznych wzorcowe wartości różnic przyspieszenia siły ciężkości wyznacza się na co najmniej trzech przęsłach grawimetrycznych baz kalibracyjnych: Frombork - Kasprowy Wierch lub Koszalin - Śnieżka.}
+\ust{7}{Grawimetry absolutne wykorzystywane do pomiaru osnowy grawimetrycznej mają mieć wyznaczone poprawki względem międzynarodowego poziomu odniesienia grawimetrycznego poprzez udział w kampanii porównawczej grawimetrów absolutnych lub na punkcie referencyjnym międzynarodowego układu odniesienia grawimetrycznego. \par Rozdział 5 Osnowa magnetyczna}
+\ust{1}{Klasę fundamentalną osnowy magnetycznej tworzą magnetyczne punkty wiekowe, na których wyznaczono trzy elementy pola magnetycznego Ziemi:}
+\pkt{1}{moduł wektora natężenia pola magnetycznego - z błędem średnim nie większym niż 5 nT;}
+\pkt{2}{deklinację magnetyczną - z błędem średnim nie większym niż 0,5′;}
+\pkt{3}{inklinację magnetyczną - z błędem średnim nie większym niż 0,3′.}
+\ust{2}{Klasę bazową osnowy magnetycznej tworzą punkty krajowego zdjęcia magnetycznego, na których wyznaczono co najmniej deklinację magnetyczną z błędem średnim nie większym niż 2,0’.}
+\ust{3}{W przypadku pomiaru wartości natężenia pola magnetycznego i inklinacji magnetycznej na punktach klasy bazowej osnowy magnetycznej, błędy średnie wyznaczenia tych wartości nie powinny być większe niż:}
+\pkt{1}{5 nT dla modułu wektora natężenia pola magnetycznego;}
+\pkt{2}{1,0′ dla inklinacji magnetycznej.}
+\ust{4}{Punkty osnowy magnetycznej stabilizuje się znakiem amagnetycznym.}
+\ust{5}{Punkty osnowy magnetycznej należy sytuować w miejscach oddalonych od obszarów zurbanizowanych, przy czym punkty powinny być oddalone od obiektów mogących zakłócać ziemskie pole magnetyczne na odległość co najmniej:}
+\pkt{1}{od kolejowej trakcji elektrycznej - o 5 km;}
+\pkt{2}{od elektroenergetycznych linii wysokiego napięcia - o 0,5 km;}
+\pkt{3}{od budynków - o 0,1 km.}
+\ust{6}{Bezwzględny gradient horyzontalny pola magnetycznego w miejscu założenia punktu osnowy magnetycznej nie powinien przekraczać 5 nT na 10 m.}
+\ust{7}{Współrzędne poziome punktu osnowy magnetycznej wyznacza się z dokładnością zapewniającą średni błąd położenia nieprzekraczający 0,1 m względem osnowy geodezyjnej poziomej.}
+\ust{8}{Wysokość punktu osnowy magnetycznej wyznacza się z dokładnością nie mniejszą niż 0,1 m w nawiązaniu do punktów podstawowej lub szczegółowej osnowy geodezyjnej wysokościowej.}
+\ust{9}{Poprawki niezbędne do redukcji pomiarów o wpływ wariacji dobowych pola magnetycznego wyznacza się na podstawie magnetogramów zmian pola magnetycznego wyznaczonych w najbliższym obserwatorium magnetycznym lub na polowej magnetycznej stacji wariograficznej. Stację wariograficzną powinno instalować się w rejonie pomiarów, jeżeli odległość od obserwatorium magnetycznego jest większa niż 350 km lub gdy magnetogramy z najbliższego obserwatorium magnetycznego są niedostępne.}
+\ust{10}{Wartości elementów pola magnetycznego Ziemi na punktach klasy bazowej osnowy magnetycznej aktualizuje się na podstawie zmian rozkładu przestrzennego zmian wiekowych pola magnetycznego Ziemi, wyznaczonych na punktach klasy fundamentalnej i w obserwatoriach magnetycznych, w szczególności poprzez przeliczenie istniejących danych magnetycznych do nowej epoki.}
+\ust{11}{Przed rozpoczęciem i po zakończeniu sezonu pomiarów magnetycznych na punktach osnowy magnetycznej dokonuje się porównania wskazań instrumentów magnetycznych w obserwatorium magnetycznym. \par Rozdział 6 Szczegółowa osnowa geodezyjna pozioma}
+\ust{1}{Szczegółową osnowę geodezyjną poziomą tworzą:}
+\pkt{1}{punkty dotychczas zaliczane do tej osnowy;}
+\pkt{2}{punkty nowe, których średni błąd położenia względem punktów nawiązania po wyrównaniu jest nie większy niż 0,07 m.}
+\ust{2}{Wysokości punktów szczegółowej osnowy geodezyjnej poziomej wyznacza się z dokładnością nie mniejszą niż 0,05 m.}
+\ust{3}{Punkty szczegółowej osnowy geodezyjnej poziomej zakłada się w sieciach, wykorzystując do obliczenia współrzędnych tych punktów wyniki pomiarów satelitarnych GNSS wykonanych metodą statyczną oraz wyniki klasycznych pomiarów geodezyjnych.}
+\ust{4}{Przy projektowaniu lokalizacji punktów szczegółowej osnowy geodezyjnej poziomej, innych niż punkty stacji referencyjnych, należy zapewnić widoczność na co najmniej dwa punkty osnowy tej samej lub wyższej klasy.}
+\ust{5}{Przy projektowaniu lokalizacji punktów szczegółowej osnowy geodezyjnej poziomej należy unikać:}
+\pkt{1}{zakryć horyzontu i przeszkód terenowych mogących powodować odbicia sygnałów satelitarnych, w szczególności: budowli, drzew, krzewów;}
+\pkt{2}{zakłóceń pochodzących z aktywnych elementów infrastruktury technicznej emitujących fale elektromagnetyczne, w szczególności: nadajników radiowych, linii energetycznych, trakcji kolejowej lub tramwajowej.}
+\ust{6}{Punkty szczegółowej osnowy geodezyjnej poziomej stabilizuje się jednopoziomowo, stosując znaki z tworzywa sztucznego, metalu lub innego trwałego materiału, przez ich zabetonowanie lub inne trwałe połączenie z podłożem lub z trwałym elementem budynku.}
+\ust{7}{Dopuszcza się stabilizację znakiem naziemnym z częścią podziemną. Część podziemną stanowi płyta z trwale oznaczonym centrem. Znak naziemny stanowi usytuowany centrycznie nad płytą słup z trwałego materiału o wysokości nie mniejszej niż 0,70 m. Poszczególne części znaku powinny być oddzielone warstwą ziemi o grubości co najmniej 0,03 m.}
+\ust{8}{Poziome nawiązanie geodezyjne sieci, o której mowa w ust. 3, z wyłączeniem sieci stacji referencyjnych, powinno być wykonane do wszystkich dostępnych do pomiaru punktów podstawowej osnowy geodezyjnej poziomej znajdujących się na terenie opracowania. Do pomiaru kontrolnego i wyrównania należy włączyć istniejące punkty osnowy tej samej klasy o znanych współrzędnych, stanowiące punkty kontrolne.}
+\ust{9}{Przy pomiarze szczegółowej osnowy geodezyjnej poziomej z wykorzystaniem techniki GNSS należy uwzględniać następujące warunki techniczne:}
+\pkt{1}{pomiar powinien być przeprowadzony w nawiązaniu do co najmniej trzech punktów klasy fundamentalnej podstawowej osnowy geodezyjnej poziomej;}
+\pkt{2}{nie mniej niż jedna trzecia wyznaczanych punktów musi posiadać obserwacje wykonane w dwóch niezależnych sesjach pomiarowych;}
+\pkt{3}{czas trwania sesji pomiarowej musi być dostosowany do warunków wykonywania pomiarów, aby zapewnić osiągnięcie wymaganej dokładności;}
+\pkt{4}{antenę odbiornika należy ustawić nad mierzonym punktem szczegółowej osnowy geodezyjnej poziomej z dokładnością nie mniejszą niż 0,005 m;}
+\pkt{5}{wysokość anteny odbiornika nad centrem należy określić z dokładnością nie mniejszą niż 0,002 m.}
+\ust{10}{Pomiary mogą być uzupełnione o adaptowane archiwalne wyniki pomiarów geodezyjnych, które spełniają wymagania dokładnościowe pozwalające na uzyskanie błędu położenia punktu po wyrównaniu nie większego niż 0,07 m.}
+\ust{11}{Ścisłe wyrównanie sieci punktów szczegółowej osnowy geodezyjnej poziomej wykonuje się z wykorzystaniem odpowiednio zredukowanych wyników pomiarów geodezyjnych w następujący sposób:}
+\pkt{1}{współrzędne punktów sieci wyznaczane metodą łączącą różne techniki pomiaru oblicza się w procesie wyrównania wyników pomiarów geodezyjnych na elipsoidzie;}
+\pkt{2}{współrzędne punktów sieci wyznaczane z wykorzystaniem techniki GNSS oblicza się w procesie wyrównania niezależnych wektorów GNSS w układzie przestrzennym;}
+\pkt{3}{współrzędne punktów sieci wyznaczane metodami klasycznymi oblicza się w procesie wyrównania wyników pomiarów geodezyjnych na płaszczyźnie odwzorowania lub na elipsoidzie.}
+\ust{12}{Wysokości punktów szczegółowej osnowy geodezyjnej poziomej wyznacza się metodami pozwalającymi na ich określenie z dokładnością, o której mowa w ust. 2, przy czym metoda wyrównania obserwacji powinna umożliwiać ocenę dokładności wyznaczenia wysokości punktu.}
+\ust{13}{W przypadku punktów stabilizowanych dwupoziomowo wysokość określa się w odniesieniu do centra znaku naziemnego. \par Rozdział 7 Szczegółowa osnowa geodezyjna wysokościowa}
+\ust{1}{Szczegółową osnowę geodezyjną wysokościową tworzą punkty, których wysokości wyznaczono metodą:}
+\pkt{1}{niwelacji geometrycznej;}
+\pkt{2}{niwelacji satelitarnej.}
+\ust{2}{Dla sieci realizowanych metodą niwelacji geometrycznej włączonych do szczegółowej osnowy geodezyjnej wysokościowej średni błąd pomiaru nie powinien być większy niż 4 mm/km.}
+\ust{3}{Błąd wyznaczenia wysokości punktów szczegółowej osnowy geodezyjnej wysokościowej nie powinien być większy niż 0,01 m względem podstawowej osnowy geodezyjnej wysokościowej.}
+\ust{4}{Współrzędne poziome punktów szczegółowej osnowy geodezyjnej wysokościowej wyznacza się z dokładnością zapewniającą średni błąd położenia nieprzekraczający 0,1 m względem osnowy geodezyjnej poziomej.}
+\ust{5}{W przypadku pomiaru metodą niwelacji geometrycznej elementami konstrukcyjnymi sieci są linie niwelacyjne składające się z odcinków niwelacyjnych.}
+\ust{6}{Długości linii niwelacyjnych nie powinny przekraczać 18 km, a na terenach zurbanizowanych - 6 km.}
+\ust{7}{Długości odcinków niwelacyjnych powinny wynosić od 0,5 km do 1,0 km, a na terenach niezurbanizowanych nie powinny przekraczać 5 km.}
+\ust{8}{Odcinki niwelacyjne mierzy się dwukrotnie: w kierunku głównym i w kierunku powrotnym tym samym kompletem sprzętu, przy czym:}
+\pkt{1}{liczba stanowisk niwelatora powinna być parzysta;}
+\pkt{2}{przy pomiarze w kierunku powrotnym łaty zamienia się tak, aby na punktach końcowych odcinka była ustawiana inna łata niż ta, która była obserwowana podczas pomiaru w kierunku głównym;}
+\pkt{3}{długości celowych powinny wynosić od 5 m do 50 m, a różnica długości celowych na stanowisku nie może być większa niż 1,0 m.}
+\ust{9}{Przy pomiarze punktów szczegółowej osnowy geodezyjnej wysokościowej zakładanych metodą niwelacji satelitarnej należy uwzględnić:}
+\pkt{1}{warunki techniczne pomiaru, które zostały określone w rozdziale 6 ust. 9;}
+\pkt{2}{nawiązanie sieci do co najmniej czterech punktów podstawowej osnowy geodezyjnej wysokościowej;}
+\pkt{3}{wyrównanie wyników pomiarów w sposób określony w rozdziale 3 ust. 7.}
+\ust{10}{Punkty szczegółowej osnowy geodezyjnej wysokościowej stabilizuje się, wykorzystując jeden z następujących rodzajów znaków:}
+\pkt{1}{naziemny, w którym właściwy punkt wysokościowy znajduje się nad powierzchnią gruntu, a jego dolna część znajduje się poniżej strefy przemarzania gruntu;}
+\pkt{2}{ścienny - w postaci metalowego bolca osadzonego w ścianie budowli, której fundamenty sięgają poniżej strefy przemarzania gruntu gwarantując jego stabilność;}
+\pkt{3}{na budowli - w postaci masztu stacji referencyjnej.}
+\ust{11}{Znaki naziemne osadza się co najmniej na 3 miesiące przed rozpoczęciem pomiaru. Znaki ścienne osadza się co najmniej na 7 dni przed rozpoczęciem pomiaru.}
+\ust{12}{Stabilność punktu nawiązania sieci niwelacyjnej powinna być sprawdzona przez wykonanie pomiaru kontrolnego pomiędzy tym punktem a najbliższym dostępnym punktem podstawowej osnowy geodezyjnej wysokościowej. Średni błąd pomiaru kontrolnego nie powinien być większy niż 4 mm/km.}
+\ust{13}{Odchyłka zamknięcia poligonu niwelacyjnego, wyznaczona z wartości pomierzonych, nie powinna być większa niż 6√F mm, gdzie F określa długość obwodu poligonu w km.}
+\ust{14}{Linie niwelacyjne przewidziane w całości lub w części do adaptacji powinny spełniać następujące kryteria:}
+\pkt{1}{rodzaje znaków wysokościowych i ich rozmieszczenie powinny odpowiadać kryteriom właściwym dla szczegółowej osnowy geodezyjnej wysokościowej;}
+\pkt{2}{archiwalne pomiary niwelacyjne powinny spełniać wymagania dokładnościowe właściwe dla szczegółowej osnowy geodezyjnej wysokościowej;}
+\pkt{3}{od pomiaru linii nie upłynęło więcej niż 30 lat.}
+\ust{15}{Wyrównanie wyników pomiarów sieci niwelacji geometrycznej wykonuje się metodą najmniejszych kwadratów. \par Rozdział 8 Numeracja punktów osnowy}
+\ust{1}{Każdemu punktowi osnowy geodezyjnej, grawimetrycznej i magnetycznej nadaje się niepowtarzalny numer.}
+\ust{2}{Numeracja punktów podstawowej osnowy geodezyjnej poziomej, podstawowej osnowy geodezyjnej wysokościowej, osnowy grawimetrycznej i osnowy magnetycznej odbywa się w sekcjach mapy topograficznej w układzie PL-1992 w skali 1:50 000 w następujący sposób:}
+\pkt{1}{pierwszy człon numeru punktu składający się z 7 znaków określa godło arkusza mapy topograficznej w układzie PL-1992 w skali 1:50 000, w którym punkt jest położony, z pominięciem występujących w godle myślników,}
+\pkt{2}{drugi człon numeru punktu składa się z oznaczenia rodzaju osnowy odpowiednio:}
+\lit{a}{P - punkt podstawowej osnowy geodezyjnej poziomej,}
+\lit{b}{H - punkt podstawowej osnowy geodezyjnej wysokościowej,}
+\lit{c}{G - punkt osnowy grawimetrycznej,}
+\lit{d}{M - punkt osnowy magnetycznej,}
+\pkt{3}{trzeci człon numeru punktu oznacza klasę osnowy:}
+\lit{a}{F - fundamentalna,}
+\lit{b}{B - bazowa,}
+\pkt{4}{czwarty człon numeru punktu oznacza kolejny numer punktu w ramach arkusza mapy wykorzystanego w pierwszym członie i przyjmuje wartość z zakresu 001-999,}
+\pkt{5}{piąty człon numeru punktu oznacza kolejność punktu w zespole, przy czym centr punktu oznacza się zawsze cyfrą 0 - przy czym pierwszy i drugi człon numeru rozdziela się myślnikiem.}
+\ust{3}{Numeracja punktów szczegółowej osnowy geodezyjnej odbywa się w sekcjach mapy topograficznej w układzie PL-1992 w skali 1:10 000 w następujący sposób: \par Rozdział 9 Sporządzanie dokumentacji dotyczącej lokalizacji punktów osnowy}
+\pkt{1}{pierwszy człon numeru punktu składający się z 9 znaków określa godło arkusza mapy topograficznej w układzie PL-1992 w skali 1:10 000, w którym punkt jest położony, z pominięciem występujących w godle myślników,}
+\pkt{2}{drugi człon numeru punktu składa się z oznaczenia osnowy odpowiednio:}
+\lit{a}{SP - dla punktów szczegółowej osnowy geodezyjnej poziomej,}
+\lit{b}{SH - dla punktów szczegółowej osnowy geodezyjnej wysokościowej,}
+\pkt{3}{trzeci człon numeru punktu oznacza kolejny numer punktu w ramach arkusza mapy wykorzystanego w pierwszym członie i przyjmuje wartość z zakresu 1000-9999,}
+\pkt{4}{czwarty człon numeru punktu oznacza kolejność punktu w zespole, przy czym centr punktu oznacza się zawsze cyfrą 0}
+\cw{ust}{przy czym pierwszy i drugi człon numeru rozdziela się myślnikiem.}
+\ust{1}{Dla każdego nowo zakładanego punktu osnowy sporządza się co najmniej jeden opis topograficzny.}
+\ust{2}{Dopuszcza się sporządzanie dodatkowej dokumentacji, zawierającej zdjęcia, pliki graficzne oraz inne materiały dotyczące stanu i lokalizacji znaku.}
+\ust{3}{Opis topograficzny punktu powinien zawierać co najmniej:}
+\pkt{1}{numer punktu;}
+\pkt{2}{nazwę miejscowości;}
+\pkt{3}{współrzędne geodezyjne punktu z dokładnością do 0,01″;}
+\pkt{4}{szkic lokalizacyjny;}
+\pkt{5}{dane dotyczące stabilizacji;}
+\pkt{6}{datę sporządzenia opisu lub jego aktualizacji;}
+\pkt{7}{nazwę wykonawcy oraz imię i nazwisko osoby, która opracowała opis.}
+\ust{4}{Przy sporządzaniu szkicu lokalizacyjnego należy przyjąć następujące założenia:}
+\pkt{1}{na szkicu lokalizacyjnym przedstawia się położenie znaku lub zespołu znaków danego punktu oraz pobliskie trwałe i jednoznacznie identyfikowalne szczegóły terenowe istotne do odnalezienia znaku wraz z odległościami do tych szczegółów;}
+\pkt{2}{odległości do pobliskich szczegółów terenowych podaje się z dokładnością do 0,01 m;}
+\pkt{3}{przy wylotach dróg podaje się nazwy najbliższych miejscowości, do których drogi prowadzą;}
+\pkt{4}{szkic lokalizacyjny sporządza się z zastosowaniem oznaczeń i symboli graficznych właściwych dla treści mapy zasadniczej;}
+\pkt{5}{tło szkicu lokalizacyjnego może stanowić fragment zdjęcia lotniczego lub ortofotomapy;}
+\pkt{6}{szkic lokalizacyjny orientuje się do północy, przy czym kierunek północny na szkicu jest równoległy do bocznej ramki formularza.}
+\ust{5}{Dane dotyczące stabilizacji, o których mowa w ust. 3 pkt 5, obejmują:}
+\pkt{1}{rodzaj znaku, jego numer, typ i wymiary;}
+\pkt{2}{odległości pomiędzy znakami w zespole oraz głębokości ich osadzenia;}
+\pkt{3}{usytuowanie punktów ekscentrycznych i sąsiednich punktów osnowy z podaniem odległości do nich;}
+\pkt{4}{w przypadku znaków ściennych - rysunek lub zdjęcie fragmentu ściany z podaniem wysokości znaku nad powierzchnią terenu i odległości do najbliższych charakterystycznych miejsc ściany. \par Rozdział 10 Kompletowanie geodezyjnej dokumentacji technicznej}
+\ust{1}{Geodezyjna dokumentacja techniczna powinna zawierać następujące dokumenty:}
+\pkt{1}{sprawozdanie techniczne zawierające opis wykonanych prac;}
+\pkt{2}{szkic sieci;}
+\pkt{3}{dokumentację pomiarów;}
+\pkt{4}{raport z wyrównania sieci;}
+\pkt{5}{opisy topograficzne punktów;}
+\pkt{6}{zawiadomienia o umieszczeniu znaków na nieruchomości;}
+\pkt{7}{pliki do zasilenia bazy danych;}
+\pkt{8}{inne materiały opracowane w trakcie realizacji prac.}
+\ust{2}{Geodezyjna dokumentacja techniczna projektu osnowy powinna zawierać:}
+\pkt{1}{dane charakteryzujące projektowaną sieć, jej zasięg i strukturę;}
+\pkt{2}{punkty nawiązania, liczbę projektowanych punktów nowych i adaptowanych do pomiaru;}
+\pkt{3}{sposób wykorzystania archiwalnej dokumentacji technicznej;}
+\pkt{4}{proponowane typy znaków, sposób stabilizacji, metody pomiaru i inne dane, które odbiegają od standardowych ustaleń obowiązujących przepisów technicznych;}
+\pkt{5}{konstrukcję geometryczną projektowanej sieci przedstawioną na tle cyfrowych dokumentów pochodzących z państwowego zasobu geodezyjnego i kartograficznego.}
+\zalacznik{2}{Standardy techniczne udostępniania informacji lub danych z baz danych z wykorzystaniem usług sieciowych \par Rozdział 1 Podstawowa osnowa geodezyjna pozioma}
+\ust{1}{Usługi publikujące dane dotyczące podstawowej osnowy geodezyjnej poziomej są zgodne ze standardem Web Map Service (WMS) i Web Feature Service (WFS).}
+\ust{2}{Usługi publikują dane w podziale na warstwy:}
+\pkt{1}{Fundamentalna podstawowa osnowa geodezyjna pozioma;}
+\pkt{2}{Bazowa podstawowa osnowa geodezyjna pozioma.}
+\ust{3}{Szczegółową charakterystykę warstw i stosowanych symboli graficznych określa tabela nr 1. \par \tabela{Tytuł warstwy & Nazwa warstwy w usłudze WMS & Symbol & Kolor bazowy (RGB) & Parametry prezentacji & Położenie & Zakres widoczności min/max \\ Fundamentalna osnowa pozioma & Fundamentalna\_ pozioma & (patrz oryginał) & linie w kolorze czarnym (0,0,0)wypełnienie trójkąta w kolorze żółtym (255,255,0) & wymiary 24x24 px & centralne & 25px/mdo0.1px/m \\ Etykiety fundamentalna pozioma & Fundamentalna pozioma etykiety &  & czarny (0,0,0) & - czcionka prosta, justowanie UR- rozmiar 10 px- kodowanie UTF-8,- efekt „halo” 2 px 255,255,255 & poziome +12px & 25px/mdo0.1px/m \\ Bazowa osnowa pozioma & Bazowa pozioma & (patrz oryginał) & linie w kolorze czarnym (0,0,0)wypełnienie trójkąta w kolorze żółtym (255,255,0) & wymiary 24x24 px & centralne & 25px/mdo0.1px/m \\ Etykiety bazowa pozioma & Bazowa pozioma etykiety &  & czarny (0,0,0) & - czcionka prosta, justowanie UR- rozmiar 10 px- kodowanie UTF-8,- efekt „halo” 2 px 255,255,255 & poziome +12px & 25px/mdo0.1px/m}}
+\ust{4}{Szczegółową charakterystykę parametrów funkcji GetMap określa tabela nr 2. \par \tabela{Parametr & Opis lub wartość & Uwagi \\ VERSION & 1.3.0 & Usługa może wspierać starsze wersje standardu WMS \\ LAYERS & Nazwy warstw z tabeli nr 1 & Usługa może publikować także dodatkowe warstwy \\ STYLES &  & Usługa jako domyślne wspiera style przedstawione w tabeli nr 1. Dopuszczalna jest obsługa dodatkowych stylów \\ SRS & EPSG:2180, EPSG:3857oraz przynajmniej jedna wartość z poniższej listy: EPSG:2176, EPSG:2177, EPSG:2178, EPSG:2179 & Usługa wspiera co najmniej układy współrzędnychPL-1992, Web Mercator oraz PL-2000 \\ BBOX & minX, miny, maxX, maxy & Współrzędne ograniczające zakres przestrzenny zapytania \\ WIDTH & Szerokość obrazu w pikselach & Serwer może odrzucić żądanie utworzenia obrazu o rozmiarze przekraczającym 4096 pikseli \\ HEIGHT & Wysokość obrazu w pikselach & Serwer może odrzucić żądanie utworzenia obrazu o rozmiarze przekraczającym 4096 pikseli \\ FORMAT & image/png & Usługa może wspierać inne formaty zapisu obrazu \\ TRANSPARENT & TRUE & Tło obrazka wyświetla się jako przezroczyste}}
+\ust{5}{Podstawowe parametry wykorzystywane przez funkcję GetFeatureInfo określa tabela nr 3, a pozostałe wymagane parametry nieujęte w tabeli nr 3 są tożsame z parametrami funkcji GetMap \par przedstawionymi w tabeli nr 2. \par \tabela{Parametr & Wymagane wartości parametru & Uwagi \\ QUERY\_LAYERS & Nazwy warstw z tabeli nr 1 &  \\ INFO\_FORMAT & text/xml & Dopuszcza się również wsparcie dla innych formatów, np. HTML, przy zachowaniu co najmniej tego samego zakresu treści odpowiedzi \\ FEATURE\_COUNT & Liczba obiektów, dla których zwrócone zostaną atrybuty &  \\ I & Numer kolumny piksela &  \\ j & Numer wiersza piksela & }}
+\ust{6}{Funkcja GetFeatureInfo dla warstw: Fundamentalna\_pozioma i Bazowa\_pozioma zwraca standardowo wartości atrybutów:}
+\pkt{1}{numer punktu;}
+\pkt{2}{klasa osnowy;}
+\pkt{3}{współrzędna x punktu w układzie PL-1992;}
+\pkt{4}{współrzędna y punktu w układzie PL-1992;}
+\pkt{5}{błąd położenia punktu;}
+\pkt{6}{wysokość H punktu w układzie PL-EVRF2007-NH;}
+\pkt{7}{błąd wysokości punktu w układzie PL-EVRF2007-NH;}
+\pkt{8}{wysokość H punktu w układzie PL-KRON86-NH;}
+\pkt{9}{błąd wysokości punktu w układzie PL-KRON86-NH;}
+\pkt{10}{typ stabilizacji;}
+\pkt{11}{stan znaku;}
+\pkt{12}{URL pozwalający pobrać i wyświetlić plik graficzny zawierający opis topograficzny zakodowany w postaci <![CDATA[<a href="URL prowadzący do opisu topograficznego” target="\_blank”>Pobierz opis</a>]]>.}
+\ust{7}{Strukturę odpowiedzi GetFeatureInfo w formacie XML określa poniższy schemat aplikacyjny. \par patrz oryginał \par Rozdział 2 Podstawowa osnowa geodezyjna wysokościowa}
+\ust{1}{Usługi publikujące dane dotyczące podstawowej osnowy geodezyjnej wysokościowej są zgodne ze \par standardem Web Map Service (WMS) i Web Feature Service (WFS).}
+\ust{2}{Usługi publikują dane w podziale na warstwy:}
+\pkt{1}{Fundamentalna podstawowa osnowa geodezyjna wysokościowa;}
+\pkt{2}{Bazowa podstawowa osnowa geodezyjna wysokościowa.}
+\ust{3}{Szczegółową charakterystykę warstw i stosowanych symboli graficznych określa tabela nr 4. \par \tabela{Tytuł warstwy & Nazwa warstwy w usłudze WMS & Symbol & Kolor bazowy (RGB) & Parametry prezentacji & Położenie & Zakres widoczności min/max \\ Fundamentalna osnowa wysokościowa & Fundamentalna wysokosciowa & (patrz oryginał) & linie w kolorze niebieskim (0,0,255)wypełnienie trójkąta w kolorze niebieskim (0,0,255) & wymiary 24x24 px & centralne & 25px/mdo0.1px/m \\ Etykiety fundamentalna wysokościowa & Fundamentalna\_ wysokosciowa\_ etykiety &  & czarny (0,0,0) & - czcionka prosta, justowanie UR- rozmiar 10 px- kodowanie UTF-8,- efekt „halo” 2 px 255,255,255 & poziome +12px & 25px/mdo0.1px/m \\ Bazowa osnowa wysokościowa & Bazowa wysokosciowa & (patrz oryginał) & linie w kolorze niebieskim (0,0,255)wypełnienie trójkąta w kolorze niebieskim (0,0,255) & Wymiary 24x24 px & centralne & 25px/mdo0.1px/m \\ Etykiety bazowawysokościowa & Bazowa\_wysokosciowa\_etykiety &  & czarny (0,0,0) & - czcionka prosta, justowanie UR- rozmiar 10 px- kodowanie UTF-8,- efekt „halo” 2 px 255,255,255 & poziome +12px & 25px/mdo0.1px/m}}
+\ust{4}{Szczegółową charakterystykę parametrów funkcji GetMap określa tabela nr 5. \par \tabela{Parametr & Opis lub wartość & Uwagi \\ VERSION & 1.3.0 & Usługa może wspierać starsze wersje standardu WMS \\ LAYERS & Nazwy warstw z tabeli nr 4 & Usługa może publikować także dodatkowe warstwy. \\ STYLES &  & Usługa jako domyślne wspiera style przedstawione w tabeli nr 4. Dopuszczalna jest obsługa dodatkowych stylów \\ SRS & EPSG:2180, EPSG:3857oraz przynajmniej jedna wartość z poniższej listy: EPSG:2176, EPSG:2177, EPSG:2178, EPSG:2179 & Usługa wspiera co najmniej układy współrzędnych PL-1992, Web Mercator oraz PL-2000 \\ BBOX & minX, minY, maxX, maxY & Współrzędne ograniczające zakres przestrzenny zapytania \\ WIDTH & Szerokość obrazu w pikselach & Serwer może odrzucić żądanie utworzenia obrazu o rozmiarze przekraczającym 4096 pikseli \\ HEIGHT & Wysokość obrazu w pikselach & Serwer może odrzucić żądanie utworzenia obrazu o rozmiarze przekraczającym 4096 pikseli \\ FORMAT & image/png & Usługa może wspierać inne formaty zapisu obrazu \\ TRANSPARENT & TRUE & Tło obrazka wyświetla się jako przezroczyste}}
+\ust{5}{Podstawowe parametry wykorzystywane przez funkcję GetFeatureInfo określa tabela nr 6, a pozostałe wymagane parametry nieujęte w tabeli nr 6 są tożsame z parametrami funkcji GetMap przedstawionymi w tabeli nr 5. \par \tabela{Parametr & Wymagane wartości parametru & Uwagi \\ QUERY\_LAYERS & Nazwy warstw z tabeli nr 4 &  \\ INFO\_FORMAT & text/xml & Dopuszcza się również wsparcie dla innych formatów, np. HTML, przy zachowaniu co najmniej tego samego zakresu treści odpowiedzi \\ FEATURE\_COUNT & Liczba obiektów, dla których zwrócone zostaną atrybuty &  \\ I & Numer kolumny piksela &  \\ j & Numer wiersza piksela & }}
+\ust{6}{Funkcja GetFeatureInfo dla warstw: Fundamentalna\_wysokosciowa i Bazowa\_wysokosciowa zwraca standardowo wartości atrybutów:}
+\pkt{1}{numer punktu;}
+\pkt{2}{klasa osnowy;}
+\pkt{3}{współrzędna x punktu w układzie PL-1992;}
+\pkt{4}{współrzędna y punktu w układzie PL-1992;}
+\pkt{5}{błąd położenia punktu;}
+\pkt{6}{wysokość H punktu w układzie PL-EVRF2007-NH;}
+\pkt{7}{błąd wysokości punktu w układzie PL-EVRF2007-NH;}
+\pkt{8}{wysokość H punktu w układzie PL-KRON86-NH;}
+\pkt{9}{błąd wysokości punktu w układzie PL-KRON86-NH;}
+\pkt{10}{typ stabilizacji;}
+\pkt{11}{stan znaku;}
+\pkt{12}{URL pozwalający pobrać i wyświetlić plik graficzny zawierający opis topograficzny zakodowany w postaci <![CDATA[<a href="URL prowadzący do opisu topograficznego” target="\_blank”>Pobierz opis</a>]]>.}
+\ust{7}{Strukturę odpowiedzi GetFeatureInfo w formacie XML określa poniższy schemat aplikacyjny. \par patrz oryginał \par Rozdział 3 Osnowa grawimetryczna}
+\ust{1}{Usługi publikujące dane dotyczące osnowy grawimetrycznej są zgodne ze standardem Web Map Service (WMS) i Web Feature Service (WFS).}
+\ust{2}{Usługi publikują dane w podziale na warstwy:}
+\pkt{1}{Fundamentalna osnowa grawimetryczna;}
+\pkt{2}{Bazowa osnowa grawimetryczna.}
+\ust{3}{Szczegółową charakterystykę warstw i stosowanych symboli graficznych określa tabela nr 7. \par \tabela{Tytuł warstwy & Nazwa warstwy w usłudze WMS & Symbol & Kolor bazowy (RGB) & Parametry prezentacji & Położenie & Zakres widoczności min/max \\ Fundamentalna osnowa grawimetryczna & Fundamentalna\_grawimetryczna & (patrz oryginał) & linie w kolorze pomarańczowym (255,127,39)wypełnienie kwadratu w kolorze pomarańczowym (255,127,39) & wymiary 24x24 px & centralne & 25px/mdo0.1px/m \\ Etykiety fundamentalna grawimetryczna & Fundamentalna\_grawimetryczna\_etykiety &  & czarny (0,0,0) & - czcionka prosta, justowanie UR- rozmiar 10 px- kodowanie UTF-8,- efekt „halo” 2 px 255,255,255 & poziome +12px & 25px/mdo0.1px/m \\ Bazowa osnowa grawimetryczna & Bazowa\_grawimetryczna & (patrz oryginał) & linie w kolorze pomarańczowym (255,127,39)wypełnienie kwadratu w kolorze pomarańczowym (255,127,39) & wymiary 24x24 px & centralne & 25px/mdo0.1px/m \\ Etykiety bazowa grawimetryczna & Bazowa\_grawimetryczna\_etykiety &  & czarny (0,0,0) & - czcionka prosta, justowanie UR- rozmiar 10 px- kodowanie UTF-8,- efekt „halo” 2 px 255,255,255 & poziome +12px & 25px/mdo0.1px/m}}
+\ust{4}{Szczegółową charakterystykę parametrów funkcji GetMap określa tabela nr 8. \par \tabela{Parametr & Opis lub wartość & Uwagi \\ VERSION & 1.3.0 & Usługa może wspierać starsze wersje standardu WMS \\ LAYERS & Nazwy warstw z tabeli nr 7 & Usługa może publikować także dodatkowe warstwy \\ STYLES &  & Usługa jako domyślne wspiera style przedstawione w tabeli nr 7. Dopuszczalna jest obsługa dodatkowych stylów \\ SRS & EPSG:2180, EPSG:3857oraz przynajmniej jedna wartość z poniższej listy: EPSG:2176, EPSG:2177, EPSG:2178, EPSG:2179 & Usługa wspiera co najmniej układy współrzędnych PL-1992, Web Mercator oraz PL-2000 \\ BBOX & minX, miny, maxX, maxY & Współrzędne ograniczające zakres przestrzenny zapytania \\ WIDTH & Szerokość obrazu w pikselach & Serwer może odrzucić żądanie utworzenia obrazu o rozmiarze przekraczającym 4096 pikseli \\ HEIGHT & Wysokość obrazu w pikselach & Serwer może odrzucić żądanie utworzenia obrazu o rozmiarze przekraczającym 4096 pikseli \\ FORMAT & image/png & Usługa może wspierać inne formaty zapisu obrazu \\ TRANSPARENT & TRUE & Tło obrazka wyświetla się jako przezroczyste}}
+\ust{5}{Podstawowe parametry wykorzystywane przez funkcję GetFeatureInfo określa tabela nr 9, a pozostałe wymagane parametry nieujęte w tabeli nr 9 są tożsame z parametrami funkcji GetMap przedstawionymi w tabeli nr 8. \par \tabela{Parametr & Wymagane wartości parametru & Uwagi \\ QUERY\_LAYERS & Nazwy warstw z tabeli nr 7 &  \\ INFO\_FORMAT & text/xml & Dopuszcza się również wsparcie dla innych formatów, np. HTML, przy zachowaniu co najmniej tego samego zakresu treści odpowiedzi \\ FEATURE\_COUNT & Liczba obiektów, dla których zwrócone zostaną atrybuty &  \\ I & Numer kolumny piksela &  \\ j & Numer wiersza piksela & }}
+\ust{6}{Funkcja GetFeatureInfo dla warstw: Fundamentalna\_grawimetryczna i Bazowa\_grawimetryczna zwraca standardowo wartości atrybutów:}
+\pkt{1}{numer punktu;}
+\pkt{2}{klasa osnowy;}
+\pkt{3}{współrzędna x punktu w układzie PL-1992;}
+\pkt{4}{współrzędna y punktu w układzie PL-1992;}
+\pkt{5}{błąd położenia punktu;}
+\pkt{6}{wysokość H punktu w układzie PL-EVRF2007-NH;}
+\pkt{7}{błąd wysokości punktu w układzie PL-EVRF2007-NH;}
+\pkt{8}{wysokość H punktu w układzie PL-KRON86-NH;}
+\pkt{9}{błąd wysokości punktu w układzie PL-KRON86-NH;}
+\pkt{10}{typ stabilizacji;}
+\pkt{11}{stan znaku;}
+\pkt{12}{wartość przyspieszenia siły ciężkości;}
+\pkt{13}{błąd wyznaczenia wartości przyspieszenia siły ciężkości;}
+\pkt{14}{gradient pionowy przyspieszenia siły ciężkości;}
+\pkt{15}{URL pozwalający pobrać i wyświetlić plik graficzny zawierający opis topograficzny zakodowany w postaci <![CDATA[<a href="URL prowadzący do opisu topograficznego” target="\_blank”>Pobierz opis</a>]]>.}
+\ust{7}{Strukturę odpowiedzi GetFeatureInfo w formacie XML określa poniższy schemat aplikacyjny. \par patrz oryginał \par Rozdział 4 Osnowa magnetyczna}
+\ust{1}{Usługi publikujące dane dotyczące osnowy magnetycznej są zgodne ze standardem Web Map Service (WMS) i Web Feature Service (WFS).}
+\ust{2}{Usługi publikują dane w podziale na warstwy:}
+\pkt{1}{Fundamentalna osnowa magnetyczna;}
+\pkt{2}{Bazowa osnowa magnetyczna.}
+\ust{3}{Szczegółową charakterystykę warstw i stosowanych symboli graficznych określa tabela nr 10. \par \tabela{Tytuł warstwy & Nazwa warstwy w usłudze WMS & Symbol & Kolor bazowy (RGB) & Parametry prezentacji & Położenie & Zakres widoczności min/max \\ Fundamentalna osnowa magnetyczna & Fundamentalna\_magnetyczna & (patrz oryginał) & linie w kolorze czarnym (0,0,0)wypełnienie rombu w kolorach białym (255,255,255) i czarnym (0,0,0) & wymiary 24x24 px & centralne & 25px/mdo0.1px/m \\ Etykiety fundamentalna magnetyczna & Fundamentalna\_magnetyczna\_etykiety &  & czarny (0,0,0) & - czcionka prosta, justowanie UR- rozmiar 10 px- kodowanie UTF-8,- efekt „halo” 2 px 255,255,255 & poziome +12px & 25px/mdo0.1px/m \\ Bazowa osnowa magnetyczna & Bazowa\_magnetyczna & (patrz oryginał) & linie w kolorze czarnym (0,0,0)wypełnienie rombu w kolorach białym (255,255,255) i czarnym (0,0,0) & wymiary 24x24 px & centralne & 25px/mdo0.1px/m \\ Etykiety bazowa magnetyczna & Bazowa\_magnetyczna\_etykiety &  & czarny (0,0,0) & - czcionka prosta, justowanie UR- rozmiar 10 px- kodowanie UTF-8,- efekt „halo” 2 px 255,255,255 & poziome +12px & 25px/mdo0.1px/m}}
+\ust{4}{Szczegółową charakterystykę parametrów funkcji GetMap określa tabela nr 11. \par \tabela{Parametr & Opis lub wartość & Uwagi \\ VERSION & 1.3.0 & Usługa może wspierać starsze wersje standardu WMS \\ LAYERS & Nazwy warstw z tabeli nr 10 & Usługa może publikować także dodatkowe warstwy \\ STYLES &  & Usługa jako domyślne wspiera style przedstawione w tabeli nr 10. Dopuszczalna jest obsługa dodatkowych stylów \\ SRS & EPSG:2180, EPSG:3857 oraz przynajmniej jedna wartość z poniższej listy: EPSG:2176, EPSG:2177, EPSG:2178, EPSG:2179 & Usługa wspiera co najmniej układy współrzędnych PL-1992, Web Mercator oraz PL-2000 \\ BBOX & minX, minY, maxX, maxY & Współrzędne ograniczające zakres przestrzenny zapytania \\ WIDTH & Szerokość obrazu w pikselach & Serwer może odrzucić żądanie utworzenia obrazu o rozmiarze przekraczającym 4096 pikseli \\ HEIGHT & Wysokość obrazu w pikselach & Serwer może odrzucić żądanie utworzenia obrazu o rozmiarze przekraczającym 4096 pikseli \\ FORMAT & image/png & Usługa może wspierać inne formaty zapisu obrazu \\ TRANSPARENT & TRUE & Tło obrazka wyświetla się jako przezroczyste}}
+\ust{5}{Podstawowe parametry wykorzystywane przez funkcję GetFeatureInfo określa tabela nr 12, a pozostałe wymagane parametry nieujęte w tabeli nr 12 są tożsame z parametrami funkcji GetMap przedstawionymi w tabeli nr 11. \par \tabela{Parametr & Wymagane wartości parametru & Uwagi \\ QUERY\_LAYERS & Nazwy warstw z tabeli nr 10 &  \\ INFO\_FORMAT & text/xml & Dopuszcza się również wsparcie dla innych formatów, np. HTML, przy zachowaniu co najmniej tego samego zakresu treści odpowiedzi \\ FEATURE\_COUNT & Liczba obiektów, dla których zwrócone zostaną atrybuty &  \\ I & Numer kolumny piksela &  \\ j & Numer wiersza piksela & }}
+\ust{6}{Funkcja GetFeatureInfo dla warstw: Fundamentalna\_magnetyczna i Bazowa\_magnetyczna zwraca standardowo wartości atrybutów:}
+\pkt{1}{numer punktu;}
+\pkt{2}{klasa osnowy;}
+\pkt{3}{współrzędna x punktu w układzie PL-1992;}
+\pkt{4}{współrzędna y punktu w układzie PL-1992;}
+\pkt{5}{błąd położenia punktu;}
+\pkt{6}{wysokość H punktu w układzie PL-EVRF2007-NH;}
+\pkt{7}{błąd wysokości punktu w układzie PL-EVRF2007-NH;}
+\pkt{8}{wysokość H punktu w układzie PL-KRON86-NH;}
+\pkt{9}{błąd wysokości punktu w układzie PL-KRON86-NH;}
+\pkt{10}{typ stabilizacji;}
+\pkt{11}{stan znaku;}
+\pkt{12}{wartość deklinacji magnetycznej;}
+\pkt{13}{błąd wartość deklinacji magnetycznej;}
+\pkt{14}{wartość inklinacji magnetycznej;}
+\pkt{15}{błąd wartości inklinacji magnetycznej;}
+\pkt{16}{wartość natężenia pola magnetycznego;}
+\pkt{17}{błąd wartości natężenia pola magnetycznego;}
+\pkt{18}{epoka wyznaczenia;}
+\pkt{19}{URL pozwalający pobrać i wyświetlić plik graficzny zawierający opis topograficzny zakodowany w postaci <![CDATA[<a href="URL prowadzący do opisu topograficznego” target="\_blank”>Pobierz opis</a>]]>.}
+\ust{7}{Strukturę odpowiedzi GetFeatureInfo w formacie XML określa poniższy schemat aplikacyjny. \par patrz oryginał \par Rozdział 5 Szczegółowe osnowy geodezyjne}
+\ust{1}{Usługi publikujące dane z bazy danych szczegółowych osnów geodezyjnych są zgodne ze standardem Web Map Service (WMS) i Web Feature Service (WFS).}
+\ust{2}{Usługi publikują dane w podziale na warstwy:}
+\pkt{1}{Osnowa pozioma;}
+\pkt{2}{Osnowa wysokościowa.}
+\ust{3}{Szczegółową charakterystykę warstw i stosowanych symboli graficznych określa tabela nr 13. \par \tabela{Tytuł warstwy & Nazwa warstwy w usłudze WMS & Symbol & Kolor bazowy (RGB) & Parametry prezentacji & Położenie & Zakres widoczności min/max \\ Osnowa pozioma & Osnowa pozioma & (patrz oryginał) & linie i krzyż w kolorze czarnym(0,0,0)wypełnienie w kolorze żółtym (255,255,0). & wymiary 24x24 px & centralne & 25px/mdo0.1px/m \\ Etykiety osnowy poziomej & Osnowa\_pozioma\_etykiety &  & Czarny (0,0,0) & - czcionka prosta, justowanie UR- rozmiar 10 px- kodowanie UTF-8,- efekt „halo” 2 px 255,255,255 & poziome +12px & 25px/mdo0.1px/m \\ Osnowa wysokościowa & Osnowa\_wysokosciowa & (patrz oryginał) & linie w kolorze czarnym (0,0,0),krzyż w kolorze białym (255,255,255) wypełnienie w kolorze niebieskim (0,0,255) & wymiary 24x24 px & centralne & 25px/mdo0.1px/m \\ Etykiety osnowy wysokościowej & Osnowa\_wysokosciowa\_etykiety &  & czarny (0,0,0) & - czcionka prosta, justowanie LR- rozmiar 10 px- kodowanie UTF-8,- efekt „halo” 2 px 255,255,255 & poziome +8px & 25px/mdo0.1px/m}}
+\ust{4}{Szczegółową charakterystykę parametrów funkcji GetMap określa tabela nr 14. \par \tabela{Parametr & Opis lub wartość & Uwagi \\ VERSION & 1.3.0 & Usługa może wspierać starsze wersje standardu WMS \\ LAYERS & Nazwy warstw z tabeli nr 13 & Usługa może publikować także dodatkowe warstwy \\ STYLES &  & Usługa jako domyślne wspiera style przedstawione w tabeli nr 13.Dopuszczalna jest obsługa dodatkowych stylów \\ SRS & EPSG:2180, EPSG:3857 oraz przynajmniej jedna wartość z poniższej listy: EPSG:2176, EPSG:2177, EPSG:2178, EPSG:2179 & Usługa wspiera co najmniej układy współrzędnych PL-1992, Web Mercator oraz PL-2000, przy czym w przypadku układu PL-2000 usługa musi wspierać tę strefę układu, w której zostały określone współrzędne punktu \\ BBOX & minX, minY, maxX, maxY & Współrzędne ograniczające zakres przestrzenny zapytania \\ WIDTH & Szerokość obrazu w pikselach & Serwer może odrzucić żądanie utworzenia obrazu o rozmiarze przekraczającym 4096 pikseli \\ HEIGHT & Wysokość obrazu w pikselach & Serwer może odrzucić żądanie utworzenia obrazu o rozmiarze przekraczającym 4096 pikseli \\ FORMAT & image/png & Usługa może wspierać inne formaty zapisu obrazu \\ TRANSPARENT & TRUE & Tło obrazka wyświetla się jako przezroczyste}}
+\ust{5}{Podstawowe parametry wykorzystywane przez funkcję GetFeatureInfo określa tabela nr 15, a pozostałe wymagane parametry nieujęte w tabeli nr 15 są tożsame z parametrami funkcji GetMap przedstawionymi w tabeli nr 14. \par \tabela{Parametr & Wymagane wartości parametru & Uwagi \\ QUERY\_LAYERS & Nazwy warstw z tabeli nr 13 &  \\ INFO\_FORMAT & text/xml & Dopuszcza się również wsparcie dla innych formatów, np. HTML, przy zachowaniu co najmniej tego samego zakresu treści odpowiedzi \\ FEATURE\_COUNT & Liczba obiektów, dla których zostaną zwrócone atrybuty &  \\ I & Numer kolumny piksela &  \\ j & Numer wiersza piksela & }}
+\ust{6}{Funkcja GetFeatureInfo dla warstw: Osnowa\_pozioma i Osnowa\_wysokosciowa zwraca standardowo wartości atrybutów:}
+\pkt{1}{numer punktu;}
+\pkt{2}{rodzaj osnowy;}
+\pkt{3}{współrzędna x punktu w układzie PL-2000;}
+\pkt{4}{współrzędna y punktu w układzie PL-2000;}
+\pkt{5}{strefa układu PL-2000;}
+\pkt{6}{błąd położenia punktu;}
+\pkt{7}{wysokość H punktu w układzie PL-EVRF2007-NH;}
+\pkt{8}{błąd wysokości punktu w układzie PL-EVRF2007-NH;}
+\pkt{9}{wysokość H punktu w układzie PL-KRON86-NH;}
+\pkt{10}{błąd wysokości punktu w układzie PL-KRON86-NH;}
+\pkt{11}{typ stabilizacji;}
+\pkt{12}{stan znaku;}
+\pkt{13}{URL pozwalający pobrać i wyświetlić plik graficzny zawierający opis topograficzny zakodowany w postaci <![CDATA[<a href="uRl prowadzący do opisu topograficznego” target="\_blank”>Pobierz opis</a>]]>.}
+\ust{7}{Strukturę odpowiedzi GetFeatureInfo w formacie XML określa poniższy schemat aplikacyjny. \par patrz oryginał}
 \end{document}

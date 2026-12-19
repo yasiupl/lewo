@@ -7,7 +7,7 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2020/2424/text.html (pobrano 2026-12-10)
 % sha256 źródła: 5bca4f55731b496402c684f6b9ebbe0efd1e1e4f261e064a0ead8bbd94c2cebf
 % tekst: HTML z API ELI
-% ekstrakcja: html1; kod lewo 4fe3637a94e8
+% ekstrakcja: html2; kod lewo 43e32accf0e8
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2020/2424}{Rozporządzenie Ministra Zdrowia z dnia 23 grudnia 2020 r. w sprawie recept}
@@ -305,4 +305,114 @@
 \pkt{2}{rozporządzenia Ministra Zdrowia z dnia 13 kwietnia 2018 r. w sprawie recept (Dz. U. poz. 745, z późn. zm.)}
 \cw{ust}{jednak nie dłużej niż przez 6 miesięcy od dnia wejścia w życie niniejszego rozporządzenia.}
 \paragraf{20}{Rozporządzenie wchodzi w życie z dniem 1 stycznia 2021 r., z wyjątkiem § 4 ust. 1 pkt 4, ust. 8 pkt 2, ust. 9 pkt 2, ust. 10 pkt 2 i ust. 12 pkt 2, które wchodzą w życie z dniem 1 lipca 2021 r.}
+\zalacznik{1}{Kody uprawnień dodatkowych pacjenta \par \tabela{Lp. & Kod uprawienia dodatkowego & Wskazanie przepisu, na podstawie którego pacjentowi przysługuje uprawnienie \\ 1 & 2 & 3 \\ 1 & AZ & Pacjent posiadający uprawnienia określone w art. 7a ust. 1 ustawy z dnia 19 czerwca 1997 r. o zakazie stosowania wyrobów zawierających azbest \\ 2 & IB & Pacjent posiadający uprawnienia określone w art. 46 ust. 1 pkt 1-7 ustawy o świadczeniach \\ 3 & IW & Pacjent posiadający uprawnienia określone w art. 45 ustawy o świadczeniach \\ 4 & PO & Pacjent posiadający uprawnienia określone w art. 44 ustawy o świadczeniach \\ 5 & WP & Pacjent, o którym mowa w art. 133, art. 134, art. 135 ust. 1, art. 161, art. 164 ust. 1, art. 170 ust. 1 i art. 206 ust. 1 ustawy z dnia 21 listopada 1967 r. o powszechnym obowiązku obrony Rzeczypospolitej Polskiej, oraz żołnierz zawodowy, o którym mowa w art. 24 ust. 7 pkt 2 i art. 67 ust. 3 ustawy z dnia 11 września 2003 r. o służbie wojskowej żołnierzy zawodowych \\ 6 & ZK & Pacjent posiadający uprawnienia określone w art. 43 ustawy o świadczeniach \\ 7 & S & Pacjent posiadający uprawnienia określone w art. 43a ust. 1 ustawy o świadczeniach \\ 8 & C & Pacjent posiadający uprawnienia określone w art. 43b ust. 1 ustawy o świadczeniach \\ 9 & WE & Pacjent posiadający uprawnienia określone w art. 46 ust. 1 pkt 8 ustawy o świadczeniach}}
+\zalacznik{2}{Identyfikatory oddziałów wojewódzkich Funduszu \par \tabela{Lp. & Identyfikator & Nazwa oddziału wojewódzkiego Narodowego Funduszu Zdrowia \\ 1 & 2 & 3 \\ 1 & 01 & Dolnośląski Oddział Narodowego Funduszu Zdrowia we Wrocławiu \\ 2 & 02 & Kujawsko-Pomorski Oddział Narodowego Funduszu Zdrowia w Bydgoszczy \\ 3 & 03 & Lubelski Oddział Narodowego Funduszu Zdrowia w Lublinie \\ 4 & 04 & Lubuski Oddział Narodowego Funduszu Zdrowia w Zielonej Górze \\ 5 & 05 & Łódzki Oddział Narodowego Funduszu Zdrowia w Łodzi \\ 6 & 06 & Małopolski Oddział Narodowego Funduszu Zdrowia w Krakowie \\ 7 & 07 & Mazowiecki Oddział Narodowego Funduszu Zdrowia w Warszawie \\ 8 & 08 & Opolski Oddział Narodowego Funduszu Zdrowia w Opolu \\ 9 & 09 & Podkarpacki Oddział Narodowego Funduszu Zdrowia w Rzeszowie \\ 10 & 10 & Podlaski Oddział Narodowego Funduszu Zdrowia w Białymstoku \\ 11 & 11 & Pomorski Oddział Narodowego Funduszu Zdrowia w Gdańsku \\ 12 & 12 & Śląski Oddział Narodowego Funduszu Zdrowia w Katowicach \\ 13 & 13 & Świętokrzyski Oddział Narodowego Funduszu Zdrowia w Kielcach \\ 14 & 14 & Warmińsko-Mazurski Oddział Narodowego Funduszu Zdrowia w Olsztynie \\ 15 & 15 & Wielkopolski Oddział Narodowego Funduszu Zdrowia w Poznaniu \\ 16 & 16 & Zachodniopomorski Oddział Narodowego Funduszu Zdrowia w Szczecinie}}
+\zalacznik{3}{Sposób budowy unikalnego numeru identyfikującego receptę w postaci papierowej nadawanego przez Dyrektora Oddziału Wojewódzkiego Funduszu \par Unikalny numer identyfikujący receptę jest zbudowany z dwudziestu dwóch cyfr, z których:}
+\pkt{1}{dwie pierwsze cyfry stanowią oznaczenie wersji wzoru recepty dla druków recept posiadających unikalne numery identyfikujące recepty przydzielone przez oddział wojewódzki Funduszu; cyfry te to:}
+\lit{a}{w przypadku lekarzy i felczerów - 02, z zastrzeżeniem lit. d,}
+\lit{b}{w przypadku pielęgniarek i położnych - 03,}
+\lit{c}{w przypadku farmaceutów - 04,}
+\lit{d}{07 - jeżeli unikalny numer identyfikujący receptę jest przekazywany wojewódzkiemu inspektorowi farmaceutycznemu w przypadku, o którym mowa w § 4 ust. 11 rozporządzenia;}
+\pkt{2}{cyfry trzecia i czwarta stanowią identyfikator właściwego oddziału wojewódzkiego Funduszu określony w załączniku nr 2 do rozporządzenia;}
+\pkt{3}{cyfry od piątej do dwudziestej są ustalane przez Prezesa Narodowego Funduszu Zdrowia i tworzą unikalny numer w ramach danego oddziału wojewódzkiego Funduszu;}
+\pkt{4}{cyfra dwudziesta pierwsza przyjmuje wartość:}
+\lit{a}{„8” - dla recept na leki posiadające kategorię dostępności „Rp”, środki spożywcze specjalnego przeznaczenia żywieniowego i wyroby medyczne podlegające refundacji,}
+\lit{b}{„9” - dla recept na leki posiadające kategorię dostępności „Rpw”,}
+\lit{c}{„5” - dla recept na leki posiadające kategorię dostępności „Rp”, środki spożywcze specjalnego przeznaczenia żywieniowego i wyroby medyczne podlegające refundacji, ordynowane samodzielnie przez pielęgniarki i położne,}
+\lit{d}{„6” - dla recept na leki posiadające kategorię dostępności „Rp”, środki spożywcze specjalnego przeznaczenia żywieniowego i wyroby medyczne podlegające refundacji, ordynowane przez pielęgniarki i położne w ramach realizacji zleceń lekarskich (kontynuacja);}
+\pkt{5}{cyfra dwudziesta druga jest cyfrą kontrolną obliczaną według algorytmu określonego w części II załącznika nr 5 do rozporządzenia.}
+\zalacznik{4}{Sposób budowy unikalnego numeru identyfikującego receptę w postaci elektronicznej nadawanego przez podmioty \par Unikalny numer identyfikujący receptę wystawioną w postaci elektronicznej jest zbudowany z dwóch części. Części te nie są połączone w jeden ciąg. \par Na unikalny numer identyfikujący receptę wystawioną w postaci elektronicznej mogą składać się wyłącznie cyfry arabskie lub znaki literowe alfabetu łacińskiego.}
+\ust{1}{Część pierwsza numeru nie zawiera oznaczeń literowych. Na część tę składa się dla recept „pro auctore” i „pro familiae” 13 bloków cyfr lub liczb o stałej kolejności, a dla pozostałych recept 12 takich bloków:}
+\pkt{1}{blok pierwszy reprezentowany przez cyfrę „2”;}
+\pkt{2}{blok drugi reprezentowany przez liczbę „16”;}
+\pkt{3}{blok trzeci reprezentowany przez liczbę „840”;}
+\pkt{4}{blok czwarty reprezentowany przez cyfrę „1”;}
+\pkt{5}{blok piąty reprezentowany przez liczbę „113883”;}
+\pkt{6}{blok szósty reprezentowany przez cyfrę „3”;}
+\pkt{7}{blok siódmy reprezentowany przez liczbę „4424”;}
+\pkt{8}{blok ósmy reprezentowany przez cyfrę „2”;}
+\pkt{9}{blok dziewiąty reprezentowany przez liczbę „10” dla recept „pro auctore” i „pro familiae” albo cyfrę „7” dla pozostałych recept;}
+\pkt{10}{blok dziesiąty stanowiący:}
+\lit{a}{dla recept „pro auctore” i „pro familiae” oznaczenie zawodu osoby uprawnionej:}
+\tir{w przypadku lekarzy i felczerów - 1,}
+\tir{w przypadku pielęgniarek - 2,}
+\tir{przypadku położnych - 3,}
+\tir{w przypadku farmaceutów - 4,}
+\lit{b}{dla pozostałych recept wewnętrzny identyfikator podmiotu nadawany automatycznie przez Elektroniczną Platformę Gromadzenia, Analizy i Udostępniania Zasobów Cyfrowych o Zdarzeniach Medycznych, o której mowa w art. 7 ustawy o SIOZ; wartość reprezentująca ten blok jest każdorazowo inna, może ją stanowić cyfra albo dowolna liczba zawierająca dowolnie wiele cyfr;}
+\pkt{11}{blok jedenasty:}
+\lit{a}{stanowiący dla recept „pro auctore” i „pro familiae” numer prawa wykonywania zawodu osoby uprawnionej (bez liter i zer wiodących),}
+\lit{b}{dla pozostałych recept - reprezentowany przez cyfrę „2”;}
+\pkt{12}{blok dwunasty:}
+\lit{a}{dla recept „pro auctore” i „pro familiae” - reprezentowany przez cyfrę „2”,}
+\lit{b}{dla pozostałych recept - reprezentowany przez cyfrę „1”;}
+\pkt{13}{blok trzynasty wyłącznie dla recept „pro auctore” i „pro familiae” reprezentowany przez cyfrę „1”.}
+\cw{ust}{Bloki są przedzielone kropką.}
+\ust{2}{Część druga numeru składa się z dobranych losowo 22 znaków mogących stanowić cyfry lub litery w dowolnych konfiguracjach. \par Ta część unikalnego numeru identyfikującego receptę jest nadawana recepcie przez konkretny podmiot w jego systemie wewnętrznym. Podmiot zapewnia, że każdy numer nadawany przez jego system wewnętrzny będzie inny niż pozostałe numery nadane przez ten system.}
+\zalacznik{5}{Sposób przedstawiania danych zawartych na recepcie w postaci papierowej za pomocą kodu kreskowego \par DZIAŁ I}
+\ust{1}{Identyfikator osoby uprawnionej albo świadczeniodawcy jest przedstawiany jako ciąg czternastu cyfr, z których:}
+\pkt{1}{cyfra pierwsza ma wartość „2”;}
+\pkt{2}{cyfry od drugiej do dziesiątej mają wartość określoną w art. 96a ust. 1 pkt 2 lit. d ustawy - Prawo farmaceutyczne;}
+\pkt{3}{cyfry od jedenastej do trzynastej mają wartość „000”;}
+\pkt{4}{cyfra czternasta jest cyfrą kontrolną obliczaną według algorytmu określonego w części II.}
+\ust{2}{Data wystawienia recepty, o której mowa w art. 96a ust. 1 pkt 5 lit. a ustawy - Prawo farmaceutyczne, jest przedstawiana jako ciąg dziesięciu cyfr, z których:}
+\pkt{1}{cyfra pierwsza ma wartość „4”;}
+\pkt{2}{cyfry od drugiej do piątej określają numer roku;}
+\pkt{3}{cyfry szósta i siódma określają numer miesiąca w roku;}
+\pkt{4}{cyfry ósma i dziewiąta określają numer dnia miesiąca;}
+\pkt{5}{cyfra dziesiąta jest cyfrą kontrolną obliczaną według algorytmu określonego w części II.}
+\ust{3}{Identyfikator pracownika medycznego, o którym mowa w art. 96a ust. 1 pkt 3 lit. c ustawy - Prawo farmaceutyczne, jest przedstawiany jako ciąg dziesięciu cyfr, przy czym w przypadku:}
+\pkt{1}{lekarza, lekarza dentysty, pielęgniarki i położnej:}
+\lit{a}{cyfra pierwsza ma wartość „3”,}
+\lit{b}{cyfra druga ma wartość „0” dla numeru, o którym mowa w art. 96a ust. 1 pkt 3 lit. c ustawy - Prawo farmaceutyczne,}
+\lit{c}{cyfry od trzeciej do dziewiątej przyjmują wartość odpowiedniego numeru, przy czym, jeżeli w identyfikatorze pojawiają się litery, są one pomijane, natomiast jeżeli odpowiedni numer jest krótszy niż 7 znaków, poprzedza się go odpowiednią liczbą zer,}
+\lit{d}{cyfra dziesiąta jest cyfrą kontrolną obliczaną według algorytmu określonego w części II;}
+\pkt{2}{farmaceuty:}
+\lit{a}{cyfra pierwsza ma wartość „8”,}
+\lit{b}{cyfry od drugiej do dziewiątej przyjmują wartość 8-cyfrowego numeru prawa wykonywania zawodu farmaceuty (PWZF) w Centralnym Rejestrze Farmaceutów,}
+\lit{c}{cyfra dziesiąta jest cyfrą kontrolną obliczaną według algorytmu określonego w części II.}
+\ust{4}{Dane, o których mowa w ust. 1-3, mogą być przedstawiane w postaci jednego kodu kreskowego jako ciąg trzydziestu cyfr, z których:}
+\pkt{1}{cyfra pierwsza ma wartość „5”;}
+\pkt{2}{cyfry od drugiej do trzynastej określają identyfikator osoby uprawnionej lub świadczeniodawcy, o którym mowa w art. 96a ust. 1 pkt 2 ustawy - Prawo farmaceutyczne, w sposób określony w ust. 1 pkt 2 i 3;}
+\pkt{3}{cyfry od czternastej do dwudziestej pierwszej określają numer prawa wykonywania zawodu, o którym mowa w art. 96a ust. 1 pkt 3 lit. c ustawy - Prawo farmaceutyczne, przyjmując wartości określone w:}
+\lit{a}{ust. 3 pkt 1 lit. b i c - w przypadku lekarzy, lekarzy dentystów, felczerów, pielęgniarek i położnych,}
+\lit{b}{ust. 3 pkt 2 lit. b - w przypadku farmaceutów;}
+\pkt{4}{cyfry od dwudziestej drugiej do dwudziestej dziewiątej określają datę wystawienia recepty, o której mowa w art. 96a ust. 1 pkt 5 lit. a ustawy - Prawo farmaceutyczne, w sposób określony w ust. 2 pkt 2-4;}
+\pkt{5}{cyfra trzydziesta jest cyfrą kontrolną obliczaną według algorytmu określonego w części II.}
+\ust{5}{Dane, o których mowa w ust. 1 i 2, mogą być przedstawiane w postaci jednego kodu kreskowego jako ciąg dwudziestu dwóch cyfr, z których:}
+\pkt{1}{cyfra pierwsza ma wartość „6”;}
+\pkt{2}{cyfry od drugiej do trzynastej określają identyfikator osoby uprawnionej lub świadczeniodawcy, o którym mowa w art. 96a ust. 1 pkt 2 ustawy - Prawo farmaceutyczne, w sposób określony w ust. 1 pkt 2 i 3;}
+\pkt{3}{cyfry od czternastej do dwudziestej pierwszej określają datę wystawienia recepty, o której mowa w art. 96a ust. 1 pkt 5 lit. a ustawy - Prawo farmaceutyczne, w sposób określony w ust. 2 pkt 2-4;}
+\pkt{4}{cyfra dwudziesta druga jest cyfrą kontrolną obliczaną według algorytmu określonego w części II.}
+\ust{6}{Dane, o których mowa w ust. 2 i 3, mogą być przedstawiane w postaci jednego kodu kreskowego jako ciąg osiemnastu cyfr, z których:}
+\pkt{1}{cyfra pierwsza ma wartość „7”;}
+\pkt{2}{cyfry od drugiej do dziewiątej określają identyfikator pracownika medycznego, o którym mowa w art. 96a ust. 1 pkt 3 lit. c ustawy - Prawo farmaceutyczne, przyjmując wartości określone w:}
+\lit{a}{ust. 3 pkt 1 lit. b i c - w przypadku lekarza, lekarza dentysty, felczera, pielęgniarki i położnej,}
+\lit{b}{ust. 3 pkt 2 lit. b - w przypadku farmaceuty;}
+\pkt{3}{cyfry od dziesiątej do siedemnastej określają datę wystawienia recepty, o której mowa w art. 96a ust. 1 pkt 5 lit. a ustawy - Prawo farmaceutyczne, w sposób określony w ust. 2 pkt 2-4;}
+\pkt{4}{cyfra osiemnasta jest cyfrą kontrolną obliczaną według algorytmu określonego w części II.}
+\ust{7}{Unikalny numer identyfikujący receptę jest przedstawiany jako ciąg dwudziestu dwóch cyfr, zgodnie z załącznikiem nr 3 do rozporządzenia, w postaci kodu kreskowego:}
+\pkt{1}{„Przeplatany 2 z 5” (ITF), zgodnie z normą określającą kody kreskowe - wymagania dotyczące symboliki„Przeplatany 2 z 5”, lub}
+\pkt{2}{„UCC/EAN-128” ze standardowym Identyfikatorem Zastosowania UCC/EAN o wartości„90”, zgodnie z normami określającymi kody kreskowe - wymagania dotyczące symboliki„Kod 128” i: kody kreskowe - identyfikatory danych. \par Obliczanie cyfry kontrolnej odbywa się według następujących kroków: \par DZIAŁ II Algorytm obliczania cyfry kontrolnej}
+\pkt{1}{mnożenie kolejnych cyfr kontrolowanego numeru (poza ostatnią, nieznaną jeszcze cyfrą kontrolną) przez odpowiednie wagi określone wedle następującego schematu: 7 dla cyfry pierwszej, 9 dla cyfry drugiej, 1 dla cyfry trzeciej, 3 dla cyfry czwartej, 7 dla cyfry piątej, 9 dla cyfry szóstej, 1 dla cyfry siódmej, 3 dla cyfry ósmej itd.;}
+\pkt{2}{sumowanie uzyskanych iloczynów;}
+\pkt{3}{wyznaczenie reszty z dzielenia całkowitego uzyskanej sumy przez 10 (modulo 10);}
+\pkt{4}{uzyskana cyfra jest cyfrą kontrolną.}
+\zalacznik{6}{Wzór recepty w postaci papierowej \par patrz oryginał}
+\zalacznik{7}{Wzór recepty w postaci papierowej na produkt leczniczy posiadający kategorię dostępności „RPW” \par patrz oryginał}
+\zalacznik{8}{Sposób budowy numeru nadawanego przez podmiot wytwarzający dokument realizacji recepty \par Numer nadawany przez podmiot jest zbudowany z dwóch części. Części te nie są połączone w jeden ciąg.}
+\ust{1}{Część pierwsza numeru nie zawiera oznaczeń literowych. Na tę część składa się 12 bloków cyfr lub liczb o stałej kolejności:}
+\pkt{1}{blok pierwszy reprezentowany przez cyfrę „2”;}
+\pkt{2}{blok drugi reprezentowany przez liczbę „16”;}
+\pkt{3}{blok trzeci reprezentowany przez liczbę „840”;}
+\pkt{4}{blok czwarty reprezentowany przez cyfrę „1”;}
+\pkt{5}{blok piąty reprezentowany przez liczbę „113883”;}
+\pkt{6}{blok szósty reprezentowany przez cyfrę „3”;}
+\pkt{7}{blok siódmy reprezentowany przez liczbę „4424”;}
+\pkt{8}{blok ósmy reprezentowany przez cyfrę „2”;}
+\pkt{9}{blok dziewiąty reprezentowany przez cyfrę „7”;}
+\pkt{10}{blok dziesiąty - stanowi wewnętrzny identyfikator podmiotu nadawany automatycznie przez Elektroniczną Platformę Gromadzenia, Analizy i Udostępniania Zasobów Cyfrowych o Zdarzeniach Medycznych, o której mowa w art. 7 ustawy o SIOZ; wartość reprezentująca ten blok jest każdorazowo inna, może ją stanowić cyfra albo dowolna liczba zawierająca dowolnie wiele cyfr;}
+\pkt{11}{blok jedenasty reprezentowany przez cyfrę „5”;}
+\pkt{12}{blok dwunasty reprezentowany przez cyfrę „4”.}
+\cw{ust}{Wartości przyjmowane przez kolejne bloki, z wyjątkiem bloku 10, są niezmienne. Bloki przedzielone są kropką.}
+\ust{2}{Część druga numeru składa się z 22 cyfr. \par Ta część unikalnego numeru identyfikującego receptę jest nadawana recepcie przez konkretny podmiot w jego systemie wewnętrznym. Podmiot zapewnia, że każdy numer nadawany przez jego system wewnętrzny będzie inny niż pozostałe numery nadane przez ten system.}
 \end{document}

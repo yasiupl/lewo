@@ -7,11 +7,12 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2025/1815/text.pdf (pobrano 2026-12-10)
 % sha256 źródła: a77025f3a74fb4241edbed1c8bba056d956df8ef46c3b3564c40696854e03270
 % tekst: warstwa tekstowa PDF
-% ekstrakcja: pdf7.2; kod lewo a985cdf7bcd0
+% ekstrakcja: pdf9.3; kod lewo 7ebccb2c9ae7
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2025/1815}{Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 grudnia 2025 r. w sprawie korzystania z Krajowego Systemu e-Faktur}
 \wstep{Na podstawie art. 106r ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, 894, 896, 1203, 1541 i 1811) zarządza się, co następuje:}
+\rozdzial{1}{Przepisy ogólne}
 \paragraf{1}{Rozporządzenie określa:}
 \pkt{1}{rodzaje uprawnień do korzystania z Krajowego Systemu e-Faktur;}
 \pkt{2}{sposoby nadawania oraz odbierania uprawnień do korzystania z Krajowego Systemu e-Faktur oraz wzór zawiadomienia o nadaniu oraz odebraniu tych uprawnień;}
@@ -31,6 +32,7 @@
 \pkt{4}{oprogramowaniu interfejsowym – rozumie się przez to oprogramowanie interfejsowe, o którym mowa w art. 106gb ust. 1 ustawy;}
 \pkt{5}{podmiocie upoważnionym do wystawiania elektronicznych faktur ustrukturyzowanych – rozumie się przez to podmiot upoważniony przez podatnika do wystawiania ustrukturyzowanych faktur elektronicznych, który zapewnia komunikację elektroniczną w ramach sieci Peppol, zarządzanej przez stowarzyszenie OpenPEPPOL, o którym mowa w art. 2 pkt 2 ustawy z dnia 9 listopada 2018 r. o elektronicznym fakturowaniu w zamówieniach publicznych, koncesjach na roboty budowlane lub usługi oraz partnerstwie publiczno-prywatnym, posługujący się unikalnym identyfikatorem w sieci Peppol;}
 \pkt{6}{wyróżniku faktury – rozumie się przez to unikalny ciąg znaków obliczony zgodnie ze specyfikacją oprogramowania interfejsowego, na podstawie skrótu kryptograficznego faktury o długości 256 bitów wytworzonego przy użyciu algorytmu kryptograficznego z rodziny SHA2 opisanego w specyfikacji oprogramowania interfejsowego, służący do oznaczania faktur jako składnik kodu weryfikującego i kodu, o którym mowa w § 9 ust. 10 pkt 1.}
+\rozdzial{2}{Rodzaje uprawnień do korzystania z Krajowego Systemu e-Faktur oraz sposoby nadawania lub odbierania tych uprawnień}
 \paragraf{3}{1. Uprawnieniami do korzystania z Krajowego Systemu e-Faktur są uprawnienia do:}
 \pkt{1}{nadawania oraz odbierania uprawnień do korzystania z Krajowego Systemu e-Faktur;}
 \pkt{2}{wystawiania lub dostępu do faktur ustrukturyzowanych i faktur, o których mowa w art. 106nda ust. 1, art. 106nf ust. 1 i art. 106nh ust. 1 ustawy;}
@@ -112,6 +114,7 @@
 \pkt{2}{członków grupy VAT;}
 \pkt{3}{zakładu (oddziału) osoby prawnej lub innej wyodrębnionej jednostki wewnętrznej podatnika.}
 \ust{5}{Wzór zawiadomienia, o którym mowa w ust. 1, określa załącznik do rozporządzenia.}
+\rozdzial{3}{Sposoby uwierzytelniania podmiotów korzystających z Krajowego Systemu e-Faktur oraz zakres danych, których podanie umożliwia dostęp do faktury w tym systemie}
 \paragraf{6}{1. Uwierzytelnianie podmiotów korzystających z Krajowego Systemu e-Faktur wymaga użycia:}
 \pkt{1}{środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej, o którym mowa w art. 21a ust. 1 pkt 2 lit. a ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. z 2024 r. poz. 1725), albo}
 \pkt{2}{danych weryfikowanych za pomocą kwalifikowanego podpisu elektronicznego, jeżeli te dane pozwalają na identyfikację i uwierzytelnienie wymagane w celu korzystania z Krajowego Systemu e-Faktur, albo}
@@ -142,6 +145,7 @@
 \lit{a}{faktury korygującej – kwoty należności ogółem, o której mowa w art. 106e ust. 1 pkt 15 ustawy, zawartej na fakturze korygującej,}
 \lit{b}{faktury VAT RR – kwoty należności ogółem, o której mowa w art. 116 ust. 2 pkt 12 ustawy,}
 \lit{c}{faktury VAT RR KOREKTA – kwoty należności ogółem, o której mowa w art. 116 ust. 2 pkt 12 ustawy, zawartej na fakturze VAT RR KOREKTA.}
+\rozdzial{4}{Sposoby oznaczania faktur}
 \paragraf{9}{1. Faktura ustrukturyzowana i faktury, o których mowa w art. 106nda ust. 1, art. 106nf ust. 1 i art. 106nh ust. 1 ustawy, po przesłaniu ich do Krajowego Systemu e-Faktur, używane poza Krajowym Systemem e-Faktur, są oznaczane:}
 \pkt{1}{kodem weryfikującym, który zawiera:}
 \lit{a}{adres zasobu oprogramowania interfejsowego wskazany w specyfikacji tego oprogramowania,}
@@ -192,6 +196,7 @@
 \ust{12}{Przez oznaczenie faktury kodem, o którym mowa w ust. 10 pkt 1, wraz z odpowiednim napisem rozumie się utworzenie bezpośredniego linku do faktury lub znaku graficznego w sposób określony w specyfikacji oprogramowania interfejsowego i naniesienie go bezpośrednio na fakturę przed przekazaniem jej odbiorcy, a w przypadku gdy faktura jest przesyłana odbiorcy w formacie ustrukturyzowanych danych uniemożliwiających naniesienie go bezpośrednio na fakturę – przesłanie odbiorcy odrębnego linku do faktury lub znaku graficznego wraz z odpowiednim napisem razem z fakturą.}
 \ust{13}{Znak graficzny, o którym mowa w ust. 12, przedstawia unikalny ciąg znaków w postaci dwuwymiarowego, kwadratowego kodu graficznego QR zgodnego z normą ISO/IEC 18004:2024.}
 \ust{14}{Szczegółowy opis wymagań technicznych dla kodu weryfikującego i kodu, o którym mowa w ust. 10 pkt 1, zawiera specyfikacja oprogramowania interfejsowego.}
+\rozdzial{5}{Wystawianie i przesyłanie do Krajowego Systemu e-Faktur faktur z załącznikiem}
 \paragraf{10}{1. Zgłoszenie o zamiarze wystawiania i przesyłania do Krajowego Systemu e-Faktur faktur z załącznikiem jest składane przez podatników przed rozpoczęciem wystawiania tego rodzaju faktur i powinno ono zawierać:}
 \pkt{1}{oznaczenie kodu organu, do którego jest składane zgłoszenie, jako Szefa Krajowej Administracji Skarbowej;}
 \pkt{2}{oznaczenie kodu zgłoszenia;}
@@ -231,6 +236,7 @@
 \paragraf{12}{1. Faktura z załącznikiem jest wystawiana i przesyłana do Krajowego Systemu e-Faktur w postaci pliku XML.}
 \ust{2}{Faktura wystawiana i przesyłana do Krajowego Systemu e-Faktur może posiadać tylko jeden załącznik, który stanowi integralną jej część.}
 \ust{3}{Szczegółowy opis wymagań technicznych, jakie powinny być spełnione przy wystawianiu i przesyłaniu do Krajowego Systemu e-Faktur faktur z załącznikiem, zawiera specyfikacja oprogramowania interfejsowego.}
+\rozdzial{6}{Przepisy przejściowe i przepis końcowy}
 \paragraf{13}{1. Do:}
 \pkt{1}{dnia 31 grudnia 2026 r. do uwierzytelniania się podmiotów korzystających z Krajowego Systemu e-Faktur może służyć ciąg znaków alfanumerycznych, o którym mowa w § 5 ust. 1 pkt 4 rozporządzenia Ministra Finansów z dnia 27 grudnia 2021 r. w sprawie korzystania z Krajowego Systemu e-Faktur (Dz. U. poz. 2481, z 2022 r. poz. 2667 oraz z 2023 r. poz. 1760);}
 \pkt{2}{dnia 31 marca 2026 r. do uwierzytelniania się podmiotów korzystających z Krajowego Systemu e-Faktur może służyć podpis zaufany, o którym mowa w § 5 ust. 1 pkt 3 rozporządzenia Ministra Finansów z dnia 27 grudnia 2021 r. w sprawie korzystania z Krajowego Systemu e-Faktur.}

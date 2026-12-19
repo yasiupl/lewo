@@ -7,11 +7,12 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2003/1574/text.pdf (pobrano 2026-12-10)
 % sha256 źródła: f1f151f0c5f27d3ad9aad0a0f17892c4af9d2e4d97fa06a6b3b3216a744748d8
 % tekst: gotowy OCR skanu ze zbioru: PolskiAgentW/dziennik-ustaw-2000-2011-md, eli2md 0.6.62, OCR 7/23 stron
-% ekstrakcja: pdf+pa1; kod lewo d1a1769bdab8
+% ekstrakcja: pdf+pa1; kod lewo 7ebccb2c9ae7
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2003/1574}{Rozporządzenie Ministra Sprawiedliwości z dnia 20 sierpnia 2003 r. w sprawie sposobu przenoszenia treści dotychczasowej księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie informatycznym}
 \wstep{Na podstawie art. 10 ust. 3 i 4 ustawy z dnia 14 lutego 2003 r. o przenoszeniu treści księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie informatycznym (Dz. U. Nr 42, poz. 363) zarządza się, co następuje:}
+\rozdzial{1}{Przepisy ogólne}
 \paragraf{1}{Rozporządzenie określa sposób przenoszenia treści dotychczasowej księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie informatycznym, a w szczególności sposób:}
 \pkt{1}{przekształcania numeracji ksiąg wieczystych;}
 \pkt{2}{zamieszczania w księdze wieczystej wyniku sprawdzenia zgodności oznaczenia nieruchomości w księdze wieczystej z danymi zawartymi w bazie danych ewidencji gruntów i budynków;}
@@ -33,7 +34,8 @@
 \ust{6}{Pola niewymagane dla przeniesienia wpisu lub adnotacji pozostawia się niewypełnione.}
 \ust{7}{Przepisy ust. 4 i 6 stosuje się odpowiednio do rubryk, podrubryk i podpól, z tym że w przypadku działu III i IV w strukturze księgi wieczystej prowadzonej w systemie informatycznym powtarza się zestaw rubryk składających się na strukturę działu.}
 \paragraf{5}{W systemie informatycznym jednoznacznie identyfikuje się sędziego lub referendarza sądowego zatwierdzającego prawidłowość przeniesienia treści dotychczasowej księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie informatycznym.}
-\paragraf{6}{Po przeniesieniu treści dotychczasowej księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie informatycznym, w ośrodku migracyjnym ksiąg wieczystych, na pierwszej stronie dotychczasowej księgi wieczystej zamieszcza się napis „Księga zapisana w centralnej bazie danych ksiąg wieczystych”. \par Przenoszenie treści okładki i pierwszej strony dotychczasowej księgi wieczystej}
+\paragraf{6}{Po przeniesieniu treści dotychczasowej księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie informatycznym, w ośrodku migracyjnym ksiąg wieczystych, na pierwszej stronie dotychczasowej księgi wieczystej zamieszcza się napis „Księga zapisana w centralnej bazie danych ksiąg wieczystych”.}
+\rozdzial{2}{Przenoszenie treści okładki i pierwszej strony dotychczasowej księgi wieczystej}
 \paragraf{7}{Dane ujawnione na okładce i pierwszej stronie dotychczasowej księgi wieczystej przenosi się do:}
 \pkt{1}{rubryki 0.1 „informacje podstawowe” odpowiednio do pól: \par 0.1.0.1 „numer księgi”, \par 0.1.0.2 „oznaczenie wydziału” odpowiednio do podpól: \par — A „nazwa sądu”, \par — B „siedziba sądu”, \par — C „kod wydziału”, \par — D „numer wydziału”, \par — E „nazwa wydziału”, \par 0.1.0.3 „typ księgi”;}
 \pkt{2}{rubryki 0.2 „dane o założeniu księgi wieczystej” odpowiednio do pola: \par 0.2.0.4 „data założenia dotychczasowej księgi wieczystej”.}
@@ -42,7 +44,8 @@
 \pkt{1}{w rubryce 0.2 „dane o założeniu księgi wieczystej”: \par 0.2.0.3 „chwila ujawnienia księgi”;}
 \pkt{2}{w rubryce 0.3 „dane o zamknięciu księgi wieczystej”: \par 0.3.0.1 „chwila zamknięcia księgi”, \par 0.3.0.2 „podstawa zamknięcia księgi”;}
 \pkt{3}{w rubryce 0.4 „podstawa zmiany”: \par 0.4.0.1 „podstawa zmiany”.}
-\paragraf{10}{Nie przenosi się danych ujawnionych na okładce lub pierwszej stronie dotychczasowej księgi wieczystej, których nie uwzględniono w strukturze księgi wieczystej prowadzonej w systemie informatycznym. \par Przenoszenie treści działu I dotychczasowej księgi wieczystej}
+\paragraf{10}{Nie przenosi się danych ujawnionych na okładce lub pierwszej stronie dotychczasowej księgi wieczystej, których nie uwzględniono w strukturze księgi wieczystej prowadzonej w systemie informatycznym.}
+\rozdzial{3}{Przenoszenie treści działu I dotychczasowej księgi wieczystej}
 \paragraf{11}{Nie wypełnia się następujących pól:}
 \pkt{1}{w rubryce 1.1 „wzmianka w księdze wieczystej”: \par 1.1.0.3 „chwila wykreślenia”, \par 1.1.0.4 „omówienie wykreślenia”;}
 \pkt{2}{w rubryce 1.4 „oznaczenie”:}
@@ -129,7 +132,8 @@
 \paragraf{39}{Nie przenosi się wpisów z łamu 5 „Wykreślenia”.}
 \paragraf{40}{Wpisy lub części wpisów, ujawnione w dziale I-Sp dotychczasowej księgi wieczystej, które zawierają treść nieobjętą strukturą księgi wieczystej, prowadzonej w systemie informatycznym, a także projekty wpisów zamieszczone w tym dziale, przenosi się do rubryki 1.14 „komentarz”, pola 1.14.0.1 „komentarz do migracji”, podpola A.}
 \paragraf{41}{Ostatni numer bieżący wpisu ujawnionego w dotychczasowej księdze wieczystej przenosi się do rubryki 1.14 „komentarz”, pola 1.14.0.1 „komentarz do migracji”, podpola B również w przypadku, gdy jest to numer wykreślonego prawa.}
-\paragraf{42}{Jeżeli we wpisie wskazana została księga wieczysta, której numer zawiera literę, numer tej księgi przenosi się do rubryki 1.9 „komentarz”, pola 1.9.0.1 „komentarz do migracji”, podpola A lub do rubryki 1.14 „komentarz”, pola 1.14.0.1 „komentarz do migracji”, podpola A. \par Przenoszenie treści działu II dotychczasowej księgi wieczystej}
+\paragraf{42}{Jeżeli we wpisie wskazana została księga wieczysta, której numer zawiera literę, numer tej księgi przenosi się do rubryki 1.9 „komentarz”, pola 1.9.0.1 „komentarz do migracji”, podpola A lub do rubryki 1.14 „komentarz”, pola 1.14.0.1 „komentarz do migracji”, podpola A.}
+\rozdzial{4}{Przenoszenie treści działu II dotychczasowej księgi wieczystej}
 \paragraf{43}{Nie wypełnia się następujących pól w rubryce 2.1 „wzmianka w księdze wieczystej”: \par 2.1.0.3 „chwila wykreślenia”, \par 2.1.0.4 „omówienie wykreślenia”.}
 \paragraf{44}{Pola: 2.3.0.2 i 2.4.1.1 „napis” odpowiednio w rubryce: 2.3 „właściciel wyodrębnionego lokalu” i 2.4 „użytkownik wieczysty” w podrubryce 2.4.1 „napis” wypełnia się tylko w przypadku, gdy w dotychczasowej księdze wieczystej, w dziale I-O, ujawniono oddanie gruntu w użytkowanie wieczyste, ujawniono na takim gruncie budynek stanowiący odrębny od gruntu przedmiot własności lub urządzenie stanowiące odrębny przedmiot własności.}
 \paragraf{45}{Wielkości udziałów we współwłasności, współużytkowaniu wieczystym lub współuprawnieniu oznaczone ułamkiem dziesiętnym przelicza się i wyraża ułamkiem zwykłym.}
@@ -175,7 +179,8 @@
 \lit{a}{do podrubryki 2.7.1 „dane o wniosku” odpowiednio do pól: \par 2.7.1.1 „chwila wpływu”, \par 2.7.1.2 „rodzaj dziennika”, \par 2.7.1.3 „numer dziennika”, \par 2.7.1.4 „czy z urzędu”, \par 2.7.1.5 „numer karty akt”, \par 2.7.1.6 „numer księgi”,}
 \lit{b}{do podrubryki 2.7.2 „chwila wpisu” do pola: \par 2.7.2.1 „chwila wpisu”.}
 \paragraf{54}{Wpisy lub części wpisów, ujawnione w dziale II dotychczasowej księgi wieczystej, które zawierają treść nieobjętą strukturą księgi wieczystej, a także projekty wpisów zamieszczone w tym dziale przenosi się do rubryki 2.8 „komentarz”, pola 2.8.0.1 „komentarz do migracji”, podpola A.}
-\paragraf{55}{Jeżeli we wpisie wskazana została księga wieczysta, której numer zawiera literę, numer tej księgi przenosi się do rubryki 2.8 „komentarz”, pola 2.8.0.1 „komentarz do migracji”, podpola A. \par Przenoszenie treści działu III dotychczasowej księgi wieczystej}
+\paragraf{55}{Jeżeli we wpisie wskazana została księga wieczysta, której numer zawiera literę, numer tej księgi przenosi się do rubryki 2.8 „komentarz”, pola 2.8.0.1 „komentarz do migracji”, podpola A.}
+\rozdzial{5}{Przenoszenie treści działu III dotychczasowej księgi wieczystej}
 \paragraf{56}{Nie wypełnia się następujących pól:}
 \pkt{1}{w rubryce 3.1 „wzmianka w księdze wieczystej”: \par 3.1.0.3 „chwila wykreślenia”, \par 3.1.0.4 „omówienie wykreślenia”;}
 \pkt{2}{w rubryce 3.4 „treść wpisu”: \par w podrubryce 3.4.1 „treść prawa, roszczenia, ograniczenia, ostrzeżenia”: \par 3.4.1.7 „rodzaj zmiany”.}
@@ -205,7 +210,8 @@
 \paragraf{63}{Nie przenosi się wpisów z łamów: 4 „Do numeru bieżącego wpisu”, 6 „Wykreślenie”, 7 „ Do numeru bieżącego wpisu” i 8.}
 \paragraf{64}{Wpisy lub części wpisów, ujawnione w dziale III dotychczasowej księgi wieczystej, które zawierają treść nieobjętą strukturą księgi wieczystej, a także projekty wpisów zamieszczone w tym dziale przenosi się do rubryki 3.7 „komentarz”, pola 3.7.0.1 „komentarz do migracji”, podpola A.}
 \paragraf{65}{Ostatni numer bieżący wpisu ujawnionego w dotychczasowej księdze wieczystej, nawet jeśli jest to numer wykreślonego prawa, roszczenia, ograniczenia lub ostrzeżenia, przenosi się do rubryki 3.7 „komentarz”, pola 3.7.0.1„komentarz do migracji”, podpola B.}
-\paragraf{66}{Jeżeli we wpisie wskazana została księga wieczysta, której numer zawiera literę, numer tej księgi przenosi się do rubryki 3.7 „komentarz”, pola 3.7.0.1 „komentarz do migracji”, podpola A. \par Przenoszenie treści działu IV dotychczasowej księgi wieczystej}
+\paragraf{66}{Jeżeli we wpisie wskazana została księga wieczysta, której numer zawiera literę, numer tej księgi przenosi się do rubryki 3.7 „komentarz”, pola 3.7.0.1 „komentarz do migracji”, podpola A.}
+\rozdzial{6}{Przenoszenie treści działu IV dotychczasowej księgi wieczystej}
 \paragraf{67}{Nie wypełnia się następujących pól:}
 \pkt{1}{w rubryce 4.1 „wzmianka w księdze wieczystej”: \par 4.1.0.3 „chwila wykreślenia”, \par 4.1.0.4 „omówienie wykreślenia”;}
 \pkt{2}{w rubryce 4.4 „treść wpisu”: \par w podrubryce 4.4.1 „treść hipoteki (roszczenia)”: \par 4.4.1.15 „rodzaj zmiany”.}
@@ -237,7 +243,8 @@
 \paragraf{77}{Nie przenosi się wpisów z łamów: 5 „Do bieżącego numeru wpisu”, 8 „Wykreślenie”, 9 „ Do bieżącego numeru wpisu”, 10 „ Suma” i 11.}
 \paragraf{78}{Wpisy lub części wpisów, ujawnione w dziale IV dotychczasowej księgi wieczystej, które zawierają treść nieobjętą strukturą księgi wieczystej, a także projekty wpisów zamieszczone w tym dziale przenosi się do rubryki 4.7 „komentarz”, pola 4.7.0.1 „komentarz do migracji”, podpola A.}
 \paragraf{79}{Ostatni numer bieżący wpisu ujawnionego w dotychczasowej księdze wieczystej, nawet jeśli jest to numer wykreślonej hipoteki (roszczenia), przenosi się do rubryki 4.7 „komentarz”, pola 4.7.0.1 „komentarz do migracji”, podpola B.}
-\paragraf{80}{Jeżeli we wpisie wskazana została księga wieczysta, której numer zawiera literę, numer tej księgi przenosi się do rubryki 4.7 „komentarz”, pola 4.7.0.1 „komentarz do migracji”, podpola A. \par Postępowanie w razie przeszkód w migracji księgi wieczystej}
+\paragraf{80}{Jeżeli we wpisie wskazana została księga wieczysta, której numer zawiera literę, numer tej księgi przenosi się do rubryki 4.7 „komentarz”, pola 4.7.0.1 „komentarz do migracji”, podpola A.}
+\rozdzial{7}{Postępowanie w razie przeszkód w migracji księgi wieczystej}
 \paragraf{81}{}
 \ust{1}{W przypadku stwierdzenia, że dla tej samej nieruchomości albo tego samego ograniczonego prawa rzeczowego prowadzi się dwie lub więcej ksiąg wieczystych o różnych numerach, nie wstrzymuje się migracji tych ksiąg.}
 \ust{2}{Przy zwrocie ksiąg wieczystych, o których mowa w ust. 1, sędzia lub referendarz sądowy sporządza protokół, w którym zamieszcza informację o prowadzeniu dwóch albo więcej ksiąg wieczystych dla tej samej nieruchomości albo tego samego prawa.}
@@ -248,7 +255,8 @@
 \ust{1}{W przypadku nieczytelności treści dotychczasowej księgi wieczystej sędzia lub referendarz sądowy, w ramach czynności wyjaśniających, zwraca się do wydziału ksiąg wieczystych o nadesłanie kopii właściwego dokumentu znajdującego się w aktach księgi wieczystej.}
 \ust{2}{Wskazanie treści dotychczasowej księgi wieczystej odczytanej w toku czynności wyjaśniających następuje w formie protokołu sporządzonego przez sędziego lub referendarza sądowego.}
 \ust{3}{Jeżeli w ramach czynności wyjaśniających nie jest możliwe odczytanie treści dotychczasowej księgi wieczystej, sędzia lub referendarz sądowy sporządza protokół, w którym wskazuje zakres i miejsce nieczytelności. Protokół ten wraz z dotychczasową księgą wieczystą ośrodek migracyjny ksiąg wieczystych zwraca do sądu rejonowego.}
-\paragraf{84}{Brak prawomocności wpisów w księdze wieczystej nie stanowi przeszkody w migracji księgi wieczystej. \par Przepis końcowy}
+\paragraf{84}{Brak prawomocności wpisów w księdze wieczystej nie stanowi przeszkody w migracji księgi wieczystej.}
+\rozdzial{8}{Przepis końcowy}
 \paragraf{85}{Rozporządzenie wchodzi w życie z dniem 1 października 2003 r. \par Minister Sprawiedliwości: w z. J. Łankiewicz \par Załączniki do rozporządzenia Ministra Sprawiedliwości z dnia 20 sierpnia 2003 r. (poz. 1574) Załącznik nr 1 \par KODY WYDZIAŁÓW KSIĄG WIECZYSTYCH SĄDÓW REJONOWYCH \par [Na stronie 15 PDF jest obraz (np. wzór, rysunek, skan). Jego treści tu nie ma, jest tylko w PDF.] \par Sąd apelacyjny Sąd okręgowy Kod sądu Lp. okręgowego 422 | | \par KO Sąd Okręgowy w Koszalinie \par SL Sąd Okręgowy w Słupsku \par \tabela{Sad Okręgowy w Toruniu & TO} \par Sąd Okręgowy we WL Włocławku \par Sad Okręgowy w Bielsku- Sąd Apelacyjny w -Białej Katowicach \par Sąd Okręgowy w CZ Częstochowie \par Sad Okręgowy w GL Gliwicach \par Wydział ksiąg wieczystych sądu Kod wydziału ksiąg rejonowego wieczystych sądu rejonowego w Kościerzynie w Kwidzynie NN-|| AN | w Kwidzynie - wydział zamiejscowy z GD2I siedzibą w Sztumie w Malborku GD1M w Sopocie GD1S w Starogardzie Gdańskim GD1A w Tczewie GD1T w Wejherowie GDLW w Wejherowie — wydział zamiejscowy z GD2W siedziba w Pucku w Białogardzie KO1B \par w Drawsku Pomorskim KO1D w Kołobrzegu KO1L w Koszalinie KOLK w Stawnie KO1E w Szczecinku KO1I w Wałczu KOlW w Bytowie SLIB w Bytowie — wydział zamiejscowy z siedzibą w Miastku w Chojnicach w Człuchowie SL1Z w Lęborku w Słupsku SL1S w Brodnicy TO1B w Chełmnie p TO1C w Golubiu-Dobrzyniu TO1G | w Grudziądzu TO1U w Toruniu TOLT w Wąbrzeźnie | TO1W w Aleksandrowie Kujawskim WLIA [w Lipnie WLIL w Radziejowie WLIR w Rypinie —E WL1Y we Włocławku WLLW w Bielsku-Białej TT BB1B \par w Cieszynie w Żywcu BB1Z w Częstochowie CZ1C \par w Częstochowie — wydział zamiejscowy z CZ2C siedziba w Kłobucku w Myszkowie CZ1M w Zawierciu C212 w Zawierciu — wydział zamiejscowy z siedzibą CZ2Z, w Siewierzu | w Gliwicach GL1G | | w Jastrzębiu-Zdroju GL1IJ w Lublińcu GLiL w Raciborzu GLIR w Rudzie Slaskiej iL GL1S \par L Sąd apelacyjny Sąd okręgowy Kod sądu p. okręgowego \_ 88. 89. 90. 91. 92.}
 \ust{93}{Sąd Okręgowy Katowicach 94. 95. 96. 97. 98. 99. 100. 101. 102.}
 \ust{103}{104.}

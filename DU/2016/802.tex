@@ -7,10 +7,11 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2016/802/text.html (pobrano 2026-12-10)
 % sha256 źródła: b5843b746645f1cb0daa365b7fa0da7635ba7ab271c5996f4feb98c6a7c36aac
 % tekst: HTML z API ELI
-% ekstrakcja: html2; kod lewo 43e32accf0e8
+% ekstrakcja: html3; kod lewo 7d8f88c974c9
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2016/802}{Rozporządzenie Ministra Rozwoju z dnia 2 czerwca 2016 r. w sprawie wymagań dla wag nieautomatycznych}
+\wstep{Na podstawie art. 12 ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku (Dz. U. poz. 542) zarządza się, co następuje:}
 \rozdzial{1}{Przepisy ogólne}
 \paragraf{1}{Rozporządzenie określa:}
 \pkt{1}{wymagania dla wag nieautomatycznych;}
@@ -218,7 +219,7 @@
 \pkt{2}{II - wysoka;}
 \pkt{3}{III - średnia;}
 \pkt{4}{IIII - zwykła.}
-\ust{29}{Charakterystyki klas dokładności wag określa tabela nr 1. \par Charakterystyki klas dokładności wag \par \tabela{Klasa & Wartość działki legalizacyjnej(e) & Obciążenie minimalne(Min)[1)] & Liczba działek legalizacyjnych(n = Max/e) \\ wartość minimalna & wartość minimalna & wartość maksymalna \\ I & 0,001 g ≤ e & 100 e (d)[2)] & 50 000 & - \\ II & 0,001 g ≤ e ≤ 0,05 g & 20 e (d)[2)] & 100 & 100 000 \\ 0,1 g ≤ e & 50 e (d)[2)] & 5 000 & 100 000 \\ III & 0,lg≤e≤2g & 20 e & 100 & 10 000 \\ 5g≤e & 20 e & 500 & 10 000 \\ IIII & 5g≤e & 10 e & 100 & 1 000 \\  & [1)] Obciążenie minimalne jest zmniejszone do 5 e dla wag klasy II i III stosowanych do określania opłat według taryf pocztowych.[2)] Dla wag o jednym zakresie ważenia posiadających pomocnicze urządzenie wskazujące.}}
+\ust{29}{Charakterystyki klas dokładności wag określa tabela nr 1. \par Tabela 1 Charakterystyki klas dokładności wag \par \tabela{Klasa & Wartość działki legalizacyjnej(e) & Obciążenie minimalne(Min)[1)] & Liczba działek legalizacyjnych(n = Max/e) \\ wartość minimalna & wartość minimalna & wartość maksymalna \\ I & 0,001 g ≤ e & 100 e (d)[2)] & 50 000 & - \\ II & 0,001 g ≤ e ≤ 0,05 g & 20 e (d)[2)] & 100 & 100 000 \\ 0,1 g ≤ e & 50 e (d)[2)] & 5 000 & 100 000 \\ III & 0,lg≤e≤2g & 20 e & 100 & 10 000 \\ 5g≤e & 20 e & 500 & 10 000 \\ IIII & 5g≤e & 10 e & 100 & 1 000 \\  & [1)] Obciążenie minimalne jest zmniejszone do 5 e dla wag klasy II i III stosowanych do określania opłat według taryf pocztowych.[2)] Dla wag o jednym zakresie ważenia posiadających pomocnicze urządzenie wskazujące.}}
 \ust{30}{Wartość działki elementarnej i wartość działki legalizacyjnej wagi jest wyrażana w postaci: 1x10[k], 2xl0[k] lub 5xl0[k] jednostek miary masy, gdzie k jest dowolną liczbą całkowitą lub zerem.}
 \ust{31}{Wartość działki legalizacyjnej wagi posiadającej pomocnicze urządzenie wskazujące:}
 \pkt{1}{wynosi 1x10[k] g, gdzie k jest dowolną liczbą całkowitą lub zerem, i}
@@ -241,8 +242,8 @@
 \pkt{3}{obciążenie minimalne - Mini, gdzie Mini = Max(i-1) i Min1 = Min}
 \cw{ust}{gdzie:}
 \ust{43}{Obciążenia w wadze wielodziałkowej są obciążeniami netto, niezależnie od wartości zastosowanej tary.}
-\ust{44}{Wszystkie podzakresy ważenia wag wielodziałkowych należą do jednej z klas określonych w tabeli nr 2, która stanowi równocześnie klasę dokładności wagi. \par Charakterystyki podzakresów ważenia wag wielodziałkowych \par \tabela{Klasa & Wartość działki legalizacyjnej(e) & Obciążenie minimalne (Min) & Liczba działek legalizacyjnych \\ wartość minimalna & wartość minimalna[1)](n = Maxi/e(i+1)) & wartość maksymalna(n = Maxi/e1) \\ I & 0,001 g ≤ ei & 100 e1 & 50 000 & - \\ II & 0,001 g ≤ ei ≤ 0,05 g & 20 e1 & 5 000 & 100 000 \\ 0,l g ≤ ei & 50 e1 & 5 000 & 100 000 \\ III & 0,l g ≤ ei & 20 e1 & 500 & 10 000 \\ IIII & 5g ≤ ei & 10 e1 & 50 & 1 000 \\  & [1)] Dla i = r stosuje się odpowiednią kolumnę tabeli nr 1, gdzie e jest zastąpione przez er.}}
-\ust{45}{Błąd wskazania wagi przy dokonywaniu oceny zgodności nie może przekraczać błędu granicznego dopuszczalnego określonego w tabeli nr 3. \par Błędy graniczne dopuszczalne wag \par \tabela{Obciążenie m & Błąd graniczny dopuszczalny \\ klasa I & klasa II & klasa III & klasa IIII \\ 0 ≤ m ≤ 50 000 e & 0 ≤ m ≤ 5 000 e & 0 ≤ m ≤ 500 e & 0 ≤ m ≤ 50e & ±0,5 e \\ 50 000 e < m ≤ 200 000 e & 5 000 e < m ≤ 20 000 e & 500 e < m ≤ 2 000 e & 50 e < m ≤ 200 e & ±1,0 e \\ 200 000 e < m & 20 000 e < m ≤ 100 000 e & 2 000 e < m ≤ 10 000 e & 200 e < m ≤ 1 000 e & ±1,5 e}}
+\ust{44}{Wszystkie podzakresy ważenia wag wielodziałkowych należą do jednej z klas określonych w tabeli nr 2, która stanowi równocześnie klasę dokładności wagi. \par Tabela 2 Charakterystyki podzakresów ważenia wag wielodziałkowych \par \tabela{Klasa & Wartość działki legalizacyjnej(e) & Obciążenie minimalne (Min) & Liczba działek legalizacyjnych \\ wartość minimalna & wartość minimalna[1)](n = Maxi/e(i+1)) & wartość maksymalna(n = Maxi/e1) \\ I & 0,001 g ≤ ei & 100 e1 & 50 000 & - \\ II & 0,001 g ≤ ei ≤ 0,05 g & 20 e1 & 5 000 & 100 000 \\ 0,l g ≤ ei & 50 e1 & 5 000 & 100 000 \\ III & 0,l g ≤ ei & 20 e1 & 500 & 10 000 \\ IIII & 5g ≤ ei & 10 e1 & 50 & 1 000 \\  & [1)] Dla i = r stosuje się odpowiednią kolumnę tabeli nr 1, gdzie e jest zastąpione przez er.}}
+\ust{45}{Błąd wskazania wagi przy dokonywaniu oceny zgodności nie może przekraczać błędu granicznego dopuszczalnego określonego w tabeli nr 3. \par Tabela 3 Błędy graniczne dopuszczalne wag \par \tabela{Obciążenie m & Błąd graniczny dopuszczalny \\ klasa I & klasa II & klasa III & klasa IIII \\ 0 ≤ m ≤ 50 000 e & 0 ≤ m ≤ 5 000 e & 0 ≤ m ≤ 500 e & 0 ≤ m ≤ 50e & ±0,5 e \\ 50 000 e < m ≤ 200 000 e & 5 000 e < m ≤ 20 000 e & 500 e < m ≤ 2 000 e & 50 e < m ≤ 200 e & ±1,0 e \\ 200 000 e < m & 20 000 e < m ≤ 100 000 e & 2 000 e < m ≤ 10 000 e & 200 e < m ≤ 1 000 e & ±1,5 e}}
 \ust{46}{W przypadku wskazania cyfrowego błąd wskazania wagi uwzględnia błąd zaokrąglenia.}
 \ust{47}{Błędy graniczne dopuszczalne wagi odnoszą się do wartości netto i tary dla wszystkich możliwych obciążeń, z wyłączeniem ustawionych wstępnie wartości tary.}
 \ust{48}{Błąd wskazania wagi w użytkowaniu jest równy dwukrotnej wartości błędu granicznego dopuszczalnego określonego w tabeli nr 3.}

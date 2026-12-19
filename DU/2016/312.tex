@@ -7,10 +7,12 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2016/312/text.html (pobrano 2026-12-17)
 % sha256 źródła: 883304d66fd1e04e5a4cda0163badd73ff2e5c7cb93d10f4891a744e8d257200
 % tekst: HTML z API ELI
-% ekstrakcja: html2; kod lewo 43e32accf0e8
+% ekstrakcja: html3; kod lewo 7d8f88c974c9
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2016/312}{Rozporządzenie Ministra Sprawiedliwości z dnia 15 lutego 2016 r. w sprawie zakładania i prowadzenia ksiąg wieczystych w systemie teleinformatycznym}
+\wstep{Na podstawie art. 25[1] ust. 2 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (Dz. U. z 2013 r. poz. 707, z późn. zm.)zarządza się, co następuje:}
+\dzial{I}{– Przepisy ogólne}
 \paragraf{1}{Rozporządzenie określa sposób zakładania oraz prowadzenia ksiąg wieczystych w systemie teleinformatycznym.}
 \paragraf{2}{Ilekroć w rozporządzeniu jest mowa o:}
 \pkt{1}{księdze wieczystej - należy przez to rozumieć księgę wieczystą prowadzoną w systemie teleinformatycznym;}
@@ -20,6 +22,7 @@
 \pkt{5}{wniosku o wpis - należy przez to rozumieć także zawiadomienie syndyka, sędziego-komisarza i inne przewidziane w przepisach szczególnych;}
 \pkt{6}{EGIB - należy przez to rozumieć ewidencję gruntów i budynków;}
 \pkt{7}{RZHLZ - należy przez to rozumieć rejestr zabezpieczenia hipotecznych listów zastawnych.}
+\dzial{II}{– Oznaczenie i struktura księgi wieczystej}
 \rozdzial{1}{Przepisy ogólne}
 \paragraf{3}{}
 \ust{1}{Księga wieczysta zawiera cztery działy, podzielone na rubryki i pola. Rubryki i pola mogą być podzielone odpowiednio na podrubryki i podpola.}
@@ -318,6 +321,7 @@
 \pkt{1}{zestawu rubryk: 4.2, 4.3, 4.4;}
 \pkt{2}{podrubryk: 4.4.2, 4.4.3, 4.4.4, 4.4.5;}
 \pkt{3}{pól: 4.4.1.6, 4.4.1.7, 4.4.1.8, 4.4.1.10, 4.4.1.12, 4.4.1.15, 4.8.0.1.}
+\dzial{III}{– Struktura informacji o wniosku, podstawie wpisu i adnotacji w księdze wieczystej}
 \rozdzial{1}{Struktura danych o wniosku i wpisie w księdze wieczystej}
 \paragraf{54}{}
 \ust{1}{Struktura danych o wniosku i chwili wpisu lub adnotacji w księdze wieczystej składa się z jednej rubryki „dane o wniosku i chwili wpisu” - odpowiednio: 1.8 w dziale I-O, 1.13 w dziale I-Sp, 2.7 w dziale II, 3.6 w dziale III i 4.6 w dziale IV.}
@@ -393,6 +397,7 @@
 \ust{2}{Rubryka 4.5 „podstawa wpisu” jest podzielona na podrubryki: 4.5.1 - akt notarialny, 4.5.2 - decyzja administracyjna, 4.5.3 - orzeczenie sądu, 4.5.4 - inna podstawa.}
 \paragraf{66}{Przy dokonywaniu wpisów w dziale IV w rubryce „podstawa wpisu” podstawę ujawnia się odpowiednio w polach analogicznych do pól działu I-Sp „spis praw związanych z własnością”, rubryki 1.12 „podstawa wpisu”, o których mowa w § 60.}
 \paragraf{67}{Dopuszczalne jest zamieszczenie więcej niż jednego elementu, zgodnie z § 4 ust. 1 i 4, w odniesieniu do rubryk: 1.12, 2.6, 3.5, 4.5.}
+\dzial{IV}{– Operacje na księgach wieczystych}
 \rozdzial{1}{Przepisy ogólne}
 \paragraf{68}{}
 \ust{1}{Wzmianka o wniosku złożonym za pośrednictwem systemu teleinformatycznego, obejmująca numer wzmianki, umieszczana jest automatycznie w księdze wieczystej wskazanej we wniosku, odpowiednio w podpolach: 1.1.0.1A, 1.10.0.1A, 2.1.0.1A, 3.1.0.1A, 4.1.0.1A „numer wzmianki”, z chwilą zarejestrowania wniosku w centralnym repertorium wniosków elektronicznych.}
@@ -590,6 +595,7 @@
 \ust{3}{Wydanie zarządzenia o usunięciu zamkniętych ksiąg wieczystych z systemu teleinformatycznego lub zniszczeniu akt tych ksiąg jest niedopuszczalne.}
 \paragraf{130}{Zamknięcie księgi wieczystej następuje w formie zapisu o charakterze czynności technicznej przez wypełnienie pól 0.3.0.1 i 0.3.0.2.}
 \paragraf{131}{Z chwilą zamknięcia księgi wieczystej zostaje wyłączona możliwość dokonania wpisu lub adnotacji w jakimkolwiek polu zamkniętej księgi wieczystej.}
+\dzial{V}{– Przepisy przejściowe i końcowe}
 \paragraf{132}{}
 \ust{1}{Dokonując pierwszego wpisu w księdze wieczystej po przeniesieniu treści księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie teleinformatycznym, wraz z zawiadomieniem o wpisie doręcza się właścicielowi, użytkownikowi wieczystemu lub uprawnionemu informację, że wpisy lub części wpisów, zamieszczone w toku migracji w rubryce „komentarz”, zawierają treść nieobjętą strukturą księgi wieczystej.}
 \ust{2}{Dane w rubryce „komentarz”, które dotyczą oznaczenia nieruchomości, podlegają wykreśleniu z chwilą pierwszego sprostowania oznaczenia nieruchomości.}

@@ -7,7 +7,7 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2016/636/text.html (pobrano 2026-12-10)
 % sha256 źródła: 14704836c047c276fc69e44e1b05e1dd2d8faf45682abbe77a57cd4230b56282
 % tekst: HTML z API ELI
-% ekstrakcja: html3; kod lewo 7d8f88c974c9
+% ekstrakcja: html4; kod lewo 4fe103778b63
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2016/636}{Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 13 kwietnia 2016 r. w sprawie przekazywania służbie hydrograficznej danych pomiarowych}
@@ -25,8 +25,8 @@
 \ust{5}{Opis techniczny prac pomiarowych i ich metodyka oraz wyposażenie pomiarowe - należy w sposób chronologiczny przedstawić przebieg prac pomiarowych, opisując kolejne etapy prac, liczbę punktów lub tras pomiarowych (profili pomiarowych) podstawowych oraz kontrolnych, przyjętą odległość pomiędzy profilami oraz źródło i sposób uzyskania lub rejestracji danych na temat poziomu wód podczas pomiarów. Dodatkowo należy wskazać system określania pozycji oraz sprzęt pomiarowy użyty do realizacji pomiarów, stosując w tym celu tabele zamieszczone na stronie internetowej Biura Hydrograficznego Marynarki Wojennej.}
 \ust{6}{Oprogramowanie do zbierania i archiwizacji danych pomiarowych - należy podać nazwę producenta, numer licencji oraz nazwę właściciela oprogramowania. \par II. Kopia danych pomiarowych jest przekazywana do Biura Hydrograficznego Marynarki Wojennej w następującym formacie danych:}
 \ust{1}{Wielkość pojedynczego przekazywanego pliku danych pomiarowych nie powinna przekraczać 2 GB.}
-\ust{2}{W przypadku danych batymetrycznych wartości powinny być zapisane i przekazane w formacie tekstowym x y z, gdzie poszczególne symbole oznaczają: \par Wartości x y z powinny być oddzielone spacjami. \par (Przykład zapisania danych batymetrycznych w formacie tekstowym x y z: 018.12345678 52.12345678 15.10)}
+\ust{2}{W przypadku danych batymetrycznych wartości powinny być zapisane i przekazane w formacie tekstowym x y z, gdzie poszczególne symbole oznaczają: \par \tabela{x & - & długość geograficzna wyrażona w stopniach z dokładnością do ośmiu miejsc po przecinku, \\ y & - & szerokość geograficzna wyrażona w stopniach z dokładnością do ośmiu miejsc po przecinku, \\ z & - & głębokość wyrażona w metrach z dokładnością do dwóch miejsc po przecinku.} \par Wartości x y z powinny być oddzielone spacjami. \par (Przykład zapisania danych batymetrycznych w formacie tekstowym x y z: 018.12345678 52.12345678 15.10)}
 \ust{3}{W przypadku danych sonarowych pliki powinny być zapisane i przekazane w oryginalnym formacie zapisu danych.}
-\ust{4}{W przypadku danych magnetometrycznych wartości powinny być zapisane i przekazane w formacie tekstowym x y z, gdzie poszczególne symbole oznaczają: \par Wartości x y z powinny być oddzielone spacjami.}
+\ust{4}{W przypadku danych magnetometrycznych wartości powinny być zapisane i przekazane w formacie tekstowym x y z, gdzie poszczególne symbole oznaczają: \par \tabela{x & - & długość geograficzna wyrażona w stopniach z dokładnością do ośmiu miejsc po przecinku, \\ y & - & szerokość geograficzna wyrażona w stopniach z dokładnością do ośmiu miejsc po przecinku, \\ z & - & wielkość zmierzonego natężenia pola magnetycznego wyrażona z dokładnością nie mniejszą niż dokładność pomiaru użytego urządzenia.} \par Wartości x y z powinny być oddzielone spacjami.}
 \ust{5}{Dane pomiarowe z inspekcji podwodnej wykonywanej pojazdem podwodnym typu ROV lub wykonywanej przez nurka (zwiad nurkowy), przeprowadzonej w celu rozpoznania obiektów podwodnych powinny być zapisane i przekazane w formacie plików typu. jpg dla zdjęć i w formacie plików typu:. mp4,. 3GP,. avi,. mov lub. vob dla filmów, po wcześniejszym uzgodnieniu z Biurem Hydrograficznym Marynarki Wojennej.}
 \end{document}

@@ -7,7 +7,7 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2020/2424/text.html (pobrano 2026-12-10)
 % sha256 źródła: 5bca4f55731b496402c684f6b9ebbe0efd1e1e4f261e064a0ead8bbd94c2cebf
 % tekst: HTML z API ELI
-% ekstrakcja: html3; kod lewo 7d8f88c974c9
+% ekstrakcja: html6; kod lewo c8dd31d45e5b
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2020/2424}{Rozporządzenie Ministra Zdrowia z dnia 23 grudnia 2020 r. w sprawie recept}
@@ -349,7 +349,7 @@
 \pkt{13}{blok trzynasty wyłącznie dla recept „pro auctore” i „pro familiae” reprezentowany przez cyfrę „1”.}
 \cw{ust}{Bloki są przedzielone kropką.}
 \ust{2}{Część druga numeru składa się z dobranych losowo 22 znaków mogących stanowić cyfry lub litery w dowolnych konfiguracjach. \par Ta część unikalnego numeru identyfikującego receptę jest nadawana recepcie przez konkretny podmiot w jego systemie wewnętrznym. Podmiot zapewnia, że każdy numer nadawany przez jego system wewnętrzny będzie inny niż pozostałe numery nadane przez ten system.}
-\zalacznik{5}{Sposób przedstawiania danych zawartych na recepcie w postaci papierowej za pomocą kodu kreskowego \par DZIAŁ I}
+\zalacznik{5}{Sposób przedstawiania danych zawartych na recepcie w postaci papierowej za pomocą kodu kreskowego \par Część I}
 \ust{1}{Identyfikator osoby uprawnionej albo świadczeniodawcy jest przedstawiany jako ciąg czternastu cyfr, z których:}
 \pkt{1}{cyfra pierwsza ma wartość „2”;}
 \pkt{2}{cyfry od drugiej do dziesiątej mają wartość określoną w art. 96a ust. 1 pkt 2 lit. d ustawy - Prawo farmaceutyczne;}
@@ -393,7 +393,7 @@
 \pkt{4}{cyfra osiemnasta jest cyfrą kontrolną obliczaną według algorytmu określonego w części II.}
 \ust{7}{Unikalny numer identyfikujący receptę jest przedstawiany jako ciąg dwudziestu dwóch cyfr, zgodnie z załącznikiem nr 3 do rozporządzenia, w postaci kodu kreskowego:}
 \pkt{1}{„Przeplatany 2 z 5” (ITF), zgodnie z normą określającą kody kreskowe - wymagania dotyczące symboliki„Przeplatany 2 z 5”, lub}
-\pkt{2}{„UCC/EAN-128” ze standardowym Identyfikatorem Zastosowania UCC/EAN o wartości„90”, zgodnie z normami określającymi kody kreskowe - wymagania dotyczące symboliki„Kod 128” i: kody kreskowe - identyfikatory danych. \par Obliczanie cyfry kontrolnej odbywa się według następujących kroków: \par DZIAŁ II Algorytm obliczania cyfry kontrolnej}
+\pkt{2}{„UCC/EAN-128” ze standardowym Identyfikatorem Zastosowania UCC/EAN o wartości„90”, zgodnie z normami określającymi kody kreskowe - wymagania dotyczące symboliki„Kod 128” i: kody kreskowe - identyfikatory danych. \par Obliczanie cyfry kontrolnej odbywa się według następujących kroków: \par Część II Algorytm obliczania cyfry kontrolnej}
 \pkt{1}{mnożenie kolejnych cyfr kontrolowanego numeru (poza ostatnią, nieznaną jeszcze cyfrą kontrolną) przez odpowiednie wagi określone wedle następującego schematu: 7 dla cyfry pierwszej, 9 dla cyfry drugiej, 1 dla cyfry trzeciej, 3 dla cyfry czwartej, 7 dla cyfry piątej, 9 dla cyfry szóstej, 1 dla cyfry siódmej, 3 dla cyfry ósmej itd.;}
 \pkt{2}{sumowanie uzyskanych iloczynów;}
 \pkt{3}{wyznaczenie reszty z dzielenia całkowitego uzyskanej sumy przez 10 (modulo 10);}

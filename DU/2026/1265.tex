@@ -7,13 +7,13 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2026/1265/text.pdf (pobrano 2026-12-10)
 % sha256 źródła: 2b3c9cf9070a380ebd71483f2d463303aa2de30afdb317971dff501c25ad710a
 % tekst: warstwa tekstowa PDF
-% ekstrakcja: pdf7.2; kod lewo a985cdf7bcd0
+% ekstrakcja: pdf13.3; kod lewo 81173ab85544
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2026/1265}{Rozporządzenie Ministra Cyfryzacji z dnia 16 września 2026 r. w sprawie szczegółowych wymagań dotyczących adresowania dla właściwego kierowania połączeń, numeracji punktów sygnalizacyjnych oraz tworzenia i udostępniania znaków identyfikujących abonenta}
 \wstep{Na podstawie art. 162 ust. 4 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221, z 2025 r. poz. 637 i 820 oraz z 2026 r. poz. 252 i 815) zarządza się, co następuje:}
 \paragraf{1}{Szczegółowe wymagania dotyczące adresowania dla właściwego kierowania połączeń, numeracji punktów sygnalizacyjnych oraz tworzenia i udostępniania znaków identyfikujących abonenta określa załącznik do rozporządzenia.}
-\paragraf{2}{Rozporządzenie wchodzi w życie z dniem 1 października 2026 r., z wyjątkiem pkt 4 ppkt 2, pkt 5 ppkt 1 w zakresie, w jakim dotyczy sieci wykorzystujących protokół sygnalizacyjny SIP, oraz pkt 5 ppkt 2 załącznika do rozporządzenia, które wchodzą w życie z dniem 1 września 2027 r. Minister Cyfryzacji: K. Gawkowski SZCZEGÓŁOWE WYMAGANIA DOTYCZĄCE ADRESOWANIA DLA WŁAŚCIWEGO KIEROWANIA POŁĄCZEŃ, NUMERACJI PUNKTÓW SYGNALIZACYJNYCH ORAZ TWORZENIA I UDOSTĘPNIANIA ZNAKÓW IDENTYFIKUJĄCYCH ABONENTA}
+\paragraf{2}{Rozporządzenie wchodzi w życie z dniem 1 października 2026 r., z wyjątkiem pkt 4 ppkt 2, pkt 5 ppkt 1 w zakresie, w jakim dotyczy sieci wykorzystujących protokół sygnalizacyjny SIP, oraz pkt 5 ppkt 2 załącznika do rozporządzenia, które wchodzą w życie z dniem 1 września 2027 r. \par Minister Cyfryzacji: K. Gawkowski SZCZEGÓŁOWE WYMAGANIA DOTYCZĄCE ADRESOWANIA DLA WŁAŚCIWEGO KIEROWANIA POŁĄCZEŃ, NUMERACJI PUNKTÓW SYGNALIZACYJNYCH ORAZ TWORZENIA I UDOSTĘPNIANIA ZNAKÓW IDENTYFIKUJĄCYCH ABONENTA}
 \ust{1}{Użyte w załączniku pojęcia i skróty oznaczają:}
 \pkt{1}{abonent A – użytkownik inicjujący połączenie;}
 \pkt{2}{AB – wskaźnik strefy numeracyjnej;}
@@ -58,13 +58,13 @@
 \lit{d}{NR dołącza się po odpytaniu bazy dla numerów przeniesionych; dopuszcza się dołączenie NR po odpytaniu bazy dla numerów nieprzeniesionych;}
 \pkt{2}{w sieciach wykorzystujących SIP:}
 \lit{a}{NR zamieszcza się w wiadomości INVITE w polach To oraz Request URI,}
-\lit{b}{abonent B jest identyfikowany w następujący sposób: sip:<NR><KNA>;phone-context=+48@hostname;user=phone lub sip:<NR><KNA>@domena;user=phone gdzie:}
+\lit{b}{abonent B jest identyfikowany w następujący sposób: \par sip:<NR><KNA>;phone-context=+48@hostname;user=phone lub sip:<NR><KNA>@domena;user=phone gdzie:}
 \tir{parametr user=phone jest obowiązkowy,}
 \tir{hostname może mieć formę nazwy domenowej lub adresu IP, ustalonych na styku systemów przez operatorów tych systemów,}
 \tir{domena: FQDN; w przypadku gdy węzeł końcowy nie ma zarejestrowanej nazwy domenowej, dopuszcza się stosowanie adresu IP;}
-\pkt{3}{ustala się następujący format NR: NR (5 cyfr) = „C hex” + XYZT, gdzie:}
-\lit{a}{dla numerów geograficznych: XY = AB = wskaźnik SN (X = 1–9), ZT = HOST – ID w danej SN (dla danego AB); po dojściu ZT do wartości 99 ustala się inny wolny AB dla danej strefy numeracyjnej (SN),}
-\lit{b}{dla numerów niegeograficznych: XYZT = numer sieci (X = 0).}
+\pkt{3}{ustala się następujący format NR: \par NR (5 cyfr) = „C hex” + XYZT, gdzie:}
+\lit{a}{dla numerów geograficznych: \par XY = AB = wskaźnik SN (X = 1–9), ZT = HOST – ID w danej SN (dla danego AB); po dojściu ZT do wartości 99 ustala się inny wolny AB dla danej strefy numeracyjnej (SN),}
+\lit{b}{dla numerów niegeograficznych: \par XYZT = numer sieci (X = 0).}
 \ust{5}{Szczegółowe wymagania dotyczące adresowania dla właściwego kierowania połączeń do numerów alarmowych oraz format NKA:}
 \pkt{1}{w sieciach wykorzystujących ISUP albo SIP:}
 \lit{a}{połączenia do numerów alarmowych mogą być realizowane po odebraniu numeru w formatach:}
@@ -76,11 +76,11 @@
 \lit{e}{zamiana NKA na KNA (numer podkładowy) może nastąpić w elemencie sieci telekomunikacyjnej bezpośrednio obsługującej jednostkę, do której jest kierowane wywołanie alarmowe na numer alarmowy;}
 \pkt{2}{w sieciach wykorzystujących SIP:}
 \lit{a}{NKA umieszcza się w wiadomości INVITE w polach To oraz Request URI,}
-\lit{b}{abonent B jest identyfikowany w następujący sposób: sip:<NKA>;phone-context=+48@hostname;user=phone lub sip:<NKA>@domena;user=phone gdzie:}
+\lit{b}{abonent B jest identyfikowany w następujący sposób: \par sip:<NKA>;phone-context=+48@hostname;user=phone lub sip:<NKA>@domena;user=phone gdzie:}
 \tir{parametr user=phone jest obowiązkowy,}
 \tir{hostname może mieć formę nazwy domenowej lub adresu IP, ustalonych na styku systemów przez operatorów tych systemów,}
 \tir{domena: FQDN; w przypadku, gdy węzeł końcowy nie ma zarejestrowanej nazwy domenowej, dopuszcza się stosowanie adresu IP;}
-\pkt{3}{ustala się następujący format NKA: NKA = WSNd (2 cyfry) + „C hex” + IDL (3 cyfry) + XYZ (3 cyfry), gdzie:}
+\pkt{3}{ustala się następujący format NKA: \par NKA = WSNd (2 cyfry) + „C hex” + IDL (3 cyfry) + XYZ (3 cyfry), gdzie:}
 \lit{a}{WSNd (Wskaźnik Strefy Numeracyjnej docelowej) – oznacza strefę numeracyjną, w jakiej znajduje się jednostka, do której jest kierowane wywołanie alarmowe,}
 \lit{b}{IDL (Identyfikator Docelowej Lokalizacji) – wskazuje jednostkę, do której jest kierowane wywołanie alarmowe, występującą w danej lokalizacji w danej strefie numeracyjnej,}
 \lit{c}{XYZ – oznacza wybrany trzycyfrowy numer AUS albo numer alarmowy 112;}

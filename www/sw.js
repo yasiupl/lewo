@@ -6,7 +6,7 @@ const MAX_PAGES = 150;
 
 self.addEventListener("install", (e) => {
   self.skipWaiting();
-  e.waitUntil(caches.open(PAGES).then((c) => c.addAll(["/", "/ustawy"]).catch(() => {})));
+  e.waitUntil(caches.open(PAGES).then((c) => c.addAll(["/", "/prawo"]).catch(() => {})));
 });
 
 self.addEventListener("activate", (e) => {

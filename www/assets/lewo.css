@@ -682,3 +682,50 @@ table.ops .why{max-width:60ch}
   .hside.fill>section.grow>.ch{-webkit-mask-image:none;mask-image:none}
   .hside.fill .ch li:nth-child(n+7){display:none}
 }
+/* obowiązujące prawo (/obowiazujace): drzewo i spis z indeks.json i powiazania.json, tekst z .tex – wszystko przez obowiazujace.js */
+.ob-tools #obq{flex:1 1 280px}
+.oblist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.obrow{padding:10px 0;border-bottom:1px solid var(--line)}
+.obrow .at{font-family:"IBM Plex Serif",Georgia,serif;font-size:16px;line-height:1.35;text-decoration:none;display:block}
+.obrow .at:hover{text-decoration:underline}
+.obrow .note{margin-top:3px}
+#obnowe h3{font-size:15px;margin:18px 0 6px}
+#obnowe .oblist{margin-bottom:8px}
+#obmore{margin-top:12px}
+.actlay.ob2{grid-template-columns:240px minmax(0,1fr)}
+@media(max-width:900px){.actlay.ob2{grid-template-columns:minmax(0,1fr)}}
+.obdl{margin:0;font-size:13px}.obdl dt{color:var(--mute);margin-top:6px}.obdl dd{margin:0;overflow-wrap:anywhere}
+.obside li{margin:6px 0}
+.law .wstep{font-style:italic;margin:6px 0 14px;cursor:auto}
+.obst{color:var(--red);font-weight:600}
+.obuch{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--soft)}
+.t-bar .t-sp{flex:1}
+.law .wstepl{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-top:10px}
+.law .cw{margin-top:2px}
+.law details.wersja{border-top:1px solid var(--line);margin-top:24px;padding-top:6px}
+.law details.wersja summary{cursor:pointer}
+.obkonst{border:1px solid var(--line);border-left:4px solid var(--ink);padding:12px 16px;margin:16px 0 0}
+.obkonst .at{font-family:"IBM Plex Serif",Georgia,serif;font-size:19px;text-decoration:none}
+.obkonst .note{margin:6px 0 0}
+.obunder{margin-left:14px;padding-left:14px;border-left:1px solid var(--line)}
+.obsec>summary,.obnode>details>summary{cursor:pointer;list-style:none}
+.obsec>summary::-webkit-details-marker,.obnode summary::-webkit-details-marker{display:none}
+.obsec>summary h2{display:inline}
+.obsec>summary::before,.obnode>details>summary::before{content:"▸";display:inline-block;width:1.1em;color:var(--mute)}
+.obsec[open]>summary::before,.obnode>details[open]>summary::before{content:"▾"}
+.obtree{list-style:none;margin:0;padding:0}
+.obnode{padding:6px 0;border-bottom:1px solid var(--line)}
+.obnode.leaf{padding-left:1.1em}
+.obnode .at{font-family:"IBM Plex Serif",Georgia,serif;font-size:15.5px;text-decoration:none}
+.obnode .at:hover{text-decoration:underline}
+.obhb{display:inline-block;margin-left:.4em;padding:0 .45em;border:1px solid var(--ok);color:var(--ok);background:var(--add);border-radius:3px;font-size:12px;line-height:1.6;text-decoration:none;white-space:nowrap;vertical-align:1px}
+.obhb:hover{text-decoration:underline}
+.obsub{margin:6px 0 4px 1.1em;padding-left:12px;border-left:1px solid var(--line);font-size:14px}
+.obsub h4{font-size:13px;margin:10px 0 4px;color:var(--mute);font-weight:600}
+.obkids{list-style:none;margin:0;padding:0}.obkids li{margin:3px 0}.obkids ul{list-style:none;margin:2px 0 6px 14px;padding:0}
+.obup{margin-top:2px}
+.law .obrel{margin:2px 0 8px 1.6em;font-size:13px}
+.law .obrel summary{cursor:pointer;color:var(--mute)}
+.law .obrel ul{list-style:none;margin:4px 0;padding:0}.law .obrel li{margin:3px 0}
+.obtag{font-size:11px;border:1px solid var(--line);padding:0 4px;margin-right:4px;color:var(--mute);white-space:nowrap}
+.obtag.tk{border-color:var(--ink)}

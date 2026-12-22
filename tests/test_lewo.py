@@ -1482,3 +1482,49 @@ def test_law_tree_groups_by_journal_and_year():
     assert 'class="tq q-mid"' in html and "98,7%" in html and "różni się 4 z 300" in html
     assert 'class="tq q-na"' in html                          # bez tekstu jednolitego: kreska, nie 0%
     assert 'href="/jakosc#DU-1991-350"' in html
+
+
+def test_strona_prawo_laczy_caly_zbior_z_ustawami_z_historia():
+    from lewo import render as R
+    acts = [{"eli": "DU/1991/80", "slug": "pit", "title": "Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych",
+             "versions": 480, "first": "1992-01-01", "last": "2026-12-01", "future": 0, "units": 10, "checkpoints": []}]
+    spis = R.page_prawo(_site(), acts)
+    assert 'href="/prawo" aria-current="page">Prawo</a>' in spis                 # jedna pozycja w menu zamiast Ustaw i Obowiązujących
+    assert 'href="/ustawy"' not in spis and 'href="/obowiazujace"' not in spis
+    assert 'data-src="https://raw.githubusercontent.com/yasiupl/lewo/obecne"' in spis
+    assert "/assets/prawo.js" in spis and 'id="oblist"' in spis and 'id="obtree"' in spis
+    assert 'id="obstan"' in spis and 'value="uchylone"' in spis and 'value="wszystkie"' in spis
+    assert 'id="ob-hist"' in spis and 'id="drzewo"' in spis and "80.tex" in spis    # drzewo ustaw z pełną historią
+    assert "data-tree-find" not in spis                                            # jedno pole wyszukiwania na stronie
+    assert '{"DU/1991/80": {"s": "pit", "v": 480, "od": "1992-01-01"}}' in spis  # plakietka i odsyłacz do pełnej historii
+    assert "git clone -b obecne --single-branch" in spis
+    akt = R.page_prawo_akt(_site(), acts)
+    assert 'id="obup"' in akt and 'id="oba"' in akt and 'id="law"' in akt and 'id="q"' in akt and 'id="obtabs"' in akt
+    assert "</script>" not in R._obecne_hist([{"eli": "</script>", "slug": "x"}])
+    head = R.act_head({**acts[0], "eli": "DU/1991/80"}, "tekst")
+    assert 'href="/prawo/DU/1991/80">Akty wykonawcze i wyroki</a>' in head and '<a href="/prawo">Prawo</a>' in head
+
+
+def test_vercel_przekierowuje_ustawy_na_prawo():
+    import json, pathlib
+    cfg = json.loads((pathlib.Path(__file__).resolve().parent.parent / "www" / "vercel.json").read_text(encoding="utf-8"))
+    assert {"source": "/ustawy", "destination": "/prawo", "permanent": True} in cfg["redirects"]
+    assert any(r["destination"] == "/prawo/akt" and r["source"].startswith("/prawo/") for r in cfg["rewrites"])
+
+
+def test_cloudflare_dostaje_te_same_reguly_co_vercel():
+    import json, pathlib
+    from lewo.site import cloudflare_config
+    cfg = json.loads((pathlib.Path(__file__).resolve().parent.parent / "www" / "vercel.json").read_text(encoding="utf-8"))
+    headers, redirects = cloudflare_config(cfg)
+    assert "/assets/*\n  Cache-Control: public, max-age=31536000, immutable" in headers
+    assert "/*feed.xml\n" in headers and "/sw.js\n" in headers
+    assert "/ustawy /prawo 301" in redirects.splitlines()
+    assert "/prawo/:wyd/:rok/:poz /prawo/akt 200" in redirects.splitlines()
+    assert "(" not in headers + redirects
+
+
+def test_prawo_ma_marginesy_jak_inne_podstrony():
+    from lewo import render as R
+    import inspect
+    assert "wide=True" not in inspect.getsource(R.page_prawo)

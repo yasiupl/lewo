@@ -86,6 +86,17 @@
       "source": "/sejm",
       "destination": "/proces",
       "permanent": true
+    },
+    {
+      "source": "/ustawy",
+      "destination": "/prawo",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/prawo/:wyd(DU|MP)/:rok(\\d{4})/:poz(\\d+)",
+      "destination": "/prawo/akt"
     }
   ]
 }

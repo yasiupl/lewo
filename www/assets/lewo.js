@@ -434,11 +434,11 @@ document.addEventListener("DOMContentLoaded", function () { window.lewoFilters()
   }
 }
 
-// strona główna: filtr i rozwijanie drzewa prawa
+// drzewo ustaw z historią (/prawo): filtr (gdy drzewo ma własne pole) i rozwijanie
 (() => {
   const q = document.querySelector('input[data-tree-find]');
   const tree = document.getElementById('drzewo');
-  if (!q || !tree) return;
+  if (!tree) return;
   const acts = [...tree.querySelectorAll('.t-act')];
   const dirs = [...tree.querySelectorAll('.t-dir')];
   const empty = tree.querySelector('[data-tree-empty]');
@@ -457,7 +457,7 @@ document.addEventListener("DOMContentLoaded", function () { window.lewoFilters()
     });
     if (empty) empty.hidden = n > 0;
   };
-  q.addEventListener('input', apply);
+  if (q) q.addEventListener('input', apply);
   const tog = tree.querySelector('[data-tree-toggle]');
   if (tog) tog.addEventListener('click', () => {
     const open = tog.dataset.open !== '1';

@@ -342,7 +342,7 @@ def _refresh_chrome(html: str, site) -> str:
     html = re.sub(r'<footer class="foot">.*?</footer>', footer, html, count=1, flags=re.S)
     html = re.sub(r'/assets/lewo\.css\?v=[a-f0-9]+', f'/assets/lewo.css?v={site.v_css}', html)
     html = re.sub(
-        r'/assets/(lewo|link|stan|ztp|glosowania)\.js\?v=[a-f0-9]+',
+        r'/assets/(lewo|link|stan|ztp|glosowania|prawo)\.js\?v=[a-f0-9]+',
         lambda m: f'/assets/{m.group(1)}.js?v={site.v_js}',
         html,
     )
@@ -397,10 +397,10 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     generated = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     assets = ROOT / "www" / "assets"
     site = R.Site((assets / "lewo.css").read_text(encoding="utf-8"),
-                  "".join((assets / f).read_text(encoding="utf-8") for f in ("lewo.js", "link.js", "stan.js", "ztp.js")), today, generated,
+                  "".join((assets / f).read_text(encoding="utf-8") for f in ("lewo.js", "link.js", "stan.js", "ztp.js", "prawo.js")), today, generated,
                   str(cfg.get("start") or ""), str(cfg.get("adres") or R.SITE_URL), str(cfg.get("plausible") or ""))
 
-    outlines: dict = {}                                  # systematyka ustaw do drzewa na /ustawy
+    outlines: dict = {}                                  # systematyka ustaw do drzewa na /prawo
     def write(rel: str, text: str):
         p = out / rel
         p.parent.mkdir(parents=True, exist_ok=True)
@@ -789,9 +789,11 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     write("index.html", R.page_home(site, acts_index, commits, pr_index, lg, hero_act, ex,
                                     now=now, sittings=[s for s in sittings if s["term"] == sit_terms[-1]] if sittings else [],
                                     last_sitting=last_sitting, ov=ov, outlines=outlines))
-    write("ustawy.html", R.page_acts(site, acts_index, commits, outlines, now=now, ov=ov,
-                                     sittings=[s for s in sittings if s["term"] == sit_terms[-1]] if sittings else []))
     write("o-projekcie.html", R.page_about(site, str(cfg.get("start")), tex))
+    # całe prawo (obowiązujące i uchylone) z ustawami z pełną historią: dane z gałęzi `obecne` czyta przeglądarka,
+    # strona się nie przebudowuje; dawne /ustawy przekierowuje vercel.json (Cloudflare: _redirects)
+    write("prawo.html", R.page_prawo(site, acts_index, outlines, now))
+    write("prawo/akt.html", R.page_prawo_akt(site, acts_index))
 
     index = {
         "generated": generated, "today": today, "start": str(cfg.get("start")), "acts": acts_index,
@@ -808,11 +810,40 @@ def build_site(repo: pathlib.Path, out: pathlib.Path, cfg: dict, log=print, bran
     write("llms.txt", llms_txt(site.base, acts_index))
     shutil.copytree(assets, out / "assets", dirs_exist_ok=True)
     shutil.copy(ROOT / "www" / "vercel.json", out / "vercel.json")
+    # Cloudflare Pages nie czyta vercel.json: te same nagłówki i przekierowania jako _headers i _redirects
+    headers, redirects = cloudflare_config(json.loads((ROOT / "www" / "vercel.json").read_text(encoding="utf-8")))
+    (out / "_headers").write_text(headers, encoding="utf-8")
+    (out / "_redirects").write_text(redirects, encoding="utf-8")
     # aplikacja (PWA) i funkcja formularza uwag
     for f in ("sw.js", "manifest.webmanifest"):
         shutil.copy(ROOT / "www" / f, out / f)
     shutil.copytree(ROOT / "www" / "api", out / "api", dirs_exist_ok=True)
     return index
+
+
+def _cf_path(source: str) -> str:
+    """Wzorzec ścieżki z vercel.json w składni Cloudflare Pages: `(.*)` → `*`, `:nazwa(wzorzec)` → `:nazwa`."""
+    p = source.replace("(.*)", "*")
+    p = re.sub(r":(\w+)\((?:[^()\\]|\\.)*\)", r":\1", p)
+    if "(" in p:
+        raise ValueError(f"wzorca {source!r} nie da się zapisać w _headers/_redirects")
+    return p
+
+
+def cloudflare_config(vercel: dict) -> tuple[str, str]:
+    """Treść `_headers` i `_redirects` dla Cloudflare Pages z `headers`, `redirects` i `rewrites` vercel.json.
+
+    Cloudflare nie zna wyrażeń regularnych w ścieżkach, więc `:rok(\\d{4})` staje się zwykłym `:rok`;
+    strona docelowa (np. /prawo/akt) i tak sama sprawdza, czy adres wskazuje istniejący akt.
+    """
+    h = []
+    for rule in vercel.get("headers", []):
+        h.append(_cf_path(rule["source"]))
+        h += [f"  {x['key']}: {x['value']}" for x in rule["headers"]]
+    r = [f"{_cf_path(x['source'])} {x['destination']} {301 if x.get('permanent', True) else 302}"
+         for x in vercel.get("redirects", [])]
+    r += [f"{_cf_path(x['source'])} {x['destination']} 200" for x in vercel.get("rewrites", [])]
+    return "\n".join(h) + "\n", "\n".join(r) + "\n"
 
 
 def slug_of(eli_: str) -> str:
@@ -873,6 +904,13 @@ Pobierając pliki programem, ustaw własny nagłówek `User-Agent`: domyślny `P
 
 - `python -m lewo mcp` (transport stdio) daje narzędzia: `ustawy`, `tekst` (brzmienie na dzień, całość albo jeden przepis), `zmiany`, `roznice` (co zmieniło się między dwoma dniami), `projekt` (etapy i głosowania w Sejmie), `szukaj`. Tylko do odczytu, bez klucza; dane te same co w plikach JSON.
 - Instalacja i przykład wywołania: [github.com/yasiupl/lewo/blob/main/docs/mcp.md](https://github.com/yasiupl/lewo/blob/main/docs/mcp.md).
+
+## Całe prawo (obowiązujące i uchylone)
+
+- Wszystkie akty obowiązujące według ELI (Dziennik Ustaw i Monitor Polski, ok. 20 tys.) w gałęzi `obecne`: [github.com/yasiupl/lewo/tree/obecne](https://github.com/yasiupl/lewo/tree/obecne). Jeden plik `<DU|MP>/<rok>/<pozycja>.tex` na akt, jedna jednostka redakcyjna na linię, w komentarzach `%` typ, status, wariant tekstu i źródło (adres, sha256, sposób ekstrakcji). Odświeżane codziennie; commit = stan na dzień.
+- Spis: `https://raw.githubusercontent.com/yasiupl/lewo/obecne/indeks.json` (`pola` i `akty`: ELI, tytuł, rodzaj, status, wariant tekstu, data zmiany w ELI, dzień dodania do zbioru). Powiązania: `https://raw.githubusercontent.com/yasiupl/lewo/obecne/powiazania.json` (`podstawa`: akt wykonawczy -> [ELI ustawy, artykuł] z ELI; `dotyczy`: wyrok TK -> [ELI aktu, przepisy z sentencji]; `wzorce`: wyrok TK -> artykuły Konstytucji; `zmienia`: akt -> akty zmienione). Tekst aktu: `https://raw.githubusercontent.com/yasiupl/lewo/obecne/DU/2024/1.tex`.
+- Akty uchylone i wygasłe (same metryczki z ELI, bez tekstu): `https://raw.githubusercontent.com/yasiupl/lewo/obecne/uchylone.json` (`pola`: ELI, tytuł, rodzaj, status, data ogłoszenia).
+- Strony: `{base}/prawo` (drzewo i spis, filtr obowiązujące / uchylone / wszystkie) i `{base}/prawo/<ELI>`, np. `{base}/prawo/DU/2024/1`.
 
 ## Cała historia jako jeden plik
 

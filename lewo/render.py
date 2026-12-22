@@ -136,7 +136,7 @@ def plausible_tag(script: str, base: str = "") -> str:
             '\n<script>\n  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},'
             'plausible.init=plausible.init||function(i){plausible.o=i||{}};\n  plausible.init()\n</script>')
 
-NAV = [("/ustawy", "Ustawy", "ustawy"), ("/historia", "Historia zmian", "historia"),
+NAV = [("/prawo", "Prawo", "prawo"), ("/historia", "Historia zmian", "historia"),
        ("/pr", "Projekty w Sejmie", "pr"), ("/proces", "Proces ustawodawczy", "proces"), ("/jakosc", "Jakość", "jakosc"),
        ("/o-projekcie", "O projekcie", "o-projekcie")]
 
@@ -397,7 +397,7 @@ HOWTO = ('<details class="howto"><summary>Jak czytać tę stronę</summary>'
 def act_head(act: dict, tab: str) -> str:
     s = act["slug"]
     tabs = [("tekst", f"/akt/{s}", "Tekst"), ("historia", f"/akt/{s}/historia", "Historia i projekty"),
-            ("stan", f"/akt/{s}/stan", "Stan na dzień")]
+            ("stan", f"/akt/{s}/stan", "Stan na dzień"), ("prawo", f"/prawo/{act['eli']}", "Akty wykonawcze i wyroki")]
     cp = act["checkpoints"][-1] if act["checkpoints"] else None
     fut = f' · {act["future"]} zaplanowanych' if act["future"] else ""
     score = pct(cp["score"]) if cp else "–"
@@ -408,7 +408,7 @@ def act_head(act: dict, tab: str) -> str:
              f'nakłada kolejne nowelizacje na tekst ustawy i nie ocenia treści ani skutków przepisów. '
              f'Zgodność z ostatnim tekstem jednolitym{cp_date}: <b>{score}</b> '
              f'<a href="/jakosc">– jak to mierzymy</a>.</p>')
-    return (f'<p class="crumb"><a href="/ustawy">Ustawy</a> / {esc(dzu(act["eli"]))}</p>'
+    return (f'<p class="crumb"><a href="/prawo">Prawo</a> / {esc(dzu(act["eli"]))}</p>'
             f'<h1 class="act">{esc(act["title"])}</h1>'
             f'<p class="meta">{esc(short_name(act["title"]))} · {act["versions"]} wersji od {fmt(act["first"])} · '
             f'ostatnia zmiana {fmt(act["last"])}{fut} · '
@@ -515,7 +515,7 @@ def page_act_text(site: Site, act: dict, flat: list, hist: dict, versions: list,
             f'<script type="application/json" id="lv">{vjson}</script>'
             f'<script type="application/json" id="lp">{pjson}</script>')
     title = f"{short_name(act['title'])} – tekst {'od ' + fmt(v['date']) if is_planned else 'obowiązujący'} – Lewo"
-    return site.page(title, body, cur="ustawy", desc=f"{act['title']} – tekst ustawy z historią każdej zmiany.",
+    return site.page(title, body, cur="prawo", desc=f"{act['title']} – tekst ustawy z historią każdej zmiany.",
                      feed=(f"/akt/{act['slug']}/feed.xml", f"Lewo: {_feeds().short_title(act['title'])}"))
 
 
@@ -539,7 +539,7 @@ def page_act_graph(site: Site, act: dict, g: dict, prs: list) -> str:
              '<p class="note" data-graph-hint hidden>Filtr pokazuje listę zdarzeń bez grafu: po odfiltrowaniu części '
              'gałęzi linie torów nie odpowiadałyby temu, co widać.</p>')
     body = act_head(act, "historia") + intro + op + tools + LEGEND + graph_html(g)
-    return site.page(f"{short_name(act['title'])} – historia i projekty – Lewo", body, cur="ustawy",
+    return site.page(f"{short_name(act['title'])} – historia i projekty – Lewo", body, cur="prawo",
                      desc=f"Graf zmian: {act['title']} – nowelizacje i projekty ustaw jak branche w Gicie.")
 
 
@@ -552,7 +552,7 @@ def page_act_asof(site: Site, act: dict) -> str:
             '<input id="q" type="search" placeholder="Szukaj w tekście" aria-label="Szukaj w tekście"></form>'
             f'<p class="note" id="asinfo"></p><div class="law" id="law" data-src="/data/akty/{act["slug"]}.json" data-slug="{act["slug"]}" data-title="{esc(act["title"])}">'
             '<p class="empty">Wybierz dzień.</p></div>')
-    return site.page(f"{short_name(act['title'])} – stan na dzień – Lewo", body, cur="ustawy", scripts=("stan.js",))
+    return site.page(f"{short_name(act['title'])} – stan na dzień – Lewo", body, cur="prawo", scripts=("stan.js",))
 
 
 # ------------------------------------------------------------------ zmiana (commit)
@@ -951,7 +951,7 @@ def page_history(site: Site, commits: list, acts: dict) -> str:
     return site.page("Historia zmian – Lewo", body, cur="historia")
 
 
-# nazwy potoczne, po których ludzie szukają ustawy (wyszukiwanie na /ustawy)
+# nazwy potoczne, po których ludzie szukają ustawy (wyszukiwanie w drzewie ustaw)
 ALIAS = {
     "DU/1991/350": "pit podatek dochodowy od osób fizycznych skala podatkowa ulga podatkowa",
     "DU/1992/86": "cit podatek dochodowy od osób prawnych spółki estoński",
@@ -987,28 +987,6 @@ def act_rows(site: Site, acts: list, list_id: str = "") -> str:
                    f'<div class="al"><a href="/akt/{a["slug"]}">Tekst</a><a href="/akt/{a["slug"]}/historia">Historia</a></div></li>')
     ident = f' id="{list_id}"' if list_id else ""
     return f'<ul class="acts"{ident}>{"".join(out)}</ul>'
-
-
-def page_acts(site: Site, acts: list, commits: list, outlines: dict, now: Optional[list] = None,
-               sittings: Optional[list] = None, ov: Optional[dict] = None) -> str:
-    body = f"""
-<section class="home"><div class="wrap">
-  <header class="home-h">
-    <h1>Ustawy w repozytorium</h1>
-    <p class="lead">{len(acts)} {plural(len(acts), "ustawa ułożona", "ustawy ułożone", "ustaw ułożonych")} jak pliki w repozytorium:
-    Dziennik Ustaw, rok, pozycja. Rozwiń ustawę, żeby zobaczyć jej działy i rozdziały. Procent przy ustawie to zgodność
-    odtworzonego tekstu z ostatnim tekstem jednolitym – ile przepisów jest identycznych.</p>
-  </header>
-  <div class="home-grid eq">
-    {law_tree(acts, outlines or {}, now, site.today)}
-    {home_side(acts, commits, site.today, now, sittings, ov, fill=True)}
-  </div>
-  <p class="note t-scope">Historia każdej ustawy zaczyna się {fmt_long(site.start)}, a ustawy uchwalonej później – w dniu jej wejścia w życie.
-  Zakres rośnie: po podatkach i kodeksach dokładamy ustawy, które Sejm zmienia najczęściej – <a href="{GITHUB}/issues/9">zgłoszenie #9</a>.</p>
-</div></section>
-"""
-    return site.page("Ustawy – Lewo", body, cur="ustawy", wide=True,
-                     desc=f"{len(acts)} ustaw w Lewie jako drzewo plików: systematyka, historia zmian i zgodność z tekstami jednolitymi.")
 
 
 def page_quality(site: Site, acts: list, commits: list) -> str:
@@ -1096,7 +1074,7 @@ def page_rules(site: Site, u: dict) -> str:
 
 def page_404(site: Site) -> str:
     return site.page("Nie ma takiej strony – Lewo", '<h1>Nie ma takiej strony</h1><p class="lead">Adres mógł się zmienić po przebudowie. '
-                     'Zacznij od <a href="/ustawy">listy ustaw</a> albo <a href="/historia">historii zmian</a>.</p>')
+                     'Zacznij od <a href="/prawo">spisu prawa</a> albo <a href="/historia">historii zmian</a>.</p>')
 
 
 # ------------------------------------------------------------------ strona główna i „O projekcie”
@@ -1373,7 +1351,7 @@ def sejm_now_html(now: list, sittings: list, today: str, ov: Optional[dict] = No
             nums.append((passed, f'{plural(passed, "ustawa uchwalona", "ustawy uchwalone", "ustaw uchwalonych")} na nim',
                          f'/posiedzenia/{term}#p{term}-{sit["number"]}'))
     if acts:
-        nums.append((acts, f'{plural(acts, "ustawa", "ustawy", "ustaw")} z pełną historią tekstu w Lewie', "/ustawy"))
+        nums.append((acts, f'{plural(acts, "ustawa", "ustawy", "ustaw")} z pełną historią tekstu w Lewie', "/prawo#ob-hist"))
     nums_html = "".join(f'<li><a href="{esc(h)}"><b>{n}</b><span>{t}</span></a></li>' for n, t, h in nums)
     body = ""
     if rows:
@@ -1594,8 +1572,9 @@ def act_quality(a: dict) -> tuple[str, str]:
     return badge, line
 
 
-def law_tree(acts: list, outlines: dict, now: Optional[list], today: str) -> str:
-    """Drzewo prawa jak drzewo repozytorium: DU / rok / pozycja.tex, pod ustawą jej systematyka."""
+def law_tree(acts: list, outlines: dict, now: Optional[list], today: str, find: bool = True) -> str:
+    """Drzewo prawa jak drzewo repozytorium: DU / rok / pozycja.tex, pod ustawą jej systematyka.
+    `find=False`: bez własnej wyszukiwarki (na /prawo szuka pole całego zbioru)."""
     in_sejm: dict = {}
     for g in now or []:
         if g["state"] == "ogloszona":
@@ -1650,8 +1629,8 @@ def law_tree(acts: list, outlines: dict, now: Optional[list], today: str) -> str
                     f'<b>{esc(pub)}</b><span class="mt">{esc(pub_names.get(pub, pub))} · {total} '
                     f'{plural(total, "ustawa", "ustawy", "ustaw")}</span></summary><ul>{"".join(ylis)}</ul></details></li>')
     return (f'<div class="tree" id="drzewo"><div class="t-bar"><span class="t-root">prawo/</span>'
-            f'<input type="search" id="tq" data-tree-find placeholder="Szukaj: PIT, kodeks, ordynacja, 2004/535…" '
-            f'aria-label="Szukaj ustawy w drzewie">'
+            + (f'<input type="search" id="tq" data-tree-find placeholder="Szukaj: PIT, kodeks, ordynacja, 2004/535…" '
+               f'aria-label="Szukaj ustawy w drzewie">' if find else '<span class="t-sp"></span>') +
             f'<button type="button" class="t-tog" data-tree-toggle>Rozwiń wszystko</button></div>'
             f'<p class="t-legend"><span>Zgodność z tekstem jednolitym:</span><span class="tq q-hi"><b>≥ 99%</b></span>'
             f'<span class="tq q-mid"><b>95–99%</b></span><span class="tq q-lo"><b>&lt; 95%</b></span>'
@@ -1664,7 +1643,7 @@ def home_side(acts: list, commits: list, today: str, now: Optional[list], sittin
               ov: Optional[dict], fill: bool = False) -> str:
     """Panel obok drzewa: Sejm teraz, co wchodzi w życie, ostatnie zmiany.
 
-    fill=True (strona /ustawy): dłuższe listy, które CSS przycina do wysokości drzewa obok."""
+    fill=True: dłuższe listy, które CSS przycina do wysokości drzewa obok."""
     from .render_sejm import is_now
     acts_map = {a["eli"]: a for a in acts}
     real = [c for c in commits if c["kind"] in ("nowelizacja", "tekst-ogloszony") and any(a in acts_map for a in c["acts"])]
@@ -1715,7 +1694,7 @@ def repo_card(acts: list) -> str:
     ex = top[0]["eli"] if top else "DU/1991/350"
     return (f'<figure class="repo"><figcaption><span class="t-root">prawo/DU/</span>'
             f'<span class="note">najczęściej zmieniane</span></figcaption><ul>{rows}</ul>'
-            f'<p class="repo-f"><a href="/ustawy">Wszystkie {len(acts)} {plural(len(acts), "ustawa", "ustawy", "ustaw")} w drzewie →</a>'
+            f'<p class="repo-f"><a href="/prawo#ob-hist">Wszystkie {len(acts)} {plural(len(acts), "ustawa", "ustawy", "ustaw")} w drzewie →</a>'
             f'<code>git log prawo -- {esc(ex)}.tex</code></p></figure>')
 
 
@@ -1726,8 +1705,8 @@ def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero
     stats = (f'<ul class="stats"><li><b>{len(acts)}</b> {plural(len(acts), "ustawa", "ustawy", "ustaw")} z pełnym tekstem</li>'
              f'<li><b>{n_ver}</b> wersji tekstu</li><li><b>{len(prs)}</b> projektów ustaw</li>'
              f'<li>od <b>{fmt_long(ex.get("start"))}</b></li></ul>')
-    qa = [("Gdzie jest ustawa, której szukam?", "/ustawy",
-           "Wszystkie ustawy jako drzewo plików: Dziennik Ustaw, rok, pozycja. Pod każdą jej działy i rozdziały.")]
+    qa = [("Gdzie jest ustawa, której szukam?", "/prawo",
+           "Całe prawo w jednym drzewie: Konstytucja, ustawy, a pod nimi rozporządzenia i wyroki TK. Obowiązujące i uchylone.")]
     if ex.get("commit"):
         c = ex["commit"]
         qa.append(("Co dokładnie zmieniła nowa ustawa?", f"/zmiana/{c['sha'][:12]}",
@@ -1754,7 +1733,7 @@ def page_home(site: Site, acts: list, commits: list, prs: list, hero: dict, hero
     i prace Sejmu: pokazuje, co dokładnie się zmieniło, od kiedy obowiązuje i jaką drogę przeszedł każdy projekt – także ten,
     który nie wszedł w życie.</p>
     <p class="lead small">Dla programistów: każda ustawa to plik, każda nowelizacja to commit, każdy projekt w Sejmie to pull request.</p>
-    <p class="cta"><a class="btn" href="/ustawy">Przeglądaj ustawy</a><a class="btn ghost" href="/o-projekcie">Jak to działa</a></p>
+    <p class="cta"><a class="btn" href="/prawo">Przeglądaj prawo</a><a class="btn ghost" href="/o-projekcie">Jak to działa</a></p>
     {stats}
   </div>
   {repo_card(acts)}
@@ -1887,3 +1866,70 @@ Link do przepisu skopiujesz znakiem <code>#</code> przy przepisie.</li>
 {texblock}
 </div>"""
     return site.page("O projekcie – Lewo", body, cur="o-projekcie")
+
+
+# ------------------------------------------------------------------ prawo: cały zbiór (gałąź `obecne`)
+# Cały zbiór aktów obowiązujących (Dz.U. i M.P.) leży w gałęzi danych `obecne`: jeden plik .tex na akt
+# oraz indeks.json, powiazania.json i uchylone.json (metryczki aktów uchylonych i wygasłych, bez tekstu).
+# Gałąź aktualizuje się codziennie bez przebudowy strony; strony /prawo czytają ją w przeglądarce.
+# Ustawy z pełną historią (gałąź `prawo`, strony /akt/…) są na /prawo osobną sekcją i plakietką przy akcie.
+OBECNE_DANE = "https://raw.githubusercontent.com/yasiupl/lewo/obecne"
+OBECNE_GIT = f"{GITHUB}/tree/obecne"
+
+
+def _obecne_hist(acts: list) -> str:
+    """ELI → ustawa z pełną historią (slug strony /akt/…, liczba wersji, data pierwszego brzmienia),
+    do odsyłaczy i plakietek w widoku całego zbioru."""
+    hist = {a["eli"]: {"s": a["slug"], "v": a.get("versions") or 0, "od": a.get("first") or ""} for a in acts}
+    return json.dumps(hist, ensure_ascii=False).replace("</", "<\\/")
+
+
+def page_prawo(site: Site, acts: list, outlines: Optional[dict] = None, now: Optional[list] = None) -> str:
+    n = len(acts)
+    hist = (f'<details class="obsec" id="ob-hist" open><summary><h2 class="sec">Z pełną historią zmian '
+            f'<span class="note">{n}</span></h2></summary>'
+            f'<p class="note">Te ustawy mają w Lewie całą historię: każda nowelizacja od {fmt_long(site.start)} to osobny commit z datą '
+            'wejścia w życie i różnicą tekstu, a projekty w Sejmie to pull requesty. Procent to zgodność z ostatnim tekstem jednolitym. '
+            f'Zakres rośnie: <a href="{GITHUB}/issues/9">zgłoszenie #9</a>.</p>'
+            f'{law_tree(acts, outlines or {}, now, site.today, find=False)}</details>') if acts else ""
+    body = ('<h1>Prawo</h1>'
+            '<p class="lead">Całe prawo z Dziennika Ustaw i Monitora Polskiego w jednym miejscu, ułożone w drzewo: Konstytucja, pod nią ustawy, '
+            'pod ustawami akty wydane na ich podstawie i wyroki Trybunału Konstytucyjnego. Domyślnie akty obowiązujące; filtr pokazuje też '
+            'uchylone i wygasłe. Jeden akt to jeden plik tekstowy, jedna jednostka redakcyjna to jedna linia. Zbiór odświeża się codziennie.</p>'
+            f'<p class="note">Dwa poziomy szczegółu: {n} {plural(n, "ustawa ma", "ustawy mają", "ustaw ma")} pełną historię każdej zmiany '
+            '(plakietka „historia zmian”). Pozostałe akty mają obecny tekst i zmiany od pierwszego codziennego zrzutu, a uchylone na razie '
+            'samą metryczkę z ELI, bez tekstu; historię dokładamy etapami. Cały zbiór pobierzesz jako repozytorium Gita: '
+            f'<code>git clone -b obecne --single-branch {GITHUB}.git</code> (<a href="{OBECNE_GIT}">gałąź <code>obecne</code></a>).</p>'
+            '<div class="toolbar ob-tools" id="ob" data-src="' + esc(OBECNE_DANE) + '">'
+            '<input id="obq" type="search" placeholder="Szukaj: tytuł, Dz.U. 2024 poz. 1, DU/2024/1…" aria-label="Szukaj aktu">'
+            '<select id="obstan" aria-label="Stan aktu"><option value="">Obowiązujące</option>'
+            '<option value="uchylone">Uchylone i wygasłe</option><option value="wszystkie">Wszystkie</option></select>'
+            '<select id="obtyp" aria-label="Rodzaj aktu"><option value="">Wszystkie rodzaje</option></select>'
+            '<select id="obwyd" aria-label="Dziennik"><option value="">Dz.U. i M.P.</option>'
+            '<option value="DU">Dziennik Ustaw</option><option value="MP">Monitor Polski</option></select>'
+            '<span class="note"><b data-ob-count>…</b></span></div>'
+            '<div id="obnowe"></div>' + hist +
+            '<div id="obtree" aria-live="polite"><p class="empty">Wczytuję spis aktów…</p></div>'
+            '<ul class="oblist" id="oblist" aria-live="polite" hidden></ul>'
+            '<p><button type="button" id="obmore" hidden>Pokaż więcej</button></p>'
+            f'<noscript><p>Spis całego zbioru wymaga JavaScriptu. Pliki aktów są w <a href="{OBECNE_GIT}">gałęzi <code>obecne</code></a>.</p></noscript>'
+            f'<script type="application/json" id="obhist">{_obecne_hist(acts)}</script>')
+    return site.page("Prawo – Lewo", body, cur="prawo", scripts=("prawo.js",),
+                     desc="Całe prawo z Dziennika Ustaw i Monitora Polskiego jako tekst: obowiązujące i uchylone akty, "
+                          "drzewo od Konstytucji, pełna historia zmian ustaw.")
+
+
+def page_prawo_akt(site: Site, acts: list) -> str:
+    """Jedna strona dla każdego aktu: /prawo/DU/2024/1 (rewrite w vercel.json). Tekst z .tex, miejsce w drzewie
+    i powiązania przy artykułach wczytuje prawo.js; akt uchylony pokazuje metryczkę z uchylone.json."""
+    body = (f'<p class="crumbs note"><a href="/prawo">Prawo</a><span id="obup"></span></p>'
+            '<div id="oba" data-src="' + esc(OBECNE_DANE) + f'" data-git="{GITHUB}">'
+            '<h1 id="obtitle">Wczytuję akt…</h1><p class="note" id="obmeta"></p><nav class="tabs" id="obtabs" aria-label="Widoki aktu" hidden></nav></div>'
+            '<div class="actlay ob2"><aside class="side" id="obside"></aside>'
+            '<div class="actmain"><div class="toolbar" id="obqbar"><input id="q" type="search" placeholder="Szukaj w tekście aktu" '
+            'aria-label="Szukaj w tekście aktu"></div>'
+            '<div class="law" id="law"></div></div></div>'
+            f'<noscript><p>Tekst wymaga JavaScriptu. Pliki aktów są w <a href="{OBECNE_GIT}">gałęzi <code>obecne</code></a>.</p></noscript>'
+            f'<script type="application/json" id="obhist">{_obecne_hist(acts)}</script>')
+    return site.page("Akt – Prawo – Lewo", body, cur="prawo", scripts=("prawo.js",),
+                     desc="Tekst aktu z Dziennika Ustaw albo Monitora Polskiego: przepisy, akty wykonawcze i wyroki TK przy artykułach.")

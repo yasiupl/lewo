@@ -51,7 +51,7 @@ Jedno repozytorium, trzy rodzaje gałęzi:
 * `main` – kod (`lewo/`), konfiguracja (`config/`), interfejs (`www/`), testy, workflow,
 * `prawo` – **generowana** historia tekstów (gałąź-sierota, przebudowywana od zera); obok niej
   `druk/*` (projekty), tagi `tj/*` (punkty kontrolne), `kadencja/N`, `weto/*` i notatki `refs/notes/lewo`,
-* `www` – wygenerowana strona (Vercel wdraża tę gałąź).
+* `www` – wygenerowana strona (Cloudflare Pages wdraża tę gałąź).
 
 `prawo` nie jest edytowana ręcznie. Lepszy parser = nowy build; commity, których zmiana parsera
 nie dotyczy, zachowują SHA (deterministyczne daty, autor i opisy), więc
@@ -229,9 +229,10 @@ Nowe dane w codziennym buildzie:
   bieżącej kadencji, które zmieniają śledzone akty i nie są jeszcze ogłoszone (`projekty_auto`,
   `projekty_aktywne_dni`).
 
-Vercel: projekt z tego repozytorium, gałąź produkcyjna `www`, bez komendy builda, katalog wyjściowy `.`.
-`vercel.json` w `main` wyłącza wdrożenia pozostałych gałęzi. Gdy repozytorium ma sekret `VERCEL_TOKEN`,
-ostatni krok workflow wdraża `build/www` na produkcję przez Vercel CLI, niezależnie od gałęzi produkcyjnej.
+Hosting: Cloudflare Pages, projekt z tego repozytorium, gałąź produkcyjna `www`, bez komendy builda,
+katalog wyjściowy `.`, bez wdrożeń podglądowych. Cloudflare nie czyta `vercel.json`, więc generator zapisuje
+te same nagłówki i przekierowania w `_headers` i `_redirects`. Darmowy plan ma limit 20 000 plików
+na stronę i 25 MiB na plik. Reguły można sprawdzić lokalnie: `npx wrangler pages dev build/www`.
 
 Build działa na własnym serwerze jako self-hosted runner GitHub Actions z etykietą `blade`
 (`runs-on: [self-hosted, blade]`). Wymagania serwera: Linux x64, git, ok. 4 GB RAM, kilka GB miejsca na dysku

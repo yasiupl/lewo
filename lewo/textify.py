@@ -24,7 +24,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 NBSP = re.compile(r"[    ]")
 WS = re.compile(r"\s+")
 
-HEADING_TYPES = {"part": "DZIAŁ", "chpt": "Rozdział", "schp": "Oddział", "sect": "Oddział", "book": "KSIĘGA",
+HEADING_TYPES = {"part": "DZIAŁ", "bran": "DZIAŁ", "chpt": "Rozdział", "schp": "Oddział", "sect": "Oddział", "book": "KSIĘGA",
                  "titl": "TYTUŁ", "dzial": "DZIAŁ"}
 UNIT_KIND = {"arti": "art", "para": "par", "pass": "ust", "pint": "pkt", "lett": "lit", "tire": "tir",
              "dtir": "tir2"}
@@ -32,6 +32,7 @@ UNIT_KIND = {"arti": "art", "para": "par", "pass": "ust", "pint": "pkt", "lett":
 
 def clean(s: str) -> str:
     s = WS.sub(" ", NBSP.sub(" ", s)).strip()
+    s = re.sub(r"\s*\[Słowa kluczowe\]", "", s)   # pozostałość edytora w HTML części t.j. z ELI
     s = re.sub(r"\]\s*\[", "", s)            # [1][a] -> [1a]
     # „Art. 112 [1].” (get_text(" ") wokół <sup>) -> „Art. 112[1].”: inaczej art. 112[1]–112[8] zlewają się
     # z art. 112, a odesłania „art. 112 [1]” różnią się od tekstu z PDF
@@ -153,8 +154,11 @@ def _render_unit(unit: Tag, out: list[str], seen: set) -> None:
         name = label or f"{HEADING_TYPES[kind]} {(unit.get('data-id') or '').split('_', 1)[-1]}"
         if title and title in name:
             name = name.replace(title, "").strip(" -–")
-        out.append(f"{name} | {title}".rstrip(" |"))
         inner = unit.find(class_="unit-inner", recursive=False) or unit
+        # podtytuł w treści jednostki systematyzacyjnej (KPC: Dział I „Właściwość sądu” + „Przepis wstępny”)
+        for x in inner.find_all("div", attrs={"data-template": "xText"}, recursive=False):
+            title = f"{title} {clean(x.get_text(' '))}".strip()
+        out.append(f"{name} | {title}".rstrip(" |"))
         for ch in inner.find_all(recursive=False):
             if isinstance(ch, Tag) and "unit" in (ch.get("class") or []):
                 _render_unit(ch, out, seen)

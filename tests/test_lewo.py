@@ -157,6 +157,18 @@ def test_html_cite_and_tail():
     assert res[0].status == "ok" and "wspólna" in render(new)
 
 
+def test_html_branch_is_division():
+    """W HTML t.j. z ELI dział to „unit_bran” – nagłówek nie może przepaść (inaczej „w dziale III …” nie trafia)."""
+    html = """<div class="block"><div class="unit unit_bran with-title" data-id="bran_III"><h3><P>Dział&nbsp;III</P>
+      <P><B><SPAN CLASS="pro-title-unit">Pojazdy</SPAN></B></P></h3><div class="unit-inner">
+      <div data-template="xText"><B>Przepis wstępny</B></div>
+      <div class="unit unit_chpt with-title" data-id="chpt_1a"><h3><P>Rozdział&nbsp;1a</P><P><SPAN CLASS="pro-title-unit">Homologacja</SPAN></P></h3>
+      <div class="unit-inner"><div class="unit unit_arti" data-id="arti_70a"><h3>Art. 70a.</h3><div class="unit-inner">
+      <div data-template="xText">Tekst.</div></div></div></div></div></div></div></div>"""
+    lines = html_to_lines(html)
+    assert lines[:2] == ["DZIAŁ III | Pojazdy Przepis wstępny", "Rozdział 1a | Homologacja"]
+
+
 def test_norm_cmp_ignores_editorial():
     a = "ustawy (Dz. U. z 2022 r. poz. 1083 i 1260) lub solidar-nościową 4 %"
     b = "ustawy (Dz. U. z 2023 r. poz. 875) lub solidarnościową 4%"
@@ -464,6 +476,29 @@ def test_repeal_chapter_within_division():
     assert res[0].status == "ok"
     txt = render(out)
     assert "Art. 1. Jeden." in txt and "Art. 2. (uchylony)" in txt and "Art. 3. Trzy." in txt
+
+
+def test_repeal_chapter_range():
+    """„w dziale III uchyla się rozdziały 1a-1c” (PoRD, Dz.U. 2023 poz. 919): cały zakres, nic poza nim."""
+    from lewo.apply import apply_all
+    from lewo.tree import parse_act, render
+    ops, unp = _ops("1) w dziale III uchyla się rozdziały 1a–1c;")
+    assert not unp and len(ops) == 1
+    root = parse_act("DZIAŁ II | A\nRozdział 1a | Obcy\nArt. 1. Jeden.\nDZIAŁ III | B\nRozdział 1 | X\nArt. 2. Dwa.\n"
+                     "Rozdział 1a | Homologacja\nArt. 3. Trzy.\nRozdział 1b | Y\nArt. 4. Cztery.\n"
+                     "Rozdział 1c | Z\nArt. 5. Pięć.\nRozdział 2 | W\nArt. 6. Sześć.\nDZIAŁ IV | C\nArt. 7. Siedem.")
+    out, res = apply_all(root, ops)
+    assert res[0].status == "ok", res[0].message
+    txt = render(out)
+    for keep in ("Art. 1. Jeden.", "Art. 2. Dwa.", "Art. 6. Sześć.", "Art. 7. Siedem."):
+        assert keep in txt
+    for gone in ("Art. 3. (uchylony)", "Art. 4. (uchylony)", "Art. 5. (uchylony)"):
+        assert gone in txt
+
+
+def test_clean_drops_keyword_placeholder():
+    from lewo.textify import clean
+    assert clean("Opłata stanowi dochód budżetu państwa. [Słowa kluczowe]") == "Opłata stanowi dochód budżetu państwa."
 
 
 def test_entry_exception_limited_to_scope():

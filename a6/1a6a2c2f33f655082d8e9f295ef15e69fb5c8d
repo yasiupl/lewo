@@ -1,0 +1,97 @@
+{
+ "acts": {
+  "DU/1999/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2026-12-26",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 8 pkt 4 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 1 dodaje się zdanie drugie w brzmieniu: „Mandatem karnym zaocznym można nałożyć karę grzywny w razie stwierdzenia wykroczenia skarbowego pod nieobecność sprawcy, w wypadku gdy zachodzą przesłanki, o których mowa w zdaniu pierwszym.”,",
+     "status": "ok",
+     "target": "art. 137 § 1"
+    },
+    {
+     "effective": "2026-12-26",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 8 pkt 4 lit. b",
+     "rule": "zmiana_zdania",
+     "source_text": "w § 3 dodaje się zdanie drugie w brzmieniu: „W wypadku mandatu karnego zaocznego przez wyrażenie zgody rozumie się uiszczenie uprawnionemu organowi kary grzywny w terminie; zgody tej nie odnotowuje się na dokumencie mandatu karnego.”;",
+     "status": "ok",
+     "target": "art. 137 § 3"
+    },
+    {
+     "effective": "2026-12-26",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 8 pkt 5 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w § 1 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138 § 1 pkt 2"
+    },
+    {
+     "effective": "2026-12-26",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 8 pkt 5 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "w § 1 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138 § 1"
+    },
+    {
+     "effective": "2026-12-26",
+     "kind": "insert_unit",
+     "message": "dodano § 3a",
+     "ref": "Art. 8 pkt 5 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 3 dodaje się § 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138"
+    },
+    {
+     "effective": "2026-12-26",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 8 pkt 5 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 138 § 4"
+    },
+    {
+     "effective": "2026-12-26",
+     "kind": "insert_unit",
+     "message": "dodano § 5a, § 5b",
+     "ref": "Art. 8 pkt 5 lit. d",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 5 dodaje się § 5a i 5b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 138"
+    },
+    {
+     "effective": "2026-12-26",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie pierwsze",
+     "ref": "Art. 8 pkt 6 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 zdanie pierwsze otrzymuje brzmienie: „Prawomocny mandat karny podlega niezwłocznie uchyleniu, jeżeli karę grzywny nałożono za czyn niebędący czynem zabronionym jako wykroczenie skarbowe albo na osobę, która nie podpisała mandatu karnego, o którym mowa w art. 138 § 1 pkt 1 i 2, lub która nie ponosi odpowiedzialności za wykroczenie skarbowe.”,",
+     "status": "ok",
+     "target": "art. 140 § 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/846",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

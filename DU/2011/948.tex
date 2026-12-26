@@ -7,7 +7,7 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2011/948/text.pdf (pobrano 2026-12-10)
 % sha256 źródła: c90658e2e10626ce5dd43673c184219b30a43ca8baf47f103abf0b8503482210
 % tekst: warstwa tekstowa PDF
-% ekstrakcja: pdf16.3; kod lewo 625fe8062d3c
+% ekstrakcja: pdf17.3; kod lewo ?
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2011/948}{Rozporządzenie Prezesa Rady Ministrów z dnia 20 lipca 2011 r. w sprawie podstawowych wymagań bezpieczeństwa teleinformatycznego}
@@ -23,7 +23,7 @@
 \pkt{4}{informatycznym nośniku danych — należy przez to rozumieć materiał służący do zapisywania, przechowywania i odczytywania danych w postaci cyfrowej;}
 \pkt{5}{integralności — należy przez to rozumieć właściwość określającą, że zasób systemu teleinformatycznego nie został zmodyfikowany w sposób nieuprawniony;}
 \pkt{6}{oprogramowaniu złośliwym — należy przez to rozumieć oprogramowanie, którego celem jest przeprowadzenie nieuprawnionych lub szkodliwych działań w systemie teleinformatycznym;}
-\pkt{7}{podatności — należy przez to rozumieć słabość zasobu lub zabezpieczenia systemu teleinformazagrożenie;}
+\pkt{7}{podatności — należy przez to rozumieć słabość zasobu lub zabezpieczenia systemu teleinformatycznego, która może zostać wykorzystana przez zagrożenie;}
 \pkt{8}{połączeniu międzysystemowym — należy przez to rozumieć techniczne lub organizacyjne połączenie dwóch lub więcej systemów teleinformatycznych, umożliwiające ich współpracę, a w szczególności wymianę danych;}
 \pkt{9}{poufności — należy przez to rozumieć właściwość określającą, że informacja nie jest ujawniana podmiotom do tego nieuprawnionym;}
 \pkt{10}{p rzekazywaniu informacji — należy przez to rozumieć zarówno transmisję informacji, jak i przekazywanie informacji na informatycznych nośnikach danych, na których zostały utrwalone;}
@@ -48,20 +48,21 @@
 \ust{2}{Cel, o którym mowa w ust. 1, osiąga się przez:}
 \pkt{1}{objęcie systemu teleinformatycznego procesem zarządzania ryzykiem dla bezpieczeństwa informacji niejawnych przetwarzanych w systemie teleinformatycznym, zwanego dalej „zarządzaniem ryzykiem w systemie teleinformatycznym”;}
 \pkt{2}{ograniczenie zaufania, polegające na traktowaniu innych systemów teleinformatycznych jako potencjalnych źródeł zagrożeń oraz wdrożeniu w systemie teleinformatycznym zabezpieczeń kontrolujących wymianę informacji z tymi systemami teleinformatycznymi;}
-\pkt{3}{wprowadzenie wielopoziomowej ochrony systemu teleinformatycznego, polegającej na stosowaniu zabezpieczeń na możliwie wielu różnych informatycznego, w celu ograniczenia występowania przypadków, w których przełamanie pojedynczego zabezpieczenia skutkuje naruszeniem celu, o którym mowa w ust. 1;}
+\pkt{3}{wprowadzenie wielopoziomowej ochrony systemu teleinformatycznego, polegającej na stosowaniu zabezpieczeń na możliwie wielu różnych poziomach organizacji ochrony systemu teleinformatycznego, w celu ograniczenia występowania przypadków, w których przełamanie pojedynczego zabezpieczenia skutkuje naruszeniem celu, o którym mowa w ust. 1;}
 \pkt{4}{wykonywanie okresowych testów bezpieczeństwa;}
 \pkt{5}{ograniczanie uprawnień, polegające na nadawaniu użytkownikom systemu teleinformatycznego wyłącznie uprawnień niezbędnych do wykonywania pracy;}
 \pkt{6}{minimalizację funkcjonalności, polegającą na instalowaniu, uaktywnianiu i wykorzystywaniu w systemie teleinformatycznym wyłącznie funkcji, protokołów komunikacyjnych i usług niezbędnych do prawidłowej realizacji zadań, do których system teleinformatyczny został przeznaczony.}
 \paragraf{6}{W celu zapewnienia ochrony przed nieuprawnionym dostępem do systemu teleinformatycznego:}
 \pkt{1}{ustala się warunki i sposób przydzielania użytkownikom uprawnień do pracy w systemie teleinformatycznym;}
 \pkt{2}{chroni się informacje i materiały umożliwiające dostęp do systemu teleinformatycznego;}
-\pkt{3}{chroni się elementy systemu teleinformatycznego w sposób zapewniający możliwość wykrycia wprowadzenia nieuprawnionych zmian lub prób ich wprowadzenia.}
+\pkt{3}{chroni się elementy systemu teleinformatycznego istotne dla jego bezpieczeństwa oraz wdraża się je w sposób zapewniający możliwość wykrycia wprowadzenia nieuprawnionych zmian lub prób ich wprowadzenia.}
 \paragraf{7}{Przed dopuszczeniem osób do pracy w systemie teleinformatycznym kierownik jednostki organizacyjnej zapewnia ich przeszkolenie z zakresu bezpieczeństwa teleinformatycznego oraz zapoznanie z procedurami bezpiecznej eksploatacji w zakresie, jaki ich dotyczy.}
 \paragraf{8}{1. W celu niedopuszczenia do utraty poufności informacji niejawnych na skutek wykorzystania elektromagnetycznej emisji ujawniającej, która pochodzi z elementów systemu, w systemie teleinformatycznym przetwarzającym informacje niejawne o klauzuli „poufne” lub wyższej stosuje się środki ochrony elektromagnetycznej dobierane na podstawie wyników szacowania ryzyka dla bezpieczeństwa informacji niejawnych, z uwzględnieniem zaleceń.}
 \ust{2}{W celu niedopuszczenia do utraty dostępności informacji niejawnych przetwarzanych w urządzeniach teleinformatycznych na skutek zakłócania ich pracy za pomocą emisji lub impulsów elektromagnetycznych o dużej mocy stosuje się środki ochrony elektromagnetycznej dobierane na podstawie wyników szacowania ryzyka dla bezpieczeństwa informacji niejawnych.}
 \paragraf{9}{1. W celu zapewnienia dostępności zasobów w systemie teleinformatycznym ustala się:}
-\pkt{1}{zasady tworzenia i przechowywania kopii zapaso-}
-\pkt{2}{procedury postępowania w sytuacjach kryzysowych, w tym w przypadkach awarii elementów systemu teleinformatycznego; \par systemu teleinformatycznego.}
+\pkt{1}{zasady tworzenia i przechowywania kopii zapasowych;}
+\pkt{2}{procedury postępowania w sytuacjach kryzysowych, w tym w przypadkach awarii elementów systemu teleinformatycznego;}
+\pkt{3}{procedury monitorowania stanu technicznego systemu teleinformatycznego.}
 \ust{2}{W zależności od potrzeb oraz wyników szacowania ryzyka dla bezpieczeństwa informacji niejawnych, w celu zapewnienia dostępności zasobów systemu teleinformatycznego stosuje się w szczególności alternatywne łącza telekomunikacyjne, alternatywne urządzenia lub zasilanie awaryjne.}
 \paragraf{10}{1. W zależności od potrzeb oraz wyników szacowania ryzyka dla bezpieczeństwa informacji niejawnych, transmisję danych pomiędzy elementami systemu teleinformatycznego chroni się przed wykryciem, przechwyceniem lub zakłócaniem.}
 \ust{2}{Poufność informacji niejawnych przekazywanych w formie transmisji poza strefami ochronnymi zapewnia się przez stosowanie urządzeń lub narzędzi kryptograficznych, certyfikowanych zgodnie z art. 50 ust. 2 ustawy lub dopuszczonych w trybie art. 50 ust. 7 ustawy, odpowiednich do klauzuli tajności przekazywanych informacji.}
@@ -84,7 +85,7 @@
 \pkt{1}{z wykorzystaniem urządzeń lub narzędzi kryptograficznych, certyfikowanych zgodnie z art. 50 ust. 2 ustawy lub dopuszczonych w trybie art. 50 ust. 7 ustawy, odpowiednich do klauzuli tajności przekazywanych informacji, lub}
 \pkt{2}{przez spełnienie wymagań, o których mowa w przepisach w sprawie trybu i sposobu przyjmowania, przewożenia, wydawania i ochrony materiałów, w celu ich zabezpieczenia przed nieuprawnionym ujawnieniem, utratą, uszkodzeniem lub zniszczeniem.}
 \ust{3}{Sposób i metody trwałego usuwania danych oraz niszczenia informatycznych nośników danych określa się z uwzględnieniem zaleceń.}
-\ust{4}{Klauzula tajności informatycznych nośników danych umożliwiających wielokrotny zapis, na których zapisano informacje niejawne oznaczone klauzulą obniżeniu.}
+\ust{4}{Klauzula tajności informatycznych nośników danych umożliwiających wielokrotny zapis, na których zapisano informacje niejawne oznaczone klauzulą „tajne” lub „ściśle tajne”, nie podlega zniesieniu lub obniżeniu.}
 \paragraf{18}{1. Bezpieczeństwo informacji niejawnych przetwarzanych w systemie teleinformatycznym uwzględnia się w całym cyklu funkcjonowania systemu teleinformatycznego, składającym się z etapów:}
 \pkt{1}{planowania;}
 \pkt{2}{projektowania;}
@@ -105,7 +106,7 @@
 \pkt{5}{opracowuje się dokument szczególnych wymagań bezpieczeństwa.}
 \ust{4}{Na etapie wdrażania:}
 \pkt{1}{pozyskuje i wdraża się urządzenia lub narzędzia realizujące zabezpieczenia w systemie teleinformatycznym;}
-\pkt{2}{przeprowadza się testy bezpieczeństwa systemu}
+\pkt{2}{przeprowadza się testy bezpieczeństwa systemu teleinformatycznego;}
 \pkt{3}{przeprowadza się szacowanie ryzyka dla bezpieczeństwa informacji niejawnych z uwzględnieniem wprowadzonych zabezpieczeń;}
 \pkt{4}{opracowuje się dokument procedur bezpiecznej eksploatacji oraz uzupełnia dokument szczególnych wymagań bezpieczeństwa;}
 \pkt{5}{system teleinformatyczny poddaje się akredytacji bezpieczeństwa teleinformatycznego.}
@@ -120,7 +121,7 @@
 \pkt{3}{zwraca się do ABW albo SKW świadectwo akredytacji bezpieczeństwa systemu teleinformatycznego, jeżeli system teleinformatyczny przeznaczony był do przetwarzania informacji niejawnych o klauzuli „poufne” lub wyższej;}
 \pkt{4}{usuwa się informacje niejawne z systemu teleinformatycznego, w szczególności przez przeniesienie ich do innego systemu teleinformatycznego, zarchiwizowanie lub zniszczenie informatycznych nośników danych.}
 \rozdzial{3}{Zarządzanie ryzykiem w systemie teleinformatycznym}
-\paragraf{19}{1. Proces zarządzania ryzykiem w systemie teleinformatycznym prowadzi się w celu zapewnienia i utrzymania na poziomie akceptowanym przez kierownika danej jednostki organizacyjnej bezpieczeńsystemie.}
+\paragraf{19}{1. Proces zarządzania ryzykiem w systemie teleinformatycznym prowadzi się w celu zapewnienia i utrzymania na poziomie akceptowanym przez kierownika danej jednostki organizacyjnej bezpieczeństwa informacji niejawnych przetwarzanych w tym systemie.}
 \ust{2}{Zarządzanie ryzykiem w systemie teleinformatycznym prowadzi się, realizując procesy:}
 \pkt{1}{szacowania ryzyka dla bezpieczeństwa informacji niejawnych;}
 \pkt{2}{postępowania z ryzykiem;}
@@ -130,7 +131,8 @@
 \pkt{1}{ustala się granice i zakres analizy ryzyka;}
 \pkt{2}{ustanawia się strukturę organizacyjną odpowiedzialną za zarządzanie ryzykiem w systemie teleinformatycznym;}
 \pkt{3}{dokonuje się wyboru metody analizy ryzyka.}
-\ust{4}{Kierownik jednostki organizującej system teleinformatyczny odpowiada za zapewnienie ciągłości procesu zarządzania ryzykiem w systemie teleinformatycznym. \par użytkowany przez kilka niezależnych jednostek organizacyjnych, każdy kierownik jednostki organizacyjnej użytkującej system teleinformatyczny współdziała z osobą, o której mowa w ust. 4, w celu zapewnienia ciągłości procesu zarządzania ryzykiem w systemie teleinformatycznym.}
+\ust{4}{Kierownik jednostki organizującej system teleinformatyczny odpowiada za zapewnienie ciągłości procesu zarządzania ryzykiem w systemie teleinformatycznym.}
+\ust{5}{W sytuacji gdy system teleinformatyczny jest użytkowany przez kilka niezależnych jednostek organizacyjnych, każdy kierownik jednostki organizacyjnej użytkującej system teleinformatyczny współdziała z osobą, o której mowa w ust. 4, w celu zapewnienia ciągłości procesu zarządzania ryzykiem w systemie teleinformatycznym.}
 \paragraf{20}{1. Szacowanie ryzyka dla bezpieczeństwa informacji niejawnych obejmuje:}
 \pkt{1}{analizę ryzyka, na którą składają się:}
 \lit{a}{identyfikacja ryzyka,}
@@ -144,7 +146,7 @@
 \pkt{5}{skutki wystąpienia incydentu bezpieczeństwa teleinformatycznego.}
 \ust{3}{W procesie określania wielkości ryzyk wyznacza się poziomy zidentyfikowanych ryzyk.}
 \ust{4}{W procesie oceny ryzyka porównuje się wyznaczone poziomy ryzyk z tymi, które można zaakceptować. Na podstawie oceny podejmuje się decyzję co do dalszego postępowania z ryzykami.}
-\ust{5}{Wstępne szacowanie ryzyka dla bezpieczeństwa informacji niejawnych przeprowadza się przed podjęczeń w systemie teleinformatycznym.}
+\ust{5}{Wstępne szacowanie ryzyka dla bezpieczeństwa informacji niejawnych przeprowadza się przed podjęciem decyzji o wprowadzeniu niezbędnych zabezpieczeń w systemie teleinformatycznym.}
 \ust{6}{Wyniki wstępnego szacowania ryzyka, o którym mowa w ust. 5:}
 \pkt{1}{przedstawia się w dokumentacji bezpieczeństwa systemu teleinformatycznego;}
 \pkt{2}{wykorzystuje się w procesie projektowania zabezpieczeń dla danego systemu teleinformatycznego przeciwdziałających zidentyfikowanym zagrożeniom;}
@@ -161,7 +163,8 @@
 \pkt{2}{pozostawienie ryzyka na poziomie określonym w procesie szacowania ryzyka i zaniechanie dalszych działań;}
 \pkt{3}{unikanie ryzyka przez niepodejmowanie działań będących źródłem ryzyka;}
 \pkt{4}{przeniesienie ryzyka na inny podmiot w zakresie odpowiedzialności za zarządzanie ryzykiem bez możliwości przeniesienia odpowiedzialności za skutki wynikające z naruszenia poufności, integralności lub dostępności informacji niejawnych przetwarzanych w systemie teleinformatycznym.}
-\ust{2}{Doboru zabezpieczeń, o których mowa w ust. 1 pkt 1, dokonuje się z uwzględnieniem zaleceń. \par względu na ich zbyt wysoki poziom, proces postępowania z ryzykiem przeprowadza się ponownie, analizując inne warianty.}
+\ust{2}{Doboru zabezpieczeń, o których mowa w ust. 1 pkt 1, dokonuje się z uwzględnieniem zaleceń.}
+\ust{3}{Dla ryzyk, które nie mogą być zaakceptowane ze względu na ich zbyt wysoki poziom, proces postępowania z ryzykiem przeprowadza się ponownie, analizując inne warianty.}
 \ust{4}{Ryzyka pozostające po procesie postępowania z ryzykiem (ryzyka szczątkowe) podlegają procesowi akceptacji ryzyka.}
 \paragraf{22}{Kierownik jednostki organizacyjnej w procesie akceptacji ryzyka dokonuje formalnego zaakceptowania ryzyka szczątkowego wraz z jego ewentualnymi konsekwencjami.}
 \paragraf{23}{Proces przeglądu, monitorowania i informowania o ryzyku przeprowadza się przez:}
@@ -186,7 +189,7 @@
 \pkt{2}{zastosowanych zabezpieczeniach;}
 \pkt{3}{ryzykach szczątkowych oraz deklaracji ich akceptacji;}
 \pkt{4}{poświadczeniach bezpieczeństwa lub innych formalnych uprawnieniach do dostępu do informacji niejawnych, posiadanych przez użytkowników systemu teleinformatycznego;}
-\pkt{5}{bezpieczeństwie fizycznym, w tym granicach i lony;}
+\pkt{5}{bezpieczeństwie fizycznym, w tym granicach i lokalizacji stref ochronnych oraz środkach ich ochrony;}
 \pkt{6}{ochronie elektromagnetycznej;}
 \pkt{7}{stosowanych urządzeniach lub narzędziach kryptograficznych;}
 \pkt{8}{ciągłości działania, w tym tworzeniu kopii zapasowych, odzyskiwaniu systemu oraz, jeżeli to właściwe, zapewnieniu alternatywnych łączy telekomunikacyjnych lub urządzeń, a także zasilaniu awaryjnym;}
@@ -205,6 +208,7 @@
 \pkt{2}{uaktualnia się na etapie eksploatacji systemu teleinformatycznego, przed dokonaniem zmian w systemie teleinformatycznym.}
 \ust{2}{W dokumencie procedur bezpiecznej eksploatacji określa się szczegółowy wykaz procedur bezpieczeństwa wraz z dokładnym opisem sposobu ich wykonania, realizowanych przez osoby odpowiedzialne za bezpieczeństwo teleinformatyczne oraz osoby uprawnione do pracy w systemie teleinformatycznym, obejmujący:}
 \pkt{1}{administrowanie systemem teleinformatycznym oraz zastosowanymi środkami zabezpieczającymi;}
+\pkt{2}{bezpieczeństwo urządzeń;}
 \pkt{3}{bezpieczeństwo oprogramowania;}
 \pkt{4}{zarządzanie konfiguracją sprzętowo-programową, w tym zasady serwisowania lub modernizacji oraz wycofywania z użycia elementów systemu teleinformatycznego;}
 \pkt{5}{plany awaryjne;}

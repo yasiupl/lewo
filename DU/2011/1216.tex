@@ -7,7 +7,7 @@
 % źródło: https://api.sejm.gov.pl/eli/acts/DU/2011/1216/text.pdf (pobrano 2026-12-10)
 % sha256 źródła: e45e4bcb721c28d5ac6d2915ce61ab18dc454a040e252b996373f086d7430f5f
 % tekst: warstwa tekstowa PDF
-% ekstrakcja: pdf13.3; kod lewo 81173ab85544
+% ekstrakcja: pdf17.3; kod lewo ?
 \documentclass{lewo}
 \begin{document}
 \akt{DU/2011/1216}{Rozporządzenie Prezesa Rady Ministrów z dnia 14 września 2011 r. w sprawie sporządzania pism w formie dokumentów elektronicznych, doręczania dokumentów elektronicznych oraz udostępniania formularzy, wzorów i kopii dokumentów elektronicznych}
@@ -15,7 +15,7 @@
 \rozdzial{1}{Przepisy ogólne}
 \paragraf{1}{Rozporządzenie określa:}
 \pkt{1}{warunki organizacyjno-techniczne doręczania dokumentów elektronicznych, w tym reguły tworzenia elektronicznej skrzynki podawczej;}
-\pkt{2}{formę urzędowego poświadczania odbioru doku-}
+\pkt{2}{formę urzędowego poświadczania odbioru dokumentów elektronicznych przez adresatów;}
 \pkt{3}{sposób sporządzania i doręczania pism w formie dokumentów elektronicznych;}
 \pkt{4}{sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów.}
 \paragraf{2}{Użyte w rozporządzeniu określenia oznaczają:}
@@ -37,10 +37,11 @@
 \pkt{3}{z akresach użytkowych dokumentów elektronicznych tworzonych na podstawie wzorów umieszczonych przez te podmioty w centralnym repozytorium lub repozytorium wzorów dokumentów elektronicznych, o którym mowa w art. 19b ust. 5 ustawy, zwanym dalej „lokalnym repozytorium”;}
 \pkt{4}{r odzajach informatycznych nośników danych, na których może zostać im doręczony dokument elektroniczny;}
 \pkt{5}{r odzajach informatycznych nośników danych, na których może zostać zapisane urzędowe poświadczenie odbioru;}
-\pkt{6}{i nnych wymaganiach określonych przepisami pranicznych.}
+\pkt{6}{i nnych wymaganiach określonych przepisami prawa dotyczących doręczania dokumentów elektronicznych.}
 \ust{2}{Elektroniczne skrzynki podawcze, których adresy zostały udostępnione w BIP, umożliwiają bezpośrednie doręczanie dokumentów elektronicznych zgodnych ze wzorami, o których mowa w § 19 i 27 ust. 1, bez potrzeby korzystania z formularzy elektronicznych powiązanych z tymi skrzynkami.}
 \ust{3}{Elektroniczna skrzynka podawcza może przed doręczeniem zapewniać sprawdzenie zgodności dokumentu elektronicznego z formalnymi warunkami przewidzianymi w przepisach prawa, na podstawie których został wydany odpowiedni wzór dokumentu elektronicznego. W przypadku stwierdzenia takich niezgodności nadawca otrzymuje informacje o występujących niezgodnościach.}
-\paragraf{4}{1. Do całego procesu obsługi doręczeń organy administracji publicznej wykorzystują bezpieczny kanał komunikacji zgodny z aktualną technologią stosowaną w Internecie, określoną przez normy, standardy lub rekomendacje ustanowione przez krajową jednostkę normalizacyjną lub jednostkę normalizacyjną Unii Europejskiej. \par norm lub standardów, o których mowa w ust. 1, stosuje się standardy uznane na poziomie międzynarodowym, w szczególności opracowane przez:}
+\paragraf{4}{1. Do całego procesu obsługi doręczeń organy administracji publicznej wykorzystują bezpieczny kanał komunikacji zgodny z aktualną technologią stosowaną w Internecie, określoną przez normy, standardy lub rekomendacje ustanowione przez krajową jednostkę normalizacyjną lub jednostkę normalizacyjną Unii Europejskiej.}
+\ust{2}{W przypadku gdy w danej sprawie brak jest norm lub standardów, o których mowa w ust. 1, stosuje się standardy uznane na poziomie międzynarodowym, w szczególności opracowane przez:}
 \pkt{1}{Internet Engineering Task Force (IETF) i publikowane w postaci Request For Comments (RFC),}
 \pkt{2}{World Wide Web Consortium (W3C) i publikowane w postaci W3C Recommendation (REC) — adekwatnie do potrzeb wynikających z realizowanych zadań oraz aktualnie stosowanych technologii informatycznych.}
 \paragraf{5}{System teleinformatyczny służący do obsługi doręczeń zapewnia oznaczanie doręczonych dokumentów elektronicznych danymi stwierdzającymi ważność podpisów elektronicznych w momencie ich złożenia i czas ich weryfikacji. Przy dokonywaniu oznaczeń za pomocą systemu teleinformatycznego należy:}
@@ -48,7 +49,7 @@
 \lit{a}{zapewnienia generowania i przechowywania materiału kryptograficznego służącego do oznaczania danymi stwierdzającymi ważność podpisów elektronicznych,}
 \lit{b}{ochrony przed nieuprawnionym dostępem,}
 \lit{c}{zabezpieczenia przed nieuprawnioną ingerencją przez zniszczenie materiału kryptograficznego w przypadku wykrycia takiej ingerencji;}
-\pkt{2}{wykorzystywać urządzenia udostępniające urzęporządzeniem Ministra Gospodarki, Pracy i Polityki Społecznej z dnia 19 marca 2004 r. w sprawie sposobów rozpowszechniania sygnałów czasu urzędowego i uniwersalnego czasu koordynowanego UTC(PL) (Dz. U. Nr 56, poz. 548);}
+\pkt{2}{wykorzystywać urządzenia udostępniające urzędowy koordynowany czas UTC(PL) zgodnie z rozporządzeniem Ministra Gospodarki, Pracy i Polityki Społecznej z dnia 19 marca 2004 r. w sprawie sposobów rozpowszechniania sygnałów czasu urzędowego i uniwersalnego czasu koordynowanego UTC(PL) (Dz. U. Nr 56, poz. 548);}
 \pkt{3}{stosować techniki kryptograficzne zgodnie z udokumentowaną analizą ryzyka.}
 \paragraf{6}{System teleinformatyczny służący do obsługi doręczeń automatycznie generuje informację wskazującą, że nie wpłynęło w terminie potwierdzone urzędowe poświadczenie odbioru, o którym mowa w art. 46 § 4 pkt 3 ustawy z dnia 14 czerwca 1960 r. — Kodeks postępowania administracyjnego (Dz. U. z 2000 r. Nr 98, poz. 1071, z późn. zm. ) i w art. 152a § 1 ustawy z dnia 29 sierpnia 1997 r. — Ordynacja podatkowa (Dz. U. z 2005 r. Nr 8, poz. 60, z późn. zm. ), zwane dalej „poświadczeniem doręczenia”.}
 \paragraf{7}{Urzędowe poświadczenie odbioru, o którym mowa w art. 3 pkt 20 ustawy, zwane dalej „poświadczeniem przedłożenia”, oraz potwierdzone i niepotwierdzone poświadczenia doręczeń organ administracji publicznej przechowuje przez co najmniej taki okres, przez jaki jest obowiązany przechowywać pisma, których dotyczą te poświadczenia.}
@@ -60,7 +61,8 @@
 \pkt{1}{w przepisach prawa został określony wzór pisma lub wzór nieelektroniczny,}
 \pkt{2}{w centralnym lub lokalnym repozytorium został umieszczony wzór pisma przeznaczony do załatwiania danej sprawy — inny niż ogólny, o którym mowa w § 19 — przesyłki złożone w sposób, o którym mowa w ust. 1, uważa się za wniesione nieskutecznie.}
 \ust{3}{Podmioty publiczne informują w BIP o maksymalnym rozmiarze dokumentu elektronicznego wraz z załącznikami, wyrażonym w megabajtach, możliwym do przesłania za pomocą poczty elektronicznej oraz o adresie poczty elektronicznej, jeżeli taki sposób przesyłania pism został udostępniony.}
-\paragraf{10}{Dokument elektroniczny doręczany na informatycznym nośniku danych jest przekazywany odbiorcy wraz z tym nośnikiem. \par informatycznym nośniku danych może być potwierdzone:}
+\paragraf{10}{Dokument elektroniczny doręczany na informatycznym nośniku danych jest przekazywany odbiorcy wraz z tym nośnikiem.}
+\paragraf{11}{1. Doręczenie dokumentu elektronicznego na informatycznym nośniku danych może być potwierdzone:}
 \pkt{1}{poświadczeniem przedłożenia;}
 \pkt{2}{dokumentem w postaci papierowej sporządzonym przez adresata.}
 \ust{2}{W przypadku, o którym mowa w ust. 1 pkt 1:}
@@ -81,7 +83,7 @@
 \pkt{1}{zasad tworzenia i oznaczania metadanych opisujących wzór, o których mowa w § 18 pkt 3;}
 \pkt{2}{trybu przekazywania wzorów dokumentów elektronicznych do centralnego repozytorium;}
 \pkt{3}{sposobu oznaczania w pismach w postaci elektronicznej niezbędnych elementów struktury określonych w przepisach wydanych na podstawie art. 5 ust. 2a ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2011 r. Nr 123, poz. 698 i Nr 171, poz. 1016), zwanych dalej „NES”, w taki sposób, aby te elementy struktury dawały się automatycznie wyodrębnić.}
-\ust{2}{W przypadku zmiany opisu sposobu oznaczania sowe wzory dokumentów mogą być stosowane nie dłużej niż przez 6 miesięcy od tej zmiany.}
+\ust{2}{W przypadku zmiany opisu sposobu oznaczania elementów, o których mowa w ust. 1 pkt 3, dotychczasowe wzory dokumentów mogą być stosowane nie dłużej niż przez 6 miesięcy od tej zmiany.}
 \paragraf{13}{1. W przypadku odebrania dokumentu elektronicznego przez elektroniczną skrzynkę podawczą podmiotu publicznego poświadczenie przedłożenia jest automatycznie tworzone i udostępniane nadawcy tego dokumentu przez system teleinformatyczny służący do obsługi doręczeń.}
 \ust{2}{Za udostępnienie nadawcy poświadczenia przedłożenia uważa się w szczególności jego przekazanie do pozostającej w dyspozycji odbiorcy poświadczenia skrytki w ramach systemu teleinformatycznego podmiotu publicznego służącego do obsługi doręczeń.}
 \ust{3}{Jeżeli nie jest możliwe udostępnienie automatycznie wytworzonego poświadczenia przedłożenia w sposób, o którym mowa w ust. 2, poświadczenie to wysyłane jest na adres elektroniczny wskazany przez wnoszącego, z tym że może to być:}
@@ -96,7 +98,7 @@
 \paragraf{15}{Adresat dokumentu elektronicznego potwierdza jego odebranie przez opatrzenie poświadczenia doręczenia podpisem elektronicznym umożliwiającym identyfikację podpisującego w sposób określony w art. 20a ust. 1 lub 2 ustawy.}
 \paragraf{16}{Po opatrzeniu poświadczenia doręczenia podpisem elektronicznym system teleinformatyczny służący do obsługi doręczeń bezpośrednio po zakończeniu procesu weryfikacji podpisu elektronicznego adresata:}
 \pkt{1}{udostępnia adresatowi do pobrania doręczany dokument elektroniczny wraz z podpisanym przez niego poświadczeniem doręczenia;}
-\pkt{2}{udostępnia organowi doręczającemu podpisane}
+\pkt{2}{udostępnia organowi doręczającemu podpisane poświadczenie doręczenia.}
 \rozdzial{3}{Sposób sporządzania pism w formie dokumentów elektronicznych}
 \paragraf{17}{1. Pisma wnoszone za pomocą elektronicznej skrzynki podawczej sporządza się w formacie danych XML na podstawie wzorów dokumentów elektronicznych umieszczonych w centralnym repozytorium lub lokalnym repozytorium.}
 \ust{2}{Załączniki dodawane do pism zapisuje się w formatach danych i w sposób uwzględniający przepisy wydane na podstawie art. 18 ustawy.}
@@ -104,8 +106,9 @@
 \paragraf{18}{Wzór dokumentu elektronicznego przekazywany do centralnego repozytorium zawiera:}
 \pkt{1}{określenie struktury pism tworzonych na podstawie tego wzoru zdefiniowane w formacie danych XSD;}
 \pkt{2}{ustalenie sposobu wizualizacji pism tworzonych na podstawie tego wzoru zdefiniowane w formacie danych XSL;}
-\pkt{3}{metadane opisujące wzór dokumentu elektronicznego określające w szczególności: \par powiedzialny za ten wzór, w tym zgodność wzoru z przepisami prawa,}
-\lit{b}{podstawę prawną — w przypadku gdy istnieje przepis prawa wymagający złożenia pisma wzoru,}
+\pkt{3}{metadane opisujące wzór dokumentu elektronicznego określające w szczególności:}
+\lit{a}{twórcę wzoru — rozumianego jako podmiot odpowiedzialny za ten wzór, w tym zgodność wzoru z przepisami prawa,}
+\lit{b}{podstawę prawną — w przypadku gdy istnieje przepis prawa wymagający złożenia pisma w określonej formie lub według określonego wzoru,}
 \lit{c}{tytuł wzoru — wskazujący w sposób zwięzły zakres użytkowy dokumentów, które mają być tworzone na podstawie wzoru,}
 \lit{d}{opis — wskazujący zakres stosowania wzoru — określone w formacie danych XML.}
 \paragraf{19}{Minister zamieszcza w centralnym repozytorium ogólny wzór elektroniczny przeznaczony do tworzenia pism w postaci elektronicznej wnoszonych za pomocą elektronicznej skrzynki podawczej lub doręczanych przez podmioty publiczne za poświadczeniem doręczenia, w przypadkach gdy łącznie spełnione są następujące warunki:}
@@ -118,14 +121,14 @@
 \pkt{3}{o dbiorca lub odbiorcy pisma — w sposób umożliwiający automatyczne wyodrębnienie następujących cech informacyjnych, jeżeli zostały one podane:}
 \lit{a}{nazwa oraz numer REGON podmiotu niebędącego osobą fizyczną, jeżeli odbiorcą nie jest osoba fizyczna,}
 \lit{b}{nazwisko i imiona oraz numer PESEL osoby fizycznej, jeżeli odbiorcą jest osoba fizyczna,}
-\lit{c}{a dres podmiotu, o którym mowa w lit. a lub b, w tym: \par — kod pocztowy, — miejscowość, — ulicę, — lokal;}
+\lit{c}{a dres podmiotu, o którym mowa w lit. a lub b, w tym: \par — kod pocztowy, — miejscowość, — ulicę, — budynek, — lokal;}
 \pkt{4}{twórca lub twórcy pisma — podmiot odpowiedzialny za treść pisma — w sposób umożliwiający automatyczne wyodrębnienie cech informacyjnych, o których mowa w pkt 3, jeżeli zostały one podane.}
 \ust{2}{Ogólny wzór elektroniczny umożliwia formatowanie tekstu pisma, w tym co najmniej wstawianie nowych akapitów.}
 \paragraf{21}{Ustalona struktura pisma, o której mowa w § 18 pkt 1, zapewnia, że pisma powstałe na podstawie danego wzoru zawierają:}
 \pkt{1}{jednoznacznie oznaczone niezbędne elementy struktury dokumentów elektronicznych, o których mowa w NES;}
 \pkt{2}{niepowtarzalny identyfikator wzoru, na podstawie którego zostały stworzone.}
 \paragraf{22}{1. W przypadku gdy podpisany i doręczony do podmiotu publicznego lub przez podmiot publiczny dokument elektroniczny jest pismem przeznaczonym do przeczytania przez człowieka, dokument ten powinien być możliwy do zwizualizowania bez potrzeby korzystania z centralnego repozytorium lub lokalnego repozytorium.}
-\ust{2}{Wizualizacja nie musi być identyczna ze wzorem nieelektronicznym, ale musi zawierać dane w układzie tekstu zapisanych informacji, w sposób zgodny z tym wzorem.}
+\ust{2}{Wizualizacja nie musi być identyczna ze wzorem nieelektronicznym, ale musi zawierać dane w układzie niepozostawiającym wątpliwości co do treści i kontekstu zapisanych informacji, w sposób zgodny z tym wzorem.}
 \paragraf{23}{Podmiot publiczny umożliwia nieodpłatnie:}
 \pkt{1}{weryfikację zgodności pisma wnoszonego do tego podmiotu lub przez ten podmiot doręczanego, ze wzorem dokumentu elektronicznego oraz weryfikację podpisu osoby, która podpisała pismo;}
 \pkt{2}{weryfikację autentyczności urzędowych poświadczeń odbioru i prezentację czasu ich podpisania.}
@@ -133,7 +136,8 @@
 \rozdzial{4}{Sposób udostępniania kopii dokumentów elektronicznych oraz warunki bezpieczeństwa udostępniania formularzy i wzorów dokumentów}
 \paragraf{25}{W centralnym repozytorium, o którym mowa w art. 19b ust. 1 ustawy:}
 \pkt{1}{umieszcza się wzory pism, o których mowa w art. 19b ust. 2 ustawy;}
-\pkt{2}{można umieszczać wzory innych dokumentów elektronicznych, w szczególności wzory dokumentów elektronicznych, które nie są pismami, i wzory dokumentów elektronicznych stosowanych w oprogramowaniu interfejsowym systemu teleinformatycznego, o którym mowa w art. 13 ust. 2 pkt 2 lit. a ustawy. \par ry dokumentów elektronicznych, które uprzednio zostały umieszczone w centralnym repozytorium.}
+\pkt{2}{można umieszczać wzory innych dokumentów elektronicznych, w szczególności wzory dokumentów elektronicznych, które nie są pismami, i wzory dokumentów elektronicznych stosowanych w oprogramowaniu interfejsowym systemu teleinformatycznego, o którym mowa w art. 13 ust. 2 pkt 2 lit. a ustawy.}
+\paragraf{26}{Lokalne repozytoria zawierają wyłącznie wzory dokumentów elektronicznych, które uprzednio zostały umieszczone w centralnym repozytorium.}
 \paragraf{27}{1. W przypadku gdy w przepisach prawa został wskazany organ właściwy do określenia wzoru, organ ten przekazuje do centralnego repozytorium odpowiadający mu wzór dokumentu elektronicznego.}
 \ust{2}{W przypadku gdy w przepisach prawa nie został wskazany organ właściwy do określenia wzoru, wzór dokumentu elektronicznego może przekazać do centralnego repozytorium podmiot określony w art. 2 ustawy, zwany dalej „podmiotem publicznym”, jeżeli w tym wzorze jest określony zakres użytkowy dokumentów elektronicznych właściwych dla załatwiania przez ten podmiot danego rodzaju spraw.}
 \paragraf{28}{Umieszczenie wzoru pisma w postaci dokumentu elektronicznego w BIP, o czym mowa w art. 19b ust. 3 ustawy, polega na umieszczeniu na stronie podmiotowej BIP odwołania (hiperłącza), w formie identyfikatora URI, do wzoru umieszczonego w centralnym repozytorium lub lokalnym repozytorium.}
@@ -159,7 +163,7 @@
 \pkt{3}{zawiera odwołania inne niż do centralnego repozytorium, z wyłączeniem odwołań do schematów ogłoszonych przez World Wide Web Consortium (W3C).}
 \ust{2}{Minister niezwłocznie przekazuje informacje wnioskodawcy o przyczynach nieopublikowania wzoru.}
 \paragraf{34}{1. W centralnym repozytorium są przechowywane i udostępniane wzory dokumentów elektronicznych obecnie obowiązujące oraz wzory, które przestały obowiązywać.}
-\ust{2}{W centralnym repozytorium można umieszczać także wzory, które zaczną obowiązywać po upływie vacatio legis, jakie określono w akcie normatywnym}
+\ust{2}{W centralnym repozytorium można umieszczać także wzory, które zaczną obowiązywać po upływie vacatio legis, jakie określono w akcie normatywnym stanowiącym podstawę do określenia wzoru.}
 \ust{3}{Centralne repozytorium zapewnia możliwość poprawnej obsługi przechowywanych wzorów, w tym w sytuacji gdy World Wide Web Consortium przestanie udostępniać schematy, na których opierają się te wzory.}
 \paragraf{35}{System teleinformatyczny centralnego repozytorium zapewnia integralność, autentyczność i stały dostęp do opublikowanych w nim wzorów dokumentów elektronicznych.}
 \paragraf{36}{1. Dokumenty elektroniczne udostępnia się z zachowaniem ich integralności, o ile zostały podpisane podpisem elektronicznym, którego ważność w chwili złożenia podpisu może być zweryfikowana przez odbiorcę.}

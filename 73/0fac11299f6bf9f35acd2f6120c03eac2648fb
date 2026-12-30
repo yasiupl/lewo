@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-12-31",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 4 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 5 wyrazy „w latach 2022–2026” zastępuje się wyrazami „w latach 2022–2036”,",
+     "status": "ok",
+     "target": "art. 52jb ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2026-12-31",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 38eb ust. 5"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/1541",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

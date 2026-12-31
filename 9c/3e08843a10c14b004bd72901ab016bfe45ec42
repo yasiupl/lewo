@@ -1,0 +1,837 @@
+{
+ "acts": {
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 4,
+   "ops": 4,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 9 w ust. 1d skreśla się wyrazy „lub innym dokumencie związanym z obowiązkiem podatkowym”;",
+     "status": "ok",
+     "target": "art. 9 ust. 1d"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 2 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 14 w ust. 4 po wyrazach „dacie znalezienia zwłok,” dodaje się wyrazy „rodzaj, serię i numer dokumentu tożsamości,”;",
+     "status": "ok",
+     "target": "art. 14 ust. 4"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 3 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „Minister Finansów” zastępuje się wyrazami „Minister właściwy do spraw finansów publicznych”,",
+     "status": "ok",
+     "target": "art. 22 ust. 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 3 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „Minister Finansów” zastępuje się wyrazami „Minister właściwy do spraw finansów publicznych”.",
+     "status": "ok",
+     "target": "art. 22 ust. 3"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 77,
+   "ops": 77,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "zmieniono tytuł: rozdział 1c",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 12 w ust. 1 w pkt 9, w art. 13 w ust. 4 w pkt 9, w art. 45 w ust. 1 w pkt 10, w dziale XIII w tytule rozdziału 1c i w art. 145e w ust. 1 we wprowadzeniu do wyliczenia wyrazy „w systemie elektroenergetycznym”;",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 12 w ust. 1 w pkt 9, w art. 13 w ust. 4 w pkt 9, w art. 45 w ust. 1 w pkt 10, w dziale XIII w tytule rozdziału 1c i w art. 145e w ust. 1 we wprowadzeniu do wyliczenia wyrazy „w systemie elektroenergetycznym”;",
+     "status": "ok",
+     "target": "art. 12 ust. 1 pkt 9"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 12 w ust. 1 w pkt 9, w art. 13 w ust. 4 w pkt 9, w art. 45 w ust. 1 w pkt 10, w dziale XIII w tytule rozdziału 1c i w art. 145e w ust. 1 we wprowadzeniu do wyliczenia wyrazy „w systemie elektroenergetycznym”;",
+     "status": "ok",
+     "target": "art. 13 ust. 4 pkt 9"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 12 w ust. 1 w pkt 9, w art. 13 w ust. 4 w pkt 9, w art. 45 w ust. 1 w pkt 10, w dziale XIII w tytule rozdziału 1c i w art. 145e w ust. 1 we wprowadzeniu do wyliczenia wyrazy „w systemie elektroenergetycznym”;",
+     "status": "ok",
+     "target": "art. 45 ust. 1 pkt 10"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 2",
+     "rule": "zmiana_wielu_miejsc",
+     "source_text": "skreśla się użyte w art. 12 w ust. 1 w pkt 9, w art. 13 w ust. 4 w pkt 9, w art. 45 w ust. 1 w pkt 10, w dziale XIII w tytule rozdziału 1c i w art. 145e w ust. 1 we wprowadzeniu do wyliczenia wyrazy „w systemie elektroenergetycznym”;",
+     "status": "ok",
+     "target": "art. 145e ust. 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: zdanie drugie",
+     "ref": "Art. 1 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 14 w ust. 5 zdanie drugie otrzymuje brzmienie: „Informację o kwocie podatku należnego wynikającej ze sporządzonego spisu z natury wykazuje się w deklaracji podatkowej składanej za okres obejmujący dzień rozwiązania spółki, zaprzestania wykonywania czynności podlegających opodatkowaniu albo wystąpienia przypadków, o których mowa w ust. 1 pkt 3.”;",
+     "status": "ok",
+     "target": "art. 14 ust. 5"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "w art. 15 uchyla się ust. 4 i 5;",
+     "status": "ok",
+     "target": "art. 15 ust. 4"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 4",
+     "rule": "uchylenie",
+     "source_text": "w art. 15 uchyla się ust. 4 i 5;",
+     "status": "ok",
+     "target": "art. 15 ust. 5"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 15a w ust. 13 w zdaniu drugim wyrazy „ust. 7” zastępuje się wyrazami „ust. 10”;",
+     "status": "ok",
+     "target": "art. 15a ust. 13"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 6 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. a w tiret pierwszym skreśla się wyrazy „w systemie elektroenergetycznym”,",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 5 lit. a tiret 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 6 lit. a tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w lit. b w tiret pierwszym skreśla się wyrazy „w systemie elektroenergetycznym”,",
+     "status": "ok",
+     "target": "art. 17 ust. 1 pkt 5 lit. b tiret 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1k",
+     "ref": "Art. 1 pkt 6 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 1j dodaje się ust. 1k w brzmieniu:",
+     "status": "ok",
+     "target": "art. 17"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 7 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „i art. 138f” zastępuje się wyrazami „ , art. 138f i art. 138x ust. 2”,",
+     "status": "ok",
+     "target": "art. 19a ust. 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano lit. ba",
+     "ref": "Art. 1 pkt 7 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 5 w pkt 1 po lit. b dodaje się lit. ba w brzmieniu:",
+     "status": "ok",
+     "target": "art. 19a ust. 5 pkt 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 8 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 22 ust. 1 pkt 5"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 8 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 6 skreśla się wyrazy „w systemie elektroenergetycznym”;",
+     "status": "ok",
+     "target": "art. 22 ust. 1 pkt 6"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 9",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 29a w ust. 1 wyrazy „oraz art. 120 ust. 4 i 5” zastępuje się wyrazami „ , art. 120 ust. 4 i 5 oraz art. 138za”;",
+     "status": "ok",
+     "target": "art. 29a ust. 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 10 lit. a tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 2 na końcu dodaje się przecinek oraz wyraz „albo”,",
+     "status": "ok",
+     "target": "art. 33 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 3",
+     "ref": "Art. 1 pkt 10 lit. a tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 33 ust. 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 10 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie: „Jeżeli przed zwolnieniem towaru, o którym mowa w art. 194 unijnego kodeksu celnego, organ celny stwierdzi, że w zgłoszeniu celnym kwota podatku została wykazana nieprawidłowo, naczelnik urzędu celno-skarbowego wydaje decyzję, w której określa:”,",
+     "status": "ok",
+     "target": "art. 33 ust. 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 10 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2a po wyrazach „rozliczeniu zamknięcia” dodaje się wyrazy „ , zgłoszeniu uzupełniającym”,",
+     "status": "ok",
+     "target": "art. 33 ust. 2a"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 10 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 po wyrazach „zgłoszenia celnego” dodaje się wyrazy „lub zgłoszenia uzupełniającego”;",
+     "status": "ok",
+     "target": "art. 33 ust. 3"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 11 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 3 po wyrazach „zgłoszeń celnych” dodaje się wyrazy „lub zgłoszeń uzupełniających lub przedstawiania rozliczeń zamknięcia”,",
+     "status": "ok",
+     "target": "art. 33a ust. 2 pkt 3"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 11 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 33a ust. 5"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 11 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 w zdaniu pierwszym po wyrazach „w zgłoszeniu celnym” dodaje się wyrazy „ , rozliczeniu zamknięcia albo zgłoszeniu uzupełniającym”,",
+     "status": "ok",
+     "target": "art. 33a ust. 7"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 11 lit. d",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 8 po wyrazach „zgłoszenie celne” dodaje się wyrazy „ , rozliczenie zamknięcia albo zgłoszenie uzupełniające”;",
+     "status": "ok",
+     "target": "art. 33a ust. 8"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 12 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1a po wyrazach „oraz w art. 34,” dodaje się wyrazy „w związku z powstaniem długu celnego na podstawie art. 79 unijnego kodeksu celnego lub w wyniku kontroli,”,",
+     "status": "ok",
+     "target": "art. 37 ust. 1a"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 12 lit. b",
+     "rule": "uchylenie",
+     "source_text": "w ust. 1aa uchyla się pkt 1;",
+     "status": "ok",
+     "target": "art. 37 ust. 1aa pkt 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 13 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „i art. 129 ust. 1” zastępuje się wyrazami „ , art. 129 ust. 1 i art. 138s”,",
+     "status": "ok",
+     "target": "art. 41 ust. 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 14",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 43 w ust. 3 skreśla się wyrazy „i 2”;",
+     "status": "ok",
+     "target": "art. 43 ust. 3"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 15",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 83 w ust. 1 pkt 20 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 83 ust. 1 pkt 20"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 16",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 88 w ust. 3a w pkt 4 lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 88 ust. 3a pkt 4 lit. c"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 1 pkt 17",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 89a po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 89a"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 18 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 2,",
+     "status": "ok",
+     "target": "art. 96 ust. 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1 pkt 18 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 6 kropkę zastępuje się przecinkiem i dodaje się wyraz „lub”,",
+     "status": "ok",
+     "target": "art. 96 ust. 4a pkt 6"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 18 lit. b tiret pierwsze",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 6 kropkę zastępuje się przecinkiem i dodaje się wyraz „lub”,",
+     "status": "ok",
+     "target": "art. 96 ust. 4a"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7, pkt 8",
+     "ref": "Art. 1 pkt 18 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 7 i 8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 96 ust. 4a"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6a, ust. 6b",
+     "ref": "Art. 1 pkt 18 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6 dodaje się ust. 6a i 6b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 96"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 18 lit. d tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 96 ust. 9 pkt 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „,”",
+     "ref": "Art. 1 pkt 18 lit. d tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 6 kropkę zastępuje się przecinkiem i dodaje się wyraz „lub”,",
+     "status": "ok",
+     "target": "art. 96 ust. 9 pkt 6"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_text",
+     "message": "dopisano na końcu",
+     "ref": "Art. 1 pkt 18 lit. d tiret drugie",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w pkt 6 kropkę zastępuje się przecinkiem i dodaje się wyraz „lub”,",
+     "status": "ok",
+     "target": "art. 96 ust. 9"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 1 pkt 18 lit. d tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 96 ust. 9"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 18 lit. e",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 9b w części wspólnej po wyrazach „wskazując okres” dodaje się wyrazy „wyrażony datami”,",
+     "status": "ok",
+     "target": "art. 96 ust. 9b"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 9ja",
+     "ref": "Art. 1 pkt 18 lit. f",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 9j dodaje się ust. 9ja w brzmieniu:",
+     "status": "ok",
+     "target": "art. 96"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie trzecie",
+     "ref": "Art. 1 pkt 18 lit. g",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 12 skreśla się zdanie trzecie;",
+     "status": "ok",
+     "target": "art. 96 ust. 12"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 19",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 96b w ust. 2 wyrazy „ust. 3 pkt 1–3” zastępuje się wyrazami „ust. 3 pkt 1, 2 i 3”;",
+     "status": "ok",
+     "target": "art. 96b ust. 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10a, ust. 10b, ust. 10c",
+     "ref": "Art. 1 pkt 20 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 10 dodaje się ust. 10a–10c w brzmieniu:",
+     "status": "ok",
+     "target": "art. 99"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 13aa",
+     "ref": "Art. 1 pkt 20 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 13a dodaje się ust. 13aa w brzmieniu:",
+     "status": "ok",
+     "target": "art. 99"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 21 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „z zastrzeżeniem ust. 1a–4” zastępuje się wyrazami „z zastrzeżeniem ust. 1a, 2 i 3”,",
+     "status": "ok",
+     "target": "art. 103 ust. 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_text",
+     "message": "wstawiono 1×",
+     "ref": "Art. 1 pkt 21 lit. b",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1a po wyrazach „art. 99 ust. 3c pkt 1” dodaje się wyrazy „ , ust. 3d pkt 1”,",
+     "status": "ok",
+     "target": "art. 103 ust. 1a"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 21 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „z zastrzeżeniem ust. 3 i 4” zastępuje się wyrazami „z zastrzeżeniem ust. 3”,",
+     "status": "ok",
+     "target": "art. 103 ust. 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 21 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4 i 5,",
+     "status": "ok",
+     "target": "art. 103 ust. 4"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 21 lit. d",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 4 i 5,",
+     "status": "ok",
+     "target": "art. 103 ust. 5"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 21 lit. e",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 7;",
+     "status": "ok",
+     "target": "art. 103 ust. 7"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 105a ust. 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 1 i 2 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 105a ust. 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105a ust. 3 pkt 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 22 lit. b tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 105a ust. 3 pkt 6"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 1 pkt 22 lit. b tiret trzecie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 105a ust. 3"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 23",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 106b w ust. 3 w pkt 2 wyrazy „art. 117 pkt 1” zastępuje się wyrazami „art. 117 ust. 1 pkt 1”;",
+     "status": "ok",
+     "target": "art. 106b ust. 3 pkt 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 24",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 108c w ust. 3 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 108c ust. 3 pkt 4"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 25",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 109 w ust. 11ic wyrazy „ustalono podstawę opodatkowania” zastępuje się wyrazami „wykazuje się podstawę opodatkowania”;",
+     "status": "ok",
+     "target": "art. 109 ust. 11ic"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 26 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 3a pkt 13 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111 ust. 3a pkt 13"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 6kb",
+     "ref": "Art. 1 pkt 26 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 6ka dodaje się ust. 6kb w brzmieniu:",
+     "status": "ok",
+     "target": "art. 111"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 26 lit. c",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6l otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111 ust. 6l"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 28",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 112c w ust. 1 pkt 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 112c ust. 1 pkt 4"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 1a",
+     "ref": "Art. 1 pkt 29",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 113 po ust. 1 dodaje się ust. 1a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 113"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 30",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 113a w ust. 1 w pkt 2 wyrazy „art. 113 ust. 2 i 9” zastępuje się wyrazami „art. 113 ust. 1a, 2 i 9”;",
+     "status": "ok",
+     "target": "art. 113a ust. 1 pkt 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1",
+     "ref": "Art. 1 pkt 31",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 117 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2–4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 117"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2, ust. 3, ust. 4",
+     "ref": "Art. 1 pkt 31",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 117 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2–4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 117"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 32 lit. a",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 12,",
+     "status": "ok",
+     "target": "art. 120 ust. 12"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 32 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 17 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 120 ust. 17"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "skreślono zdanie drugie",
+     "ref": "Art. 1 pkt 33 lit. a",
+     "rule": "zmiana_zdania",
+     "source_text": "w ust. 3 skreśla się zdanie drugie,",
+     "status": "ok",
+     "target": "art. 128 ust. 3"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 34 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w pkt 2 skreśla się wyrazy „3 i”,",
+     "status": "ok",
+     "target": "art. 130 ust. 1 pkt 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano art. 138k, art. 138l, art. 138m, art. 138n, art. 138o, art. 138p, art. 138q, art. 138r, art. 138s, art. 138t, art. 138u, art. 138v, art. 138w, art. 138x, art. 138y, art. 138z, art. 138za",
+     "ref": "Art. 1 pkt 35",
+     "rule": "dodanie_rozdzialu",
+     "source_text": "w dziale XII dodaje się rozdział 11 w brzmieniu:",
+     "status": "ok",
+     "target": "(akt)"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 10a",
+     "ref": "Art. 1 pkt 36 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 10 dodaje się ust. 10a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 145a"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 36 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 11 wyrazy „ust. 8 i 10” zastępuje się wyrazami „ust. 8, 10 i 10a”;",
+     "status": "ok",
+     "target": "art. 145a ust. 11"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/1270",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

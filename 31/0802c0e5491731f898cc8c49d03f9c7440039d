@@ -1,0 +1,107 @@
+{
+ "acts": {
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano § 3, § 4, § 5, § 6, § 7, § 8, § 9, § 10, § 11, § 12, § 13, § 14, § 15",
+     "ref": "Art. 6",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 67a dodaje się § 3–15 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 67a"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2006/1635": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3",
+     "ref": "Art. 9",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 1 dodaje się ust. 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2011/1385": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3, ust. 4",
+     "ref": "Art. 13",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 9a dodaje się ust. 3 i 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 9a"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2018/723": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 15 pkt 1 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 3 wyrazy „od dnia wpływu wniosku o wpis” zastępuje się wyrazami „od dnia wpływu wniosku o wpis, a w przypadku uzupełnienia wniosku w wyznaczonym terminie – uzupełnionego wniosku o wpis,”,",
+     "status": "ok",
+     "target": "art. 129f ust. 3"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4",
+     "ref": "Art. 15 pkt 1 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się ust. 4 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 129f"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 4a",
+     "ref": "Art. 15 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 129h po pkt 4 dodaje się pkt 4a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 129h"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/875",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

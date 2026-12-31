@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/2004/535": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 1,
+   "ops": 1,
+   "patched_by": [
+    {
+     "eli": "DU/2024/852",
+     "failed": [],
+     "ok": 12,
+     "ops": 12
+    },
+    {
+     "eli": "DU/2024/1721",
+     "failed": [],
+     "ok": 6,
+     "ops": 6
+    },
+    {
+     "eli": "DU/2025/1203",
+     "failed": [],
+     "ok": 60,
+     "ops": 60
+    }
+   ],
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 1 pkt 30",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 111 w ust. 3a w pkt 1 wprowadzenie do wyliczenia otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 111 ust. 3a pkt 1"
+    }
+   ],
+   "skip": 0,
+   "source": "html"
+  }
+ },
+ "eli": "DU/2023/1598",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,177 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 1 pkt 157 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 1 pkt 157"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 2",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 49 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21 ust. 49"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1992/86": {
+   "conflict": 1,
+   "fuzzy": 0,
+   "ok": 12,
+   "ops": 13,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 6 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 6"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 1 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 8 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 6 ust. 8"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8a",
+     "ref": "Art. 2 pkt 1 lit. c",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8 dodaje się ust. 8a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 6"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 4b",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 4a dodaje się ust. 4b w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24a"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "ust. 5 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24a ust. 5"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 3 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w ust. 2 pkt 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 24f ust. 2 pkt 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 8a",
+     "ref": "Art. 2 pkt 3 lit. b",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 8 dodaje się ust. 8a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24f"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "nie znaleziono wyrazów „15 %” w art. 24q ust. 1 (część wspólnej)",
+     "ref": "Art. 2 pkt 4 lit. a",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 w części wspólnej wyrazy „15 %” zastępuje się wyrazami „19 %”,",
+     "status": "conflict",
+     "target": "art. 24q ust. 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24q ust. 1a pkt 5"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 2 pkt 4 lit. b tiret pierwsze",
+     "rule": "nadanie_brzmienia",
+     "source_text": "pkt 5 i 6 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 24q ust. 1a pkt 6"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 2 pkt 4 lit. b tiret drugie",
+     "rule": "dodanie_jednostki",
+     "source_text": "dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 24q ust. 1a"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 4 lit. c",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 7 wyrazy „ust. 1a pkt 1–4” zastępuje się wyrazami „ust. 1a”;",
+     "status": "ok",
+     "target": "art. 24q ust. 7"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 2 pkt 5",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 24r w ust. 1 wyrazy „stawka podatku, o którym mowa w art. 19, wynosi” zastępuje się wyrazami „stawki podatków, o których mowa w art. 19 i art. 22d, wynoszą”.",
+     "status": "ok",
+     "target": "art. 24r ust. 1"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/1586",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

@@ -1,0 +1,47 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 477[9] § 2[1]"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 3[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 477[9] § 3[1]"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 3 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 477[14] § 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 477[14] § 4"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/26",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

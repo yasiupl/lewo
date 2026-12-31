@@ -1,0 +1,157 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 7,
+   "ops": 7,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. a tiret pierwsze",
+     "rule": "uchylenie",
+     "source_text": "uchyla się pkt 6a,",
+     "status": "ok",
+     "target": "art. 26 ust. 1 pkt 6a"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1 lit. a tiret drugie",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w pkt 9 lit. c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 26 ust. 1 pkt 9 lit. c"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 1 lit. b",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 6h;",
+     "status": "ok",
+     "target": "art. 26 ust. 6h"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 26gb;",
+     "status": "ok",
+     "target": "art. 26gb"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "delete_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 1 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 26i w ust. 1 we wprowadzeniu do wyliczenia skreśla się wyrazy „art. 26gb,”;",
+     "status": "ok",
+     "target": "art. 26i ust. 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 1 pkt 4 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 52jb"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 1 pkt 4 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5a.",
+     "status": "ok",
+     "target": "art. 52jb ust. 5a"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1992/86": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 1",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 18eb;",
+     "status": "ok",
+     "target": "art. 18eb"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2a",
+     "ref": "Art. 2 pkt 2 lit. a",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 2 dodaje się ust. 2a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 38eb"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 2 pkt 2 lit. c",
+     "rule": "uchylenie",
+     "source_text": "uchyla się ust. 5a.",
+     "status": "ok",
+     "target": "art. 38eb ust. 5a"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 1 wyrazy „art. 26 ust. 1 pkt 2, 2a, 2b, 2c, 5–6a i 9” zastępuje się wyrazami „art. 26 ust. 1 pkt 2, 2a, 2b, 2c, 5, 6 i 9”;",
+     "status": "ok",
+     "target": "art. 11 ust. 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 3 pkt 2",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 wyrazy „art. 26 ust. 5–7h, 13b, 13c i 15” zastępuje się wyrazami „art. 26 ust. 5, 6, 6b–6g, 7–7h, 13b, 13c i 15”.",
+     "status": "ok",
+     "target": "art. 11 ust. 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/1541",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

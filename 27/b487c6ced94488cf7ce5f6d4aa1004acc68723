@@ -1,0 +1,295 @@
+{
+ "acts": {
+  "DU/1991/350": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 32 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 2 w ust. 1 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1 pkt 9"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 10",
+     "ref": "Art. 32 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 2 w ust. 1 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 2 ust. 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "renumber",
+     "message": "dotychczasową treść oznaczono jako ust. 1",
+     "ref": "Art. 32 pkt 2",
+     "rule": "przenumerowanie",
+     "source_text": "w art. 45ba dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45ba"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 2, ust. 3",
+     "ref": "Art. 32 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 45ba dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 i 3 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 45ba"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_text",
+     "message": "zastąpiono 1×",
+     "ref": "Art. 32 pkt 3",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 45c w ust. 3d wyrazy „za pośrednictwem portalu podatkowego” zastępuje się wyrazami „za pośrednictwem konta w e-Urzędzie Skarbowym”;",
+     "status": "ok",
+     "target": "art. 45c ust. 3d"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 32 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 45cd otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 45cd"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 32 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 45ce i art. 45cf.",
+     "status": "ok",
+     "target": "art. 45ce"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 32 pkt 5",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 45ce i art. 45cf.",
+     "status": "ok",
+     "target": "art. 45cf"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1995/702": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 3,
+   "ops": 3,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_punct",
+     "message": "„.” → „;”",
+     "ref": "Art. 33 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w ust. 2 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11 ust. 2 pkt 6"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 7",
+     "ref": "Art. 33 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w ust. 2 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11 ust. 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano ust. 3a",
+     "ref": "Art. 33 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po ust. 3 dodaje się ust. 3a w brzmieniu:",
+     "status": "ok",
+     "target": "art. 11"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1997/926": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 8,
+   "ops": 8,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 35 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3b § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 3b § 2"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 35 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 3b § 2 i 3 otrzymują brzmienie:",
+     "status": "ok",
+     "target": "art. 3b § 3"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 35 pkt 2 lit. a",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w § 1 wprowadzenie do wyliczenia otrzymuje brzmienie: „Akta, w tym akta zawierające informacje wymienione w art. 182 lub informacje dotyczące aktywów OKI, o których mowa w art. 2 ust. 1 pkt 1 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych (Dz. U. poz. 1098), organy podatkowe, z wyjątkiem organów podatkowych wymienionych w art. 13 § 1 pkt 3, udostępniają wyłącznie:”,",
+     "status": "ok",
+     "target": "art. 297 § 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 35 pkt 2 lit. b",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 4 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 297 § 4"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano brzmienie: wprowadzenie do wyliczenia",
+     "ref": "Art. 35 pkt 3",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 298 wprowadzenie do wyliczenia otrzymuje brzmienie: „Akta niezawierające informacji, o których mowa w art. 182, lub informacji dotyczących aktywów OKI, o których mowa w art. 2 ust. 1 pkt 1 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych, organy podatkowe udostępniają:”;",
+     "status": "ok",
+     "target": "art. 298"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 35 pkt 4",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 299 § 1 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299 § 1"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 35 pkt 5",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 299c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 299c"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 35 pkt 6",
+     "rule": "nadanie_brzmienia",
+     "source_text": "w art. 306 § 2 otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 306 § 2"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/1998/930": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 37 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "art. 21c otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 21c"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "repeal_unit",
+     "message": "uchylono",
+     "ref": "Art. 37 pkt 2",
+     "rule": "uchylenie",
+     "source_text": "uchyla się art. 21d.",
+     "status": "ok",
+     "target": "art. 21d"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  },
+  "DU/2016/1947": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2027-01-01",
+     "kind": "replace_punct",
+     "message": "dodano „,” na końcu",
+     "ref": "Art. 42 pkt 1",
+     "rule": "zmiana_fragmentu",
+     "source_text": "w art. 35b w ust. 6 w pkt 5 na końcu dodaje się przecinek i dodaje się pkt 6–8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35b ust. 6 pkt 5"
+    },
+    {
+     "effective": "2027-01-01",
+     "kind": "insert_unit",
+     "message": "dodano pkt 6, pkt 7, pkt 8",
+     "ref": "Art. 42 pkt 1",
+     "rule": "dodanie_jednostki",
+     "source_text": "w art. 35b w ust. 6 w pkt 5 na końcu dodaje się przecinek i dodaje się pkt 6–8 w brzmieniu:",
+     "status": "ok",
+     "target": "art. 35b ust. 6"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf",
+   "unparsed": [
+    {
+     "context": "(akt)",
+     "reason": "brak formuły dla: 'dodaje się art. 35ca–35cc w brzmieniu: Rozdział 6 Przepis epizodyczny, przepisy dostosowujące i przejściowe oraz przepis końcowy'",
+     "ref": "Art. 42 pkt 2",
+     "text": "po art. 35c dodaje się art. 35ca–35cc w brzmieniu: Rozdział 6 Przepis epizodyczny, przepisy dostosowujące i przejściowe oraz przepis końcowy"
+    }
+   ]
+  }
+ },
+ "eli": "DU/2026/1098",
+ "kind": "amend",
+ "parser": "0.2.0"
+}

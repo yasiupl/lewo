@@ -1,0 +1,37 @@
+{
+ "acts": {
+  "DU/1964/296": {
+   "conflict": 0,
+   "fuzzy": 0,
+   "ok": 2,
+   "ops": 2,
+   "results": [
+    {
+     "effective": "2027-01-03",
+     "kind": "replace_unit",
+     "message": "nadano nowe brzmienie",
+     "ref": "Art. 1 pkt 1",
+     "rule": "nadanie_brzmienia",
+     "source_text": "§ 2[1] otrzymuje brzmienie:",
+     "status": "ok",
+     "target": "art. 477[14] § 2[1]"
+    },
+    {
+     "effective": "2027-01-03",
+     "kind": "insert_unit",
+     "message": "dodano § 2[2], § 2[3]",
+     "ref": "Art. 1 pkt 2",
+     "rule": "dodanie_jednostki",
+     "source_text": "po § 2[1] dodaje się § 2[2] i 2[3] w brzmieniu:",
+     "status": "ok",
+     "target": "art. 477[14]"
+    }
+   ],
+   "skip": 0,
+   "source": "pdf"
+  }
+ },
+ "eli": "DU/2026/1608",
+ "kind": "amend",
+ "parser": "0.2.0"
+}
